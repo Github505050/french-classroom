@@ -118,8 +118,8 @@ test('redesigned Week 4 lesson schema and question-only assessment',()=>{
  assert.deepEqual(w.days.map(x=>x.lessonType),['grammar','regular','regular','regular','regular','regular','assessment']);
  for(const d of w.days){assert.equal(d.requiredPath.reduce((n,x)=>n+x.minutes,0),30);assert.equal(d.exit.length,0);}
  for(const d of w.days.slice(1,6)){
-  assert.equal(d.flashcards.length,5);assert.equal(d.recall.length,6);assert.equal(d.drills.length,4);
-  assert.equal(d.sentences.length,4);assert.equal(d.changes.length,4);assert.equal(d.oral.length,5);assert.equal(d.listening.questions.length,2);
+  assert.equal(d.flashcards.length,5);assert.equal(d.recall.length,6);assert.equal(d.drills.length,6);
+  assert.equal(d.sentences.length,6);assert.equal(d.changes.length,8);assert.equal(d.oral.length,7);assert.equal(d.listening.questions.length,2);
   assert.ok(d.adjectives.length&&d.connector.fr&&d.roleplay.scenario);
  }
  const a=w.days[6].assessment;
@@ -131,5 +131,7 @@ test('redesigned Week 4 lesson schema and question-only assessment',()=>{
  assert.equal(t.maxMarks,50);assert.equal(t.totalQuestions,20);assert.equal(t.sections.reduce((n,s)=>n+s.maxMarks,0),50);
  assert.doesNotMatch(JSON.stringify(t),/"answer"|"teacherPassage"/);
  assert.match(html,/redesign_/);assert.match(teacher,/redesign_/);
- assert.match(html,/Reveal transcript/);assert.match(html,/Saved for teacher review/);
+ assert.match(html,/Show full story in French/);assert.match(html,/Saved for teacher review/);
 });
+
+test('expanded learning days keep concise notes, story and speaking hints',()=>{const w=JSON.parse(read('weeks/week4.json'));for(const d of w.days.slice(0,6)){assert.equal(d.drills.length,6);assert.equal(d.sentences.length,6);assert.equal(d.changes.length,8);assert.equal(d.oral.length,7);assert.equal(d.speakingHints.length,7);assert.ok(d.listening.englishStory&&d.listening.transcript&&d.noteSections.length);assert.ok(d.previousWrittenMax>0);assert.equal(d.scoreRevision,'expanded')}});

@@ -207,6 +207,7 @@ const checkRedesign=async(browser,device)=>{
  await page.locator('[data-day="0"]').first().click();
  assert.match(await page.locator('#main').innerText(),/30-minute required study path/);
  assert.match(await page.locator('#main').innerText(),/La formation des questions/);
+ assert.match(await page.locator('#rd-english').innerText(),/Hello/);
  await page.locator('[data-go="practice"]').first().click();
  assert.equal(await page.locator('[data-rd-transcript]').isDisabled(),true);
  assert.equal(await page.locator('#rd-transcript').innerText(),'');
@@ -217,6 +218,8 @@ const checkRedesign=async(browser,device)=>{
  assert.equal(await page.locator('#rd-transcript').isVisible(),false);
  await page.locator('[data-practice-day="1"]').click();
  assert.equal(await page.locator('[data-answer="oral:0"]').isDisabled(),true);
+ assert.equal(await page.locator('.wp-speaking-card').count(),7);assert.match(await page.locator('.wp-speaking-card').first().innerText(),/English hint:/);
+ assert.equal(await page.locator('#stage-drills .wp-question').count(),6);assert.equal(await page.locator('#stage-sentences .wp-question').count(),6);assert.equal(await page.locator('#stage-changes .wp-question').count(),8);
  await page.locator('[data-oral-done="0"]').check();
  assert.equal(await page.locator('[data-answer="oral:0"]').isDisabled(),false);
  await page.locator('#response_sentences_0').fill('Je prends le métro.');
