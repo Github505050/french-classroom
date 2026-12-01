@@ -238,6 +238,29 @@ const checkRedesign=async(browser,device)=>{
  assert.doesNotMatch(await page.locator('#main').innerText(),/Nous mettons le cahier sur la table\./);
  
  assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week4_day2_sentences_0')),'legacy response');
+ // Week 5: existing redesigned renderer, preserved legacy data and the correct test.
+ await page.evaluate(()=>{localStorage.setItem('frenchportal_v1_week5_day2_sentences_0','legacy week5');localStorage.setItem('frenchportal_v2_week5_day2_score','14');window.classroomSetSection('weekoverview')});
+ await page.locator('[data-app-week="4"]').first().click();
+ await page.locator('[data-day="0"]').first().click();
+ assert.match(await page.locator('#main').innerText(),/À et DE/);
+ assert.equal(await page.locator('#daily-story textarea').count(),0);
+ assert.equal(await page.locator('[data-rd-transcript]').isDisabled(),true);
+ await page.locator('[data-go="practice"]').first().click();
+ await page.locator('[data-practice-day="1"]').click();
+ assert.match(await page.locator('#main').innerText(),/Pouvoir et vouloir/);
+ assert.equal(await page.locator('.wp-speaking-card').count(),7);
+ assert.match(await page.locator('#ai-prompt-manual').inputValue(),/TOTAL WRITTEN SCORE: X \/ 26/);
+ assert.match(await page.locator('#main').innerText(),/Previous workbook score: 14 \/ 28/);
+ assert.equal(await page.locator('#response_sentences_0').inputValue(),'');
+ await page.locator('#response_sentences_0').fill('Nous pouvons parler au professeur.');
+ await page.locator('[data-validate="sentences:0"]').click();
+ assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_sentences_0')),'legacy week5');
+ assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_redesign_sentences_0')),'Nous pouvons parler au professeur.');
+ await page.locator('[data-practice-day="6"]').click();
+ assert.match(await page.locator('#main').innerText(),/Week 5 — Day 35 cumulative assessment/);
+ assert.match(await page.locator('#ai-prompt-manual').inputValue(),/WRITTEN SUBTOTAL: X \/ 30/);
+ assert.match(await page.locator('#ai-prompt-manual').inputValue(),/origin and the item received/);
+ assert.equal(await page.locator('[data-answer]').count(),0);
  const width=await page.evaluate(()=>({body:document.documentElement.scrollWidth,viewport:innerWidth}));assert.ok(width.body<=width.viewport+3,'Redesigned lesson overflows '+JSON.stringify(width));
  assert.equal(errors.length,0,'Redesigned lesson JS errors: '+errors.join('; '));
  await page.screenshot({path:path.join(shots,'week4-assessment-'+device+'.png'),fullPage:true});

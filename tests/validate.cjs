@@ -137,3 +137,17 @@ test('redesigned Week 4 lesson schema and question-only assessment',()=>{
 test('expanded learning days keep concise notes, story and speaking hints',()=>{const w=JSON.parse(read('weeks/week4.json'));for(const d of w.days.slice(0,6)){assert.equal(d.drills.length,6);assert.equal(d.sentences.length,6);assert.equal(d.changes.length,8);assert.equal(d.oral.length,7);assert.equal(d.speakingHints.length,7);assert.ok(d.listening.englishStory&&d.listening.transcript&&d.noteSections.length);assert.ok(d.previousWrittenMax>0);assert.equal(d.scoreRevision,'expanded')}});
 
 test('redesigned story uses notebook only and gates reference answers',()=>{const story=html.split('\n').find(x=>x.startsWith('function rdListening(d){'));assert.ok(story);assert.doesNotMatch(story,/<textarea|data-response=/);assert.match(story,/answer in your notebook/);assert.match(story,/data-rd-transcript[^>]*disabled/);assert.match(story,/data-rd-check[^>]*disabled/);assert.match(story,/data-rd-play/);});
+
+test('Week 5 approved lesson schema, cumulative review and assessment registration',()=>{
+ const w=JSON.parse(read('weeks/week5.json')),a=w.days[6].assessment;
+ assert.equal(w.id,'week5');assert.deepEqual(w.days.map(d=>d.day),[29,30,31,32,33,34,35]);
+ assert.deepEqual(w.days.map(d=>d.lessonType),['grammar','regular','regular','regular','regular','regular','assessment']);
+ assert.deepEqual(w.days.flatMap(d=>d.verbs.map(v=>v.fr)),['pouvoir','vouloir','devoir','attendre','savoir','connaître','voir','boire','venir','recevoir']);
+ for(const d of w.days){assert.equal(d.requiredPath.reduce((n,x)=>n+x.minutes,0),30);assert.equal(d.exit.length,0);assert.deepEqual(d.spacedReview.dueDays,[1,3,7,14,30].map(i=>d.day-i).filter(n=>n>=1));}
+ for(const d of w.days.slice(0,6)){assert.deepEqual([d.recall.length,d.drills.length,d.sentences.length,d.changes.length,d.oral.length,d.speakingHints.length,d.flashcards.length],[6,6,6,8,7,7,5]);assert.ok(d.noteSections.length&&d.listening.englishStory&&d.listening.transcript&&d.listening.questions.length===2&&d.previousWrittenMax>0);assert.equal(d.scoreRevision,'expanded');}
+ assert.equal(a.sections.reduce((n,s)=>n+s.marks,0),50);assert.equal(a.sections.reduce((n,s)=>n+s.minutes,0),30);
+ for(const s of a.sections)assert.equal(s.items.reduce((n,q)=>n+q.marks,0),s.marks);
+ const t=JSON.parse(read('tests.json')).tests.find(x=>x.id===a.testId);assert.equal(t.totalQuestions,20);assert.equal(t.maxMarks,50);assert.deepEqual(t.sections.map(s=>s.questions.map(q=>[q.prompt,q.marks])),a.sections.map(s=>s.items.map(q=>[q.prompt,q.marks])));
+ assert.doesNotMatch(JSON.stringify(w.days[6]),/"answer"|"teacherPassage"/);assert.doesNotMatch(JSON.stringify(t),/"answer"|"teacherPassage"/);
+ assert.match(html,/a.writtenRubric/);assert.match(html,/a.testTitle/);
+});

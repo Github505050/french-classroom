@@ -1038,6 +1038,178 @@
           ]
         }
       ]
+    },
+    {
+      "id": "week5-day35-cumulative-oral",
+      "schemaVersion": "1.0",
+      "title": "Week 5 — Day 35 cumulative assessment",
+      "language": "fr",
+      "instructionLanguage": "en",
+      "coverage": {
+        "weeklyDays": "1–35"
+      },
+      "maxMarks": 50,
+      "totalQuestions": 20,
+      "recommendedMode": "30 minutes. Teacher or live assessor administers listening and speaking separately.",
+      "studentInstructions": "Closed notes. No answer models, transcript or AI feedback before completion. Listening is read twice at a clear natural pace; speaking is observed live. Accept equivalent correct French. Section B: one point for the target structure and one for the rest of the sentence. Do not double-penalize minor punctuation. AI can check the written subtotal only; oral and listening scores require separate evidence.",
+      "sections": [
+        {
+          "id": "recall",
+          "title": "A. Recall",
+          "maxMarks": 5,
+          "instructions": "3 minutes.",
+          "questions": [
+            {
+              "id": "RECALL-01",
+              "prompt": "We — recevoir",
+              "marks": 1
+            },
+            {
+              "id": "RECALL-02",
+              "prompt": "They — connaître",
+              "marks": 1
+            },
+            {
+              "id": "RECALL-03",
+              "prompt": "You (formal) — devoir",
+              "marks": 1
+            },
+            {
+              "id": "RECALL-04",
+              "prompt": "The parcel (include the article)",
+              "marks": 1
+            },
+            {
+              "id": "RECALL-05",
+              "prompt": "The assignment (include the article)",
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "id": "grammar",
+          "title": "B. Grammar application",
+          "maxMarks": 10,
+          "instructions": "5 minutes.",
+          "questions": [
+            {
+              "id": "GRAMMAR-01",
+              "prompt": "Correct the contraction: Je vais à le parc.",
+              "marks": 2
+            },
+            {
+              "id": "GRAMMAR-02",
+              "prompt": "Correct the contraction: Le livre de le professeur est sur la table.",
+              "marks": 2
+            },
+            {
+              "id": "GRAMMAR-03",
+              "prompt": "Ask WHERE using est-ce que: Tu attends le bus à la gare.",
+              "marks": 2
+            },
+            {
+              "id": "GRAMMAR-04",
+              "prompt": "Make negative with ne…pas: Je peux travailler le soir.",
+              "marks": 2
+            },
+            {
+              "id": "GRAMMAR-05",
+              "prompt": "Make negative with ne…jamais: Elle boit le jus le soir.",
+              "marks": 2
+            }
+          ]
+        },
+        {
+          "id": "sentences",
+          "title": "C. Independent sentence construction",
+          "maxMarks": 5,
+          "instructions": "3 minutes.",
+          "questions": [
+            {
+              "id": "SENTENCES-01",
+              "prompt": "Make an original complete sentence: nous / venir / a place. Use de and the correct article if needed.",
+              "marks": 2
+            },
+            {
+              "id": "SENTENCES-02",
+              "prompt": "Make an original sentence about an obligation, using parce que to give a reason.",
+              "marks": 3
+            }
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "D. Reading comprehension",
+          "maxMarks": 5,
+          "instructions": "Read: Karim doit aller au travail à huit heures. Il prend le métro et parle au professeur de français le soir. Après le cours, il vient de l’école. À la maison, il reçoit un colis. Il est content, mais il doit encore étudier. 3 minutes.",
+          "questions": [
+            {
+              "id": "READING-01",
+              "prompt": "À quelle heure est-ce que Karim doit aller au travail ?",
+              "marks": 2
+            },
+            {
+              "id": "READING-02",
+              "prompt": "D’où est-ce que Karim vient le soir et qu’est-ce qu’il reçoit à la maison ?",
+              "marks": 3
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "title": "E. Listening comprehension",
+          "maxMarks": 5,
+          "instructions": "Listen twice to the separate audio script. 4 minutes.",
+          "questions": [
+            {
+              "id": "LISTENING-01",
+              "prompt": "Où est-ce que Léa attend le bus ?",
+              "marks": 2
+            },
+            {
+              "id": "LISTENING-02",
+              "prompt": "Pourquoi est-ce que Léa veut aller au parc ?",
+              "marks": 3
+            }
+          ]
+        },
+        {
+          "id": "writing",
+          "title": "F. Short independent writing",
+          "maxMarks": 5,
+          "instructions": "4 minutes.",
+          "questions": [
+            {
+              "id": "WRITING-01",
+              "prompt": "Write 3–4 true sentences about your usual day. Use at least three familiar verbs, one negative sentence and one connector. Include a destination or origin if possible.",
+              "marks": 5
+            }
+          ]
+        },
+        {
+          "id": "speaking",
+          "title": "G. Speaking and interaction",
+          "maxMarks": 15,
+          "instructions": "Answer aloud; no written substitute. 8 minutes.",
+          "questions": [
+            {
+              "id": "SPEAKING-01",
+              "prompt": "Answer two questions aloud: Où est-ce que tu vas le matin ? Qu’est-ce que tu dois faire aujourd’hui ?",
+              "marks": 5
+            },
+            {
+              "id": "SPEAKING-02",
+              "prompt": "Role-play: a friend plans a visit. Ask three original questions to find out where they come from, at what time they come and whether they can meet you at the park. Listen and react.",
+              "marks": 5
+            },
+            {
+              "id": "SPEAKING-03",
+              "prompt": "Speak for 20–30 seconds about your usual day. Use at least three familiar verbs and two connectors. Include a destination or origin. No model or keywords.",
+              "marks": 5
+            }
+          ]
+        }
+      ]
     }
   ]
 }

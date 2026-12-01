@@ -1,610 +1,549 @@
 {
   "id": "week5",
   "number": 5,
-  "title": "Semaine 5 — À / DE, verbes essentiels et présent autonome",
-  "description": "7 days (29–35). À family first, then DE and food quantities; finish 11 original essential verbs; dedicate Day 34 to faire usages; practical production, active recall and +1/+3/+7/+14/+30 reviews. No new verbs on Days 29 and 35.",
+  "title": "French A1–A2 · Week 5 — À et DE & communication",
+  "description": "Days 29–35: one comprehensive grammar day, five regular days, and one cumulative assessment. Complete the 50 priority present-tense verb introduction. Notebook-first; 30-minute core and optional practice up to 60 minutes.",
   "days": [
     {
       "day": 29,
       "status": "ready",
       "releaseDate": null,
-      "short": "À puis DE",
-      "title": "À et DE — comprendre les familles simplement",
-      "focus": "Use the À family first (cities, countries, destinations, people, time), then the DE family (origin, belonging, topic), then food quantities; choose expressions by meaning in natural speech.",
-      "yesterday": "Due now: Day 15, Day 22, Day 26, Day 28. Also retry yesterday’s personal errors. Start WITHOUT the answer key; review +1/+3/+7/+14/+30.",
-      "explanation": "DAY 29 — SIMPLE STUDENT NOTES\nGOAL: Master À-family first (cities, countries, destinations, people, time), then DE-family (origin, belonging, topic); distinguish contractions from partitives and build real sentences.\nESTIMATED TIME: 55–65 minutes; study À, pause, then DE (two short sessions if needed)\n\n0. ACTIVE RECALL FIRST (6–8 MIN)\nReview due: Day 15, 22, 26, 28. Answer WITHOUT notes, say it aloud, then check. Add 2 old nouns with articles. Repeat any missed item tomorrow.\n\nPART A — À FAMILY (LEARN THIS FIRST)\nStart with ONE idea: À often points TO, AT or TO SOMEONE. Learn it from the situation, not from a translation rule.\n\n1) CITIES: J’habite à Montréal. Je travaille à Paris. Je vais à Toronto. Usually use À before a city name.\n2) COUNTRIES: J’habite au Canada, en France, aux États-Unis. Country names use AU / EN / AUX depending on gender and number. EN is a different form: do not say “à France”. For today, remember these three examples.\n3) PLACES: Je vais au supermarché. Je suis à la maison. Je vais à l’école. Je vais aux toilettes.\n4) PEOPLE: Je parle à Marie. Je parle au professeur. Je donne le cahier à mon ami.\n5) CLOCK TIME: Je travaille à huit heures.\n\nÀ WITH AN ARTICLE — ONE SIMPLE TABLE\nà + le = AU : au supermarché / au professeur\nà + la = À LA : à la maison\nà + l’ = À L’ : à l’école\nà + les = AUX : aux toilettes\nNever write “à le” or “à les”. With a city or name: à Montréal / à Marie.\nCheck the accent: Il A un livre (avoir); il va À l’école (preposition).\n\nSTOP — SAY THESE FOUR SENTENCES BEFORE CONTINUING\nI live in Montréal. → J’habite à Montréal.\nI go to the supermarket. → Je vais au supermarché.\nI speak to the teacher. → Je parle au professeur.\nI work at eight. → Je travaille à huit heures.\n\nPART B — DE FAMILY (AFTER À IS CLEAR)\nStart with ONE idea: DE often connects FROM, OF / BELONGING or ABOUT.\n1) ORIGIN: Je suis de Montréal. (Later: Je viens de Montréal.)\n2) BELONGING: Le livre de Marie. Le cahier du professeur. La porte de la chambre.\n3) TALKING ABOUT: Je parle de mon travail. Je parle du professeur.\n\nDE WITH AN ARTICLE — ONE SIMPLE TABLE\n de + le = DU : du professeur\n de + la = DE LA : de la chambre\n de + l’ = DE L’ : de l’appartement\n de + les = DES : des étudiants\nNever write “de le” or “de les”. With a name: de Marie. With mon/ma/mes: de mon ami, not du mon ami.\n\nSTOP — CHECK THE MEANING\nJe parle AU professeur = I speak TO the teacher.\nJe parle DU professeur = I speak ABOUT the teacher.\nJe vais AU supermarché = I go TO the supermarket.\n(We will add “Je viens DU supermarché” when we learn venir on Day 33.)\n\nPART C — FOOD (SIMILAR WORDS, DIFFERENT MEANING)\nFor an unspecified amount of food, use DU / DE LA / DE L’ / DES.\nJe mange DU pain. Je mange DE LA salade. Je prends DE L’eau. Je mange DES pommes.\nCompare the meanings: J’aime LE fromage = I like cheese in general; Je mange DU fromage = I eat some cheese.\nDU in “le cahier DU professeur” means DE + LE. DU in “du pain” means an unspecified quantity. Same spelling, different job.\nDES in “je parle DES étudiants” means ABOUT THE students (de + les). DES in “je cherche DES étudiants” means SOME students.\nWith basic negation of an unspecified quantity: Je mange du pain → Je ne mange pas DE pain; Je mange des pommes → Je ne mange pas DE pommes.\nBut likes keep LE / LA / LES: Je n’aime pas LE fromage.\n\nTHREE SIMPLE DECISIONS\n1) TO / AT / TO WHOM? Think À family. FROM / OF / ABOUT? Think DE family.\n2) If LE, LA, L’ or LES comes next, use the family table.\n3) FOOD amount? Think DU / DE LA / DE L’ / DES; general liking? Think LE / LA / L’ / LES.\nThese are beginner shortcuts, not rules for every French sentence. No extra country exceptions or advanced cases today.\n\nMON HISTOIRE DU JOUR — READ / COPY / SAY\nJ’habite à Montréal dans un petit appartement. Le matin, je vais à l’école et je parle au professeur. Mon cahier est dans mon sac. Je parle de mon travail avec mon ami. À midi, je mange du pain et de la pizza. Le soir, je suis à la maison.\nCopy the story once, understand it, and read it aloud twice. No extra comprehension questions.\n\nPRACTISE FOR USE, NOT JUST MARKS\nFirst complete the À-only examples, then the DE-only examples, then food and mixed meaning. Say each answer before writing it.\nAt the end, give three TRUE sentences: a place you go, a person you talk about, and something you eat. Models are examples, not required personal answers.\nIf time is short, prioritize these three true sentences and correcting wrong answers over repeating already-correct drills.\n",
+      "short": "Grammar: À & DE",
+      "title": "À et DE — lieux, origine et relations",
+      "focus": "Choose à/de and their contractions in everyday situations.",
+      "yesterday": "Spaced review due: 28, 26, 22, 15. Retrieve before checking. Assessment-day references mean revisit actual errors or assessed skills, not new items.",
+      "explanation": "1. À — destination, location, person, time\n• Je vais à Montréal. / J’habite à Montréal. — city.\n• Je vais à l’école. / Je suis à la maison. — destination or location.\n• Je parle à Marie. — speak to a person.\n• Je travaille à huit heures. — clock time.\n\n2. À + definite article\n• à + le = au → au supermarché\n• à + la = à la → à la gare\n• à + l’ = à l’ → à l’école\n• à + les = aux → aux toilettes\n• Never write à le or à les.\n\n3. DE — origin, possession, topic\n• Je suis de Montréal. — origin.\n• Je pars de la maison. — starting point.\n• Le livre de Marie. — belonging.\n• Je parle de mon travail. — topic.\n\n4. DE + definite article\n• de + le = du → du professeur\n• de + la = de la → de la chambre\n• de + l’ = de l’ → de l’appartement\n• de + les = des → des étudiants\n• Never write de le or de les. Use d’ before a vowel or silent h without an article: d’ici.\n\n5. Meaning changes\n• Je parle au professeur. = I speak to the teacher.\n• Je parle du professeur. = I speak about the teacher.\n• Je vais au parc. = I go to the park. / Je pars du parc. = I leave the park.\n• Il a un livre. (avoir) / Il va à l’école. (preposition)\n\n6. Common fixed phrases and limits\n• à la maison, à l’école, au travail; répondre à la question.\n• de mon ami, not du mon ami: no contraction with mon.\n• Country examples for recognition: au Canada, en France, aux États-Unis; do not test country rules today.\n• Du/des can also express quantity: du pain, des pommes. That is a different use; full partitive lesson later.\n\n7. Cumulative review\n• Question: Où est-ce que tu vas ? / D’où est-ce que tu pars ?\n• Negation: Je ne vais pas au parc. / Je ne parle jamais du professeur.\n• Use d’abord for the first action; use et for another action.\n• De quoi est-ce que tu parles ? — What are you talking about? À qui est-ce que tu parles ? — Who are you talking to?",
+      "noteSections": [
+        {
+          "title": "1. À — destination, location, person, time",
+          "items": [
+            "Je vais à Montréal. / J’habite à Montréal. — city.",
+            "Je vais à l’école. / Je suis à la maison. — destination or location.",
+            "Je parle à Marie. — speak to a person.",
+            "Je travaille à huit heures. — clock time."
+          ]
+        },
+        {
+          "title": "2. À + definite article",
+          "items": [
+            "à + le = au → au supermarché",
+            "à + la = à la → à la gare",
+            "à + l’ = à l’ → à l’école",
+            "à + les = aux → aux toilettes",
+            "Never write à le or à les."
+          ]
+        },
+        {
+          "title": "3. DE — origin, possession, topic",
+          "items": [
+            "Je suis de Montréal. — origin.",
+            "Je pars de la maison. — starting point.",
+            "Le livre de Marie. — belonging.",
+            "Je parle de mon travail. — topic."
+          ]
+        },
+        {
+          "title": "4. DE + definite article",
+          "items": [
+            "de + le = du → du professeur",
+            "de + la = de la → de la chambre",
+            "de + l’ = de l’ → de l’appartement",
+            "de + les = des → des étudiants",
+            "Never write de le or de les. Use d’ before a vowel or silent h without an article: d’ici."
+          ]
+        },
+        {
+          "title": "5. Meaning changes",
+          "items": [
+            "Je parle au professeur. = I speak to the teacher.",
+            "Je parle du professeur. = I speak about the teacher.",
+            "Je vais au parc. = I go to the park. / Je pars du parc. = I leave the park.",
+            "Il a un livre. (avoir) / Il va à l’école. (preposition)"
+          ]
+        },
+        {
+          "title": "6. Common fixed phrases and limits",
+          "items": [
+            "à la maison, à l’école, au travail; répondre à la question.",
+            "de mon ami, not du mon ami: no contraction with mon.",
+            "Country examples for recognition: au Canada, en France, aux États-Unis; do not test country rules today.",
+            "Du/des can also express quantity: du pain, des pommes. That is a different use; full partitive lesson later."
+          ]
+        },
+        {
+          "title": "7. Cumulative review",
+          "items": [
+            "Question: Où est-ce que tu vas ? / D’où est-ce que tu pars ?",
+            "Negation: Je ne vais pas au parc. / Je ne parle jamais du professeur.",
+            "Use d’abord for the first action; use et for another action.",
+            "De quoi est-ce que tu parles ? — What are you talking about? À qui est-ce que tu parles ? — Who are you talking to?"
+          ]
+        }
+      ],
       "verbs": [],
-      "vocab": [],
       "conjugations": [],
+      "vocab": [],
+      "adjectives": [],
+      "connector": {
+        "fr": "d’abord",
+        "en": "first / first of all",
+        "usage": "Introduce the first action.",
+        "structure": "D’abord, + clause",
+        "examples": [
+          "D’abord, je prends le métro.",
+          "D’abord, je lis la question."
+        ]
+      },
       "fixed": [
-        "J’habite à Montréal. — I live in Montréal.",
-        "Je parle au professeur. — I speak to the teacher.",
-        "Je parle du professeur. — I talk about the teacher.",
-        "Je mange du pain, mais je n’aime pas le lait. — I eat some bread, but I do not like milk."
+        "D’abord, je prends le métro.",
+        "D’abord, je lis la question."
       ],
       "flashcards": [
         [
-          "We choose (-IR, Day 15)",
-          "nous choisissons"
+          "We — finir (D15)",
+          "nous finissons"
         ],
         [
-          "We take (Day 22)",
-          "nous prenons"
+          "They — mettre (D26)",
+          "ils mettent"
         ],
         [
-          "They write (Day 26)",
-          "ils écrivent"
+          "Ask WHERE with est-ce que: Tu habites à Montréal. (D22)",
+          "Où est-ce que tu habites ?"
         ],
         [
-          "This book (Day 28)",
-          "ce livre"
+          "or (D26)",
+          "ou"
         ],
         [
-          "the metro (Day 22)",
-          "le métro"
+          "What book? (D22)",
+          "Quel livre ?"
         ]
       ],
-      "flashcardsNote": "Five OLD-material recall cards: say the answer first; do not read the back. Spaced review also appears in the recall section.",
+      "flashcardsNote": "Recall aloud before revealing. Choose the required cards first.",
       "recall": [
         {
-          "prompt": "SPACED RECALL · Day 15 — we finish",
-          "answer": "Nous finissons.",
-          "accept": [],
-          "explanation": "-IR -issons (finir)."
-        },
-        {
-          "prompt": "SPACED RECALL · Day 22 — they learn French",
-          "answer": "Ils apprennent le français.",
+          "prompt": "We — finir",
+          "answer": "nous finissons",
           "accept": [
-            "Elles apprennent le français."
+            "nous finissons"
           ],
-          "explanation": "prendre family: ils apprennent."
+          "explanation": "Regular -ir form.",
+          "assessment": "closed",
+          "sourceDay": 15
         },
         {
-          "prompt": "SPACED RECALL · Day 26 — you (vous) write a letter",
-          "answer": "Vous écrivez une lettre.",
-          "accept": [],
-          "explanation": "écrire: vous écrivez."
+          "prompt": "They — écrire",
+          "answer": "ils écrivent",
+          "accept": [
+            "ils écrivent"
+          ],
+          "explanation": "Écrire irregular plural.",
+          "assessment": "closed",
+          "sourceDay": 26
         },
         {
-          "prompt": "SPACED RECALL · Day 28 — this apartment",
-          "answer": "cet appartement",
-          "accept": [],
-          "explanation": "Masculine vowel sound: cet."
+          "prompt": "The bag",
+          "answer": "le sac",
+          "accept": [
+            "le sac"
+          ],
+          "explanation": "Masculine noun.",
+          "assessment": "closed",
+          "sourceDay": 26
         },
         {
-          "prompt": "OLD VOCABULARY · the metro",
-          "answer": "le métro",
-          "accept": [],
-          "explanation": "Article + noun: le métro."
+          "prompt": "The assignment",
+          "answer": "le devoir",
+          "accept": [
+            "le devoir"
+          ],
+          "explanation": "Masculine noun.",
+          "assessment": "closed",
+          "sourceDay": 15
+        },
+        {
+          "prompt": "Ask WHERE with est-ce que: Tu travailles à Montréal.",
+          "answer": "Où est-ce que tu travailles ?",
+          "accept": [
+            "Où est-ce que tu travailles ?"
+          ],
+          "explanation": "Replace the place with où.",
+          "assessment": "closed",
+          "sourceDay": 22
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Je travaille le soir.",
+          "answer": "Je ne travaille jamais le soir.",
+          "accept": [
+            "Je ne travaille jamais le soir."
+          ],
+          "explanation": "Use ne…jamais around the verb.",
+          "assessment": "closed",
+          "sourceDay": 28
         }
       ],
       "drills": [
         {
-          "prompt": "À FAMILY 1/5 · I live in Montréal. (Fill: J’habite ___ Montréal.)",
-          "answer": "à",
-          "accept": [],
-          "explanation": "Cities: à Montréal."
-        },
-        {
-          "prompt": "À FAMILY 2/5 · Je vais ___ supermarché.",
+          "prompt": "Complete: Je vais ___ supermarché. (à + le)",
           "answer": "au",
-          "accept": [],
-          "explanation": "À + le supermarché = au supermarché."
+          "accept": [
+            "au"
+          ],
+          "explanation": "à + le = au.",
+          "assessment": "closed"
         },
         {
-          "prompt": "À FAMILY 3/5 · Je suis ___ maison.",
-          "answer": "à la",
-          "accept": [],
-          "explanation": "Maison is feminine: à la maison."
+          "prompt": "Complete: Elle parle ___ professeur. (de + le)",
+          "answer": "du",
+          "accept": [
+            "du"
+          ],
+          "explanation": "de + le = du.",
+          "assessment": "closed"
         },
         {
-          "prompt": "À FAMILY 4/5 · Je vais ___ école.",
+          "prompt": "Complete: Nous allons ___ école. (include the article)",
           "answer": "à l’",
           "accept": [
+            "à l’",
             "à l'"
           ],
-          "explanation": "École starts with a vowel: à l’école."
+          "explanation": "Use à l’ before école.",
+          "assessment": "closed"
         },
         {
-          "prompt": "À FAMILY 5/5 · Je parle ___ professeurs.",
-          "answer": "aux",
-          "accept": [],
-          "explanation": "À + les = aux."
-        },
-        {
-          "prompt": "DE FAMILY 1/4 · Le cahier ___ professeur.",
-          "answer": "du",
-          "accept": [],
-          "explanation": "Possession: de + le = du."
-        },
-        {
-          "prompt": "DE FAMILY 2/4 · La porte ___ chambre.",
-          "answer": "de la",
-          "accept": [],
-          "explanation": "De + la = de la."
-        },
-        {
-          "prompt": "DE FAMILY 3/4 · Je parle ___ mon travail.",
+          "prompt": "Complete: Le livre ___ Marie. (of Marie)",
           "answer": "de",
-          "accept": [],
-          "explanation": "About my work: de mon travail, not du."
+          "accept": [
+            "de"
+          ],
+          "explanation": "No article before this name.",
+          "assessment": "closed"
         },
         {
-          "prompt": "DE FAMILY 4/4 · Je parle ___ étudiants. (about THE students)",
-          "answer": "des",
-          "accept": [],
-          "explanation": "De + les étudiants = des étudiants."
+          "prompt": "Complete: Ils parlent ___ étudiants. (à + les)",
+          "answer": "aux",
+          "accept": [
+            "aux"
+          ],
+          "explanation": "à + les = aux.",
+          "assessment": "closed"
         },
         {
-          "prompt": "FOOD · Je mange ___ pain.",
-          "answer": "du",
-          "accept": [],
-          "explanation": "Unspecified amount: du pain."
-        },
-        {
-          "prompt": "FOOD · Je prends ___ eau.",
+          "prompt": "Complete: La porte ___ appartement. (de + l’)",
           "answer": "de l’",
           "accept": [
+            "de l’",
             "de l'"
           ],
-          "explanation": "Vowel: de l’eau."
-        },
-        {
-          "prompt": "FOOD · Je mange ___ pommes. (some apples)",
-          "answer": "des",
-          "accept": [],
-          "explanation": "Some plural apples: des pommes."
+          "explanation": "Use de l’ before appartement.",
+          "assessment": "closed"
         }
       ],
       "sentences": [
         {
-          "prompt": "Translate: I live in Canada.",
-          "answer": "J’habite au Canada.",
+          "prompt": "Keywords: je / aller / supermarché.",
+          "answer": "Je vais au supermarché.",
           "accept": [],
-          "explanation": "A masculine country commonly takes au, as in au Canada."
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
         },
         {
-          "prompt": "Translate: I speak to the teacher.",
+          "prompt": "Translate: I live in Montréal.",
+          "answer": "J’habite à Montréal.",
+          "accept": [
+            "J’habite à Montréal."
+          ],
+          "explanation": "à before a city.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Say who you speak to at school.",
           "answer": "Je parle au professeur.",
           "accept": [],
-          "explanation": "Parler à = speak to; à + le = au."
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
         },
         {
-          "prompt": "Translate: I talk about the teacher.",
-          "answer": "Je parle du professeur.",
+          "prompt": "Say where you leave from in the morning.",
+          "answer": "Je pars de la maison.",
           "accept": [],
-          "explanation": "Parler de = talk about; de + le = du."
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
         },
         {
-          "prompt": "Translate: I like cheese.",
-          "answer": "J’aime le fromage.",
+          "prompt": "Describe an object that belongs to someone.",
+          "answer": "Le livre de Marie est sur la table.",
           "accept": [],
-          "explanation": "General preference: definite le."
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
         },
         {
-          "prompt": "Translate: I eat some cheese.",
-          "answer": "Je mange du fromage.",
+          "prompt": "Describe your first activity of the day using d’abord.",
+          "answer": "D’abord, je prends le métro.",
           "accept": [],
-          "explanation": "Food quantity: partitive du."
-        },
-        {
-          "prompt": "Translate: I do not eat bread.",
-          "answer": "Je ne mange pas de pain.",
-          "accept": [],
-          "explanation": "After ne...pas, an unspecified food quantity becomes de."
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
         }
       ],
       "changes": [
         {
-          "prompt": "Change destination: Je vais à la maison. → Je vais ___ supermarché.",
-          "answer": "Je vais au supermarché.",
-          "accept": [],
-          "explanation": "Supermarché is masculine: à + le = au."
+          "prompt": "Correct: Je vais à le parc.",
+          "answer": "Je vais au parc.",
+          "accept": [
+            "Je vais au parc."
+          ],
+          "explanation": "Contract à + le.",
+          "assessment": "closed"
         },
         {
-          "prompt": "Change meaning from TO to ABOUT: Je parle au professeur.",
-          "answer": "Je parle du professeur.",
-          "accept": [],
-          "explanation": "Parler à someone vs parler de someone."
+          "prompt": "Correct: Le cahier de le professeur.",
+          "answer": "Le cahier du professeur.",
+          "accept": [
+            "Le cahier du professeur."
+          ],
+          "explanation": "Contract de + le.",
+          "assessment": "closed"
         },
         {
-          "prompt": "Make negative: Je mange des pommes.",
-          "answer": "Je ne mange pas de pommes.",
-          "accept": [],
-          "explanation": "Indefinite plural des → de after negation."
+          "prompt": "Ask WHERE with est-ce que: Tu vas à la gare.",
+          "answer": "Où est-ce que tu vas ?",
+          "accept": [
+            "Où est-ce que tu vas ?"
+          ],
+          "explanation": "Remove the destination.",
+          "assessment": "closed"
         },
         {
-          "prompt": "Fix: Il à un livre.",
-          "answer": "Il a un livre.",
-          "accept": [],
-          "explanation": "A without accent is avoir."
+          "prompt": "Make negative with ne…pas: Je parle au professeur.",
+          "answer": "Je ne parle pas au professeur.",
+          "accept": [
+            "Je ne parle pas au professeur."
+          ],
+          "explanation": "Keep au.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to nous: Je pars du parc.",
+          "answer": "Nous partons du parc.",
+          "accept": [
+            "Nous partons du parc."
+          ],
+          "explanation": "Partir: nous partons.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete with au or du (to): Elle parle ___ professeur.",
+          "answer": "au",
+          "accept": [
+            "au"
+          ],
+          "explanation": "Parler à = speak to.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete with au or du (about): Elle parle ___ professeur.",
+          "answer": "du",
+          "accept": [
+            "du"
+          ],
+          "explanation": "Parler de = talk about.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Il va au supermarché le soir.",
+          "answer": "Il ne va jamais au supermarché le soir.",
+          "accept": [
+            "Il ne va jamais au supermarché le soir."
+          ],
+          "explanation": "Negation around va.",
+          "assessment": "closed"
         }
       ],
       "oral": [
         [
-          "Tu habites à Montréal ou à Paris ?",
-          "J’habite à Montréal."
-        ],
-        [
-          "Tu vas à l’école ou au supermarché ?",
+          "Où est-ce que tu vas le matin ?",
           "Je vais à l’école."
         ],
         [
-          "Tu parles À qui aujourd’hui ?",
-          "Je parle à mon ami."
+          "À quelle heure est-ce que tu travailles ou étudies ?",
+          "J’étudie à huit heures."
         ],
         [
-          "Qu’est-ce que tu manges le matin ?",
-          "Je mange du pain."
+          "À qui est-ce que tu parles en français ?",
+          "Je parle au professeur."
         ],
         [
-          "Tu aimes le fromage ?",
-          "Oui, j’aime le fromage."
+          "Ask a friend where they live and where they go in the morning.",
+          "Où est-ce que tu habites ? Où est-ce que tu vas le matin ?"
         ],
         [
-          "Tu parles DE qui aujourd’hui ?",
-          "Je parle de mon professeur."
+          "D’où est-ce que tu pars le matin ?",
+          "Je pars de la maison."
+        ],
+        [
+          "De quoi est-ce que tu parles avec tes amis ?",
+          "Je parle de mon travail."
+        ],
+        [
+          "Parle de ta journée pendant 20–30 secondes.",
+          "D’abord, je pars de la maison. Je vais au travail. Le soir, je parle du travail avec mon ami."
         ]
       ],
-      "exit": [
-        [
-          "Without notes, give all four À combinations with le / la / l’ / les.",
-          "au / à la / à l’ / aux"
+      "speakingHints": [
+        "Say your real destination: school, work or another place.",
+        "Give an actual clock time.",
+        "Mention a teacher, classmate or friend.",
+        "Ask two different location questions, then react.",
+        "Say the place you leave from, such as home.",
+        "Mention a topic you actually discuss, such as work or studies.",
+        "Describe where you go, whom you talk to and what you discuss."
+      ],
+      "exit": [],
+      "lessonType": "grammar",
+      "spacedReview": {
+        "dueDays": [
+          28,
+          26,
+          22,
+          15
         ],
-        [
-          "Say TWO different sentences: speak TO teacher, talk ABOUT teacher.",
-          "Je parle au professeur. Je parle du professeur."
+        "intervals": [
+          1,
+          3,
+          7,
+          14,
+          30
         ],
-        [
-          "Write three personal sentences: one with city/place, one about somebody, one about food.",
-          "J’habite à Montréal. Je parle de mon ami. Je mange du pain."
-        ]
-      ]
+        "errorRule": "Retest one or two actual recurring errors tomorrow in a different context; record any overdue items."
+      },
+      "listening": {
+        "title": "Mon histoire du jour",
+        "englishStory": "In the morning, I leave home. First, I go to school. I speak to the teacher and I read the teacher’s book. At eight o’clock, I study French. In the evening, I go to the park with a friend. We talk about work.",
+        "transcript": "Le matin, je pars de la maison. D’abord, je vais à l’école. Je parle au professeur et je lis le livre du professeur. À huit heures, j’étudie le français. Le soir, je vais au parc avec un ami. Nous parlons du travail.",
+        "questions": [
+          {
+            "prompt": "À qui est-ce que la personne parle à l’école ?",
+            "answer": "Au professeur.",
+            "accept": [
+              "Au professeur.",
+              "Elle parle au professeur.",
+              "Il parle au professeur."
+            ],
+            "explanation": "The teacher.",
+            "assessment": "closed"
+          },
+          {
+            "prompt": "Où est-ce que la personne va le soir ?",
+            "answer": "Au parc.",
+            "accept": [
+              "Au parc.",
+              "Elle va au parc.",
+              "Il va au parc."
+            ],
+            "explanation": "Destination.",
+            "assessment": "closed"
+          }
+        ],
+        "retell": "Raconte les idées principales sans lire. Deux ou trois phrases suffisent.",
+        "mode": "teacher_read_or_TTS_hidden_transcript",
+        "instructions": "Translate into French in your notebook before revealing the French story. For independent listening, hide English, listen and answer first."
+      },
+      "roleplay": {
+        "scenario": "You meet a new classmate. Ask where they go in the morning, at what time, and whom they talk to.",
+        "teacherCue": "Answer with a different destination and ask the student where they go.",
+        "assessment": "teacher",
+        "instructions": "Speak in French without a script. Ask one unexpected follow-up. A teacher, partner or AI voice conversation may act as interlocutor."
+      },
+      "requiredPath": [
+        {
+          "minutes": 4,
+          "activity": "Recall",
+          "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
+        },
+        {
+          "minutes": 11,
+          "activity": "Grammar",
+          "selection": "Read the core grammar notes and say one example per contraction family; optional country examples are reference only."
+        },
+        {
+          "minutes": 5,
+          "activity": "Notebook practice",
+          "selection": "B1, C1, D1 and D3. Say first, then write short answers."
+        },
+        {
+          "minutes": 5,
+          "activity": "Speaking",
+          "selection": "E1, E3 and E4; combine E4 with the role-play. Retry one error."
+        },
+        {
+          "minutes": 5,
+          "activity": "Story / listening",
+          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
+        }
+      ],
+      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 60 minutes; unfinished extra practice is optional.",
+      "writing": null,
+      "scoreRevision": "expanded",
+      "previousWrittenMax": 30
     },
     {
       "day": 30,
       "status": "ready",
       "releaseDate": null,
-      "short": "Attendre / connaître / savoir",
-      "title": "Attendre, connaître, savoir — deux façons de savoir",
-      "focus": "Conjugate regular attendre; distinguish knowing a person/place (connaître) from knowing a fact/how (savoir), and use both naturally.",
-      "yesterday": "Due now: Day 16, Day 23, Day 27, Day 29. Also retry yesterday’s personal errors. Start WITHOUT the answer key; review +1/+3/+7/+14/+30.",
-      "explanation": "DAY 30 — SIMPLE STUDENT NOTES\nGOAL: Conjugate regular attendre; distinguish knowing a person/place (connaître) from knowing a fact/how (savoir), and use both naturally.\nESTIMATED TIME: 50–60 minutes; 3 verbs, only 3 new nouns\n\n0. ACTIVE RECALL BEFORE LEARNING (6–8 MIN)\nScheduled spaced review: Day 16, Day 23, Day 27, Day 29. The first attempt is WITHOUT notes.\nSay or write ONE anchor from every due day, plus articles for 2–3 older nouns. Record any error and retry it tomorrow.\nFive flashcards below review older material only; current lesson items appear in the practice below.\n\nMEANING FIRST\nattendre = to wait for. J’attends mon ami. In French, attendre takes its object directly: NOT “j’attends pour mon ami.”\nconnaître = to know / be familiar with A PERSON, A PLACE or A THING. Je connais ce professeur. Je connais Montréal.\nsavoir = to know a FACT / ANSWER, or HOW TO do something. Je sais la réponse. Je sais lire en français.\nSimple starter: KNOW a person/place → usually connaître. KNOW HOW to do something → savoir + infinitive. For an answer or fact, both “Je sais la réponse” and “Je connais la réponse” can be correct. Do not treat this as a strict one-word-only rule.\n\nTHE PATTERNS\nattendre is regular -RE: j’attends, tu attends, il attend, nous attendons, vous attendez, ils attendent.\nconnaître: je connais, tu connais, il connaît, nous connaissons, vous connaissez, ils connaissent. Watch il connaît (î) and nous connaissons (ss).\nsavoir: je sais, tu sais, il sait, nous savons, vous savez, ils savent.\nSay three useful chunks aloud: J’attends mon ami. Je connais le professeur. Je sais la réponse.\n\nUSE DAY 29, NOT EXTRA THEORY\nJ’attends à l’école. Je parle de mon rendez-vous. Je connais le professeur de cette école.\nAsk someone a real question: Tu connais cette personne ? / Tu sais la réponse ?\nAfter checking, say one true sentence about a place you know and one fact you know.\n\nMON HISTOIRE DU JOUR — READ / COPY / SAY\nAujourd’hui, j’attends mon ami à l’école. Je connais mon professeur et je connais bien cette école. Mon ami arrive avec son cahier, mais il ne connaît pas la réponse. Je sais la réponse et j’explique la question. Ensuite, nous étudions le français ensemble dans la petite classe.\nCopy the story once, understand it, and read it aloud twice. There are no separate story comprehension questions.\n\nHOW TO PRACTISE (DON’T JUST COMPLETE EXERCISES)\n1) Recall → 2) say the sentence aloud → 3) write/type → 4) check → 5) repair the error and retry tomorrow.\nTranslate 4–6 practical sentences and answer personal spoken questions WITHOUT reading the model first.\nFor personal writing and speaking, the answer is only a MODEL. Choose what is true for you, add a detail, and accept other correct answers.\nEnd by using today’s target in a NEW sentence or 20–30 seconds of speech. Mark independent / needed hint / read model.",
-      "verbs": [
+      "short": "Requests & choices",
+      "title": "Pouvoir et vouloir — demandes et choix",
+      "focus": "Express ability, wishes and practical requests.",
+      "yesterday": "Spaced review due: 29, 27, 23, 16. Retrieve before checking. Assessment-day references mean revisit actual errors or assessed skills, not new items.",
+      "explanation": "Verb patterns\n• Pouvoir: je peux, nous pouvons, vous pouvez, ils peuvent.\n• Vouloir: je veux, nous voulons, vous voulez, ils veulent.\n\nUseful patterns\n• Conjugated pouvoir / vouloir + infinitive: Je peux parler. / Je veux apprendre.\n• Je veux un billet. — vouloir can also take a noun.\n• Est-ce que vous pouvez expliquer ? — neutral request; s’il vous plaît adds politeness.\n\nCommon mistakes\n• ✗ je peut → je peux\n• ✗ vous voulez parlez → vous voulez parler\n• ✗ nous pouvont → nous pouvons\n\nGrammar recall\n• Je parle au professeur. / Je parle du professeur.\n• Je ne peux pas travailler. — ne…pas surrounds peux, not the infinitive.\n• Ask with est-ce que; place the infinitive after the conjugated verb.",
+      "noteSections": [
         {
-          "fr": "attendre",
-          "en": "to wait"
-        },
-        {
-          "fr": "connaître",
-          "en": "to know / be familiar with"
-        },
-        {
-          "fr": "savoir",
-          "en": "to know a fact / know how"
-        }
-      ],
-      "vocab": [
-        [
-          "le rendez-vous",
-          "appointment"
-        ],
-        [
-          "la personne",
-          "person"
-        ],
-        [
-          "l’adresse",
-          "address"
-        ]
-      ],
-      "conjugations": [
-        {
-          "name": "attendre",
-          "meaning": "to wait",
-          "forms": [
-            "j’attends",
-            "tu attends",
-            "il / elle attend",
-            "nous attendons",
-            "vous attendez",
-            "ils / elles attendent"
+          "title": "Verb patterns",
+          "items": [
+            "Pouvoir: je peux, nous pouvons, vous pouvez, ils peuvent.",
+            "Vouloir: je veux, nous voulons, vous voulez, ils veulent."
           ]
         },
         {
-          "name": "connaître",
-          "meaning": "to know / be familiar with",
-          "forms": [
-            "je connais",
-            "tu connais",
-            "il / elle connaît",
-            "nous connaissons",
-            "vous connaissez",
-            "ils / elles connaissent"
+          "title": "Useful patterns",
+          "items": [
+            "Conjugated pouvoir / vouloir + infinitive: Je peux parler. / Je veux apprendre.",
+            "Je veux un billet. — vouloir can also take a noun.",
+            "Est-ce que vous pouvez expliquer ? — neutral request; s’il vous plaît adds politeness."
           ]
         },
         {
-          "name": "savoir",
-          "meaning": "to know a fact / know how",
-          "forms": [
-            "je sais",
-            "tu sais",
-            "il / elle sait",
-            "nous savons",
-            "vous savez",
-            "ils / elles savent"
+          "title": "Common mistakes",
+          "items": [
+            "✗ je peut → je peux",
+            "✗ vous voulez parlez → vous voulez parler",
+            "✗ nous pouvont → nous pouvons"
+          ]
+        },
+        {
+          "title": "Grammar recall",
+          "items": [
+            "Je parle au professeur. / Je parle du professeur.",
+            "Je ne peux pas travailler. — ne…pas surrounds peux, not the infinitive.",
+            "Ask with est-ce que; place the infinitive after the conjugated verb."
           ]
         }
       ],
-      "fixed": [
-        "J’attends mon ami au supermarché. — I am waiting for my friend at the supermarket.",
-        "Je connais Montréal. — I know Montréal.",
-        "Je sais la réponse. — I know the answer."
-      ],
-      "flashcards": [
-        [
-          "We succeed (Day 16)",
-          "nous réussissons"
-        ],
-        [
-          "I understand (Day 23)",
-          "je comprends"
-        ],
-        [
-          "I hand in a document (Day 27)",
-          "je remets un document"
-        ],
-        [
-          "to the supermarket (Day 29)",
-          "au supermarché"
-        ],
-        [
-          "some bread (Day 29)",
-          "du pain"
-        ]
-      ],
-      "flashcardsNote": "Five OLD-material recall cards: say the answer first; do not read the back. Spaced review also appears in the recall section.",
-      "recall": [
-        {
-          "prompt": "SPACED RECALL · Day 16 — I fill in the form",
-          "answer": "Je remplis le formulaire.",
-          "accept": [],
-          "explanation": "Regular -IR: remplis."
-        },
-        {
-          "prompt": "SPACED RECALL · Day 23 — we answer the question",
-          "answer": "Nous répondons à la question.",
-          "accept": [],
-          "explanation": "répondre takes à the question/person."
-        },
-        {
-          "prompt": "SPACED RECALL · Day 27 — we put the documents back",
-          "answer": "Nous remettons les documents.",
-          "accept": [],
-          "explanation": "remettre: nous remettons."
-        },
-        {
-          "prompt": "SPACED RECALL · Day 29 — I go to the supermarket",
-          "answer": "Je vais au supermarché.",
-          "accept": [],
-          "explanation": "À + le = au."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · appointment",
-          "answer": "le rendez-vous",
-          "accept": [],
-          "explanation": "Learn the word with its article: le rendez-vous."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · person",
-          "answer": "la personne",
-          "accept": [],
-          "explanation": "Learn the word with its article: la personne."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · address",
-          "answer": "l’adresse",
-          "accept": [],
-          "explanation": "Learn the word with its article: l’adresse."
-        },
-        {
-          "prompt": "OLD VOCABULARY · the letter",
-          "answer": "la lettre",
-          "accept": [],
-          "explanation": "Article + noun: la lettre."
-        }
-      ],
-      "drills": [
-        {
-          "prompt": "je + attendre",
-          "answer": "j’attends",
-          "accept": [],
-          "explanation": "Regular -RE ending -s, plus elision j’."
-        },
-        {
-          "prompt": "nous + attendre",
-          "answer": "nous attendons",
-          "accept": [],
-          "explanation": "Regular -RE -ons."
-        },
-        {
-          "prompt": "il + connaître",
-          "answer": "il connaît",
-          "accept": [],
-          "explanation": "Special spelling: connaît."
-        },
-        {
-          "prompt": "nous + connaître",
-          "answer": "nous connaissons",
-          "accept": [],
-          "explanation": "Double ss."
-        },
-        {
-          "prompt": "ils + connaître",
-          "answer": "ils connaissent",
-          "accept": [],
-          "explanation": "Irregular plural -aissent."
-        },
-        {
-          "prompt": "je + savoir",
-          "answer": "je sais",
-          "accept": [],
-          "explanation": "Memorize je sais."
-        },
-        {
-          "prompt": "vous + savoir",
-          "answer": "vous savez",
-          "accept": [],
-          "explanation": "Memorize vous savez."
-        },
-        {
-          "prompt": "Choose connaître or savoir: Je ___ Montréal.",
-          "answer": "connais",
-          "accept": [],
-          "explanation": "A place we know: connaître."
-        },
-        {
-          "prompt": "Choose connaître or savoir: Je ___ la réponse.",
-          "answer": "sais",
-          "accept": [],
-          "explanation": "A fact/answer: savoir."
-        }
-      ],
-      "sentences": [
-        {
-          "prompt": "Translate: I wait for my friend.",
-          "answer": "J’attends mon ami.",
-          "accept": [],
-          "explanation": "Attendre is directly followed by the person (no pour)."
-        },
-        {
-          "prompt": "Translate: Do you know this teacher? (tu)",
-          "answer": "Tu connais ce professeur ?",
-          "accept": [],
-          "explanation": "Connaître a person; demonstrative ce."
-        },
-        {
-          "prompt": "Translate: We know the answer.",
-          "answer": "Nous savons la réponse.",
-          "accept": [
-            "Nous connaissons la réponse."
-          ],
-          "explanation": "Nous savons la réponse (savoir) is correct; nous connaissons la réponse is also natural for a known answer."
-        },
-        {
-          "prompt": "Translate: I know this city.",
-          "answer": "Je connais cette ville.",
-          "accept": [],
-          "explanation": "Connaître a place; feminine cette."
-        },
-        {
-          "prompt": "Translate: They wait at school.",
-          "answer": "Ils attendent à l’école.",
-          "accept": [
-            "Elles attendent à l’école."
-          ],
-          "explanation": "Present plural attendent; à l’école."
-        }
-      ],
-      "changes": [
-        {
-          "prompt": "Change je to nous: Je connais cette personne.",
-          "answer": "Nous connaissons cette personne.",
-          "accept": [],
-          "explanation": "The subject and connaître both change."
-        },
-        {
-          "prompt": "Correct: Je sais Montréal.",
-          "answer": "Je connais Montréal.",
-          "accept": [],
-          "explanation": "Use connaître for familiarity with a city."
-        },
-        {
-          "prompt": "Correct: J’attends pour mon ami.",
-          "answer": "J’attends mon ami.",
-          "accept": [],
-          "explanation": "Attendre directly takes its object."
-        }
-      ],
-      "oral": [
-        [
-          "Quelle ville est-ce que tu connais bien ?",
-          "Je connais bien Montréal."
-        ],
-        [
-          "Tu attends quelqu’un aujourd’hui ?",
-          "Oui, j’attends mon ami."
-        ],
-        [
-          "Qui est-ce que tu connais à l’école ?",
-          "Je connais mon professeur."
-        ],
-        [
-          "Qu’est-ce que tu sais faire en français ?",
-          "Je sais lire et écrire en français."
-        ],
-        [
-          "Tu sais lire en français ?",
-          "Oui, je sais lire en français."
-        ]
-      ],
-      "exit": [
-        [
-          "Explain aloud: what is the difference between connaître and savoir?",
-          "Connaître: a person, place, or familiar thing. Savoir: a fact or how to do something."
-        ],
-        [
-          "Make two original sentences, one with attendre and one with savoir.",
-          "J’attends mon ami. Je sais la réponse."
-        ],
-        [
-          "Speak for 20–30 seconds about a place/person you know.",
-          "Je connais Montréal et je connais mon professeur. J’attends mon ami à l’école."
-        ]
-      ]
-    },
-    {
-      "day": 31,
-      "status": "ready",
-      "releaseDate": null,
-      "short": "Pouvoir / vouloir / devoir",
-      "title": "Pouvoir, vouloir, devoir — je peux, je veux, je dois",
-      "focus": "Communicate ability, wishes and obligations using three common irregular verbs + an infinitive, then create genuine personal responses.",
-      "yesterday": "Due now: Day 1, Day 17, Day 24, Day 28, Day 30. Also retry yesterday’s personal errors. Start WITHOUT the answer key; review +1/+3/+7/+14/+30.",
-      "explanation": "DAY 31 — SIMPLE STUDENT NOTES\nGOAL: Communicate ability, wishes and obligations using three common irregular verbs + an infinitive, then create genuine personal responses.\nESTIMATED TIME: 50–60 minutes; reduced vocabulary\n\n0. ACTIVE RECALL BEFORE LEARNING (6–8 MIN)\nScheduled spaced review: Day 1, Day 17, Day 24, Day 28, Day 30. The first attempt is WITHOUT notes.\nSay or write ONE anchor from every due day, plus articles for 2–3 older nouns. Record any error and retry it tomorrow.\nFive flashcards below review older material only; current lesson items appear in the practice below.\n\nTHREE IDEAS, ONE USEFUL SENTENCE SHAPE\nJe PEUX = I can. Je VEUX = I want. Je DOIS = I have to. These are different meanings, not interchangeable.\nShape: PERSON + pouvoir/vouloir/devoir (conjugated) + OTHER VERB in the INFINITIVE.\nJe peux parler français. Je veux apprendre le français. Je dois travailler.\nOnly the FIRST verb changes: Nous pouvons parler (not “nous pouvons parlons”).\nAfter this pattern, the second verb stays in its dictionary form: lire, finir, aller, apprendre.\n\nCONJUGATION - READ AND COMPARE\npouvoir: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent.\nvouloir: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent.\ndevoir: je dois, tu dois, il doit, nous devons, vous devez, ils doivent.\nListen for different forms in conversation; memorize je / nous / ils before trying fast responses.\n\nREAL-LIFE USE\nABILITY: Je peux lire cette phrase. / Je ne peux pas travailler. Today, use infinitives already learned: parler, lire or aller.\nWISH: Je veux apprendre le français. Polite request forms come later; today practise only je veux + an infinitive.\nOBLIGATION: Je dois finir mes devoirs. / Tu dois attendre. This is “must/have to”, not a future tense.\nASK: Tu peux aider ton ami ? / Tu veux étudier ? / Tu dois travailler aujourd’hui ?\nSay one TRUE sentence beginning with Je peux…, Je veux…, Je dois….\n\nCOMMON ERRORS\nIncorrect: Je veux parle français. Correct: Je veux PARLER français.\nIncorrect: Nous devons travaillons. Correct: Nous devons TRAVAILLER.\nIncorrect: Je peux à lire. Correct: Je peux LIRE. No à or de between these modal verbs and the infinitive in these simple patterns.\n\nMON HISTOIRE DU JOUR — READ / COPY / SAY\nLe matin, je veux étudier le français. Je peux travailler avec mon ami, mais nous devons finir notre devoir. Il veut lire un livre et je veux écrire une phrase. Ensuite, nous pouvons parler français. Mon ami ne peut pas travailler longtemps, mais il veut apprendre demain.\nCopy the story once, understand it, and read it aloud twice. There are no separate story comprehension questions.\n\nHOW TO PRACTISE (DON’T JUST COMPLETE EXERCISES)\n1) Recall → 2) say the sentence aloud → 3) write/type → 4) check → 5) repair the error and retry tomorrow.\nTranslate 4–6 practical sentences and answer personal spoken questions WITHOUT reading the model first.\nFor personal writing and speaking, the supplied answer is ONLY an example; other accurate answers are valid.\nEnd by using today’s target in a NEW sentence or 20–30 seconds of speech. Mark independent / needed hint / read model.",
       "verbs": [
         {
           "fr": "pouvoir",
-          "en": "to be able to / can"
+          "en": "can / to be able to"
         },
         {
           "fr": "vouloir",
           "en": "to want"
-        },
-        {
-          "fr": "devoir",
-          "en": "to have to / must"
         }
-      ],
-      "vocab": [
-        [
-          "le choix",
-          "choice"
-        ],
-        [
-          "la règle",
-          "rule"
-        ],
-        [
-          "la permission",
-          "permission"
-        ]
       ],
       "conjugations": [
         {
           "name": "pouvoir",
-          "meaning": "to be able to / can",
+          "meaning": "can / to be able to",
           "forms": [
             "je peux",
             "tu peux",
@@ -625,10 +564,501 @@
             "vous voulez",
             "ils / elles veulent"
           ]
+        }
+      ],
+      "vocab": [
+        [
+          "le choix",
+          "choice"
+        ],
+        [
+          "la permission",
+          "permission"
+        ],
+        [
+          "le billet",
+          "ticket"
+        ],
+        [
+          "la sortie",
+          "exit / outing"
+        ]
+      ],
+      "adjectives": [
+        {
+          "masculine": "libre",
+          "feminine": "libre",
+          "masculinePlural": "libres",
+          "femininePlural": "libres",
+          "meaning": "free / available",
+          "example": "Je suis libre le soir."
         },
         {
+          "masculine": "possible",
+          "feminine": "possible",
+          "masculinePlural": "possibles",
+          "femininePlural": "possibles",
+          "meaning": "possible",
+          "example": "La sortie est possible."
+        }
+      ],
+      "connector": {
+        "fr": "ensuite",
+        "en": "then / next",
+        "usage": "Introduce the next action.",
+        "structure": "First action. Ensuite, + clause.",
+        "examples": [
+          "D’abord, je lis la question. Ensuite, je réponds.",
+          "Je vais à l’école. Ensuite, je travaille."
+        ]
+      },
+      "fixed": [
+        "D’abord, je lis la question. Ensuite, je réponds.",
+        "Je vais à l’école. Ensuite, je travaille."
+      ],
+      "flashcards": [
+        [
+          "We — prendre (D23)",
+          "nous prenons"
+        ],
+        [
+          "You (formal) — faire (D27)",
+          "vous faites"
+        ],
+        [
+          "The form (D16)",
+          "le formulaire"
+        ],
+        [
+          "to the teacher (D29)",
+          "au professeur"
+        ],
+        [
+          "first (D29)",
+          "d’abord"
+        ]
+      ],
+      "flashcardsNote": "Recall aloud before revealing. Choose the required cards first.",
+      "recall": [
+        {
+          "prompt": "We — prendre",
+          "answer": "nous prenons",
+          "accept": [
+            "nous prenons"
+          ],
+          "explanation": "Prendre family.",
+          "assessment": "closed",
+          "sourceDay": 23
+        },
+        {
+          "prompt": "You (formal) — faire",
+          "answer": "vous faites",
+          "accept": [
+            "vous faites"
+          ],
+          "explanation": "Irregular form.",
+          "assessment": "closed",
+          "sourceDay": 27
+        },
+        {
+          "prompt": "The form",
+          "answer": "le formulaire",
+          "accept": [
+            "le formulaire"
+          ],
+          "explanation": "Masculine noun.",
+          "assessment": "closed",
+          "sourceDay": 16
+        },
+        {
+          "prompt": "The commute",
+          "answer": "le trajet",
+          "accept": [
+            "le trajet"
+          ],
+          "explanation": "Masculine noun.",
+          "assessment": "closed",
+          "sourceDay": 23
+        },
+        {
+          "prompt": "Complete: Je parle ___ professeur. (to the teacher)",
+          "answer": "au",
+          "accept": [
+            "au"
+          ],
+          "explanation": "à + le.",
+          "assessment": "closed",
+          "sourceDay": 29
+        },
+        {
+          "prompt": "Make negative: Nous faisons les courses.",
+          "answer": "Nous ne faisons pas les courses.",
+          "accept": [
+            "Nous ne faisons pas les courses."
+          ],
+          "explanation": "Negation around faisons.",
+          "assessment": "closed",
+          "sourceDay": 27
+        }
+      ],
+      "drills": [
+        {
+          "prompt": "Je ___ apprendre le français. (vouloir)",
+          "answer": "veux",
+          "accept": [
+            "veux"
+          ],
+          "explanation": "Je veux.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Vous ___ expliquer la question. (pouvoir)",
+          "answer": "pouvez",
+          "accept": [
+            "pouvez"
+          ],
+          "explanation": "Vous pouvez.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Nous ___ travailler le matin. (vouloir)",
+          "answer": "voulons",
+          "accept": [
+            "voulons"
+          ],
+          "explanation": "Nous voulons.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ils ___ partir le soir. (pouvoir)",
+          "answer": "peuvent",
+          "accept": [
+            "peuvent"
+          ],
+          "explanation": "Ils peuvent.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Elle ___ un billet. (vouloir)",
+          "answer": "veut",
+          "accept": [
+            "veut"
+          ],
+          "explanation": "Elle veut.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Nous ___ au parc. (aller)",
+          "answer": "allons",
+          "accept": [
+            "allons"
+          ],
+          "explanation": "Recall aller.",
+          "assessment": "closed"
+        }
+      ],
+      "sentences": [
+        {
+          "prompt": "Keywords: nous / pouvoir / parler / professeur.",
+          "answer": "Nous pouvons parler au professeur.",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Translate: I want a ticket.",
+          "answer": "Je veux un billet.",
+          "accept": [
+            "Je veux un billet."
+          ],
+          "explanation": "Vouloir + noun.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Say one thing you can do in French.",
+          "answer": "Je peux lire une histoire.",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Say something you want to learn.",
+          "answer": "Je veux apprendre le français.",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Make a polite request to a teacher using pouvoir.",
+          "answer": "Est-ce que vous pouvez expliquer la question, s’il vous plaît ?",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Use ensuite to describe two activities.",
+          "answer": "Je lis la question. Ensuite, je réponds.",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        }
+      ],
+      "changes": [
+        {
+          "prompt": "Make negative: Je peux travailler le soir.",
+          "answer": "Je ne peux pas travailler le soir.",
+          "accept": [
+            "Je ne peux pas travailler le soir."
+          ],
+          "explanation": "Negate the conjugated verb.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask a yes/no question with est-ce que: Vous voulez un billet.",
+          "answer": "Est-ce que vous voulez un billet ?",
+          "accept": [
+            "Est-ce que vous voulez un billet ?"
+          ],
+          "explanation": "Normal subject–verb order.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Nous parlons à le professeur.",
+          "answer": "Nous parlons au professeur.",
+          "accept": [
+            "Nous parlons au professeur."
+          ],
+          "explanation": "à + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to ils: Je peux partir.",
+          "answer": "Ils peuvent partir.",
+          "accept": [
+            "Ils peuvent partir."
+          ],
+          "explanation": "Ils peuvent + infinitive.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Elle veux apprendre.",
+          "answer": "Elle veut apprendre.",
+          "accept": [
+            "Elle veut apprendre."
+          ],
+          "explanation": "Elle veut.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Il veut sortir le soir.",
+          "answer": "Il ne veut jamais sortir le soir.",
+          "accept": [
+            "Il ne veut jamais sortir le soir."
+          ],
+          "explanation": "Jamais surrounds veut.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete: Le billet ___ client. (de + le)",
+          "answer": "du",
+          "accept": [
+            "du"
+          ],
+          "explanation": "de + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask WHAT using qu’est-ce que: Tu veux apprendre le français.",
+          "answer": "Qu’est-ce que tu veux apprendre ?",
+          "accept": [
+            "Qu’est-ce que tu veux apprendre ?"
+          ],
+          "explanation": "Ask what the person wants to learn.",
+          "assessment": "closed"
+        }
+      ],
+      "oral": [
+        [
+          "Qu’est-ce que tu veux apprendre ?",
+          "Je veux apprendre le français."
+        ],
+        [
+          "Est-ce que tu peux parler français au travail ?",
+          "Oui, je peux parler français au travail."
+        ],
+        [
+          "Quand est-ce que tu es libre ?",
+          "Je suis libre le soir."
+        ],
+        [
+          "Ask a classmate if they can help a friend and if they want to study with you.",
+          "Est-ce que tu peux aider un ami ? Est-ce que tu veux étudier avec moi ?"
+        ],
+        [
+          "Parle de deux choses que tu peux faire et d’une chose que tu veux apprendre.",
+          "Je peux lire un livre et écrire un message. Je veux parler français au travail."
+        ],
+        [
+          "Où est-ce que tu veux aller ?",
+          "Je veux aller au parc."
+        ],
+        [
+          "Ask for a ticket politely.",
+          "Un billet, s’il vous plaît."
+        ]
+      ],
+      "speakingHints": [
+        "Name a skill you actually want to learn.",
+        "Say yes or no and mention a real situation.",
+        "Give a time when you are available.",
+        "Ask if the person can help a friend and wants to study with you.",
+        "Give two current abilities and one goal; speak for 20–30 seconds.",
+        "Name a real destination, such as the park or school.",
+        "Imagine you are at a ticket counter; ask politely."
+      ],
+      "exit": [],
+      "lessonType": "regular",
+      "spacedReview": {
+        "dueDays": [
+          29,
+          27,
+          23,
+          16
+        ],
+        "intervals": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ],
+        "errorRule": "Retest one or two actual recurring errors tomorrow in a different context; record any overdue items."
+      },
+      "listening": {
+        "title": "Mon histoire du jour",
+        "englishStory": "Lina wants to go to school in the morning. She takes the metro. She can read French, but she cannot answer the questions. She speaks to the teacher. Then she studies at home. In the evening, she wants to go to the park because she is free.",
+        "transcript": "Lina veut aller à l’école le matin. Elle prend le métro. Elle peut lire le français, mais elle ne peut pas répondre aux questions. Elle parle au professeur. Ensuite, elle étudie à la maison. Le soir, elle veut aller au parc parce qu’elle est libre.",
+        "questions": [
+          {
+            "prompt": "Qu’est-ce que Lina peut lire ?",
+            "answer": "Le français.",
+            "accept": [
+              "Le français.",
+              "Elle peut lire le français.",
+              "Elle lit le français."
+            ],
+            "explanation": "She can read French.",
+            "assessment": "closed"
+          },
+          {
+            "prompt": "Pourquoi est-ce que Lina veut aller au parc ?",
+            "answer": "Parce qu’elle est libre.",
+            "accept": [
+              "Parce qu’elle est libre.",
+              "Elle est libre."
+            ],
+            "explanation": "She is free.",
+            "assessment": "closed"
+          }
+        ],
+        "retell": "Raconte les idées principales sans lire. Deux ou trois phrases suffisent.",
+        "mode": "teacher_read_or_TTS_hidden_transcript",
+        "instructions": "Translate into French in your notebook before revealing the French story. For independent listening, hide English, listen and answer first."
+      },
+      "roleplay": {
+        "scenario": "At a school office, ask whether you can study there in the evening and ask for a ticket for a school outing.",
+        "teacherCue": "Say the school is open in the evening; ask when the student is free.",
+        "assessment": "teacher",
+        "instructions": "Speak in French without a script. Ask one unexpected follow-up. A teacher, partner or AI voice conversation may act as interlocutor."
+      },
+      "requiredPath": [
+        {
+          "minutes": 4,
+          "activity": "Recall",
+          "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
+        },
+        {
+          "minutes": 7,
+          "activity": "New learning",
+          "selection": "Read verb patterns, vocabulary, adjectives and connector; say one example per verb."
+        },
+        {
+          "minutes": 5,
+          "activity": "Notebook practice",
+          "selection": "B1, C1, D1 and D3. Say first, then write short answers."
+        },
+        {
+          "minutes": 9,
+          "activity": "Speaking",
+          "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
+        },
+        {
+          "minutes": 5,
+          "activity": "Story / listening",
+          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
+        }
+      ],
+      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 60 minutes; unfinished extra practice is optional.",
+      "writing": null,
+      "scoreRevision": "expanded",
+      "previousWrittenMax": 28
+    },
+    {
+      "day": 31,
+      "status": "ready",
+      "releaseDate": null,
+      "short": "Appointments & obligations",
+      "title": "Devoir et attendre — rendez-vous et responsabilités",
+      "focus": "Describe obligations and wait for people or services.",
+      "yesterday": "Spaced review due: 30, 28, 24, 17, 1. Retrieve before checking. Assessment-day references mean revisit actual errors or assessed skills, not new items.",
+      "explanation": "Verb patterns\n• Devoir: je dois, nous devons, vous devez, ils doivent.\n• Attendre: j’attends, nous attendons, ils attendent.\n\nUseful patterns\n• devoir + infinitive: Je dois travailler.\n• attendre + direct object: J’attends le bus. / J’attends le professeur.\n• avoir un rendez-vous à dix heures; être en retard — fixed phrases.\n\nCommon mistakes\n• ✗ je doit → je dois\n• ✗ j’attend → j’attends\n• ✗ j’attends pour le bus → j’attends le bus\n\nGrammar recall\n• Je dois aller au travail.\n• Le rendez-vous du professeur.\n• Negation: Je ne dois pas partir.",
+      "noteSections": [
+        {
+          "title": "Verb patterns",
+          "items": [
+            "Devoir: je dois, nous devons, vous devez, ils doivent.",
+            "Attendre: j’attends, nous attendons, ils attendent."
+          ]
+        },
+        {
+          "title": "Useful patterns",
+          "items": [
+            "devoir + infinitive: Je dois travailler.",
+            "attendre + direct object: J’attends le bus. / J’attends le professeur.",
+            "avoir un rendez-vous à dix heures; être en retard — fixed phrases."
+          ]
+        },
+        {
+          "title": "Common mistakes",
+          "items": [
+            "✗ je doit → je dois",
+            "✗ j’attend → j’attends",
+            "✗ j’attends pour le bus → j’attends le bus"
+          ]
+        },
+        {
+          "title": "Grammar recall",
+          "items": [
+            "Je dois aller au travail.",
+            "Le rendez-vous du professeur.",
+            "Negation: Je ne dois pas partir."
+          ]
+        }
+      ],
+      "verbs": [
+        {
+          "fr": "devoir",
+          "en": "must / have to"
+        },
+        {
+          "fr": "attendre",
+          "en": "to wait for"
+        }
+      ],
+      "conjugations": [
+        {
           "name": "devoir",
-          "meaning": "to have to / must",
+          "meaning": "must / have to",
           "forms": [
             "je dois",
             "tu dois",
@@ -637,250 +1067,1017 @@
             "vous devez",
             "ils / elles doivent"
           ]
+        },
+        {
+          "name": "attendre",
+          "meaning": "to wait for",
+          "forms": [
+            "j’attends",
+            "tu attends",
+            "il / elle attend",
+            "nous attendons",
+            "vous attendez",
+            "ils / elles attendent"
+          ]
         }
       ],
+      "vocab": [
+        [
+          "le rendez-vous",
+          "appointment"
+        ],
+        [
+          "le retard",
+          "delay / lateness"
+        ],
+        [
+          "la file d’attente",
+          "queue / line"
+        ],
+        [
+          "l’heure (f.)",
+          "hour / time"
+        ]
+      ],
+      "adjectives": [
+        {
+          "masculine": "patient",
+          "feminine": "patiente",
+          "masculinePlural": "patients",
+          "femininePlural": "patientes",
+          "meaning": "patient",
+          "example": "Elle est patiente."
+        },
+        {
+          "masculine": "ponctuel",
+          "feminine": "ponctuelle",
+          "masculinePlural": "ponctuels",
+          "femininePlural": "ponctuelles",
+          "meaning": "punctual",
+          "example": "Il est ponctuel."
+        }
+      ],
+      "connector": {
+        "fr": "puis",
+        "en": "then",
+        "usage": "Link two successive actions.",
+        "structure": "clause + puis + clause",
+        "examples": [
+          "J’attends le bus, puis je vais à l’école.",
+          "Je lis la question, puis je réponds."
+        ]
+      },
       "fixed": [
-        "Je peux parler français. — I can speak French.",
-        "Je veux apprendre le français. — I want to learn French.",
-        "Je dois finir mon travail. — I must finish my work."
+        "J’attends le bus, puis je vais à l’école.",
+        "Je lis la question, puis je réponds."
       ],
       "flashcards": [
         [
-          "We speak (Day 1)",
-          "nous parlons"
+          "You — vouloir (D30)",
+          "tu veux"
         ],
         [
-          "I react (Day 17)",
-          "je réagis"
+          "We — répondre (D24)",
+          "nous répondons"
         ],
         [
-          "They read (Day 24)",
-          "ils lisent"
+          "The solution (D17)",
+          "la solution"
         ],
         [
-          "These books (Day 28)",
-          "ces livres"
+          "to the park (D29 review)",
+          "au parc"
         ],
         [
-          "I know the teacher (Day 30)",
-          "je connais le professeur"
+          "They — parler (D1)",
+          "ils parlent"
         ]
       ],
-      "flashcardsNote": "Five OLD-material recall cards: say the answer first; do not read the back. Spaced review also appears in the recall section.",
+      "flashcardsNote": "Recall aloud before revealing. Choose the required cards first.",
       "recall": [
         {
-          "prompt": "SPACED RECALL · Day 1 — we work",
-          "answer": "Nous travaillons.",
-          "accept": [],
-          "explanation": "Regular -ER: -ons."
-        },
-        {
-          "prompt": "SPACED RECALL · Day 17 — they react",
-          "answer": "Ils réagissent.",
+          "prompt": "You — vouloir",
+          "answer": "tu veux",
           "accept": [
-            "Elles réagissent."
+            "tu veux"
           ],
-          "explanation": "Regular -IR: -issent."
+          "explanation": "Vouloir form.",
+          "assessment": "closed",
+          "sourceDay": 30
         },
         {
-          "prompt": "SPACED RECALL · Day 24 — we read",
-          "answer": "Nous lisons.",
-          "accept": [],
-          "explanation": "lire: nous lisons."
+          "prompt": "We — répondre",
+          "answer": "nous répondons",
+          "accept": [
+            "nous répondons"
+          ],
+          "explanation": "Regular -re.",
+          "assessment": "closed",
+          "sourceDay": 24
         },
         {
-          "prompt": "SPACED RECALL · Day 28 — this story",
-          "answer": "cette histoire",
-          "accept": [],
-          "explanation": "Histoire feminine: cette, even before silent h."
+          "prompt": "The problem",
+          "answer": "le problème",
+          "accept": [
+            "le problème"
+          ],
+          "explanation": "Masculine noun.",
+          "assessment": "closed",
+          "sourceDay": 17
         },
         {
-          "prompt": "SPACED RECALL · Day 30 — I know this teacher",
-          "answer": "Je connais ce professeur.",
-          "accept": [],
-          "explanation": "connaître for familiarity with a person; ce before le professeur."
+          "prompt": "The house",
+          "answer": "la maison",
+          "accept": [
+            "la maison"
+          ],
+          "explanation": "Feminine noun.",
+          "assessment": "closed",
+          "sourceDay": 1
         },
         {
-          "prompt": "TODAY’S NEW NOUN · choice",
-          "answer": "le choix",
-          "accept": [],
-          "explanation": "Learn the word with its article: le choix."
+          "prompt": "Ask WHAT with qu’est-ce que: Tu comprends la question.",
+          "answer": "Qu’est-ce que tu comprends ?",
+          "accept": [
+            "Qu’est-ce que tu comprends ?"
+          ],
+          "explanation": "Question pattern assessed Day 28.",
+          "assessment": "closed",
+          "sourceDay": 28
         },
         {
-          "prompt": "TODAY’S NEW NOUN · rule",
-          "answer": "la règle",
-          "accept": [],
-          "explanation": "Learn the word with its article: la règle."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · permission",
-          "answer": "la permission",
-          "accept": [],
-          "explanation": "Learn the word with its article: la permission."
-        },
-        {
-          "prompt": "OLD VOCABULARY · the bag",
-          "answer": "le sac",
-          "accept": [],
-          "explanation": "Article + noun: le sac."
+          "prompt": "Join using parce que: Je comprends la question. Le professeur explique la leçon.",
+          "answer": "Je comprends la question parce que le professeur explique la leçon.",
+          "accept": [
+            "Je comprends la question parce que le professeur explique la leçon."
+          ],
+          "explanation": "Reason.",
+          "assessment": "closed",
+          "sourceDay": 24
         }
       ],
       "drills": [
         {
-          "prompt": "je + pouvoir",
-          "answer": "je peux",
-          "accept": [],
-          "explanation": "Irregular: je peux."
+          "prompt": "Je ___ travailler. (devoir)",
+          "answer": "dois",
+          "accept": [
+            "dois"
+          ],
+          "explanation": "Je dois.",
+          "assessment": "closed"
         },
         {
-          "prompt": "nous + pouvoir",
-          "answer": "nous pouvons",
-          "accept": [],
-          "explanation": "Nous pouvons."
+          "prompt": "Nous ___ le bus. (attendre)",
+          "answer": "attendons",
+          "accept": [
+            "attendons"
+          ],
+          "explanation": "Nous attendons.",
+          "assessment": "closed"
         },
         {
-          "prompt": "ils + pouvoir",
-          "answer": "ils peuvent",
-          "accept": [],
-          "explanation": "Ils peuvent."
+          "prompt": "Elle ___ partir à huit heures. (devoir)",
+          "answer": "doit",
+          "accept": [
+            "doit"
+          ],
+          "explanation": "Elle doit.",
+          "assessment": "closed"
         },
         {
-          "prompt": "tu + vouloir",
-          "answer": "tu veux",
-          "accept": [],
-          "explanation": "Tu veux."
+          "prompt": "Ils ___ le professeur. (attendre)",
+          "answer": "attendent",
+          "accept": [
+            "attendent"
+          ],
+          "explanation": "Ils attendent.",
+          "assessment": "closed"
         },
         {
-          "prompt": "vous + vouloir",
-          "answer": "vous voulez",
-          "accept": [],
-          "explanation": "Vous voulez."
+          "prompt": "Vous ___ aller à l’école. (devoir)",
+          "answer": "devez",
+          "accept": [
+            "devez"
+          ],
+          "explanation": "Vous devez.",
+          "assessment": "closed"
         },
         {
-          "prompt": "je + devoir",
-          "answer": "je dois",
-          "accept": [],
-          "explanation": "Je dois."
-        },
-        {
-          "prompt": "nous + devoir",
-          "answer": "nous devons",
-          "accept": [],
-          "explanation": "Nous devons."
-        },
-        {
-          "prompt": "Complete: Je peux ___ (parler) français.",
-          "answer": "parler",
-          "accept": [],
-          "explanation": "After peux, infinitive parler."
-        },
-        {
-          "prompt": "Complete: Nous voulons ___ (finir) notre travail.",
-          "answer": "finir",
-          "accept": [],
-          "explanation": "After voulons, keep infinitive finir."
+          "prompt": "Tu ___ apprendre. (pouvoir)",
+          "answer": "peux",
+          "accept": [
+            "peux"
+          ],
+          "explanation": "Review Day 30.",
+          "assessment": "closed"
         }
       ],
       "sentences": [
         {
-          "prompt": "Translate: I can study French.",
-          "answer": "Je peux étudier le français.",
+          "prompt": "Keywords: je / devoir / aller / travail.",
+          "answer": "Je dois aller au travail.",
           "accept": [],
-          "explanation": "Pouvoir + infinitive étudier."
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
         },
         {
-          "prompt": "Translate: She wants to read this book.",
-          "answer": "Elle veut lire ce livre.",
-          "accept": [],
-          "explanation": "Veut + infinitive lire; ce livre."
-        },
-        {
-          "prompt": "Translate: We must work today.",
-          "answer": "Nous devons travailler aujourd’hui.",
-          "accept": [],
-          "explanation": "Devons + infinitive travailler."
-        },
-        {
-          "prompt": "Translate: They can understand the question.",
-          "answer": "Ils peuvent comprendre la question.",
+          "prompt": "Translate: We wait for the bus.",
+          "answer": "Nous attendons le bus.",
           "accept": [
-            "Elles peuvent comprendre la question."
+            "Nous attendons le bus."
           ],
-          "explanation": "Peuvent + infinitive comprendre."
+          "explanation": "Attendre directly takes the object.",
+          "assessment": "closed"
         },
         {
-          "prompt": "Translate: I do not want to go to school.",
-          "answer": "Je ne veux pas aller à l’école.",
+          "prompt": "Say what you have to do today.",
+          "answer": "Je dois étudier le français.",
           "accept": [],
-          "explanation": "Negate conjugated veux; keep aller in the infinitive."
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Say at what time you have an appointment.",
+          "answer": "J’ai un rendez-vous à dix heures.",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Say whether you are punctual or patient.",
+          "answer": "Je suis ponctuel.",
+          "accept": [],
+          "explanation": "Accept the appropriate gender form and a relevant answer.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Describe two successive actions using puis.",
+          "answer": "J’attends le bus, puis je vais au travail.",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
         }
       ],
       "changes": [
         {
-          "prompt": "Change je to nous: Je peux parler.",
-          "answer": "Nous pouvons parler.",
-          "accept": [],
-          "explanation": "Conjugate peux → pouvons; parler unchanged."
+          "prompt": "Make negative: Je dois partir.",
+          "answer": "Je ne dois pas partir.",
+          "accept": [
+            "Je ne dois pas partir."
+          ],
+          "explanation": "Negate dois.",
+          "assessment": "closed"
         },
         {
-          "prompt": "Fix: Elle veut étudie le français.",
-          "answer": "Elle veut étudier le français.",
-          "accept": [],
-          "explanation": "Second verb infinitive étudier."
+          "prompt": "Ask WHAT with qu’est-ce que: Tu attends le bus.",
+          "answer": "Qu’est-ce que tu attends ?",
+          "accept": [
+            "Qu’est-ce que tu attends ?"
+          ],
+          "explanation": "Ask for the object.",
+          "assessment": "closed"
         },
         {
-          "prompt": "Make negative: Je dois travailler.",
-          "answer": "Je ne dois pas travailler.",
-          "accept": [],
-          "explanation": "Negate the conjugated modal verb."
+          "prompt": "Correct: Je dois aller à le travail.",
+          "answer": "Je dois aller au travail.",
+          "accept": [
+            "Je dois aller au travail."
+          ],
+          "explanation": "à + le = au.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to vous: Nous attendons le bus.",
+          "answer": "Vous attendez le bus.",
+          "accept": [
+            "Vous attendez le bus."
+          ],
+          "explanation": "Vous attendez.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Elle doit travaille.",
+          "answer": "Elle doit travailler.",
+          "accept": [
+            "Elle doit travailler."
+          ],
+          "explanation": "Devoir + infinitive.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Il attend le bus le soir.",
+          "answer": "Il n’attend jamais le bus le soir.",
+          "accept": [
+            "Il n’attend jamais le bus le soir."
+          ],
+          "explanation": "n’ before vowel.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete: Le rendez-vous ___ professeur. (de + le)",
+          "answer": "du",
+          "accept": [
+            "du"
+          ],
+          "explanation": "de + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Join using puis: J’attends le bus. Je vais à l’école.",
+          "answer": "J’attends le bus, puis je vais à l’école.",
+          "accept": [
+            "J’attends le bus, puis je vais à l’école."
+          ],
+          "explanation": "Puis links successive actions.",
+          "assessment": "closed"
         }
       ],
       "oral": [
         [
-          "Qu’est-ce que tu peux faire en français ?",
-          "Je peux lire et écrire en français."
+          "Qu’est-ce que tu dois faire aujourd’hui ?",
+          "Je dois travailler et étudier."
         ],
         [
-          "Qu’est-ce que tu veux apprendre ?",
-          "Je veux apprendre le français."
+          "Où est-ce que tu attends le bus ?",
+          "J’attends le bus à l’arrêt."
         ],
         [
-          "Qu’est-ce que tu dois finir aujourd’hui ?",
-          "Je dois finir mes devoirs."
+          "À quelle heure est-ce que tu dois partir ?",
+          "Je dois partir à huit heures."
         ],
         [
-          "Où est-ce que tu veux aller ce week-end ?",
-          "Je veux aller au parc."
+          "Ask a person when they have an appointment and where they wait.",
+          "À quelle heure est-ce que tu as un rendez-vous ? Où est-ce que tu attends ?"
         ],
         [
-          "Dis une phrase vraie avec chacun: peux, veux, dois.",
-          "Je peux parler français. Je veux apprendre. Je dois étudier."
+          "Décris ta matinée en utilisant devoir et puis.",
+          "Je dois travailler le matin. J’attends le bus, puis je vais au travail."
+        ],
+        [
+          "Est-ce que tu es patient ou patiente ?",
+          "Oui, je suis patient."
+        ],
+        [
+          "Qu’est-ce que tu fais quand tu es en retard ?",
+          "J’appelle mon ami."
         ]
       ],
-      "exit": [
-        [
-          "Complete without notes: je ___ (can), je ___ (want), je ___ (must).",
-          "je peux / je veux / je dois"
+      "speakingHints": [
+        "Mention actual responsibilities, such as work or homework.",
+        "Name a real location, such as a bus stop.",
+        "Give your departure time.",
+        "Ask about an appointment time and a waiting place.",
+        "Give two actions in order; mention one obligation.",
+        "Say yes or no and give a short personal detail if possible.",
+        "Say what you do when late: call, send a message or another real action."
+      ],
+      "exit": [],
+      "lessonType": "regular",
+      "spacedReview": {
+        "dueDays": [
+          30,
+          28,
+          24,
+          17,
+          1
         ],
-        [
-          "Explain what happens to the second verb in “Je veux parler.”",
-          "The second verb remains an infinitive: parler."
+        "intervals": [
+          1,
+          3,
+          7,
+          14,
+          30
         ],
-        [
-          "Say three real statements about your ability, a wish, and an obligation.",
-          "Je peux lire. Je veux étudier. Je dois finir mon travail."
-        ]
-      ]
+        "errorRule": "Retest one or two actual recurring errors tomorrow in a different context; record any overdue items."
+      },
+      "listening": {
+        "title": "Mon histoire du jour",
+        "englishStory": "In the morning, Marc has an appointment at nine o’clock. He has to go to the school. He waits for the bus at the stop, then he goes to school. He is patient. He speaks to the teacher. He does not work in the evening.",
+        "transcript": "Le matin, Marc a un rendez-vous à neuf heures. Il doit aller à l’école. Il attend le bus à l’arrêt, puis il va à l’école. Il est patient. Il parle au professeur. Il ne travaille pas le soir.",
+        "questions": [
+          {
+            "prompt": "À quelle heure est-ce que Marc a un rendez-vous ?",
+            "answer": "À neuf heures.",
+            "accept": [
+              "À neuf heures.",
+              "Il a un rendez-vous à neuf heures."
+            ],
+            "explanation": "Appointment time.",
+            "assessment": "closed"
+          },
+          {
+            "prompt": "Qu’est-ce que Marc attend ?",
+            "answer": "Le bus.",
+            "accept": [
+              "Le bus.",
+              "Il attend le bus."
+            ],
+            "explanation": "Object.",
+            "assessment": "closed"
+          }
+        ],
+        "retell": "Raconte les idées principales sans lire. Deux ou trois phrases suffisent.",
+        "mode": "teacher_read_or_TTS_hidden_transcript",
+        "instructions": "Translate into French in your notebook before revealing the French story. For independent listening, hide English, listen and answer first."
+      },
+      "roleplay": {
+        "scenario": "You are arranging an appointment. Ask what time it is, where to wait, and whether you must use a notebook.",
+        "teacherCue": "Answer with a time and place; ask if the student can arrive on time.",
+        "assessment": "teacher",
+        "instructions": "Speak in French without a script. Ask one unexpected follow-up. A teacher, partner or AI voice conversation may act as interlocutor."
+      },
+      "requiredPath": [
+        {
+          "minutes": 4,
+          "activity": "Recall",
+          "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
+        },
+        {
+          "minutes": 7,
+          "activity": "New learning",
+          "selection": "Read verb patterns, vocabulary, adjectives and connector; say one example per verb."
+        },
+        {
+          "minutes": 5,
+          "activity": "Notebook practice",
+          "selection": "B1, C1, D1 and D3. Say first, then write short answers."
+        },
+        {
+          "minutes": 9,
+          "activity": "Speaking",
+          "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
+        },
+        {
+          "minutes": 5,
+          "activity": "Story / listening",
+          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
+        }
+      ],
+      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 60 minutes; unfinished extra practice is optional.",
+      "writing": "Write C2 and C4 in your notebook after saying them; this replaces part of the notebook block.",
+      "scoreRevision": "expanded",
+      "previousWrittenMax": 29
     },
     {
       "day": 32,
       "status": "ready",
       "releaseDate": null,
-      "short": "Voir / boire",
-      "title": "Voir et boire — voir ou regarder ?",
-      "focus": "Learn independent present-tense patterns for voir and boire; use food quantity articles from Day 29 and distinguish voir (see) from regarder (watch/look at).",
-      "yesterday": "Due now: Day 2, Day 18, Day 25, Day 29, Day 31. Also retry yesterday’s personal errors. Start WITHOUT the answer key; review +1/+3/+7/+14/+30.",
-      "explanation": "DAY 32 — SIMPLE STUDENT NOTES\nGOAL: Learn independent present-tense patterns for voir and boire; use food quantity articles from Day 29 and distinguish voir (see) from regarder (watch/look at).\nESTIMATED TIME: 45–50 minutes\n\n0. ACTIVE RECALL BEFORE LEARNING (6–8 MIN)\nScheduled spaced review: Day 2, Day 18, Day 25, Day 29, Day 31. The first attempt is WITHOUT notes.\nSay or write ONE anchor from every due day, plus articles for 2–3 older nouns. Record any error and retry it tomorrow.\nFive flashcards below review older material only; current lesson items appear in the practice below.\n\nTWO DIFFERENT VERBS\nvoir = to see (something enters your sight). Je vois mon ami. Je vois l’école.\nregarder = to look at / watch (you direct your attention). Je regarde la télévision. Je regarde ce livre.\nboire = to drink. Je bois de l’eau. Nous buvons du jus.\nVoir and boire have DIFFERENT present conjugations. Learn them separately, even though je vois / je bois sound similar.\n\nPRESENT FORMS\nvoir: je vois, tu vois, il voit, nous voyons, vous voyez, ils voient.\nboire: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent.\nPronunciation observation: je vois and je bois rhyme; spellings and nous / ils forms differ.\n\nCONNECT WITH DAY 29\nJe bois DU jus. Je bois DE L’eau. Je prends UNE tasse.\nJe ne bois pas DE jus. After a negated unspecified amount, use de/d’.\nSay two real sentences: what you drink, and what you can see around you.\n\nMON HISTOIRE DU JOUR — READ / COPY / SAY\nAujourd’hui, je vais au café avec ma sœur. Je bois de l’eau et elle boit du jus. Nous regardons les petites tables et nous voyons notre professeur dans le café. Je prends mon cahier et je lis une phrase. Ma sœur regarde le menu et choisit une boisson.\nCopy the story once, understand it, and read it aloud twice. There are no separate story comprehension questions.\n\nHOW TO PRACTISE (DON’T JUST COMPLETE EXERCISES)\n1) Recall → 2) say the sentence aloud → 3) write/type → 4) check → 5) repair the error and retry tomorrow.\nTranslate 4–6 practical sentences and answer personal spoken questions WITHOUT reading the model first.\nFor personal writing and speaking, the supplied answer is ONLY an example; other accurate answers are valid.\nEnd by using today’s target in a NEW sentence or 20–30 seconds of speech. Mark independent / needed hint / read model.",
+      "short": "Knowledge & familiarity",
+      "title": "Savoir et connaître — informations et personnes",
+      "focus": "Distinguish knowing a fact or skill from knowing a person or place.",
+      "yesterday": "Spaced review due: 31, 29, 25, 18, 2. Retrieve before checking. Assessment-day references mean revisit actual errors or assessed skills, not new items.",
+      "explanation": "Verb patterns\n• Savoir: je sais, nous savons, vous savez, ils savent.\n• Connaître: je connais, nous connaissons, vous connaissez, ils connaissent.\n\nUseful patterns\n• savoir + infinitive: Je sais lire. — know how to read.\n• savoir + fact: Je sais où il travaille. (recognition chunk; no indirect-question exercise).\n• connaître + noun: Je connais le quartier. / Je connais Marie.\n• Je connais la réponse / Je sais la réponse are both possible; focus on clear contrasts.\n\nCommon mistakes\n• ✗ je sait → je sais\n• ✗ nous connaisons → nous connaissons\n• ✗ je connais parler → je sais parler\n\nGrammar recall\n• Je parle à la voisine. / Je parle de la voisine.\n• Je ne connais pas le quartier.\n• Ask a question using est-ce que.",
+      "noteSections": [
+        {
+          "title": "Verb patterns",
+          "items": [
+            "Savoir: je sais, nous savons, vous savez, ils savent.",
+            "Connaître: je connais, nous connaissons, vous connaissez, ils connaissent."
+          ]
+        },
+        {
+          "title": "Useful patterns",
+          "items": [
+            "savoir + infinitive: Je sais lire. — know how to read.",
+            "savoir + fact: Je sais où il travaille. (recognition chunk; no indirect-question exercise).",
+            "connaître + noun: Je connais le quartier. / Je connais Marie.",
+            "Je connais la réponse / Je sais la réponse are both possible; focus on clear contrasts."
+          ]
+        },
+        {
+          "title": "Common mistakes",
+          "items": [
+            "✗ je sait → je sais",
+            "✗ nous connaisons → nous connaissons",
+            "✗ je connais parler → je sais parler"
+          ]
+        },
+        {
+          "title": "Grammar recall",
+          "items": [
+            "Je parle à la voisine. / Je parle de la voisine.",
+            "Je ne connais pas le quartier.",
+            "Ask a question using est-ce que."
+          ]
+        }
+      ],
+      "verbs": [
+        {
+          "fr": "savoir",
+          "en": "to know a fact / know how"
+        },
+        {
+          "fr": "connaître",
+          "en": "to know / be familiar with"
+        }
+      ],
+      "conjugations": [
+        {
+          "name": "savoir",
+          "meaning": "to know a fact / know how",
+          "forms": [
+            "je sais",
+            "tu sais",
+            "il / elle sait",
+            "nous savons",
+            "vous savez",
+            "ils / elles savent"
+          ]
+        },
+        {
+          "name": "connaître",
+          "meaning": "to know / be familiar with",
+          "forms": [
+            "je connais",
+            "tu connais",
+            "il / elle connaît",
+            "nous connaissons",
+            "vous connaissez",
+            "ils / elles connaissent"
+          ]
+        }
+      ],
+      "vocab": [
+        [
+          "l’adresse (f.)",
+          "address"
+        ],
+        [
+          "le numéro",
+          "number"
+        ],
+        [
+          "le voisin / la voisine",
+          "neighbor"
+        ],
+        [
+          "le renseignement",
+          "information / piece of information"
+        ]
+      ],
+      "adjectives": [
+        {
+          "masculine": "connu",
+          "feminine": "connue",
+          "masculinePlural": "connus",
+          "femininePlural": "connues",
+          "meaning": "well-known / known",
+          "example": "Le quartier est connu."
+        },
+        {
+          "masculine": "exact",
+          "feminine": "exacte",
+          "masculinePlural": "exacts",
+          "femininePlural": "exactes",
+          "meaning": "exact / correct",
+          "example": "L’adresse est exacte."
+        }
+      ],
+      "connector": {
+        "fr": "par exemple",
+        "en": "for example",
+        "usage": "Give a concrete example.",
+        "structure": "general idea + par exemple + example",
+        "examples": [
+          "Je connais des villes, par exemple Montréal.",
+          "Je sais lire des mots en français, par exemple « livre »."
+        ]
+      },
+      "fixed": [
+        "Je connais des villes, par exemple Montréal.",
+        "Je sais lire des mots en français, par exemple « livre »."
+      ],
+      "flashcards": [
+        [
+          "We — attendre (D31)",
+          "nous attendons"
+        ],
+        [
+          "You (formal) — lire (D25)",
+          "vous lisez"
+        ],
+        [
+          "with her (D18)",
+          "avec elle"
+        ],
+        [
+          "The chair (D2)",
+          "la chaise"
+        ],
+        [
+          "about the teacher (D29)",
+          "du professeur"
+        ]
+      ],
+      "flashcardsNote": "Recall aloud before revealing. Choose the required cards first.",
+      "recall": [
+        {
+          "prompt": "We — attendre",
+          "answer": "nous attendons",
+          "accept": [
+            "nous attendons"
+          ],
+          "explanation": "Regular -re.",
+          "assessment": "closed",
+          "sourceDay": 31
+        },
+        {
+          "prompt": "You (formal) — dire",
+          "answer": "vous dites",
+          "accept": [
+            "vous dites"
+          ],
+          "explanation": "Irregular.",
+          "assessment": "closed",
+          "sourceDay": 25
+        },
+        {
+          "prompt": "The word",
+          "answer": "le mot",
+          "accept": [
+            "le mot"
+          ],
+          "explanation": "Masculine noun.",
+          "assessment": "closed",
+          "sourceDay": 25
+        },
+        {
+          "prompt": "The chair",
+          "answer": "la chaise",
+          "accept": [
+            "la chaise"
+          ],
+          "explanation": "Feminine noun.",
+          "assessment": "closed",
+          "sourceDay": 2
+        },
+        {
+          "prompt": "Complete: Le livre ___ professeur. (de + le)",
+          "answer": "du",
+          "accept": [
+            "du"
+          ],
+          "explanation": "de + le.",
+          "assessment": "closed",
+          "sourceDay": 29
+        },
+        {
+          "prompt": "Translate: With them (feminine).",
+          "answer": "avec elles",
+          "accept": [
+            "avec elles"
+          ],
+          "explanation": "Stressed pronoun.",
+          "assessment": "closed",
+          "sourceDay": 18
+        }
+      ],
+      "drills": [
+        {
+          "prompt": "Je ___ lire en français. (savoir)",
+          "answer": "sais",
+          "accept": [
+            "sais"
+          ],
+          "explanation": "Je sais.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Nous ___ le quartier. (connaître)",
+          "answer": "connaissons",
+          "accept": [
+            "connaissons"
+          ],
+          "explanation": "Nous connaissons.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Vous ___ écrire un message. (savoir)",
+          "answer": "savez",
+          "accept": [
+            "savez"
+          ],
+          "explanation": "Vous savez.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Elle ___ Marie. (connaître)",
+          "answer": "connaît",
+          "accept": [
+            "connaît"
+          ],
+          "explanation": "Third person singular.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ils ___ parler français. (savoir)",
+          "answer": "savent",
+          "accept": [
+            "savent"
+          ],
+          "explanation": "Ils savent.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Tu ___ le journal. (lire)",
+          "answer": "lis",
+          "accept": [
+            "lis"
+          ],
+          "explanation": "Review Day 25.",
+          "assessment": "closed"
+        }
+      ],
+      "sentences": [
+        {
+          "prompt": "Keywords: nous / connaître / quartier.",
+          "answer": "Nous connaissons le quartier.",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Translate: I know how to read.",
+          "answer": "Je sais lire.",
+          "accept": [
+            "Je sais lire."
+          ],
+          "explanation": "Savoir + infinitive.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Say one skill you know how to do.",
+          "answer": "Je sais écrire un message.",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Say a place you know well.",
+          "answer": "Je connais Montréal.",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Ask someone if they know a person.",
+          "answer": "Est-ce que tu connais Marie ?",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Give an example of a word you know using par exemple.",
+          "answer": "Je connais des mots en français, par exemple « livre ».",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        }
+      ],
+      "changes": [
+        {
+          "prompt": "Make negative: Je connais le quartier.",
+          "answer": "Je ne connais pas le quartier.",
+          "accept": [
+            "Je ne connais pas le quartier."
+          ],
+          "explanation": "Negate connais.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask a yes/no question with est-ce que: Tu sais lire.",
+          "answer": "Est-ce que tu sais lire ?",
+          "accept": [
+            "Est-ce que tu sais lire ?"
+          ],
+          "explanation": "Subject–verb order.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Je parle à le voisin.",
+          "answer": "Je parle au voisin.",
+          "accept": [
+            "Je parle au voisin."
+          ],
+          "explanation": "à + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to nous: Je sais lire.",
+          "answer": "Nous savons lire.",
+          "accept": [
+            "Nous savons lire."
+          ],
+          "explanation": "Nous savons.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Je connais parler français.",
+          "answer": "Je sais parler français.",
+          "accept": [
+            "Je sais parler français."
+          ],
+          "explanation": "Skill: savoir + infinitive.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Elle parle au voisin.",
+          "answer": "Elle ne parle jamais au voisin.",
+          "accept": [
+            "Elle ne parle jamais au voisin."
+          ],
+          "explanation": "Negation around parle.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete: L’adresse ___ voisine. (de + la)",
+          "answer": "de la",
+          "accept": [
+            "de la"
+          ],
+          "explanation": "No contraction with la.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Vous connaisez Montréal.",
+          "answer": "Vous connaissez Montréal.",
+          "accept": [
+            "Vous connaissez Montréal."
+          ],
+          "explanation": "Vous connaissez.",
+          "assessment": "closed"
+        }
+      ],
+      "oral": [
+        [
+          "Qu’est-ce que tu sais faire en français ?",
+          "Je sais lire et écrire des mots."
+        ],
+        [
+          "Est-ce que tu connais bien ton quartier ?",
+          "Oui, je connais bien le quartier."
+        ],
+        [
+          "Est-ce que tu connais le nom du professeur ?",
+          "Oui, je connais le nom du professeur."
+        ],
+        [
+          "Ask if a friend knows Montréal and knows how to write in French.",
+          "Est-ce que tu connais Montréal ? Est-ce que tu sais écrire en français ?"
+        ],
+        [
+          "Parle de deux compétences. Donne aussi un exemple de lieu familier.",
+          "Je sais lire et écrire. Je connais Montréal parce que j’habite ici."
+        ],
+        [
+          "Est-ce que tu parles à tes voisins ?",
+          "Oui, je parle aux voisins."
+        ],
+        [
+          "Donne un exemple : un mot en français.",
+          "Je connais le mot « quartier », par exemple."
+        ]
+      ],
+      "speakingHints": [
+        "Mention skills you can genuinely do.",
+        "Say whether you know the neighborhood and add one detail.",
+        "Say yes or no; do not share private information unnecessarily.",
+        "Ask one familiarity question and one skill question.",
+        "Mention two skills and one familiar place; speak for 20–30 seconds.",
+        "Say whether you talk to neighbors, then when or where.",
+        "Give a French word you remember without notes."
+      ],
+      "exit": [],
+      "lessonType": "regular",
+      "spacedReview": {
+        "dueDays": [
+          31,
+          29,
+          25,
+          18,
+          2
+        ],
+        "intervals": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ],
+        "errorRule": "Retest one or two actual recurring errors tomorrow in a different context; record any overdue items."
+      },
+      "listening": {
+        "title": "Mon histoire du jour",
+        "englishStory": "Sarah knows Montréal well. She lives in the neighborhood and speaks to a neighbor. She knows the address of the school. She knows how to read in French, but she does not know how to write a letter. She studies at home and asks the teacher for information.",
+        "transcript": "Sarah connaît bien Montréal. Elle habite dans le quartier et parle à une voisine. Elle connaît l’adresse de l’école. Elle sait lire en français, mais elle ne sait pas écrire une lettre. Elle étudie à la maison et demande un renseignement au professeur.",
+        "questions": [
+          {
+            "prompt": "Quelle ville est-ce que Sarah connaît bien ?",
+            "answer": "Montréal.",
+            "accept": [
+              "Montréal.",
+              "Elle connaît bien Montréal."
+            ],
+            "explanation": "City.",
+            "assessment": "closed"
+          },
+          {
+            "prompt": "Est-ce que Sarah sait lire en français ?",
+            "answer": "Oui, elle sait lire en français.",
+            "accept": [
+              "Oui, elle sait lire en français.",
+              "Oui.",
+              "Oui, elle sait lire."
+            ],
+            "explanation": "Skill.",
+            "assessment": "closed"
+          }
+        ],
+        "retell": "Raconte les idées principales sans lire. Deux ou trois phrases suffisent.",
+        "mode": "teacher_read_or_TTS_hidden_transcript",
+        "instructions": "Translate into French in your notebook before revealing the French story. For independent listening, hide English, listen and answer first."
+      },
+      "roleplay": {
+        "scenario": "A visitor asks for information about the neighborhood. Ask whether they know the address of the school and whether they know Montréal.",
+        "teacherCue": "Give a fictional address or simply say you do not know it; ask for a different piece of information.",
+        "assessment": "teacher",
+        "instructions": "Speak in French without a script. Ask one unexpected follow-up. A teacher, partner or AI voice conversation may act as interlocutor."
+      },
+      "requiredPath": [
+        {
+          "minutes": 4,
+          "activity": "Recall",
+          "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
+        },
+        {
+          "minutes": 7,
+          "activity": "New learning",
+          "selection": "Read verb patterns, vocabulary, adjectives and connector; say one example per verb."
+        },
+        {
+          "minutes": 5,
+          "activity": "Notebook practice",
+          "selection": "B1, C1, D1 and D3. Say first, then write short answers."
+        },
+        {
+          "minutes": 9,
+          "activity": "Speaking",
+          "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
+        },
+        {
+          "minutes": 5,
+          "activity": "Story / listening",
+          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
+        }
+      ],
+      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 60 minutes; unfinished extra practice is optional.",
+      "writing": null,
+      "scoreRevision": "expanded",
+      "previousWrittenMax": 30
+    },
+    {
+      "day": 33,
+      "status": "ready",
+      "releaseDate": null,
+      "short": "Seeing & drinks",
+      "title": "Voir et boire — sorties et boissons",
+      "focus": "Talk about what you see and what you drink.",
+      "yesterday": "Spaced review due: 32, 30, 26, 19, 3. Retrieve before checking. Assessment-day references mean revisit actual errors or assessed skills, not new items.",
+      "explanation": "Verb patterns\n• Voir: je vois, nous voyons, vous voyez, ils voient.\n• Boire: je bois, nous buvons, vous buvez, ils boivent.\n\nUseful phrases\n• voir un ami — see a friend; regarder la télévision — watch TV.\n• boire un jus — have a juice; boire le jus — drink the specific juice.\n• Use le/la for a specific drink: Je bois le jus.\n• No systematic partitive articles today; use une boisson, le jus, or fixed phrases.\n\nCommon mistakes\n• ✗ je voit → je vois\n• ✗ nous boivons → nous buvons\n• ✗ vous voiez → vous voyez\n\nGrammar recall\n• Je vois le voisin au parc.\n• Je ne bois pas le jus.\n• Alors can introduce a practical consequence.",
+      "noteSections": [
+        {
+          "title": "Verb patterns",
+          "items": [
+            "Voir: je vois, nous voyons, vous voyez, ils voient.",
+            "Boire: je bois, nous buvons, vous buvez, ils boivent."
+          ]
+        },
+        {
+          "title": "Useful phrases",
+          "items": [
+            "voir un ami — see a friend; regarder la télévision — watch TV.",
+            "boire un jus — have a juice; boire le jus — drink the specific juice.",
+            "Use le/la for a specific drink: Je bois le jus.",
+            "No systematic partitive articles today; use une boisson, le jus, or fixed phrases."
+          ]
+        },
+        {
+          "title": "Common mistakes",
+          "items": [
+            "✗ je voit → je vois",
+            "✗ nous boivons → nous buvons",
+            "✗ vous voiez → vous voyez"
+          ]
+        },
+        {
+          "title": "Grammar recall",
+          "items": [
+            "Je vois le voisin au parc.",
+            "Je ne bois pas le jus.",
+            "Alors can introduce a practical consequence."
+          ]
+        }
+      ],
       "verbs": [
         {
           "fr": "voir",
@@ -890,24 +2087,6 @@
           "fr": "boire",
           "en": "to drink"
         }
-      ],
-      "vocab": [
-        [
-          "le jus",
-          "juice"
-        ],
-        [
-          "la tasse",
-          "cup"
-        ],
-        [
-          "les lunettes",
-          "glasses"
-        ],
-        [
-          "la boisson",
-          "drink / beverage"
-        ]
       ],
       "conjugations": [
         {
@@ -935,252 +2114,488 @@
           ]
         }
       ],
+      "vocab": [
+        [
+          "le jus",
+          "juice"
+        ],
+        [
+          "la tasse",
+          "cup"
+        ],
+        [
+          "les lunettes (f. pl.)",
+          "glasses"
+        ],
+        [
+          "la boisson",
+          "drink / beverage"
+        ]
+      ],
+      "adjectives": [
+        {
+          "masculine": "chaud",
+          "feminine": "chaude",
+          "masculinePlural": "chauds",
+          "femininePlural": "chaudes",
+          "meaning": "hot / warm",
+          "example": "La boisson est chaude."
+        },
+        {
+          "masculine": "froid",
+          "feminine": "froide",
+          "masculinePlural": "froids",
+          "femininePlural": "froides",
+          "meaning": "cold",
+          "example": "Le jus est froid."
+        }
+      ],
+      "connector": {
+        "fr": "alors",
+        "en": "so / in that case",
+        "usage": "Introduce a result or decision.",
+        "structure": "situation + alors + result",
+        "examples": [
+          "La boisson est chaude, alors je prends le jus.",
+          "Je suis libre, alors je vais au parc."
+        ]
+      },
       "fixed": [
-        "Je vois mon professeur. — I see my teacher.",
-        "Je regarde le professeur. — I look at the teacher.",
-        "Je bois de l’eau. — I drink water."
+        "La boisson est chaude, alors je prends le jus.",
+        "Je suis libre, alors je vais au parc."
       ],
       "flashcards": [
         [
-          "I live (Day 2)",
-          "j’habite"
+          "I — connaître (D32)",
+          "je connais"
         ],
         [
-          "with her (Day 18)",
-          "avec elle"
+          "We — pouvoir (D30)",
+          "nous pouvons"
         ],
         [
-          "a small house (Day 25)",
-          "une petite maison"
+          "The paper (D26)",
+          "le papier"
         ],
         [
-          "to school (Day 29)",
-          "à l’école"
+          "The bread (D3)",
+          "le pain"
         ],
         [
-          "I can learn (Day 31)",
-          "je peux apprendre"
+          "The station (D19)",
+          "la gare"
         ]
       ],
-      "flashcardsNote": "Five OLD-material recall cards: say the answer first; do not read the back. Spaced review also appears in the recall section.",
+      "flashcardsNote": "Recall aloud before revealing. Choose the required cards first.",
       "recall": [
         {
-          "prompt": "SPACED RECALL · Day 2 — I like the kitchen",
-          "answer": "J’aime la cuisine.",
-          "accept": [],
-          "explanation": "aimer + definite article for general likes."
+          "prompt": "I — connaître",
+          "answer": "je connais",
+          "accept": [
+            "je connais"
+          ],
+          "explanation": "Connaître form.",
+          "assessment": "closed",
+          "sourceDay": 32
         },
         {
-          "prompt": "SPACED RECALL · Day 18 — with him",
-          "answer": "avec lui",
-          "accept": [],
-          "explanation": "Stressed pronoun after avec."
+          "prompt": "We — pouvoir",
+          "answer": "nous pouvons",
+          "accept": [
+            "nous pouvons"
+          ],
+          "explanation": "Pouvoir form.",
+          "assessment": "closed",
+          "sourceDay": 30
         },
         {
-          "prompt": "SPACED RECALL · Day 25 — big bedrooms",
-          "answer": "les grandes chambres",
-          "accept": [],
-          "explanation": "Plural adjective grande + s."
+          "prompt": "The paper",
+          "answer": "le papier",
+          "accept": [
+            "le papier"
+          ],
+          "explanation": "Masculine.",
+          "assessment": "closed",
+          "sourceDay": 26
         },
         {
-          "prompt": "SPACED RECALL · Day 29 — some water",
-          "answer": "de l’eau",
-          "accept": [],
-          "explanation": "Before vowel sound, partitive de l’."
+          "prompt": "The station",
+          "answer": "la gare",
+          "accept": [
+            "la gare"
+          ],
+          "explanation": "Feminine.",
+          "assessment": "closed",
+          "sourceDay": 19
         },
         {
-          "prompt": "SPACED RECALL · Day 31 — I must work",
-          "answer": "Je dois travailler.",
-          "accept": [],
-          "explanation": "devoir + infinitive."
+          "prompt": "The bread",
+          "answer": "le pain",
+          "accept": [
+            "le pain"
+          ],
+          "explanation": "Masculine.",
+          "assessment": "closed",
+          "sourceDay": 3
         },
         {
-          "prompt": "TODAY’S NEW NOUN · juice",
-          "answer": "le jus",
-          "accept": [],
-          "explanation": "Learn the word with its article: le jus."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · cup",
-          "answer": "la tasse",
-          "accept": [],
-          "explanation": "Learn the word with its article: la tasse."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · glasses",
-          "answer": "les lunettes",
-          "accept": [],
-          "explanation": "Learn the word with its article: les lunettes."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · drink / beverage",
-          "answer": "la boisson",
-          "accept": [],
-          "explanation": "Learn the word with its article: la boisson."
-        },
-        {
-          "prompt": "OLD VOCABULARY · the apple",
-          "answer": "la pomme",
-          "accept": [],
-          "explanation": "Article + noun: la pomme."
+          "prompt": "Ask WHERE with est-ce que: Tu mets le cahier dans le sac.",
+          "answer": "Où est-ce que tu mets le cahier ?",
+          "accept": [
+            "Où est-ce que tu mets le cahier ?"
+          ],
+          "explanation": "Question formation.",
+          "assessment": "closed",
+          "sourceDay": 26
         }
       ],
       "drills": [
         {
-          "prompt": "je + voir",
-          "answer": "je vois",
-          "accept": [],
-          "explanation": "Voir: je vois."
+          "prompt": "Je ___ un ami. (voir)",
+          "answer": "vois",
+          "accept": [
+            "vois"
+          ],
+          "explanation": "Je vois.",
+          "assessment": "closed"
         },
         {
-          "prompt": "nous + voir",
-          "answer": "nous voyons",
-          "accept": [],
-          "explanation": "Voir: nous voyons."
+          "prompt": "Nous ___ le jus. (boire)",
+          "answer": "buvons",
+          "accept": [
+            "buvons"
+          ],
+          "explanation": "Nous buvons.",
+          "assessment": "closed"
         },
         {
-          "prompt": "ils + voir",
-          "answer": "ils voient",
-          "accept": [],
-          "explanation": "Voir: ils voient."
+          "prompt": "Vous ___ le professeur. (voir)",
+          "answer": "voyez",
+          "accept": [
+            "voyez"
+          ],
+          "explanation": "Vous voyez.",
+          "assessment": "closed"
         },
         {
-          "prompt": "je + boire",
-          "answer": "je bois",
-          "accept": [],
-          "explanation": "Boire: je bois."
+          "prompt": "Elle ___ une boisson. (boire)",
+          "answer": "boit",
+          "accept": [
+            "boit"
+          ],
+          "explanation": "Elle boit.",
+          "assessment": "closed"
         },
         {
-          "prompt": "nous + boire",
-          "answer": "nous buvons",
-          "accept": [],
-          "explanation": "Boire: nous buvons."
+          "prompt": "Ils ___ le voisin. (voir)",
+          "answer": "voient",
+          "accept": [
+            "voient"
+          ],
+          "explanation": "Ils voient.",
+          "assessment": "closed"
         },
         {
-          "prompt": "ils + boire",
-          "answer": "ils boivent",
-          "accept": [],
-          "explanation": "Boire: ils boivent."
-        },
-        {
-          "prompt": "Complete food quantity: Je bois ___ jus.",
-          "answer": "du",
-          "accept": [],
-          "explanation": "Unspecified juice: du jus."
-        },
-        {
-          "prompt": "Complete negative: Je ne bois pas ___ jus.",
-          "answer": "de",
-          "accept": [],
-          "explanation": "After negated quantity: de jus."
-        },
-        {
-          "prompt": "Select voir or regarder: Je ___ la télévision.",
-          "answer": "regarde",
-          "accept": [],
-          "explanation": "We normally use regarder la télévision."
+          "prompt": "Nous ___ une lettre. (écrire)",
+          "answer": "écrivons",
+          "accept": [
+            "écrivons"
+          ],
+          "explanation": "Review Day 26.",
+          "assessment": "closed"
         }
       ],
       "sentences": [
         {
-          "prompt": "Translate: I see my friend.",
-          "answer": "Je vois mon ami.",
+          "prompt": "Keywords: nous / voir / professeur / école.",
+          "answer": "Nous voyons le professeur à l’école.",
           "accept": [],
-          "explanation": "Voir: je vois."
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
         },
         {
-          "prompt": "Translate: We drink water.",
-          "answer": "Nous buvons de l’eau.",
-          "accept": [],
-          "explanation": "Nous buvons and partitive de l’eau."
-        },
-        {
-          "prompt": "Translate: They see this school.",
-          "answer": "Ils voient cette école.",
+          "prompt": "Translate: She drinks the juice.",
+          "answer": "Elle boit le jus.",
           "accept": [
-            "Elles voient cette école."
+            "Elle boit le jus."
           ],
-          "explanation": "Voir: ils voient; école feminine cette."
+          "explanation": "Elle boit.",
+          "assessment": "closed"
         },
         {
-          "prompt": "Translate: I do not drink juice.",
-          "answer": "Je ne bois pas de jus.",
+          "prompt": "Describe a drink using chaud or froid.",
+          "answer": "Le jus est froid.",
           "accept": [],
-          "explanation": "Negated unspecified quantity de."
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
         },
         {
-          "prompt": "Translate: She watches television.",
-          "answer": "Elle regarde la télévision.",
+          "prompt": "Say where you see a friend.",
+          "answer": "Je vois un ami au parc.",
           "accept": [],
-          "explanation": "Regarder is used for watching."
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Ask someone if they drink the juice.",
+          "answer": "Est-ce que tu bois le jus ?",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Give a situation and a decision using alors.",
+          "answer": "Je suis libre, alors je vais au parc.",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
         }
       ],
       "changes": [
         {
-          "prompt": "Change je to nous: Je vois mon ami.",
-          "answer": "Nous voyons mon ami.",
-          "accept": [],
-          "explanation": "Nous voyons."
+          "prompt": "Make negative: Je bois le jus.",
+          "answer": "Je ne bois pas le jus.",
+          "accept": [
+            "Je ne bois pas le jus."
+          ],
+          "explanation": "Keep definite le.",
+          "assessment": "closed"
         },
         {
-          "prompt": "Change je to ils: Je bois de l’eau.",
-          "answer": "Ils boivent de l’eau.",
-          "accept": [],
-          "explanation": "Ils boivent; partitive stays."
+          "prompt": "Ask WHO with est-ce que: Tu vois le professeur.",
+          "answer": "Qui est-ce que tu vois ?",
+          "accept": [
+            "Qui est-ce que tu vois ?"
+          ],
+          "explanation": "Ask for the person.",
+          "assessment": "closed"
         },
         {
-          "prompt": "Correct: Je vois la télévision. (I watch TV.)",
-          "answer": "Je regarde la télévision.",
-          "accept": [],
-          "explanation": "Use regarder for intentionally watching TV."
+          "prompt": "Correct: Je vois mon ami à le parc.",
+          "answer": "Je vois mon ami au parc.",
+          "accept": [
+            "Je vois mon ami au parc."
+          ],
+          "explanation": "à + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to nous: Je bois le jus.",
+          "answer": "Nous buvons le jus.",
+          "accept": [
+            "Nous buvons le jus."
+          ],
+          "explanation": "Nous buvons.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Vous voiez le professeur.",
+          "answer": "Vous voyez le professeur.",
+          "accept": [
+            "Vous voyez le professeur."
+          ],
+          "explanation": "Vous voyez.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Il boit le jus le soir.",
+          "answer": "Il ne boit jamais le jus le soir.",
+          "accept": [
+            "Il ne boit jamais le jus le soir."
+          ],
+          "explanation": "Negate boit.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete: Les lunettes ___ professeur. (de + le)",
+          "answer": "du",
+          "accept": [
+            "du"
+          ],
+          "explanation": "de + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Join using alors: Je suis libre. Je vais au parc.",
+          "answer": "Je suis libre, alors je vais au parc.",
+          "accept": [
+            "Je suis libre, alors je vais au parc."
+          ],
+          "explanation": "Result or decision.",
+          "assessment": "closed"
         }
       ],
       "oral": [
         [
+          "Qui est-ce que tu vois le matin ?",
+          "Je vois le professeur le matin."
+        ],
+        [
           "Qu’est-ce que tu bois le matin ?",
-          "Je bois de l’eau le matin."
+          "Je bois une boisson chaude."
         ],
         [
-          "Qu’est-ce que tu vois dans ta chambre ?",
-          "Je vois la fenêtre et la table."
+          "Est-ce que tu aimes les boissons froides ?",
+          "Oui, j’aime les boissons froides."
         ],
         [
-          "Tu regardes la télévision ?",
-          "Oui, je regarde la télévision."
+          "Ask a friend what they drink and where they see their friends.",
+          "Qu’est-ce que tu bois ? Où est-ce que tu vois tes amis ?"
         ],
         [
-          "Qu’est-ce que tu bois au restaurant ?",
-          "Je bois du jus."
+          "Décris une sortie avec un ami et une boisson.",
+          "Je vais au parc avec un ami. Je bois le jus. Le jus est froid."
         ],
         [
-          "Dis deux différences entre voir et regarder.",
-          "Je vois mon ami. Je regarde la télévision."
+          "Est-ce que tu regardes la télévision le soir ?",
+          "Non, je ne regarde pas la télévision le soir."
+        ],
+        [
+          "À quelle heure est-ce que tu vois le professeur ?",
+          "Je vois le professeur à neuf heures."
         ]
       ],
-      "exit": [
-        [
-          "Without looking, say the nous forms of voir and boire.",
-          "nous voyons / nous buvons"
+      "speakingHints": [
+        "Mention a family member, friend, colleague or teacher.",
+        "Say your real morning drink; you may use a familiar phrase.",
+        "Say whether you like cold drinks and name an example.",
+        "Ask two questions: drink and meeting location.",
+        "Mention where you go, whom you see and what you drink.",
+        "Give a yes/no answer and one detail about your evening.",
+        "Give a realistic time, or say you do not see a teacher."
+      ],
+      "exit": [],
+      "lessonType": "regular",
+      "spacedReview": {
+        "dueDays": [
+          32,
+          30,
+          26,
+          19,
+          3
         ],
-        [
-          "Correct this: Nous boivons du jus.",
-          "Nous buvons du jus."
+        "intervals": [
+          1,
+          3,
+          7,
+          14,
+          30
         ],
-        [
-          "Describe what you see and drink, in two original sentences.",
-          "Je vois la table. Je bois de l’eau."
-        ]
-      ]
+        "errorRule": "Retest one or two actual recurring errors tomorrow in a different context; record any overdue items."
+      },
+      "listening": {
+        "title": "Mon histoire du jour",
+        "englishStory": "In the morning, Noah sees his neighbor at the park. His neighbor has a hot drink. Noah drinks a juice. The juice is cold. He is free, so he goes to the supermarket. In the evening, he sees a friend at home. They do not watch television.",
+        "transcript": "Le matin, Noah voit son voisin au parc. Son voisin a une boisson chaude. Noah boit un jus. Le jus est froid. Il est libre, alors il va au supermarché. Le soir, il voit un ami à la maison. Ils ne regardent pas la télévision.",
+        "questions": [
+          {
+            "prompt": "Où est-ce que Noah voit son voisin ?",
+            "answer": "Au parc.",
+            "accept": [
+              "Au parc.",
+              "Il voit son voisin au parc."
+            ],
+            "explanation": "Location.",
+            "assessment": "closed"
+          },
+          {
+            "prompt": "Est-ce que le jus est chaud ou froid ?",
+            "answer": "Il est froid.",
+            "accept": [
+              "Il est froid.",
+              "Le jus est froid.",
+              "Froid."
+            ],
+            "explanation": "Temperature.",
+            "assessment": "closed"
+          }
+        ],
+        "retell": "Raconte les idées principales sans lire. Deux ou trois phrases suffisent.",
+        "mode": "teacher_read_or_TTS_hidden_transcript",
+        "instructions": "Translate into French in your notebook before revealing the French story. For independent listening, hide English, listen and answer first."
+      },
+      "roleplay": {
+        "scenario": "You meet a friend at a café. Ask what they drink, whether the drink is hot or cold, and whom they see in the morning.",
+        "teacherCue": "Give a drink and temperature; ask what the student likes.",
+        "assessment": "teacher",
+        "instructions": "Speak in French without a script. Ask one unexpected follow-up. A teacher, partner or AI voice conversation may act as interlocutor."
+      },
+      "requiredPath": [
+        {
+          "minutes": 4,
+          "activity": "Recall",
+          "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
+        },
+        {
+          "minutes": 7,
+          "activity": "New learning",
+          "selection": "Read verb patterns, vocabulary, adjectives and connector; say one example per verb."
+        },
+        {
+          "minutes": 5,
+          "activity": "Notebook practice",
+          "selection": "B1, C1, D1 and D3. Say first, then write short answers."
+        },
+        {
+          "minutes": 9,
+          "activity": "Speaking",
+          "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
+        },
+        {
+          "minutes": 5,
+          "activity": "Story / listening",
+          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
+        }
+      ],
+      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 60 minutes; unfinished extra practice is optional.",
+      "writing": "Write C2 and C6 in the notebook after speaking; replace part of the notebook block.",
+      "scoreRevision": "expanded",
+      "previousWrittenMax": 29
     },
     {
-      "day": 33,
+      "day": 34,
       "status": "ready",
       "releaseDate": null,
-      "short": "Venir / recevoir",
-      "title": "Venir et recevoir — venir de, recevoir un message",
-      "focus": "Practise two different irregular present patterns, use venir de + PLACE for origin, and communicate about receiving something.",
-      "yesterday": "Due now: Day 3, Day 19, Day 26, Day 30, Day 32. Also retry yesterday’s personal errors. Start WITHOUT the answer key; review +1/+3/+7/+14/+30.",
-      "explanation": "DAY 33 — SIMPLE STUDENT NOTES\nGOAL: Practise two different irregular present patterns, use venir de + PLACE for origin, and communicate about receiving something.\nESTIMATED TIME: 45–50 minutes\n\n0. ACTIVE RECALL BEFORE LEARNING (6–8 MIN)\nScheduled spaced review: Day 3, Day 19, Day 26, Day 30, Day 32. The first attempt is WITHOUT notes.\nSay or write ONE anchor from every due day, plus articles for 2–3 older nouns. Record any error and retry it tomorrow.\nFive flashcards below review older material only; current lesson items appear in the practice below.\n\nMEANING AND USE\nvenir = to come. Mon ami vient à la maison. Nous venons à l’école.\nvenir DE + a PLACE = to come FROM. Je viens de Montréal. Je viens du supermarché. Je viens de l’école.\nrecevoir = to receive. Je reçois un message. Nous recevons une lettre. These are two different conjugation families.\nToday, use venir de + PLACE for origin only. Another meaning of venir de will be taught later.\n\nTWO PRESENT PATTERNS\nvenir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent.\nrecevoir: je reçois, tu reçois, il reçoit, nous recevons, vous recevez, ils reçoivent.\nThe c in je reçois has cedilla (ç), but nous recevons has ordinary c. Say je reçois / nous recevons / ils reçoivent aloud.\n\nUSE À AND DE NATURALLY\nJe viens DU supermarché = I come FROM the supermarket. / Je vais AU supermarché = I go TO the supermarket.\nIl vient DE l’école. / Il va À l’école.\nJe reçois un message DU professeur (from the teacher). Other meanings of de depend on context.\nSay where you come from and one thing you receive; these should be personal answers, not copied from the model.\n\nMON HISTOIRE DU JOUR — READ / COPY / SAY\nCe matin, mon ami vient à la maison. Il vient de Montréal et il connaît bien ma sœur. Je reçois un message de mon professeur et je réponds rapidement. Ensuite, nous recevons un petit colis. Mon ami ouvre le colis et voit un livre. Nous lisons ensemble dans le salon.\nCopy the story once, understand it, and read it aloud twice. There are no separate story comprehension questions.\n\nHOW TO PRACTISE (DON’T JUST COMPLETE EXERCISES)\n1) Recall → 2) say the sentence aloud → 3) write/type → 4) check → 5) repair the error and retry tomorrow.\nTranslate 4–6 practical sentences and answer personal spoken questions WITHOUT reading the model first.\nFor personal writing and speaking, the supplied answer is ONLY an example; other accurate answers are valid.\nEnd by using today’s target in a NEW sentence or 20–30 seconds of speech. Mark independent / needed hint / read model.",
+      "short": "Visits & messages",
+      "title": "Venir et recevoir — visites et messages",
+      "focus": "Say where people come from and what they receive.",
+      "yesterday": "Spaced review due: 33, 31, 27, 20, 4. Retrieve before checking. Assessment-day references mean revisit actual errors or assessed skills, not new items.",
+      "explanation": "Verb patterns\n• Venir: je viens, nous venons, vous venez, ils viennent.\n• Recevoir: je reçois, nous recevons, vous recevez, ils reçoivent.\n\nUseful phrases\n• venir de + place: Je viens de Montréal. / Je viens du parc.\n• venir à + destination: Je viens à l’école.\n• recevoir un message / un colis / un cadeau.\n• This is present tense only. Venir de + infinitive (recent past) is for a later lesson.\n• son ami = his/her friend (familiar phrase; full possessive lesson later).\n\nCommon mistakes\n• ✗ je vient → je viens\n• ✗ nous viennons → nous venons\n• ✗ je recois → je reçois\n\nGrammar recall\n• D’où est-ce que tu viens ?\n• Je viens du supermarché. / Je viens de la maison.\n• Je ne reçois pas le colis.",
+      "noteSections": [
+        {
+          "title": "Verb patterns",
+          "items": [
+            "Venir: je viens, nous venons, vous venez, ils viennent.",
+            "Recevoir: je reçois, nous recevons, vous recevez, ils reçoivent."
+          ]
+        },
+        {
+          "title": "Useful phrases",
+          "items": [
+            "venir de + place: Je viens de Montréal. / Je viens du parc.",
+            "venir à + destination: Je viens à l’école.",
+            "recevoir un message / un colis / un cadeau.",
+            "This is present tense only. Venir de + infinitive (recent past) is for a later lesson.",
+            "son ami = his/her friend (familiar phrase; full possessive lesson later)."
+          ]
+        },
+        {
+          "title": "Common mistakes",
+          "items": [
+            "✗ je vient → je viens",
+            "✗ nous viennons → nous venons",
+            "✗ je recois → je reçois"
+          ]
+        },
+        {
+          "title": "Grammar recall",
+          "items": [
+            "D’où est-ce que tu viens ?",
+            "Je viens du supermarché. / Je viens de la maison.",
+            "Je ne reçois pas le colis."
+          ]
+        }
+      ],
       "verbs": [
         {
           "fr": "venir",
@@ -1190,24 +2605,6 @@
           "fr": "recevoir",
           "en": "to receive"
         }
-      ],
-      "vocab": [
-        [
-          "le colis",
-          "parcel"
-        ],
-        [
-          "la visite",
-          "visit"
-        ],
-        [
-          "le cadeau",
-          "gift"
-        ],
-        [
-          "la nouvelle",
-          "piece of news"
-        ]
       ],
       "conjugations": [
         {
@@ -1235,824 +2632,664 @@
           ]
         }
       ],
+      "vocab": [
+        [
+          "le colis",
+          "parcel"
+        ],
+        [
+          "le cadeau",
+          "gift"
+        ],
+        [
+          "la visite",
+          "visit"
+        ],
+        [
+          "la nouvelle",
+          "piece of news"
+        ]
+      ],
+      "adjectives": [
+        {
+          "masculine": "content",
+          "feminine": "contente",
+          "masculinePlural": "contents",
+          "femininePlural": "contentes",
+          "meaning": "happy / pleased",
+          "example": "Elle est contente."
+        },
+        {
+          "masculine": "disponible",
+          "feminine": "disponible",
+          "masculinePlural": "disponibles",
+          "femininePlural": "disponibles",
+          "meaning": "available",
+          "example": "Je suis disponible le soir."
+        }
+      ],
+      "connector": {
+        "fr": "enfin",
+        "en": "finally",
+        "usage": "Introduce the last step in a sequence.",
+        "structure": "previous actions + Enfin, + clause",
+        "examples": [
+          "D’abord, je lis. Ensuite, j’écris. Enfin, je réponds.",
+          "Je fais les courses, puis je vais à la maison. Enfin, je lis."
+        ]
+      },
       "fixed": [
-        "Je viens de Montréal. — I come from Montréal.",
-        "Nous venons du supermarché. — We come from the supermarket.",
-        "Je reçois un message. — I receive a message."
+        "D’abord, je lis. Ensuite, j’écris. Enfin, je réponds.",
+        "Je fais les courses, puis je vais à la maison. Enfin, je lis."
       ],
       "flashcards": [
         [
-          "I look for (Day 3)",
-          "je cherche"
-        ],
-        [
-          "They leave (Day 19)",
-          "ils partent"
-        ],
-        [
-          "We write (Day 26)",
-          "nous écrivons"
-        ],
-        [
-          "We wait (Day 30)",
-          "nous attendons"
-        ],
-        [
-          "We drink (Day 32)",
+          "We — boire (D33)",
           "nous buvons"
+        ],
+        [
+          "I — devoir (D31)",
+          "je dois"
+        ],
+        [
+          "The break (D27)",
+          "la pause"
+        ],
+        [
+          "The night (D20)",
+          "la nuit"
+        ],
+        [
+          "The fish (D4)",
+          "le poisson"
         ]
       ],
-      "flashcardsNote": "Five OLD-material recall cards: say the answer first; do not read the back. Spaced review also appears in the recall section.",
+      "flashcardsNote": "Recall aloud before revealing. Choose the required cards first.",
       "recall": [
         {
-          "prompt": "SPACED RECALL · Day 3 — we look for the bread",
-          "answer": "Nous cherchons le pain.",
-          "accept": [],
-          "explanation": "chercher takes a direct object, no pour."
-        },
-        {
-          "prompt": "SPACED RECALL · Day 19 — they go out",
-          "answer": "Ils sortent.",
+          "prompt": "We — boire",
+          "answer": "nous buvons",
           "accept": [
-            "Elles sortent."
+            "nous buvons"
           ],
-          "explanation": "sortir: ils sortent."
+          "explanation": "Boire irregular.",
+          "assessment": "closed",
+          "sourceDay": 33
         },
         {
-          "prompt": "SPACED RECALL · Day 26 — we put the letter on the table",
-          "answer": "Nous mettons la lettre sur la table.",
-          "accept": [],
-          "explanation": "mettre: nous mettons."
+          "prompt": "I — devoir",
+          "answer": "je dois",
+          "accept": [
+            "je dois"
+          ],
+          "explanation": "Devoir irregular.",
+          "assessment": "closed",
+          "sourceDay": 31
         },
         {
-          "prompt": "SPACED RECALL · Day 30 — I know my teacher",
-          "answer": "Je connais mon professeur.",
-          "accept": [],
-          "explanation": "connaître = familiarity with a person."
+          "prompt": "The break",
+          "answer": "la pause",
+          "accept": [
+            "la pause"
+          ],
+          "explanation": "Feminine.",
+          "assessment": "closed",
+          "sourceDay": 27
         },
         {
-          "prompt": "SPACED RECALL · Day 32 — I drink some water",
-          "answer": "Je bois de l’eau.",
-          "accept": [],
-          "explanation": "boire + partitive de l’ before vowel."
+          "prompt": "The night",
+          "answer": "la nuit",
+          "accept": [
+            "la nuit"
+          ],
+          "explanation": "Feminine.",
+          "assessment": "closed",
+          "sourceDay": 20
         },
         {
-          "prompt": "TODAY’S NEW NOUN · parcel",
-          "answer": "le colis",
-          "accept": [],
-          "explanation": "Learn the word with its article: le colis."
+          "prompt": "The fish",
+          "answer": "le poisson",
+          "accept": [
+            "le poisson"
+          ],
+          "explanation": "Masculine.",
+          "assessment": "closed",
+          "sourceDay": 4
         },
         {
-          "prompt": "TODAY’S NEW NOUN · visit",
-          "answer": "la visite",
-          "accept": [],
-          "explanation": "Learn the word with its article: la visite."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · gift",
-          "answer": "le cadeau",
-          "accept": [],
-          "explanation": "Learn the word with its article: le cadeau."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · piece of news",
-          "answer": "la nouvelle",
-          "accept": [],
-          "explanation": "Learn the word with its article: la nouvelle."
-        },
-        {
-          "prompt": "OLD VOCABULARY · the window",
-          "answer": "la fenêtre",
-          "accept": [],
-          "explanation": "Article + noun: la fenêtre."
+          "prompt": "Make negative with ne…jamais: Il fait le ménage le soir.",
+          "answer": "Il ne fait jamais le ménage le soir.",
+          "accept": [
+            "Il ne fait jamais le ménage le soir."
+          ],
+          "explanation": "Negation with faire.",
+          "assessment": "closed",
+          "sourceDay": 27
         }
       ],
       "drills": [
         {
-          "prompt": "je + venir",
-          "answer": "je viens",
-          "accept": [],
-          "explanation": "Venir: je viens."
+          "prompt": "Je ___ de Montréal. (venir)",
+          "answer": "viens",
+          "accept": [
+            "viens"
+          ],
+          "explanation": "Je viens.",
+          "assessment": "closed"
         },
         {
-          "prompt": "nous + venir",
-          "answer": "nous venons",
-          "accept": [],
-          "explanation": "Venir: nous venons."
+          "prompt": "Nous ___ un colis. (recevoir)",
+          "answer": "recevons",
+          "accept": [
+            "recevons"
+          ],
+          "explanation": "Nous recevons.",
+          "assessment": "closed"
         },
         {
-          "prompt": "ils + venir",
-          "answer": "ils viennent",
-          "accept": [],
-          "explanation": "Venir: ils viennent."
+          "prompt": "Ils ___ du parc. (venir)",
+          "answer": "viennent",
+          "accept": [
+            "viennent"
+          ],
+          "explanation": "Ils viennent.",
+          "assessment": "closed"
         },
         {
-          "prompt": "je + recevoir",
-          "answer": "je reçois",
-          "accept": [],
-          "explanation": "Recevoir: je reçois, with ç."
+          "prompt": "Elle ___ un cadeau. (recevoir)",
+          "answer": "reçoit",
+          "accept": [
+            "reçoit"
+          ],
+          "explanation": "Elle reçoit.",
+          "assessment": "closed"
         },
         {
-          "prompt": "nous + recevoir",
-          "answer": "nous recevons",
-          "accept": [],
-          "explanation": "Recevoir: nous recevons, no ç."
+          "prompt": "Vous ___ à l’école. (venir)",
+          "answer": "venez",
+          "accept": [
+            "venez"
+          ],
+          "explanation": "Vous venez.",
+          "assessment": "closed"
         },
         {
-          "prompt": "ils + recevoir",
-          "answer": "ils reçoivent",
-          "accept": [],
-          "explanation": "Recevoir: ils reçoivent, with ç."
-        },
-        {
-          "prompt": "Complete origin: Je viens ___ supermarché.",
-          "answer": "du",
-          "accept": [],
-          "explanation": "From the supermarket: de + le = du."
-        },
-        {
-          "prompt": "Complete destination: Je vais ___ supermarché.",
-          "answer": "au",
-          "accept": [],
-          "explanation": "To the supermarket: à + le = au."
+          "prompt": "Tu ___ le jus. (boire)",
+          "answer": "bois",
+          "accept": [
+            "bois"
+          ],
+          "explanation": "Review Day 33.",
+          "assessment": "closed"
         }
       ],
       "sentences": [
         {
-          "prompt": "Translate: I come from Montréal.",
-          "answer": "Je viens de Montréal.",
-          "accept": [],
-          "explanation": "Venir de + city: de Montréal."
-        },
-        {
-          "prompt": "Translate: They come to school.",
-          "answer": "Ils viennent à l’école.",
-          "accept": [
-            "Elles viennent à l’école."
-          ],
-          "explanation": "Venir: ils viennent; à l’école."
-        },
-        {
-          "prompt": "Translate: We receive a letter.",
-          "answer": "Nous recevons une lettre.",
-          "accept": [],
-          "explanation": "Recevoir: nous recevons."
-        },
-        {
-          "prompt": "Translate: She receives a package.",
-          "answer": "Elle reçoit un colis.",
-          "accept": [],
-          "explanation": "Recevoir: elle reçoit."
-        },
-        {
-          "prompt": "Translate: We come from the supermarket.",
+          "prompt": "Keywords: nous / venir / supermarché.",
           "answer": "Nous venons du supermarché.",
           "accept": [],
-          "explanation": "Venir de + le → du."
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Translate: I receive a message.",
+          "answer": "Je reçois un message.",
+          "accept": [
+            "Je reçois un message."
+          ],
+          "explanation": "Je reçois.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Say where you come from.",
+          "answer": "Je viens de Montréal.",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Say how you feel when you receive a gift.",
+          "answer": "Je suis content.",
+          "accept": [],
+          "explanation": "Accept gender-appropriate or other accurate response.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Ask a friend what they receive.",
+          "answer": "Qu’est-ce que tu reçois ?",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
+        },
+        {
+          "prompt": "Describe the final activity of your day using enfin.",
+          "answer": "Enfin, je lis un livre.",
+          "accept": [],
+          "explanation": "Accept any accurate, relevant original sentence.",
+          "assessment": "teacher"
         }
       ],
       "changes": [
         {
-          "prompt": "Change je to nous: Je viens de Montréal.",
-          "answer": "Nous venons de Montréal.",
-          "accept": [],
-          "explanation": "Je viens → nous venons."
+          "prompt": "Make negative: Je reçois le colis.",
+          "answer": "Je ne reçois pas le colis.",
+          "accept": [
+            "Je ne reçois pas le colis."
+          ],
+          "explanation": "Negate reçois.",
+          "assessment": "closed"
         },
         {
-          "prompt": "Fix: Je recevois un message.",
-          "answer": "Je reçois un message.",
-          "accept": [],
-          "explanation": "Correct stem and ç."
+          "prompt": "Ask WHERE FROM with est-ce que: Tu viens de Montréal.",
+          "answer": "D’où est-ce que tu viens ?",
+          "accept": [
+            "D’où est-ce que tu viens ?"
+          ],
+          "explanation": "D’où asks about origin.",
+          "assessment": "closed"
         },
         {
-          "prompt": "Change destination to origin: Je vais au supermarché.",
-          "answer": "Je viens du supermarché.",
-          "accept": [],
-          "explanation": "Au means to; du means from with venir."
+          "prompt": "Correct: Nous venons de le supermarché.",
+          "answer": "Nous venons du supermarché.",
+          "accept": [
+            "Nous venons du supermarché."
+          ],
+          "explanation": "de + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to ils: Je viens du parc.",
+          "answer": "Ils viennent du parc.",
+          "accept": [
+            "Ils viennent du parc."
+          ],
+          "explanation": "Ils viennent.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Elle recoit un colis.",
+          "answer": "Elle reçoit un colis.",
+          "accept": [
+            "Elle reçoit un colis."
+          ],
+          "explanation": "Use ç before o.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Il reçoit le colis le soir.",
+          "answer": "Il ne reçoit jamais le colis le soir.",
+          "accept": [
+            "Il ne reçoit jamais le colis le soir."
+          ],
+          "explanation": "Negate reçoit.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete: Le cadeau ___ ami. (de + l’)",
+          "answer": "de l’",
+          "accept": [
+            "de l’",
+            "de l'"
+          ],
+          "explanation": "de l’ before ami.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete with enfin: D’abord, je lis. Ensuite, j’écris. ___, je réponds.",
+          "answer": "Enfin",
+          "accept": [
+            "Enfin",
+            "Enfin,"
+          ],
+          "explanation": "Last step.",
+          "assessment": "closed"
         }
       ],
       "oral": [
         [
-          "Tu viens de Montréal ?",
-          "Oui, je viens de Montréal."
-        ],
-        [
-          "Tu viens d’où ?",
+          "D’où est-ce que tu viens ?",
           "Je viens de Montréal."
         ],
         [
-          "Tu reçois des messages chaque jour ?",
-          "Oui, je reçois des messages."
+          "Qu’est-ce que tu reçois sur ton téléphone ?",
+          "Je reçois des messages."
         ],
         [
-          "Qu’est-ce que tu reçois de ton professeur ?",
-          "Je reçois un message de mon professeur."
+          "Quand est-ce que tu es disponible ?",
+          "Je suis disponible le soir."
         ],
         [
-          "Explique avec deux phrases: au supermarché / du supermarché.",
-          "Je vais au supermarché. Je viens du supermarché."
+          "Ask a friend where they come from and when they come to school.",
+          "D’où est-ce que tu viens ? Quand est-ce que tu viens à l’école ?"
+        ],
+        [
+          "Parle de ta journée avec trois connecteurs.",
+          "D’abord, je prends le métro. Ensuite, je travaille. Enfin, je lis un livre."
+        ],
+        [
+          "Est-ce que tu es content quand tu reçois un cadeau ?",
+          "Oui, je suis content."
+        ],
+        [
+          "Qu’est-ce que tu fais quand tu reçois un message ?",
+          "Je lis le message et je réponds."
         ]
       ],
-      "exit": [
-        [
-          "Say the three plural conjugations of recevoir.",
-          "nous recevons / vous recevez / ils reçoivent"
+      "speakingHints": [
+        "Say a place you really come from; a city or the place you left.",
+        "Name messages, emails or other information without sharing private details.",
+        "Mention a real time you are available.",
+        "Ask about origin and arrival time.",
+        "Describe three actions in order with first, next and finally.",
+        "Say how you feel and add a short reason if possible.",
+        "Say what you normally do after receiving a message."
+      ],
+      "exit": [],
+      "lessonType": "regular",
+      "spacedReview": {
+        "dueDays": [
+          33,
+          31,
+          27,
+          20,
+          4
         ],
-        [
-          "Explain: je vais au supermarché vs je viens du supermarché.",
-          "To the supermarket versus from the supermarket."
+        "intervals": [
+          1,
+          3,
+          7,
+          14,
+          30
         ],
-        [
-          "Tell a short true story using venir and recevoir.",
-          "Mon ami vient à la maison. Je reçois un message de mon professeur."
-        ]
-      ]
-    },
-    {
-      "day": 34,
-      "status": "ready",
-      "releaseDate": null,
-      "short": "FAIRE — usages réels",
-      "title": "FAIRE — sport, météo, tâches et expressions utiles",
-      "focus": "Understand faire as an everyday action/expression verb; practise priority uses in sports, weather, household tasks, studies and shopping without overloading.",
-      "yesterday": "Due now: Day 4, Day 20, Day 27, Day 31, Day 33. Also retry yesterday’s personal errors. Start WITHOUT the answer key; review +1/+3/+7/+14/+30.",
-      "explanation": "DAY 34 — SIMPLE STUDENT NOTES\nGOAL: Understand faire as an everyday action/expression verb; practise priority uses in sports, weather, household tasks, studies and shopping without overloading.\nESTIMATED TIME: 50–60 minutes (one new verb, rich uses)\n\n0. ACTIVE RECALL BEFORE LEARNING (6–8 MIN)\nScheduled spaced review: Day 4, Day 20, Day 27, Day 31, Day 33. The first attempt is WITHOUT notes.\nSay or write ONE anchor from every due day, plus articles for 2–3 older nouns. Record any error and retry it tomorrow.\nFive flashcards below review older material only; current lesson items appear in the practice below.\n\nFAIRE = MUCH MORE THAN TO DO OR MAKE\nIn French, FAIRE is used in many fixed everyday expressions. Translate the WHOLE CHUNK, not each word. MUST MASTER TODAY: faire du sport, du vélo, de la natation; il fait chaud/froid/beau; faire la cuisine, le ménage, la vaisselle, les devoirs, les courses. RECOGNIZE ONLY: other expressions below.\nConjugation: je fais, tu fais, il/elle fait, nous faisons, vous faites, ils/elles font.\nPronunciation: nous faisons ≈ “nou feuzon” [nu fə.zɔ̃]. Vous faites is NOT “vous faisez”; ils font is NOT “ils faisent”.\n\nCORE USE 1 — SPORTS AND ACTIVITIES\nJe fais DU sport. = I exercise / play sports.\nJe fais DU vélo. = I cycle / go biking.\nElle fait DE LA natation. = She goes swimming.\nHeard less often in this beginner lesson: faire DE L’escalade. Learn the pattern, but do not memorize a new sport list.\nFor many team sports you may hear “jouer au football” (to play football). Recognize this expression only; we are not teaching a second new verb today.\nNotice du / de la / de l’ are chunks with sports; use the article that belongs to the noun.\n\nCORE USE 2 — WEATHER (IMPERSONAL IL)\nIl fait chaud. = It is hot. / Il fait froid. = It is cold. / Il fait beau. = The weather is nice.\nIl fait mauvais temps. = The weather is bad. / Il fait 20 degrés. = It is 20 degrees.\nWeather uses IL fait. Personal feeling uses J’AI chaud / J’AI froid (avoir), not “je fais chaud”.\nNot all weather uses faire: “Il pleut” = it is raining, but this extra weather verb is recognition only.\n\nCORE USE 3 — HOME, SCHOOL, SHOPPING\nJe fais LA cuisine. = I cook.\nJe fais LE ménage. = I clean the house.\nJe fais LA vaisselle. = I wash the dishes.\nJe fais MES devoirs. = I do my homework.\nNous faisons LES courses. = We do the shopping / grocery shopping.\nJe fais UNE pause. = I take a break. Notice these expressions require different articles: do not say “je fais du courses”.\n\nRECOGNIZE ONLY — USEFUL EXPRESSIONS FOR LATER\nJe fais attention (à...). = I pay attention (to...).\nJe fais la queue. = I wait in line.\nÇa fait quinze dollars. = That comes to $15.\nÇa fait du bien. = That feels good.\nJe fais une promenade. = I take a walk.\nJe fais confiance à mon ami. = I trust my friend.\nDo not memorize all of these today. Recognize their meaning; practise and recycle them in future weeks.\n\nFOCUS ON PERSONAL SPEAKING, NOT COPYING\nQuick switch: Je fais du sport → Nous faisons du sport → Elle fait du sport.\nAnswer from real life: Tu fais du sport ? Quel temps fait-il aujourd’hui ? Qui fait la cuisine chez toi ?\nTell a 20–30 second story with at least THREE different uses: sport + weather + home/shopping.\nDo not teach the advanced causative faire + infinitive (“faire réparer”) yet.\n\nMON HISTOIRE DU JOUR — READ / COPY / SAY\nLe samedi, je fais du sport avec mon ami. Il fait beau, mais il fait un peu froid. Ensuite, nous faisons les courses au supermarché. À la maison, je fais la cuisine et mon ami fait la vaisselle. Le soir, nous faisons une pause et nous parlons français.\nCopy the story once, understand it, and read it aloud twice. There are no separate story comprehension questions.\n\nHOW TO PRACTISE (DON’T JUST COMPLETE EXERCISES)\n1) Recall → 2) say the sentence aloud → 3) write/type → 4) check → 5) repair the error and retry tomorrow.\nTranslate 4–6 practical sentences and answer personal spoken questions WITHOUT reading the model first.\nFor personal writing and speaking, the supplied answer is ONLY an example; other accurate answers are valid.\nEnd by using today’s target in a NEW sentence or 20–30 seconds of speech. Mark independent / needed hint / read model.",
-      "verbs": [
+        "errorRule": "Retest one or two actual recurring errors tomorrow in a different context; record any overdue items."
+      },
+      "listening": {
+        "title": "Mon histoire du jour",
+        "englishStory": "In the morning, Maya comes from the supermarket. She receives a parcel at home. The parcel is a gift from her friend. She is happy. Then she writes a message to her friend. In the evening, she is available. Finally, she goes to the park with a friend.",
+        "transcript": "Le matin, Maya vient du supermarché. Elle reçoit un colis à la maison. Le colis est un cadeau de son ami. Elle est contente. Puis elle écrit un message à son ami. Le soir, elle est disponible. Enfin, elle va au parc avec un ami.",
+        "questions": [
+          {
+            "prompt": "D’où est-ce que Maya vient le matin ?",
+            "answer": "Du supermarché.",
+            "accept": [
+              "Du supermarché.",
+              "Elle vient du supermarché."
+            ],
+            "explanation": "Origin.",
+            "assessment": "closed"
+          },
+          {
+            "prompt": "Qu’est-ce que Maya reçoit à la maison ?",
+            "answer": "Un colis.",
+            "accept": [
+              "Un colis.",
+              "Elle reçoit un colis.",
+              "Un cadeau.",
+              "Elle reçoit un cadeau."
+            ],
+            "explanation": "The parcel is also described as a gift.",
+            "assessment": "closed"
+          }
+        ],
+        "retell": "Raconte les idées principales sans lire. Deux ou trois phrases suffisent.",
+        "mode": "teacher_read_or_TTS_hidden_transcript",
+        "instructions": "Translate into French in your notebook before revealing the French story. For independent listening, hide English, listen and answer first."
+      },
+      "roleplay": {
+        "scenario": "A friend plans a visit. Ask where they come from and when they are available. Ask whether they receive your message.",
+        "teacherCue": "Give a different place and time, then ask the student what they do after receiving a message.",
+        "assessment": "teacher",
+        "instructions": "Speak in French without a script. Ask one unexpected follow-up. A teacher, partner or AI voice conversation may act as interlocutor."
+      },
+      "requiredPath": [
         {
-          "fr": "faire",
-          "en": "to do / to make; useful fixed expressions"
+          "minutes": 4,
+          "activity": "Recall",
+          "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
+        },
+        {
+          "minutes": 7,
+          "activity": "New learning",
+          "selection": "Read verb patterns, vocabulary, adjectives and connector; say one example per verb."
+        },
+        {
+          "minutes": 5,
+          "activity": "Notebook practice",
+          "selection": "B1, C1, D1 and D3. Say first, then write short answers."
+        },
+        {
+          "minutes": 9,
+          "activity": "Speaking",
+          "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
+        },
+        {
+          "minutes": 5,
+          "activity": "Story / listening",
+          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
-      "vocab": [
-        [
-          "le sport",
-          "sport / exercise"
-        ],
-        [
-          "le vélo",
-          "bicycle / cycling"
-        ],
-        [
-          "la natation",
-          "swimming"
-        ],
-        [
-          "les courses",
-          "grocery shopping / errands"
-        ]
-      ],
-      "conjugations": [
-        {
-          "name": "faire",
-          "meaning": "to do / to make; useful fixed expressions",
-          "forms": [
-            "je fais",
-            "tu fais",
-            "il / elle fait",
-            "nous faisons",
-            "vous faites",
-            "ils / elles font"
-          ]
-        }
-      ],
-      "fixed": [
-        "Je fais du sport. — I exercise.",
-        "Il fait froid. — It is cold outside.",
-        "Nous faisons les courses. — We do the grocery shopping.",
-        "Je fais mes devoirs. — I do my homework."
-      ],
-      "flashcards": [
-        [
-          "They watch (Day 4)",
-          "ils regardent"
-        ],
-        [
-          "I open (Day 20)",
-          "j’ouvre"
-        ],
-        [
-          "We put back (Day 27)",
-          "nous remettons"
-        ],
-        [
-          "We have to study (Day 31)",
-          "nous devons étudier"
-        ],
-        [
-          "They come (Day 33)",
-          "ils viennent"
-        ]
-      ],
-      "flashcardsNote": "Five OLD-material recall cards: say the answer first; do not read the back. Spaced review also appears in the recall section.",
-      "recall": [
-        {
-          "prompt": "SPACED RECALL · Day 4 — she listens to music",
-          "answer": "Elle écoute la musique.",
-          "accept": [],
-          "explanation": "écouter has a direct object, no à."
-        },
-        {
-          "prompt": "SPACED RECALL · Day 20 — we sleep",
-          "answer": "Nous dormons.",
-          "accept": [],
-          "explanation": "dormir: nous dormons."
-        },
-        {
-          "prompt": "SPACED RECALL · Day 27 — you (vous) put back",
-          "answer": "Vous remettez.",
-          "accept": [],
-          "explanation": "remettre: vous remettez."
-        },
-        {
-          "prompt": "SPACED RECALL · Day 31 — I want to learn",
-          "answer": "Je veux apprendre.",
-          "accept": [],
-          "explanation": "vouloir + infinitive."
-        },
-        {
-          "prompt": "SPACED RECALL · Day 33 — we receive a message",
-          "answer": "Nous recevons un message.",
-          "accept": [],
-          "explanation": "recevoir: nous recevons."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · sport / exercise",
-          "answer": "le sport",
-          "accept": [],
-          "explanation": "Learn the word with its article: le sport."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · bicycle / cycling",
-          "answer": "le vélo",
-          "accept": [],
-          "explanation": "Learn the word with its article: le vélo."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · swimming",
-          "answer": "la natation",
-          "accept": [],
-          "explanation": "Learn the word with its article: la natation."
-        },
-        {
-          "prompt": "TODAY’S NEW NOUN · grocery shopping / errands",
-          "answer": "les courses",
-          "accept": [],
-          "explanation": "Learn the word with its article: les courses."
-        },
-        {
-          "prompt": "OLD VOCABULARY · the supermarket",
-          "answer": "le supermarché",
-          "accept": [],
-          "explanation": "Article + noun: le supermarché."
-        }
-      ],
-      "drills": [
-        {
-          "prompt": "je + faire",
-          "answer": "je fais",
-          "accept": [],
-          "explanation": "Faire: je fais."
-        },
-        {
-          "prompt": "nous + faire",
-          "answer": "nous faisons",
-          "accept": [],
-          "explanation": "NOT nous faions. Pronounce faisons approximately “feuzon”."
-        },
-        {
-          "prompt": "vous + faire",
-          "answer": "vous faites",
-          "accept": [],
-          "explanation": "NOT vous faisez."
-        },
-        {
-          "prompt": "ils + faire",
-          "answer": "ils font",
-          "accept": [],
-          "explanation": "NOT ils faisent."
-        },
-        {
-          "prompt": "Choose: Je fais ___ sport.",
-          "answer": "du",
-          "accept": [],
-          "explanation": "Fixed expression: faire du sport."
-        },
-        {
-          "prompt": "Choose: Elle fait ___ natation.",
-          "answer": "de la",
-          "accept": [],
-          "explanation": "Fixed expression: faire de la natation."
-        },
-        {
-          "prompt": "Choose: Nous faisons ___ courses.",
-          "answer": "les",
-          "accept": [],
-          "explanation": "Fixed expression: faire les courses."
-        },
-        {
-          "prompt": "Complete weather: Il ___ froid.",
-          "answer": "fait",
-          "accept": [],
-          "explanation": "Weather: il fait froid."
-        },
-        {
-          "prompt": "Select faire or avoir: J’___ chaud.",
-          "answer": "ai",
-          "accept": [],
-          "explanation": "Personal physical sensation: j’ai chaud (avoir)."
-        },
-        {
-          "prompt": "Fill: Je fais ___ devoirs.",
-          "answer": "mes",
-          "accept": [],
-          "explanation": "Je fais mes devoirs."
-        }
-      ],
-      "sentences": [
-        {
-          "prompt": "Translate: I ride a bicycle.",
-          "answer": "Je fais du vélo.",
-          "accept": [],
-          "explanation": "Faire du vélo = to go cycling."
-        },
-        {
-          "prompt": "Translate: It is cold today.",
-          "answer": "Il fait froid aujourd’hui.",
-          "accept": [],
-          "explanation": "Weather: il fait froid."
-        },
-        {
-          "prompt": "Translate: We do the grocery shopping.",
-          "answer": "Nous faisons les courses.",
-          "accept": [],
-          "explanation": "Faire les courses: fixed expression; nous faisons."
-        },
-        {
-          "prompt": "Translate: She does her homework.",
-          "answer": "Elle fait ses devoirs.",
-          "accept": [],
-          "explanation": "Elle fait ses devoirs (possessive ses)."
-        },
-        {
-          "prompt": "Translate: I cook and he washes the dishes.",
-          "answer": "Je fais la cuisine et il fait la vaisselle.",
-          "accept": [],
-          "explanation": "Two different faire chunks; je fais / il fait."
-        }
-      ],
-      "changes": [
-        {
-          "prompt": "Change je to nous: Je fais du sport.",
-          "answer": "Nous faisons du sport.",
-          "accept": [],
-          "explanation": "Faire: nous faisons; du sport stays."
-        },
-        {
-          "prompt": "Fix: Vous faisez les courses.",
-          "answer": "Vous faites les courses.",
-          "accept": [],
-          "explanation": "Vous faites is the irregular form."
-        },
-        {
-          "prompt": "Fix: Je fais chaud. (I feel hot.)",
-          "answer": "J’ai chaud.",
-          "accept": [],
-          "explanation": "Personal feeling takes avoir."
-        },
-        {
-          "prompt": "Make negative: Il fait froid.",
-          "answer": "Il ne fait pas froid.",
-          "accept": [],
-          "explanation": "Negate fait with ne...pas."
-        }
-      ],
-      "oral": [
-        [
-          "Tu fais du sport ? Quel sport ?",
-          "Oui, je fais du vélo."
-        ],
-        [
-          "Quel temps fait-il aujourd’hui ?",
-          "Aujourd’hui, il fait froid."
-        ],
-        [
-          "Qui fait la cuisine chez toi ?",
-          "Je fais la cuisine chez moi."
-        ],
-        [
-          "Tu fais les courses le samedi ?",
-          "Oui, je fais les courses le samedi."
-        ],
-        [
-          "Qu’est-ce que tu fais après l’école ?",
-          "Je fais mes devoirs et je fais une pause."
-        ],
-        [
-          "Parle 20–30 secondes: sport + météo + maison.",
-          "Je fais du sport. Aujourd’hui, il fait beau. Ensuite, je fais la cuisine et je fais mes devoirs."
-        ]
-      ],
-      "exit": [
-        [
-          "From memory: je / nous / vous / ils + faire.",
-          "je fais / nous faisons / vous faites / ils font"
-        ],
-        [
-          "Explain the difference: Il fait chaud / J’ai chaud.",
-          "The first describes weather; the second describes my personal feeling."
-        ],
-        [
-          "Say three ORIGINAL sentences: one sport, one weather, one household task.",
-          "Je fais du vélo. Il fait beau. Nous faisons la cuisine."
-        ]
-      ]
+      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 60 minutes; unfinished extra practice is optional.",
+      "writing": null,
+      "scoreRevision": "expanded",
+      "previousWrittenMax": 32
     },
     {
       "day": 35,
       "status": "ready",
       "releaseDate": null,
-      "short": "Bilan — tout le présent",
-      "title": "Bilan de la semaine 5 — présent, À/DE et parole libre",
-      "focus": "Retrieve essential -ER, -IR and irregular present forms without notes; apply à/de/articles, modal infinitives, and faire; self-assess spontaneous speech.",
-      "yesterday": "Due now: Day 5, Day 21, Day 28, Day 32, Day 34. Also retry yesterday’s personal errors. Start WITHOUT the answer key; review +1/+3/+7/+14/+30.",
-      "explanation": "DAY 35 — SIMPLE STUDENT NOTES\nGOAL: Retrieve essential -ER, -IR and irregular present forms without notes; apply à/de/articles, modal infinitives, and faire; self-assess spontaneous speech.\nESTIMATED TIME: 50–60 minutes; no new grammar or verbs\n\n0. ACTIVE RECALL BEFORE LEARNING (6–8 MIN)\nScheduled spaced review: Day 5, Day 21, Day 28, Day 32, Day 34. The first attempt is WITHOUT notes.\nSay or write ONE anchor from every due day, plus articles for 2–3 older nouns. Record any error and retry it tomorrow.\nFive flashcards below review older material only; current lesson items appear in the practice below.\n\nTODAY IS A REAL CHECK-UP\nNO NEW VERBS, NO NEW GRAMMAR, NO NEW VOCABULARY. First try everything WITHOUT the table or the teacher model.\nWarm-up (5–8 min): from memory write je/nous/ils for pouvoir, vouloir, devoir, venir, recevoir, faire. Say 2 -ER, 2 -IR and 2 Week-4 -RE forms too.\nGrammar check: tell the difference between je parle AU professeur and je parle DU professeur; j’aime LE pain and je mange DU pain.\nAccuracy check: je veux parler (NOT je veux parle); nous faisons (NOT faions); je ne mange pas de pain.\nReal-life communication goal: answer 5 new questions with complete sentences and NO reading.\n\nSPEAKING ASSESSMENT — 60–90 SECONDS\nPrompt: Introduce your city, say what you CAN / WANT / MUST do, describe what you drink/eat, describe the weather, and talk about a person or place you know.\nUse at least six different verbs; include faire in two DIFFERENT senses (e.g., weather + activity). Use one à expression and one de expression.\nThe oral model is ONLY a possible answer: accept all accurate personal answers. Do not penalize originality.\nTeacher records: independent / needed prompting / read the model; note TWO errors to repair tomorrow.\n\nSHORT WRITING & NEXT-DAY REPAIR\nWrite 6–8 sentences about an ordinary day. Include an À destination, a DE connection, a food quantity, a modal + infinitive and one faire chunk.\nCheck gender/articles, verb endings, negation and accents after writing (not while drafting).\nIf a verb family causes repeated errors, revisit that family tomorrow BEFORE adding more. Measure progress by independent answers, not by the number of completed exercises. Teacher checks: accuracy, intelligibility, and need for prompts.\n\nMON HISTOIRE DU JOUR — READ / COPY / SAY\nLe matin, je fais mes devoirs et je prends mon sac. Je peux aller au parc, mais je dois finir mon travail. Mon ami vient à la maison et nous buvons de l’eau. Il connaît mon professeur et il comprend la leçon. Ensuite, nous faisons du vélo et nous parlons de notre journée.\nCopy the story once, understand it, and read it aloud twice. There are no separate story comprehension questions.\n\nHOW TO PRACTISE (DON’T JUST COMPLETE EXERCISES)\n1) Recall → 2) say the sentence aloud → 3) write/type → 4) check → 5) repair the error and retry tomorrow.\nTranslate 4–6 practical sentences and answer personal spoken questions WITHOUT reading the model first.\nFor personal writing and speaking, the supplied answer is ONLY an example; other accurate answers are valid.\nEnd by using today’s target in a NEW sentence or 20–30 seconds of speech. Mark independent / needed hint / read model.",
+      "short": "Cumulative assessment",
+      "title": "Bilan cumulatif — semaines 1 à 5",
+      "focus": "Use all familiar present-tense patterns, à/de, questions and negatives independently.",
+      "yesterday": "Due review: Days 34, 32, 28, 21, 5. Day 28 represents assessed skills or recorded errors.",
+      "explanation": "No new material. Closed notes. Complete the 30-minute assessment in a notebook and administer listening and speaking separately. Use AI after finishing, never during the test.",
       "verbs": [],
       "vocab": [],
       "conjugations": [],
-      "fixed": [
-        "Je peux aller au supermarché et je veux acheter du pain. — I can go to the supermarket and I want to buy bread.",
-        "Il fait beau, mais je dois finir mon travail. — The weather is nice, but I must finish my work.",
-        "Je connais ce professeur et je parle au professeur. — I know this teacher and I speak to the teacher."
-      ],
-      "flashcards": [
-        [
-          "We work (Day 1/5)",
-          "nous travaillons"
+      "fixed": [],
+      "flashcards": [],
+      "flashcardsNote": "No flashcards during assessment.",
+      "recall": [],
+      "drills": [],
+      "sentences": [],
+      "changes": [],
+      "oral": [],
+      "exit": [],
+      "adjectives": [],
+      "connector": null,
+      "lessonType": "assessment",
+      "spacedReview": {
+        "dueDays": [
+          34,
+          32,
+          28,
+          21,
+          5
         ],
-        [
-          "Do you live in Montréal? (Day 21)",
-          "Est-ce que tu habites à Montréal ?"
-        ],
-        [
-          "This school (Day 28)",
-          "cette école"
-        ],
-        [
-          "They drink (Day 32)",
-          "ils boivent"
-        ],
-        [
-          "We do (Day 34)",
-          "nous faisons"
+        "intervals": [
+          1,
+          3,
+          7,
+          14,
+          30
         ]
-      ],
-      "flashcardsNote": "Five OLD-material recall cards: say the answer first; do not read the back. Spaced review also appears in the recall section.",
-      "recall": [
+      },
+      "requiredPath": [
         {
-          "prompt": "SPACED RECALL · Day 5 — we speak and work",
-          "answer": "Nous parlons et nous travaillons.",
-          "accept": [],
-          "explanation": "Mixed regular -ER."
+          "minutes": 3,
+          "activity": "A. Recall",
+          "selection": "Complete this assessment section without notes."
         },
         {
-          "prompt": "SPACED RECALL · Day 21 — ask where someone lives",
-          "answer": "Tu habites où ?",
-          "accept": [],
-          "explanation": "Simple question with rising intonation."
+          "minutes": 5,
+          "activity": "B. Grammar application",
+          "selection": "Complete this assessment section without notes."
         },
         {
-          "prompt": "SPACED RECALL · Day 28 — these books",
-          "answer": "ces livres",
-          "accept": [],
-          "explanation": "Plural demonstrative ces."
+          "minutes": 3,
+          "activity": "C. Independent sentence construction",
+          "selection": "Complete this assessment section without notes."
         },
         {
-          "prompt": "SPACED RECALL · Day 32 — they see",
-          "answer": "Ils voient.",
-          "accept": [
-            "Elles voient."
-          ],
-          "explanation": "voir: ils voient."
+          "minutes": 3,
+          "activity": "D. Reading comprehension",
+          "selection": "Complete this assessment section without notes."
         },
         {
-          "prompt": "SPACED RECALL · Day 34 — you (vous) do",
-          "answer": "Vous faites.",
-          "accept": [],
-          "explanation": "faire: vous faites (not faisez)."
+          "minutes": 4,
+          "activity": "E. Listening comprehension",
+          "selection": "Complete this assessment section without notes."
         },
         {
-          "prompt": "OLD VOCABULARY · the notebook",
-          "answer": "le cahier",
-          "accept": [],
-          "explanation": "Article + noun: le cahier."
+          "minutes": 4,
+          "activity": "F. Short independent writing",
+          "selection": "Complete this assessment section without notes."
         },
         {
-          "prompt": "OLD VOCABULARY · the cheese",
-          "answer": "le fromage",
-          "accept": [],
-          "explanation": "Article + noun: le fromage."
-        },
-        {
-          "prompt": "FOUNDATION · I am",
-          "answer": "je suis",
-          "accept": [],
-          "explanation": "être: je suis."
-        },
-        {
-          "prompt": "FOUNDATION · we have",
-          "answer": "nous avons",
-          "accept": [],
-          "explanation": "avoir: nous avons."
-        },
-        {
-          "prompt": "FOUNDATION · they go (masculine group)",
-          "answer": "ils vont",
-          "accept": [],
-          "explanation": "aller: ils vont."
+          "minutes": 8,
+          "activity": "G. Speaking and interaction",
+          "selection": "Complete this assessment section without notes."
         }
       ],
-      "drills": [
-        {
-          "prompt": "Nous + faire",
-          "answer": "nous faisons",
-          "accept": [],
-          "explanation": "Faire special nous form."
-        },
-        {
-          "prompt": "Vous + pouvoir",
-          "answer": "vous pouvez",
-          "accept": [],
-          "explanation": "Pouvoir special vous form."
-        },
-        {
-          "prompt": "Ils + venir",
-          "answer": "ils viennent",
-          "accept": [],
-          "explanation": "Venir: ils viennent."
-        },
-        {
-          "prompt": "Nous + recevoir",
-          "answer": "nous recevons",
-          "accept": [],
-          "explanation": "Recevoir: nous recevons."
-        },
-        {
-          "prompt": "Ils + boire",
-          "answer": "ils boivent",
-          "accept": [],
-          "explanation": "Boire: ils boivent."
-        },
-        {
-          "prompt": "Nous + prendre",
-          "answer": "nous prenons",
-          "accept": [],
-          "explanation": "Week 4: prendre."
-        },
-        {
-          "prompt": "Nous + finir",
-          "answer": "nous finissons",
-          "accept": [],
-          "explanation": "Week 3: -IR -issons."
-        },
-        {
-          "prompt": "Complete: Je parle ___ professeur. (TO the teacher)",
-          "answer": "au",
-          "accept": [],
-          "explanation": "À + le = au."
-        },
-        {
-          "prompt": "Complete: Je parle ___ professeur. (ABOUT the teacher)",
-          "answer": "du",
-          "accept": [],
-          "explanation": "De + le = du."
-        },
-        {
-          "prompt": "Fill: Je veux ___ (apprendre) le français.",
-          "answer": "apprendre",
-          "accept": [],
-          "explanation": "Want + infinitive."
-        },
-        {
-          "prompt": "Fill: Je ne mange pas ___ pain.",
-          "answer": "de",
-          "accept": [],
-          "explanation": "Negated indefinite amount: de."
-        },
-        {
-          "prompt": "Fill: Je fais ___ vélo.",
-          "answer": "du",
-          "accept": [],
-          "explanation": "Faire du vélo."
-        }
-      ],
-      "sentences": [
-        {
-          "prompt": "Translate: I can read this book.",
-          "answer": "Je peux lire ce livre.",
-          "accept": [],
-          "explanation": "Pouvoir + infinitive; demonstrative ce."
-        },
-        {
-          "prompt": "Translate: We come from the supermarket.",
-          "answer": "Nous venons du supermarché.",
-          "accept": [],
-          "explanation": "Venir + de le → du."
-        },
-        {
-          "prompt": "Translate: She knows this person.",
-          "answer": "Elle connaît cette personne.",
-          "accept": [],
-          "explanation": "Connaître + familiarity; feminine cette."
-        },
-        {
-          "prompt": "Translate: We drink water and do our homework.",
-          "answer": "Nous buvons de l’eau et nous faisons nos devoirs.",
-          "accept": [],
-          "explanation": "Nous buvons / faisons; de l’eau."
-        },
-        {
-          "prompt": "Translate: I do not want to eat cheese.",
-          "answer": "Je ne veux pas manger de fromage.",
-          "accept": [],
-          "explanation": "Modal + infinitive, and negation of an unspecified food quantity."
-        }
-      ],
-      "changes": [
-        {
-          "prompt": "Fix: Je peux parles français.",
-          "answer": "Je peux parler français.",
-          "accept": [],
-          "explanation": "Modal + infinitive."
-        },
-        {
-          "prompt": "Fix: Nous faions les courses.",
-          "answer": "Nous faisons les courses.",
-          "accept": [],
-          "explanation": "Faire irregular nous."
-        },
-        {
-          "prompt": "Fix: Je parle à le professeur.",
-          "answer": "Je parle au professeur.",
-          "accept": [],
-          "explanation": "À + le = au."
-        },
-        {
-          "prompt": "Fix: Ils recevent un message.",
-          "answer": "Ils reçoivent un message.",
-          "accept": [],
-          "explanation": "Recevoir: ils reçoivent."
-        },
-        {
-          "prompt": "Change to negative: Je bois du jus.",
-          "answer": "Je ne bois pas de jus.",
-          "accept": [],
-          "explanation": "Negation of an unspecified quantity uses de."
-        }
-      ],
-      "oral": [
-        [
-          "Quel temps fait-il aujourd’hui ?",
-          "Aujourd’hui, il fait beau."
+      "assessment": {
+        "totalMarks": 50,
+        "durationMinutes": 30,
+        "rules": "Closed notes. No answer models, transcript or AI feedback before completion. Listening is read twice at a clear natural pace; speaking is observed live. Accept equivalent correct French. Section B: one point for the target structure and one for the rest of the sentence. Do not double-penalize minor punctuation. AI can check the written subtotal only; oral and listening scores require separate evidence.",
+        "testId": "week5-day35-cumulative-oral",
+        "sections": [
+          {
+            "name": "A. Recall",
+            "minutes": 3,
+            "marks": 5,
+            "items": [
+              {
+                "prompt": "We — recevoir",
+                "marks": 1
+              },
+              {
+                "prompt": "They — connaître",
+                "marks": 1
+              },
+              {
+                "prompt": "You (formal) — devoir",
+                "marks": 1
+              },
+              {
+                "prompt": "The parcel (include the article)",
+                "marks": 1
+              },
+              {
+                "prompt": "The assignment (include the article)",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "name": "B. Grammar application",
+            "minutes": 5,
+            "marks": 10,
+            "items": [
+              {
+                "prompt": "Correct the contraction: Je vais à le parc.",
+                "marks": 2
+              },
+              {
+                "prompt": "Correct the contraction: Le livre de le professeur est sur la table.",
+                "marks": 2
+              },
+              {
+                "prompt": "Ask WHERE using est-ce que: Tu attends le bus à la gare.",
+                "marks": 2
+              },
+              {
+                "prompt": "Make negative with ne…pas: Je peux travailler le soir.",
+                "marks": 2
+              },
+              {
+                "prompt": "Make negative with ne…jamais: Elle boit le jus le soir.",
+                "marks": 2
+              }
+            ]
+          },
+          {
+            "name": "C. Independent sentence construction",
+            "minutes": 3,
+            "marks": 5,
+            "items": [
+              {
+                "prompt": "Make an original complete sentence: nous / venir / a place. Use de and the correct article if needed.",
+                "marks": 2
+              },
+              {
+                "prompt": "Make an original sentence about an obligation, using parce que to give a reason.",
+                "marks": 3
+              }
+            ]
+          },
+          {
+            "name": "D. Reading comprehension",
+            "minutes": 3,
+            "marks": 5,
+            "items": [
+              {
+                "prompt": "À quelle heure est-ce que Karim doit aller au travail ?",
+                "marks": 2
+              },
+              {
+                "prompt": "D’où est-ce que Karim vient le soir et qu’est-ce qu’il reçoit à la maison ?",
+                "marks": 3
+              }
+            ],
+            "passage": "Karim doit aller au travail à huit heures. Il prend le métro et parle au professeur de français le soir. Après le cours, il vient de l’école. À la maison, il reçoit un colis. Il est content, mais il doit encore étudier."
+          },
+          {
+            "name": "E. Listening comprehension",
+            "minutes": 4,
+            "marks": 5,
+            "items": [
+              {
+                "prompt": "Où est-ce que Léa attend le bus ?",
+                "marks": 2
+              },
+              {
+                "prompt": "Pourquoi est-ce que Léa veut aller au parc ?",
+                "marks": 3
+              }
+            ]
+          },
+          {
+            "name": "F. Short independent writing",
+            "minutes": 4,
+            "marks": 5,
+            "items": [
+              {
+                "prompt": "Write 3–4 true sentences about your usual day. Use at least three familiar verbs, one negative sentence and one connector. Include a destination or origin if possible.",
+                "marks": 5
+              }
+            ]
+          },
+          {
+            "name": "G. Speaking and interaction",
+            "minutes": 8,
+            "marks": 15,
+            "items": [
+              {
+                "prompt": "Answer two questions aloud: Où est-ce que tu vas le matin ? Qu’est-ce que tu dois faire aujourd’hui ?",
+                "marks": 5
+              },
+              {
+                "prompt": "Role-play: a friend plans a visit. Ask three original questions to find out where they come from, at what time they come and whether they can meet you at the park. Listen and react.",
+                "marks": 5
+              },
+              {
+                "prompt": "Speak for 20–30 seconds about your usual day. Use at least three familiar verbs and two connectors. Include a destination or origin. No model or keywords.",
+                "marks": 5
+              }
+            ]
+          }
         ],
-        [
-          "Qu’est-ce que tu peux faire en français ?",
-          "Je peux lire et écrire en français."
-        ],
-        [
-          "Qu’est-ce que tu veux apprendre ?",
-          "Je veux apprendre le français."
-        ],
-        [
-          "Qu’est-ce que tu dois faire aujourd’hui ?",
-          "Je dois finir mes devoirs."
-        ],
-        [
-          "Tu connais ton professeur ?",
-          "Oui, je connais mon professeur."
-        ],
-        [
-          "Qu’est-ce que tu bois le matin ?",
-          "Le matin, je bois de l’eau."
-        ],
-        [
-          "Parle librement 60–90 secondes (city, abilities, obligation, food, weather, activities); NO notes.",
-          "Bonjour ! J’habite à Montréal, dans un petit appartement. Le matin, je bois de l’eau et je mange du pain. Je vais à l’école et je parle au professeur. Je connais bien mon professeur et je comprends les questions simples. Je peux lire et écrire en français, mais je veux apprendre de nouveaux mots. Aujourd’hui, je dois finir mes devoirs. Il fait beau, alors je peux aller au parc. Le samedi, je fais du vélo avec mon ami et nous faisons les courses au supermarché. Le soir, nous faisons la cuisine et nous parlons de notre journée. J’aime apprendre le français !"
-        ]
-      ],
-      "exit": [
-        [
-          "Write 6–8 true sentences using à, de, a food quantity and three different verbs.",
-          "J’habite à Montréal. Je connais mon professeur. Je vais au supermarché. Je mange du pain. Je peux lire en français. Je fais du sport."
-        ],
-        [
-          "After speaking, name TWO errors you made and rewrite their corrected sentences.",
-          "Example: I said “nous faions” → “nous faisons”; I said “à le” → “au”."
-        ],
-        [
-          "Self-check: Can you speak 60–90 seconds without reading? Identify the weakest verb family.",
-          "Model teacher feedback: independent / with prompts / with model. Review the weakest verb family tomorrow."
-        ]
-      ]
+        "testTitle": "Week 5 — Day 35 cumulative assessment",
+        "writtenRubric": "Written sections A, B, C, D and F total 30 marks. Mark unanswered written test items zero. Section A: one point per correct item. Section B: one point for the target structure and one for the rest of each sentence. C1: one point for correct nous + venir, one for correct origin with de and any needed article. C2: one point for the obligation, one for the reason connector and one for a coherent reason. D1: two points for the correct time. D2: 1.5 each for origin and the item received. F1: two points for understandable sentences and appropriate verbs, one for correct negation, one for a logical connector and one for coherent organization/articles/spelling; destination or origin is encouraged but not a separate compulsory mark. Do not double-penalize minor punctuation."
+      }
     }
   ]
 }
