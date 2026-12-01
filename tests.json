@@ -866,6 +866,178 @@
         }
       ],
       "description": "Purposeful 50-question, 70-mark assessment covering Week 2 Day 14's core skills and the student's documented Test 1 weaknesses, including a 111-word connected story."
+    },
+    {
+      "id": "week4-day28-cumulative-oral",
+      "schemaVersion": "1.0",
+      "title": "Week 4 — Day 28 cumulative assessment",
+      "language": "fr",
+      "instructionLanguage": "en",
+      "coverage": {
+        "weeklyDays": "1–28"
+      },
+      "maxMarks": 50,
+      "totalQuestions": 20,
+      "recommendedMode": "30 minutes with teacher. Listening and speaking must be assessed live; notebook photos cover written work only.",
+      "studentInstructions": "Closed notes; no dictionary, models or feedback until the test ends. Ask your teacher to administer listening and speaking. Submit numbered written answers through the existing notebook upload. The teacher publishes the final mark including observed oral performance.",
+      "sections": [
+        {
+          "id": "recall",
+          "title": "A. Recall",
+          "maxMarks": 5,
+          "instructions": "3 minutes.",
+          "questions": [
+            {
+              "id": "RECALL-01",
+              "prompt": "We — choisir",
+              "marks": 1
+            },
+            {
+              "id": "RECALL-02",
+              "prompt": "They — lire",
+              "marks": 1
+            },
+            {
+              "id": "RECALL-03",
+              "prompt": "You (formal) — faire",
+              "marks": 1
+            },
+            {
+              "id": "RECALL-04",
+              "prompt": "The window (include article)",
+              "marks": 1
+            },
+            {
+              "id": "RECALL-05",
+              "prompt": "With her",
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "id": "grammar",
+          "title": "B. Grammar application",
+          "maxMarks": 10,
+          "instructions": "5 minutes.",
+          "questions": [
+            {
+              "id": "GRAMMAR-01",
+              "prompt": "Turn into a yes/no question using est-ce que: Tu prends le métro.",
+              "marks": 2
+            },
+            {
+              "id": "GRAMMAR-02",
+              "prompt": "Ask WHERE using est-ce que: Tu habites à Montréal.",
+              "marks": 2
+            },
+            {
+              "id": "GRAMMAR-03",
+              "prompt": "Ask WHAT using qu’est-ce que: Tu lis un journal.",
+              "marks": 2
+            },
+            {
+              "id": "GRAMMAR-04",
+              "prompt": "Make negative with ne…pas: Je comprends la question.",
+              "marks": 2
+            },
+            {
+              "id": "GRAMMAR-05",
+              "prompt": "Make negative with ne…jamais: Elle travaille le soir.",
+              "marks": 2
+            }
+          ]
+        },
+        {
+          "id": "sentences",
+          "title": "C. Independent sentence construction",
+          "maxMarks": 5,
+          "instructions": "3 minutes.",
+          "questions": [
+            {
+              "id": "SENTENCES-01",
+              "prompt": "Make an original complete sentence: nous / mettre / cahier. Add a location.",
+              "marks": 2
+            },
+            {
+              "id": "SENTENCES-02",
+              "prompt": "Make an original sentence about learning French, using parce que to give a reason.",
+              "marks": 3
+            }
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "D. Reading comprehension",
+          "maxMarks": 5,
+          "instructions": "Read: Lina travaille le matin. Le soir, elle apprend le français à la maison avec un ami. Elle lit une histoire et écrit des mots dans un cahier. La leçon est difficile, mais elle comprend les questions. 3 minutes.",
+          "questions": [
+            {
+              "id": "READING-01",
+              "prompt": "Quand est-ce que Lina travaille ?",
+              "marks": 2
+            },
+            {
+              "id": "READING-02",
+              "prompt": "Où est-ce que Lina apprend le français et avec qui ?",
+              "marks": 3
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "title": "E. Listening comprehension",
+          "maxMarks": 5,
+          "instructions": "Teacher reads the separate script twice. No transcript. 4 minutes.",
+          "questions": [
+            {
+              "id": "LISTENING-01",
+              "prompt": "Comment est-ce que Marc va au travail ?",
+              "marks": 2
+            },
+            {
+              "id": "LISTENING-02",
+              "prompt": "Pourquoi est-ce que Marc ne regarde pas la télévision ?",
+              "marks": 3
+            }
+          ]
+        },
+        {
+          "id": "writing",
+          "title": "F. Short independent writing",
+          "maxMarks": 5,
+          "instructions": "4 minutes.",
+          "questions": [
+            {
+              "id": "WRITING-01",
+              "prompt": "Write 3–4 true sentences about your usual day. Use at least three different familiar verbs, one negative sentence and one connector.",
+              "marks": 5
+            }
+          ]
+        },
+        {
+          "id": "speaking",
+          "title": "G. Speaking and interaction",
+          "maxMarks": 15,
+          "instructions": "Teacher assesses live speaking; do not substitute written answers. 8 minutes.",
+          "questions": [
+            {
+              "id": "SPEAKING-01",
+              "prompt": "Answer two questions aloud: Qu’est-ce que tu fais le matin ? Pourquoi est-ce que tu apprends le français ?",
+              "marks": 5
+            },
+            {
+              "id": "SPEAKING-02",
+              "prompt": "Role-play: a classmate studies French. Ask three original questions to find out where they study, when they study and whether they read in French. Listen to the answers and react.",
+              "marks": 5
+            },
+            {
+              "id": "SPEAKING-03",
+              "prompt": "Speak for 20–30 seconds about your ordinary day. Use at least three different familiar verbs and try two connectors. No model or keywords.",
+              "marks": 5
+            }
+          ]
+        }
+      ]
     }
   ]
 }
