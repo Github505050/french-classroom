@@ -165,32 +165,6 @@ if(isMobile){
 }
 await page.screenshot({path:path.join(shots,'student-'+device+'.png'),fullPage:true});
  if(isMobile){await page.setViewportSize({width:320,height:740});await page.evaluate(()=>window.classroomSetSection('home'));const narrow=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth}));assert.ok(narrow.scroll<=narrow.width+3,'320px app layout must not overflow: '+JSON.stringify(narrow));await page.screenshot({path:path.join(shots,'home-narrow-'+device+'.png'),fullPage:true});await page.setViewportSize({width:390,height:844})}
- // Redesigned lesson regression, including legacy/new answer isolation.
- await page.evaluate(()=>window.classroomSetSection('weekoverview'));
- await page.locator('[data-app-week="3"]').first().click();
- await page.locator('[data-day="0"]').first().click();
- assert.match(await page.locator('#main').innerText(),/30-minute required study path/);
- assert.match(await page.locator('#main').innerText(),/La formation des questions/);
- await page.locator('[data-go="practice"]').first().click();
- assert.equal(await page.locator('[data-rd-transcript]').isDisabled(),true);
- assert.equal(await page.locator('#rd-transcript').innerText(),'');
- await page.locator('[data-rd-first]').check();
- await page.locator('[data-rd-transcript]').click();
- assert.match(await page.locator('#rd-transcript').innerText(),/Bonjour/);
- await page.locator('[data-rd-transcript]').click();
- assert.equal(await page.locator('#rd-transcript').isVisible(),false);
- await page.locator('[data-practice-day="1"]').click();
- assert.equal(await page.locator('[data-answer="oral:0"]').isDisabled(),true);
- await page.locator('[data-oral-done="0"]').check();
- assert.equal(await page.locator('[data-answer="oral:0"]').isDisabled(),false);
- await page.locator('#response_sentences_0').fill('Je prends le métro.');
- await page.locator('[data-validate="sentences:0"]').click();
- assert.match(await page.locator('#validation_sentences_0').innerText(),/Saved for teacher review/);
- assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week4_day2_redesign_sentences_0')),'Je prends le métro.');
- await page.locator('[data-practice-day="6"]').click();
- assert.match(await page.locator('#main').innerText(),/50 marks/);
- assert.equal(await page.locator('[data-answer]').count(),0);
- assert.doesNotMatch(await page.locator('#main').innerText(),/Nous mettons le cahier sur la table\./);
  const dimensions=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth}));
  assert.ok(dimensions.scroll<=dimensions.width+3,'Unexpected horizontal overflow: '+JSON.stringify(dimensions));
  assert.equal(errors.length,0,'Uncaught first-party page errors: '+errors.join('; '));
@@ -218,8 +192,52 @@ await page.screenshot({path:path.join(shots,'student-'+device+'.png'),fullPage:t
  await fallback.close();
  await context.close();
 };
+
+const checkRedesign=async(browser,device)=>{
+ const context=await browser.newContext({viewport:device==='mobile'?{width:390,height:844}:{width:1365,height:768},serviceWorkers:'block'});
+ const page=await context.newPage(),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ await page.route('**/firebase-auth.js*',r=>r.fulfill({status:200,contentType:'text/javascript',body:'/* isolated UI test */'}));
+ await page.goto(base,{waitUntil:'domcontentloaded'});
+ await page.waitForFunction(()=>window.classroomGetSyllabus()?.length>=5,{timeout:20000});
+ await page.evaluate(()=>{document.body.classList.remove('classroom-locked','auth-checking');const gate=document.getElementById('auth-gate');if(gate){gate.hidden=true;gate.style.display='none'};localStorage.setItem('frenchportal_v1_week4_day2_sentences_0','legacy response')});
+ // Redesigned lesson regression, including legacy/new answer isolation.
+ await page.evaluate(()=>window.classroomSetSection('weekoverview'));
+ await page.locator('[data-app-week="3"]').first().click();
+ await page.locator('[data-day="0"]').first().click();
+ assert.match(await page.locator('#main').innerText(),/30-minute required study path/);
+ assert.match(await page.locator('#main').innerText(),/La formation des questions/);
+ await page.locator('[data-go="practice"]').first().click();
+ assert.equal(await page.locator('[data-rd-transcript]').isDisabled(),true);
+ assert.equal(await page.locator('#rd-transcript').innerText(),'');
+ await page.locator('[data-rd-first]').check();
+ await page.locator('[data-rd-transcript]').click();
+ assert.match(await page.locator('#rd-transcript').innerText(),/Bonjour/);
+ await page.locator('[data-rd-transcript]').click();
+ assert.equal(await page.locator('#rd-transcript').isVisible(),false);
+ await page.locator('[data-practice-day="1"]').click();
+ assert.equal(await page.locator('[data-answer="oral:0"]').isDisabled(),true);
+ await page.locator('[data-oral-done="0"]').check();
+ assert.equal(await page.locator('[data-answer="oral:0"]').isDisabled(),false);
+ await page.locator('#response_sentences_0').fill('Je prends le métro.');
+ await page.locator('[data-validate="sentences:0"]').click();
+ assert.match(await page.locator('#validation_sentences_0').innerText(),/Saved for teacher review/);
+ assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week4_day2_redesign_sentences_0')),'Je prends le métro.');
+ await page.locator('[data-practice-day="6"]').click();
+ assert.match(await page.locator('#main').innerText(),/50 marks/);
+ assert.equal(await page.locator('[data-answer]').count(),0);
+ assert.doesNotMatch(await page.locator('#main').innerText(),/Nous mettons le cahier sur la table\./);
+ 
+ assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week4_day2_sentences_0')),'legacy response');
+ const width=await page.evaluate(()=>({body:document.documentElement.scrollWidth,viewport:innerWidth}));assert.ok(width.body<=width.viewport+3,'Redesigned lesson overflows '+JSON.stringify(width));
+ assert.equal(errors.length,0,'Redesigned lesson JS errors: '+errors.join('; '));
+ await page.screenshot({path:path.join(shots,'week4-assessment-'+device+'.png'),fullPage:true});
+ await context.close();
+ console.log('Week 4 '+device+' regression passed');
+};
+
 (async()=>{
  const browser=await chromium.launch({headless:true,channel:process.env.CI?'chrome':undefined,args:['--no-sandbox']});
- try{await check(browser,'desktop');await check(browser,'mobile');console.log('Desktop and mobile teacher/student browser smoke tests passed');}
+ try{await checkRedesign(browser,'desktop');await checkRedesign(browser,'mobile');await check(browser,'desktop');await check(browser,'mobile');console.log('Desktop and mobile teacher/student browser smoke tests passed');}
  finally{await browser.close()}
 })().catch(error=>{console.error(error);process.exitCode=1});
