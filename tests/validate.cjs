@@ -135,3 +135,5 @@ test('redesigned Week 4 lesson schema and question-only assessment',()=>{
 });
 
 test('expanded learning days keep concise notes, story and speaking hints',()=>{const w=JSON.parse(read('weeks/week4.json'));for(const d of w.days.slice(0,6)){assert.equal(d.drills.length,6);assert.equal(d.sentences.length,6);assert.equal(d.changes.length,8);assert.equal(d.oral.length,7);assert.equal(d.speakingHints.length,7);assert.ok(d.listening.englishStory&&d.listening.transcript&&d.noteSections.length);assert.ok(d.previousWrittenMax>0);assert.equal(d.scoreRevision,'expanded')}});
+
+test('redesigned story uses notebook only and gates reference answers',()=>{const story=html.split('\n').find(x=>x.startsWith('function rdListening(d){'));assert.ok(story);assert.doesNotMatch(story,/<textarea|data-response=/);assert.match(story,/answer in your notebook/);assert.match(story,/data-rd-transcript[^>]*disabled/);assert.match(story,/data-rd-check[^>]*disabled/);assert.match(story,/data-rd-play/);});

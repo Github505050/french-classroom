@@ -208,10 +208,16 @@ const checkRedesign=async(browser,device)=>{
  assert.match(await page.locator('#main').innerText(),/30-minute required study path/);
  assert.match(await page.locator('#main').innerText(),/La formation des questions/);
  assert.match(await page.locator('#rd-english').innerText(),/Hello/);
+ assert.equal(await page.locator('#daily-story textarea, #daily-story input:not([type="checkbox"])').count(),0);
+ await page.locator('[data-rd-english]').click();assert.equal(await page.locator('#rd-english').isVisible(),false);
+ await page.locator('[data-rd-english]').click();assert.equal(await page.locator('#rd-english').isVisible(),true);
  await page.locator('[data-go="practice"]').first().click();
  assert.equal(await page.locator('[data-rd-transcript]').isDisabled(),true);
  assert.equal(await page.locator('#rd-transcript').innerText(),'');
+ assert.equal(await page.locator('[data-rd-check]').first().isDisabled(),true);
  await page.locator('[data-rd-first]').check();
+ await page.locator('[data-rd-check]').first().click();assert.match(await page.locator('#rd-feedback-0').innerText(),/maison/);
+ await page.locator('[data-rd-check]').first().click();assert.equal(await page.locator('#rd-feedback-0').isVisible(),false);
  await page.locator('[data-rd-transcript]').click();
  assert.match(await page.locator('#rd-transcript').innerText(),/Bonjour/);
  await page.locator('[data-rd-transcript]').click();
