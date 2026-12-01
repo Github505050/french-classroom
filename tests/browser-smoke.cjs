@@ -8,7 +8,7 @@ const check=async(browser,device)=>{
  const context=await browser.newContext({viewport:isMobile?{width:390,height:844}:{width:1365,height:768},deviceScaleFactor:1,serviceWorkers:'block'});
  const page=await context.newPage(),errors=[];
  // Fake only the authenticated session; Firebase is tested separately with real accounts before release.
- await page.route('**/firebase-auth.js*',route=>route.fulfill({status:200,contentType:'text/javascript',body:'/* isolated UI smoke test */'}));
+ await page.route(url=>url.origin===new URL(base).origin&&url.pathname==='/firebase-auth.js',route=>route.fulfill({status:200,contentType:'text/javascript',body:'/* isolated UI smoke test */'}));
  page.on('pageerror',error=>errors.push(error.message));
  await page.goto(base,{waitUntil:'domcontentloaded'});
  await page.waitForFunction(()=>window.classroomTeacherPortal && window.classroomFoundationOutline && window.classroomGetSyllabus()?.length>=5,{timeout:20000});
@@ -116,7 +116,7 @@ if(isMobile){
  await page.screenshot({path:path.join(shots,'weekly-practice-mobile.png'),fullPage:true});
  const narrowContext=await browser.newContext({viewport:{width:320,height:740},deviceScaleFactor:1,serviceWorkers:'block'});
  const narrowPage=await narrowContext.newPage();
- await narrowPage.route('**/firebase-auth.js*',route=>route.fulfill({status:200,contentType:'text/javascript',body:'/* isolated auth test */'}));
+ await narrowPage.route(url=>url.origin===new URL(base).origin&&url.pathname==='/firebase-auth.js',route=>route.fulfill({status:200,contentType:'text/javascript',body:'/* isolated auth test */'}));
  await narrowPage.goto(base,{waitUntil:'domcontentloaded'});
  await narrowPage.waitForFunction(()=>window.classroomGetSyllabus()?.length>=5,{timeout:20000});
  await narrowPage.evaluate(()=>{document.body.classList.remove('classroom-locked','auth-checking');const gate=document.getElementById('auth-gate');if(gate){gate.hidden=true;gate.style.display='none'}window.classroomSetSection('practice')});
@@ -173,7 +173,7 @@ await page.screenshot({path:path.join(shots,'student-'+device+'.png'),fullPage:t
  const fallback=await context.newPage();
  await fallback.route('**/classroom-polish.css*',route=>route.abort());
  await fallback.route('**/app-mobile.css*',route=>route.abort());
- await fallback.route('**/firebase-auth.js*',route=>route.fulfill({status:200,contentType:'text/javascript',body:'/* isolated auth test */'}));
+ await fallback.route(url=>url.origin===new URL(base).origin&&url.pathname==='/firebase-auth.js',route=>route.fulfill({status:200,contentType:'text/javascript',body:'/* isolated auth test */'}));
  await fallback.goto(base,{waitUntil:'domcontentloaded'});
  await fallback.waitForFunction(()=>window.classroomGetSyllabus()?.length>=5,{timeout:20000});
  const appearance=await fallback.evaluate(()=>{
@@ -197,7 +197,7 @@ const checkRedesign=async(browser,device)=>{
  const context=await browser.newContext({viewport:device==='mobile'?{width:390,height:844}:{width:1365,height:768},serviceWorkers:'block'});
  const page=await context.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- await page.route('**/firebase-auth.js*',r=>r.fulfill({status:200,contentType:'text/javascript',body:'/* isolated UI test */'}));
+ await page.route(url=>url.origin===new URL(base).origin&&url.pathname==='/firebase-auth.js',r=>r.fulfill({status:200,contentType:'text/javascript',body:'/* isolated UI test */'}));
  await page.goto(base,{waitUntil:'domcontentloaded'});
  await page.waitForFunction(()=>window.classroomGetSyllabus()?.length>=5,{timeout:20000});
  await page.evaluate(()=>{document.body.classList.remove('classroom-locked','auth-checking');const gate=document.getElementById('auth-gate');if(gate){gate.hidden=true;gate.style.display='none'};localStorage.setItem('frenchportal_v1_week4_day2_sentences_0','legacy response')});
