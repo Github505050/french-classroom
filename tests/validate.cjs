@@ -4,7 +4,7 @@ const read=p=>fs.readFileSync(p,'utf8');
 const html=read('index.html'),teacher=read('teacher-dashboard.js'),found=read('foundations.js');
 test('script integrity and PWA update',()=>{
   assert.match(html,/teacher-dashboard\.css/);
-  assert.match(html,/<script src="\.\/teacher-dashboard\.js"><\/script>/);
+  assert.match(html,/<script src="\.\/teacher-dashboard\.js(?:\?[^\"]+)?"><\/script>/);
   assert.match(html,/classroomGetSyllabus/);
   assert.match(found,/classroomFoundationOutline/);
   assert.match(read('sw.js'),/teacher-dashboard\.js/);
@@ -92,7 +92,7 @@ test('student experience upgrades are connected without changing source lessons'
   assert.match(html,/frenchportal_v2_story_/);
   assert.match(html,/function restoreCurrentView/);
   const stories=JSON.parse(read('stories.json'));
-  assert.deepEqual(stories.days.map(x=>x.day),[5,6,8,9,10,11,12,13]);
+  assert.deepEqual(stories.days.map(x=>x.day),[5,6,8,9,10,11,12,13,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35]);
   const announcements=JSON.parse(read('announcements.json'));
   assert.ok(Array.isArray(announcements.announcements));
   assert.ok(JSON.parse(read('audio/manifest.json')));
@@ -110,4 +110,26 @@ test('teacher profile handles story notes and completion dates safely',()=>{
   api.setData([{uid:'test-story',profile:{name:'Student'},entries:entry}]);
   const output=api.render();
   assert.equal(output.includes('<script>alert(1)</script>'),false);
+});
+
+test('redesigned Week 4 lesson schema and question-only assessment',()=>{
+ const w=JSON.parse(read('weeks/week4.json'));assert.equal(w.id,'week4');
+ assert.deepEqual(w.days.map(x=>x.day),[22,23,24,25,26,27,28]);
+ assert.deepEqual(w.days.map(x=>x.lessonType),['grammar','regular','regular','regular','regular','regular','assessment']);
+ for(const d of w.days){assert.equal(d.requiredPath.reduce((n,x)=>n+x.minutes,0),30);assert.equal(d.exit.length,0);}
+ for(const d of w.days.slice(1,6)){
+  assert.equal(d.flashcards.length,5);assert.equal(d.recall.length,6);assert.equal(d.drills.length,4);
+  assert.equal(d.sentences.length,4);assert.equal(d.changes.length,4);assert.equal(d.oral.length,5);assert.equal(d.listening.questions.length,2);
+  assert.ok(d.adjectives.length&&d.connector.fr&&d.roleplay.scenario);
+ }
+ const a=w.days[6].assessment;
+ assert.equal(a.sections.reduce((n,s)=>n+s.marks,0),50);
+ assert.equal(a.sections.reduce((n,s)=>n+s.minutes,0),30);
+ for(const s of a.sections)assert.equal(s.items.reduce((n,q)=>n+q.marks,0),s.marks);
+ assert.doesNotMatch(JSON.stringify(w.days[6]),/"answer"|"teacherPassage"/);
+ const t=JSON.parse(read('tests.json')).tests.find(x=>x.id===a.testId);
+ assert.equal(t.maxMarks,50);assert.equal(t.totalQuestions,20);assert.equal(t.sections.reduce((n,s)=>n+s.maxMarks,0),50);
+ assert.doesNotMatch(JSON.stringify(t),/"answer"|"teacherPassage"/);
+ assert.match(html,/redesign_/);assert.match(teacher,/redesign_/);
+ assert.match(html,/Reveal transcript/);assert.match(html,/Saved for teacher review/);
 });
