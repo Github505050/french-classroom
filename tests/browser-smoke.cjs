@@ -44,8 +44,8 @@ const check=async(browser,device)=>{
  await page.evaluate(()=>{window.classroomSetTeacherRole(false);window.classroomSetSection('home')});
  assert.ok(await page.locator('.classroom-home').count()>0,'Student home should remain available');
  assert.equal(await page.locator('.classroom-ring').count(),1,'Weekly progress dial should appear');
- assert.equal(await page.locator('.app-quick-item').count(),5,'Home should have five real learning shortcuts');
- assert.equal(await page.locator('.app-quick-item').count(),5);
+ assert.equal(await page.locator('.app-quick-item').count(),4,'Home should have its four current learning shortcuts');
+ assert.equal(await page.locator('.app-quick-item').count(),4);
  assert.equal(await page.locator('.app-stats .app-stat').count(),3,'Streak, weekly, course progress must be shown');
  assert.ok(await page.locator('.app-student-illustration').evaluate(img=>img.complete&&img.naturalWidth>0),'Illustrated student asset must load');
  await page.screenshot({path:path.join(shots,'home-'+device+'.png'),fullPage:true});
@@ -265,6 +265,7 @@ const checkRedesign=async(browser,device)=>{
  assert.equal(await page.locator('#stage-drills .wp-question:visible').count(),1);
  assert.equal(await page.locator('#response_drills_0').isVisible(),true);
  assert.equal(await page.locator('#response_drills_1').isVisible(),false);
+ assert.equal(await page.locator('#stage-sentences').isVisible(),false,'Focus mode shows only one exercise category');
  await page.getByRole('button',{name:'Show additional practice (optional)',exact:true}).click();
  assert.equal(await page.locator('#stage-drills .wp-question:visible').count(),1);
  await page.locator('#stage-drills').getByRole('button',{name:'Next question →',exact:true}).click();
