@@ -151,3 +151,13 @@ test('Week 5 approved lesson schema, cumulative review and assessment registrati
  assert.doesNotMatch(JSON.stringify(w.days[6]),/"answer"|"teacherPassage"/);assert.doesNotMatch(JSON.stringify(t),/"answer"|"teacherPassage"/);
  assert.match(html,/a.writtenRubric/);assert.match(html,/a.testTitle/);
 });
+
+test('per-key progress merge retains unrelated changes and overlapping versions',()=>{
+ const {mergeProgress}=require('../learning-core.js');
+ assert.deepEqual(mergeProgress({a:'old',b:'old'},{a:'new',b:'old'},{a:'old',b:'remote'}),{merged:{a:'new',b:'remote'},conflicts:{}});
+ assert.deepEqual(mergeProgress({a:'old'},{a:'local'},{a:'cloud'}),{merged:{a:'cloud'},conflicts:{a:{local:'local',cloud:'cloud'}}});
+ assert.deepEqual(mergeProgress(null,{a:'local'},{b:'cloud'}).merged,{a:'local',b:'cloud'});
+ assert.deepEqual(mergeProgress({a:'old'},{},{a:'old'}).merged,{});
+});
+test('review intervals and reset',()=>{const {initialReview,afterReview}=require('../learning-core.js'),d=86400000,n=1000000000;let r=initialReview(n);assert.equal(r.due,n+d);for(const i of [3,7,14,30]){r=afterReview(r,true,r.due);assert.equal(r.due,n+d*i)}assert.equal(afterReview(r,true,r.due).due,null);assert.equal(afterReview(r,false,n).due,n+d)});
+test('legacy Firestore rule has complete anchored test ID pattern',()=>{assert.match(read('firestore.rules'),/testId\.matches\('\^\[A-Za-z0-9_-\]\{1,75\}\$'\)/)});

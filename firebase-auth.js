@@ -1,7 +1,7 @@
 import { firebaseConfig } from './firebase-config.js';
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js';
 import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, createUserWithEmailAndPassword, sendEmailVerification, sendPasswordResetEmail, signOut, updateProfile, updatePassword, reauthenticateWithCredential, EmailAuthProvider, deleteUser } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js';
-import { getFirestore, doc, getDoc, setDoc, getDocs, collection, serverTimestamp, deleteDoc } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js';
+import { getFirestore, doc, getDoc, setDoc, getDocs, collection, serverTimestamp, deleteDoc, runTransaction } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js';
 
 const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app);
 const gate=document.getElementById('auth-gate'),form=document.getElementById('gate-form'),message=document.getElementById('gate-message');
@@ -42,7 +42,7 @@ form.addEventListener('submit',async e=>{
   if(signupMode){
    const fullName=document.getElementById('gate-name').value.trim();const dob=document.getElementById('gate-dob').value;const same=document.getElementById('gate-confirm').value;
    if(fullName.length<2||fullName.length>70)throw Error('Enter your full name.');
-   if(!/^\d{4}-\d{2}-\d{2}$/.test(dob)||dob>new Date().toISOString().slice(0,10)||dob<'1900-01-01')throw Error('Enter a valid date of birth.');
+   if(dob&&(!/^\d{4}-\d{2}-\d{2}$/.test(dob)||dob>new Date().toISOString().slice(0,10)||dob<'1900-01-01'))throw Error('Enter a valid date of birth.');
    if(password!==same)throw Error('Passwords do not match.');
    if(disposableEmail(email))throw Error('Please use a permanent personal or school email address.');
    if(password.length<8)throw Error('Use a password of at least 8 characters.');
@@ -72,18 +72,45 @@ function paint(){
  <div class="profile-photo-picker"><label>Profile photo<input id="profile-photo-file" type="file" accept="image/jpeg,image/png,image/webp"></label></div><p class="profile-hint">Choose an image up to 3 MB.</p>
  <details class="profile-details"><summary>Change password</summary><form id="profile-password-form"><label>Current password<input class="field" id="profile-old-password" type="password" autocomplete="current-password" required></label><label>New password<input class="field" id="profile-new-password" type="password" autocomplete="new-password" minlength="8" required></label><button class="btn" type="submit">Change password</button></form></details>
  <div class="account-actions">${role==='teacher'?'<button id="teacher-open" class="btn primary" type="button">Teacher dashboard</button>':''}<button id="account-signout" class="btn" type="button">Sign out</button><button id="account-delete" class="btn profile-danger" type="button">Delete my account</button></div>
- <p id="account-status" role="status" class="account-status"></p>`;
+ <p id="account-status" role="status" class="account-status">${html(syncMessage)}</p><button class="btn" type="button" id="account-conflicts" hidden>Download recovered progress versions</button>`;
  document.getElementById('teacher-open')?.addEventListener('click',()=>{hide();window.classroomGoTeacher?.()});
  document.getElementById('account-signout').onclick=async()=>{hide();await window.classroomDisablePhonePush?.();await signOut(auth)};
  document.getElementById('profile-name-form').onsubmit=async e=>{e.preventDefault();try{const name=document.getElementById('profile-name').value.trim();if(name.length<2||name.length>60)throw Error('Enter a name of 2–60 characters.');await updateProfile(auth.currentUser,{displayName:name});await setDoc(doc(db,'profiles',auth.currentUser.uid),{email:auth.currentUser.email||'',name:name,lastSeen:serverTimestamp()},{merge:true});status('Name saved to your profile and classroom roster.')}catch(e){status(friendly(e))}};
  document.getElementById('profile-photo-file').onchange=async e=>{const file=e.target.files?.[0];if(!file)return;if(file.size>3_000_000||!['image/jpeg','image/png','image/webp'].includes(file.type))return status('Use a JPG, PNG, or WebP image under 3 MB.');try{const bitmap=await createImageBitmap(file);const canvas=document.createElement('canvas');canvas.width=160;canvas.height=160;const ctx=canvas.getContext('2d');const side=Math.min(bitmap.width,bitmap.height);ctx.drawImage(bitmap,(bitmap.width-side)/2,(bitmap.height-side)/2,side,side,0,0,160,160);bitmap.close?.();const data=canvas.toDataURL('image/jpeg',.78);await setDoc(doc(db,'profiles',user.uid),{email:user.email||'',avatar:data,lastSeen:serverTimestamp()},{merge:true});localStorage.setItem('classroom_avatar_'+user.uid,data);paint();status('Photo saved to your account.')}catch(err){status('Could not process this photo.')}};
  document.getElementById('profile-password-form').onsubmit=async e=>{e.preventDefault();const old=document.getElementById('profile-old-password').value,next=document.getElementById('profile-new-password').value;if(next.length<8)return status('Use at least 8 characters.');try{await reauthenticateWithCredential(auth.currentUser,EmailAuthProvider.credential(auth.currentUser.email,old));await updatePassword(auth.currentUser,next);e.target.reset();status('Password changed successfully.')}catch(e){status(friendly(e))}};
+ setupConflictDownload();
  document.getElementById('account-delete').onclick=async()=>{if(!confirm('Permanently delete your account and cloud progress? This cannot be undone.'))return;const pw=prompt('Enter your current password to confirm deletion:');if(!pw)return;try{const u=auth.currentUser;await reauthenticateWithCredential(u,EmailAuthProvider.credential(u.email,pw));await Promise.all([deleteDoc(doc(db,'progress',u.uid)),deleteDoc(doc(db,'profiles',u.uid))]);await window.classroomDisablePhonePush?.();await deleteUser(u);localStorage.removeItem('classroom_avatar_'+u.uid);hide();status('Account deleted.')}catch(e){status('Account deletion failed: '+friendly(e))}};
 }
-async function syncNow(){if(!user)throw Error('Not signed in');const id=user.uid;const data=entries();await setDoc(doc(db,'progress',id),{entries:data,updatedAt:serverTimestamp()});saveBackup();cloudEnabled=true}
-async function loadCloud(overwrite=false){if(!user)return;const id=user.uid;const result=await getDoc(doc(db,'progress',id));if(result.exists()){restoreEntries(result.data().entries||{});saveBackup();cloudEnabled=true;window.classroomRefresh?.()}else if(overwrite){throw Error('No cloud progress found for this account.')}else{cloudEnabled=true;await syncNow()}}
-function schedule(){if(!user)return;saveBackup();if(!cloudEnabled)return;clearTimeout(writeTimer);const current=++session,uid=user.uid;writeTimer=setTimeout(async()=>{if(current!==session||user?.uid!==uid)return;try{await syncNow()}catch(e){console.warn('Cloud save unavailable',e);status('Sync failed — answers remain on this device')}},1400)}
-window.classroomCloud={schedule};
+
+let syncMessage='Checking progress…',syncBusy=false,syncAgain=false;
+function syncStatus(message){syncMessage=message;status(message);trigger.title=message;document.querySelectorAll('[data-cloud-status]').forEach(x=>x.textContent=message);const b=document.getElementById('account-conflicts');if(b)b.hidden=!user||!localStorage.getItem('classroom_sync_conflicts_'+user.uid)}
+function safeJson(key,fallback){try{return JSON.parse(localStorage.getItem(key)||'null')??fallback}catch{return fallback}}
+function snapshotData(value){const out={};for(const [key,val] of Object.entries(value||{}))if(PREFIX.test(key)&&typeof val==='string')out[key]=val;return out}
+function setupConflictDownload(){const b=document.getElementById('account-conflicts');if(!b)return;b.hidden=!user||!localStorage.getItem('classroom_sync_conflicts_'+user.uid);b.onclick=()=>{if(!user)return;const raw=localStorage.getItem('classroom_sync_conflicts_'+user.uid);if(!raw)return;const u=URL.createObjectURL(new Blob([raw],{type:'application/json'})),link=document.createElement('a');link.href=u;link.download='french-progress-recovered-versions.json';link.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}}
+async function syncNow(){
+ if(!user||!navigator.onLine){syncStatus('Offline — saved on this device');return}
+ if(syncBusy){syncAgain=true;return}syncBusy=true;syncAgain=false;const id=user.uid,local=entries(),baseKey='classroom_sync_base_'+id,base=safeJson(baseKey,null);syncStatus('Saving progress…');
+ try{
+  const ref=doc(db,'progress',id);
+  const result=await runTransaction(db,async tx=>{const snap=await tx.get(ref),remote=snapshotData(snap.exists()?snap.data().entries:{}),result=window.classroomLearning.mergeProgress(base,local,remote);if(JSON.stringify(remote)!==JSON.stringify(result.merged)||!snap.exists())tx.set(ref,{entries:result.merged,updatedAt:serverTimestamp()});return result});
+  if(user?.uid!==id||localStorage.getItem(STORAGE_USER)!==id)return;
+  if(Object.keys(result.conflicts).length){const k='classroom_sync_conflicts_'+id;localStorage.setItem(k,JSON.stringify([...safeJson(k,[]),{date:new Date().toISOString(),records:result.conflicts}]))}
+  localStorage.setItem(baseKey,JSON.stringify(result.merged));
+  const current=entries();let changed=false;
+  for(const key of new Set([...Object.keys(local),...Object.keys(result.merged)])){
+   if(current[key]!==local[key]){syncAgain=true;continue}
+   const val=result.merged[key];if(val===current[key])continue;changed=true;if(val===undefined)localStorage.removeItem(key);else localStorage.setItem(key,val)
+  }
+  saveBackup();cloudEnabled=true;syncStatus(Object.keys(result.conflicts).length?'Synced — overlapping versions saved in My account':'All progress synced');
+  if(changed&&!document.activeElement?.matches('input,textarea,[contenteditable=true]'))window.classroomRefresh?.();
+ }catch(e){console.warn('Progress sync unavailable',e);syncStatus('Sync unavailable — saved on this device')}
+ finally{syncBusy=false;if(syncAgain&&user?.uid===id){syncAgain=false;schedule()}else if(user&&user.uid!==id){schedule()}}
+}
+async function loadCloud(){cloudEnabled=true;await syncNow()}
+function schedule(){if(!user)return;try{saveBackup()}catch{}clearTimeout(writeTimer);if(!navigator.onLine){syncStatus('Offline — saved on this device');return}if(!cloudEnabled){syncStatus('Saved on this device — connecting');return}syncStatus('Saving progress…');const uid=user.uid;writeTimer=setTimeout(()=>{if(user?.uid===uid)syncNow()},1400)}
+window.classroomCloud={schedule,status:()=>syncMessage};
+window.addEventListener('online',()=>{if(user){cloudEnabled=true;schedule()}});
+window.addEventListener('offline',()=>{if(user)syncStatus('Offline — saved on this device')});
 window.classroomTeacherDashboard=()=>window.classroomTeacherPortal?.render()||'<section class="panel">Teacher workspace loading…</section>';
 let teacherLoadSeq=0;
 window.classroomLoadStudents=async()=>{
@@ -165,7 +192,7 @@ async function handleAuthState(u){
   try{
    const pending=JSON.parse(localStorage.getItem('classroom_pending_profile_'+u.uid)||'null');
    const data={email:u.email||'',lastSeen:serverTimestamp()};
-   if(pending){data.name=pending.fullName;data.dob=pending.dob}
+   if(pending){data.name=pending.fullName;if(pending.dob)data.dob=pending.dob}
    await setDoc(doc(db,'profiles',u.uid),data,{merge:true});
    if(pending)localStorage.removeItem('classroom_pending_profile_'+u.uid);
   }catch(err){console.warn('Profile not saved:',err)}
