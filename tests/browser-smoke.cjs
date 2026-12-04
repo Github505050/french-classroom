@@ -192,6 +192,14 @@ const checkRedesign=async(browser,device)=>{
  assert.equal(await page.locator('#journey-body-learn #daily-story').count(),0);
  await page.locator('[data-journey-open="listen"]').click();
  assert.match(await page.locator('#rd-english').innerText(),/Hello/);
+ assert.equal(await page.locator('[data-story-slow]').count(),1);
+ assert.equal(await page.locator('[data-story-repeat]').count(),1);
+ assert.equal(await page.locator('[data-story-back]').count(),1);
+ assert.ok(Number(await page.locator('#story-progress').getAttribute('max'))>1);
+ await page.locator('[data-story-slow]').click();
+ assert.equal(await page.locator('[data-story-slow]').getAttribute('aria-pressed'),'true');
+ await page.locator('[data-story-slow]').click();
+
  assert.equal(await page.locator('#daily-story textarea, #daily-story input:not([type="checkbox"])').count(),0);
  await page.locator('[data-rd-english]').click();assert.equal(await page.locator('#rd-english').isVisible(),false);
  await page.locator('[data-rd-english]').click();assert.equal(await page.locator('#rd-english').isVisible(),true);
@@ -209,11 +217,23 @@ const checkRedesign=async(browser,device)=>{
  await page.locator('[data-journey-open="speak"]').click();
  assert.equal(await page.locator('[data-answer="oral:0"]').isDisabled(),true);
  assert.equal(await page.locator('.wp-speaking-card:visible').count(),7);
+ assert.equal(await page.locator('.wp-speaking-card').first().locator('[data-record-start]').isVisible(),true);
+ assert.equal(await page.locator('.wp-speaking-card').first().locator('[data-record-stop]').isVisible(),false);
+ assert.equal(await page.locator('.wp-speaking-card').first().locator('.journey-timer').innerText(),'00:00');
+
  assert.equal(await page.locator('.wp-speaking-card').first().locator('.journey-hint').count(),1);
  await page.locator('[data-oral-done="0"]').check();
  assert.equal(await page.locator('[data-answer="oral:0"]').isDisabled(),false);
  await page.locator('[data-journey-open="practice"]').click();
  assert.equal(await page.locator('#stage-drills .wp-question:visible').count(),6);
+ assert.equal(await page.locator('#response_drills_0').evaluate(el=>el.tagName),'INPUT');
+ assert.equal(await page.locator('#response_sentences_0').evaluate(el=>el.tagName),'TEXTAREA');
+ assert.equal(await page.locator('#stage-drills .wp-number').first().innerText(),'B1');
+ assert.equal(await page.locator('#stage-drills .daily-tag').first().innerText(),'Required');
+ assert.match(await page.locator('#stage-drills [data-daily-counter]').innerText(),/0 \/ 6 answered/);
+ await page.locator('#response_drills_0').fill('prenons');
+ assert.match(await page.locator('#stage-drills [data-daily-counter]').innerText(),/1 \/ 6 answered/);
+
  assert.equal(await page.locator('#stage-sentences .wp-question:visible').count(),6);
  assert.equal(await page.locator('#stage-changes .wp-question:visible').count(),8);
  assert.equal(await page.locator('.wp-speaking-card:visible').count(),0);
