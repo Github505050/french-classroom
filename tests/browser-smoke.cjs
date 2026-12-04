@@ -76,7 +76,8 @@ assert.equal((await page.locator('.app-week-list .app-lesson-number').first().in
 await page.locator('[data-app-week="0"]').click();
 await page.locator('[data-day="4"]').first().click();
 assert.ok(await page.locator('.app-daily-screen,.app-day-screen').count()>0,'Day lesson must open with focused activity layout');
-assert.ok(await page.locator('.app-activity-step').count()>=3,'Day must render activities from its syllabus');
+assert.ok(await page.locator('.journey-step').count()>=3,'Day must render activities from its syllabus');
+ await page.getByRole('button',{name:'All lesson notes',exact:true}).click();
 assert.equal(await page.locator('[data-daily-stage="vocab"]').count(),0,'Do not fabricate vocabulary sections on Days without vocabulary');
 await page.screenshot({path:path.join(shots,'day-lesson-'+device+'.png'),fullPage:true});
 await page.locator('[data-daily-stage="story"]').first().click();
@@ -95,7 +96,7 @@ await page.evaluate(()=>{document.body.classList.remove('classroom-locked','auth
 await page.locator('.app-reading-screen').waitFor();
 assert.equal(await page.locator('#story-writing').inputValue(),'Je comprends cette histoire.','Story writing survives a refresh on its own page');
 await page.locator('[data-back-section="lessons"]').first().click();
-await page.locator('[data-daily-stage="exercises"]').first().click();
+await page.getByRole('button',{name:'All questions',exact:true}).click();
 assert.equal(await page.locator('.weekly-practice-nav').count(),1,'Practice uses a single weekly navigator');
 assert.equal(await page.locator('.wp-week-tabs').count(),1,'Week picker must not be duplicated');
 assert.equal(await page.locator('.wp-finish-card').count(),2,'Score and completion must be separate compact cards');
@@ -206,6 +207,7 @@ const checkRedesign=async(browser,device)=>{
  await page.locator('[data-app-week="3"]').first().click();
  await page.locator('[data-day="0"]').first().click();
  assert.match(await page.locator('#main').innerText(),/30-minute required study path/);
+ await page.getByRole('button',{name:'All lesson notes',exact:true}).click();
  assert.match(await page.locator('#main').innerText(),/La formation des questions/);
  assert.match(await page.locator('#rd-english').innerText(),/Hello/);
  assert.equal(await page.locator('#daily-story textarea, #daily-story input:not([type="checkbox"])').count(),0);
@@ -224,7 +226,7 @@ const checkRedesign=async(browser,device)=>{
  assert.equal(await page.locator('#rd-transcript').isVisible(),false);
  await page.locator('[data-practice-day="1"]').click();
  assert.equal(await page.locator('[data-answer="oral:0"]').isDisabled(),true);
- assert.equal(await page.locator('.wp-speaking-card').count(),7);assert.match(await page.locator('.wp-speaking-card').first().innerText(),/English hint:/);
+ assert.equal(await page.locator('.wp-speaking-card').count(),7);assert.equal(await page.locator('.wp-speaking-card').first().locator('.journey-hint').count(),1);
  assert.equal(await page.locator('#stage-drills .wp-question').count(),6);assert.equal(await page.locator('#stage-sentences .wp-question').count(),6);assert.equal(await page.locator('#stage-changes .wp-question').count(),8);
  await page.locator('[data-oral-done="0"]').check();
  assert.equal(await page.locator('[data-answer="oral:0"]').isDisabled(),false);
@@ -242,6 +244,7 @@ const checkRedesign=async(browser,device)=>{
  await page.evaluate(()=>{localStorage.setItem('frenchportal_v1_week5_day2_sentences_0','legacy week5');localStorage.setItem('frenchportal_v2_week5_day2_score','14');window.classroomSetSection('weekoverview')});
  await page.locator('[data-app-week="4"]').first().click();
  await page.locator('[data-day="0"]').first().click();
+ await page.getByRole('button',{name:'All lesson notes',exact:true}).click();
  assert.match(await page.locator('#main').innerText(),/À et DE/);
  assert.equal(await page.locator('#daily-story textarea').count(),0);
  assert.equal(await page.locator('[data-rd-transcript]').isDisabled(),true);
@@ -256,6 +259,18 @@ const checkRedesign=async(browser,device)=>{
  await page.locator('[data-validate="sentences:0"]').click();
  assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_sentences_0')),'legacy week5');
  assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_redesign_sentences_0')),'Nous pouvons parler au professeur.');
+ await page.getByRole('button',{name:'Focus mode',exact:true}).click();
+ assert.equal(await page.locator('.journey-controls').count(),1);
+ await page.locator('select[aria-label="Jump to activity"]').selectOption('practice');
+ assert.equal(await page.locator('#stage-drills .wp-question:visible').count(),1);
+ assert.equal(await page.locator('#response_drills_0').isVisible(),true);
+ assert.equal(await page.locator('#response_drills_1').isVisible(),false);
+ await page.getByRole('button',{name:'Show additional practice (optional)',exact:true}).click();
+ assert.equal(await page.locator('#stage-drills .wp-question:visible').count(),1);
+ await page.locator('#stage-drills').getByRole('button',{name:'Next question →',exact:true}).click();
+ assert.equal(await page.locator('#response_drills_1').isVisible(),true);
+ await page.getByRole('button',{name:'All questions',exact:true}).click();
+ assert.equal(await page.locator('#response_drills_1').isVisible(),true);
  await page.locator('[data-practice-day="6"]').click();
  assert.match(await page.locator('#main').innerText(),/Week 5 — Day 35 cumulative assessment/);
  assert.match(await page.locator('#ai-prompt-manual').inputValue(),/WRITTEN SUBTOTAL: X \/ 30/);

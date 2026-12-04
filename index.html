@@ -493,6 +493,50 @@ header .topline{max-width:1140px;margin:0 auto;min-height:58px}
 @media(max-width:360px){.app-home .app-quick-item{font-size:.63rem;padding:8px 2px}.app-home .app-quick-grid{gap:5px}}
 html[data-theme="dark"] .app-home .app-quick-tests .app-quick-symbol{background:#233f68;color:#a0c7ff}
 html[data-theme="dark"] .app-home .app-quick-myresults .app-quick-symbol{background:#1a4b46;color:#91e3cc}
+
+/* Guided learning journey — presentation only; existing exercise IDs and storage stay intact. */
+.journey-root{--j-ink:#193c59;--j-muted:#53708a;--j-line:#dce8f1;--j-bg:#fff;--j-soft:#f3f8fc;--j-blue:#2872c5;--j-green:#20845d;color:var(--j-ink);margin:0 0 18px}
+[data-theme=dark] .journey-root{--j-ink:#e4eef9;--j-muted:#a9bfd4;--j-line:#354b60;--j-bg:#172a3b;--j-soft:#20374a;--j-blue:#78b6ff;--j-green:#70d6a6}
+.journey-root *{box-sizing:border-box}.journey-root .app-icon{width:21px;height:21px;flex:none}
+.journey-hero{background:#173b69;color:#fff;border-radius:20px;padding:clamp(18px,3vw,30px);display:grid;gap:10px}
+.journey-hero h2{color:white!important;margin:0!important;font-size:clamp(1.4rem,3.2vw,2.05rem);line-height:1.2;overflow-wrap:anywhere}
+.journey-hero p{color:#d7e5f7!important;margin:0!important;line-height:1.5}
+.journey-kicker,.journey-progress-label{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#d7e5f7;font-size:.82rem;font-weight:700}
+.journey-progress{height:7px;background:#49668b;border-radius:10px;overflow:hidden}.journey-progress span{display:block;height:100%;background:#73dcb2;border-radius:10px}
+.journey-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:13px 0}
+.journey-toolbar button,.journey-controls button,.journey-extra-toggle,.journey-qnav button{min-height:44px;white-space:normal;line-height:1.3}
+.journey-toolbar [aria-pressed=true]{border-color:var(--j-blue);color:var(--j-blue);font-weight:800;background:var(--j-soft)}
+.journey-list{display:grid;gap:9px;margin:12px 0}.journey-step{width:100%;display:flex;align-items:center;text-align:left;gap:12px;border:1px solid var(--j-line);border-radius:15px;background:var(--j-bg);color:var(--j-ink);padding:13px;cursor:pointer;min-height:66px}
+.journey-step:hover,.journey-step[aria-current=step]{border-color:var(--j-blue);background:var(--j-soft)}
+.journey-step-icon{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--step-color) 13%,var(--j-bg));color:var(--step-color)}
+.journey-step-copy{flex:1;min-width:0}.journey-step-copy strong{display:block;font-size:1rem;overflow-wrap:anywhere}.journey-step-copy small{display:block;color:var(--j-muted);line-height:1.35;margin-top:3px}
+.journey-step-time{font-size:.78rem;color:var(--j-muted);white-space:nowrap}.journey-step.is-done .journey-step-icon{color:var(--j-green)}
+.journey-start{width:100%;min-height:48px;font-weight:800}.journey-optional{border:1px solid var(--j-line);background:var(--j-soft);border-radius:14px;padding:13px;margin-top:12px}.journey-optional summary{cursor:pointer;font-weight:750;min-height:24px}
+.journey-optional p{margin:8px 0 0;line-height:1.55}.journey-current{border-left:4px solid var(--j-blue);background:var(--j-soft);padding:13px 15px;border-radius:12px;margin:12px 0}.journey-current p{margin:5px 0 0;line-height:1.55;color:var(--j-muted)}
+.journey-controls{position:sticky;bottom:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:var(--j-bg);border:1px solid var(--j-line);border-radius:15px;padding:10px;margin-top:15px;box-shadow:0 -4px 22px #20374a13}
+.journey-controls .primary{flex:1}.journey-controls .journey-counter{font-size:.78rem;color:var(--j-muted);font-weight:700}
+.journey-scope [data-journey-hidden=true]{display:none!important}.journey-scope [data-journey-question-hidden=true]{display:none!important}
+.journey-scope .journey-accent{border-left:4px solid var(--accent,#397bca)!important}
+.journey-scope .journey-accent h3{line-height:1.35}.journey-scope .journey-verb-ref{border-radius:13px;overflow:hidden;margin-bottom:16px}.journey-scope .journey-verb-ref td:first-child{font-weight:700}.journey-scope .journey-verb-ref td:last-child{text-align:right}
+.journey-scope .journey-hint{margin:0;font-size:.83rem;line-height:1.5}.journey-scope .journey-hint summary{cursor:pointer;font-weight:650;color:inherit;padding:6px 0}
+.journey-scope .journey-optional-label{font-size:.72rem;font-weight:750;color:#98671f;background:#fff4df;border-radius:6px;padding:3px 7px;align-self:flex-start}
+.journey-scope .journey-qnav{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap;margin:12px 0}.journey-qnav span{font-size:.82rem;font-weight:700}
+.journey-scope.journey-focus .wp-questions,.journey-scope.journey-focus .wp-speaking-grid{grid-template-columns:1fr!important}
+.journey-scope.journey-focus .wp-question.q,.journey-scope.journey-focus .wp-speaking-card.q{padding:clamp(16px,4vw,30px)!important;max-width:760px;width:100%;margin:0 auto}
+.journey-scope.journey-focus .wp-question-label strong,.journey-scope.journey-focus .wp-speaking-prompt strong{font-size:clamp(1.12rem,2.4vw,1.45rem);line-height:1.45}
+.journey-scope.journey-focus .wp-question .response-field{min-height:100px!important;font-size:1rem}
+.journey-scope.journey-focus .wp-validate-button{min-height:48px;width:100%;font-size:.94rem!important}
+.journey-scope.journey-focus .wp-speaking-prompt{align-items:center}.journey-scope.journey-focus .wp-speaking-card .record-controls{justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+.journey-scope .journey-timer{font-size:1.6rem;font-variant-numeric:tabular-nums;font-weight:750;text-align:center;line-height:1.2;margin:5px 0;color:inherit}
+.journey-scope.journey-focus .wp-speaking-card [data-record-start]{background:#397bca!important;color:#fff!important;border:0!important;min-height:58px;min-width:110px;font-weight:800;border-radius:30px!important}
+.journey-scope.journey-focus .wp-speaking-card [data-record-stop]{min-height:44px}.journey-scope .journey-model-note{font-size:.78rem;color:inherit;margin:0;opacity:.8}
+.journey-scope .journey-extra-toggle{margin:12px 0}.journey-scope .journey-week-compact{margin:0 0 14px}.journey-week-compact summary{cursor:pointer;font-weight:700;padding:10px 0}
+.journey-scope .journey-legacy-links{margin-top:14px}.journey-scope .journey-legacy-links summary{cursor:pointer;font-weight:700}
+.journey-scope button:focus-visible,.journey-scope summary:focus-visible{outline:3px solid #78b6ff;outline-offset:2px}
+@media(max-width:850px){.journey-controls{bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:6}.journey-root .journey-step{gap:9px;padding:11px}.journey-step-time{font-size:.72rem}}
+@media(max-width:380px){.journey-step-icon{width:36px;height:36px}.journey-step-copy strong{font-size:.91rem}.journey-step-copy small{font-size:.74rem}.journey-controls .journey-counter{display:none}.journey-hero{padding:16px}}
+@media print{.journey-root,.journey-controls,.journey-qnav,.journey-extra-toggle{display:none!important}.journey-scope [data-journey-hidden=true],.journey-scope [data-journey-question-hidden=true]{display:block!important}}
+
 </style><link rel="stylesheet" href="./classroom-notifications.css?v=20261115-details-v5"></head><body class="classroom-locked auth-checking"><div id="auth-loading" role="status" aria-label="Opening classroom"><span class="auth-loading-mark">FR</span><span class="auth-loading-spinner" aria-hidden="true"></span></div><div id="bonjour-screen" aria-hidden="true"><span>Bonjour<span class="bonjour-dot">.</span></span><small>MON ESPACE FRANÇAIS</small></div><div id="auth-gate"><section class="auth-card"><span class="auth-mark" aria-hidden="true">FR</span><h1>Mon Espace Français</h1><p>Your personal French learning space</p><form id="gate-form"><div id="gate-signup-extra" hidden><label>Full name<input id="gate-name" type="text" maxlength="70" autocomplete="name"></label><label>Date of birth<input id="gate-dob" type="date" autocomplete="bday"></label></div><label>Email<input id="gate-email" type="email" required autocomplete="username"></label><label>Password<input id="gate-password" type="password" required autocomplete="current-password"></label><div id="gate-confirm-wrap" hidden><label>Confirm password<input id="gate-confirm" type="password" autocomplete="new-password"></label></div><button id="gate-submit" type="submit">Sign in</button></form><button id="gate-forgot" class="gate-link" type="button">Forgot password?</button><button id="gate-signup-toggle" class="gate-link" type="button">Create a student account</button><div id="gate-message" class="auth-message" role="status">Checking secure sign-in…</div></section></div>
 <header><div class="topline"><div class="brand"><span class="app-brand-logo" aria-hidden="true"><span></span><span></span><span></span></span><span class="app-brand-lines"><span id="brand">Mon Espace Français</span><small>LEARN · PRACTICE · PROGRESS</small></span></div><div class="top-actions"><div class="classroom-notice-wrap"><button type="button" id="classroom-notice-button" class="classroom-notice-button" aria-haspopup="dialog" aria-controls="classroom-notice-popover" aria-expanded="false" aria-label="Classroom notifications"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 8-3 10h18c0-2-3-3-3-10Z"/><path d="M10 22h4"/></svg><span id="classroom-notice-count" class="classroom-notice-count" hidden></span></button><div id="classroom-notice-popover" class="classroom-notice-popover" role="dialog" aria-label="Notifications" hidden></div></div><button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" title="Change appearance">☾</button><button id="account-trigger" class="account-trigger" type="button" aria-haspopup="dialog" aria-expanded="false">Account</button></div></div><h1 id="headline">Bienvenue dans ton espace de français !</h1><p id="welcome">Your French learning and progress, in one place.</p></header>
 <div class="layout"><aside class="sidebar"><button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation menu"><span aria-hidden="true">☰</span> Menu</button><div class="panel" id="navigation"><button class="navbtn active" data-section="home">⌂ Home</button><button class="navbtn" data-section="lessons">▤ Weekly practice</button><button class="navbtn" data-section="speaking">🎙 Speaking</button><button class="navbtn" data-section="listening">🎧 Listening</button><button class="navbtn" data-section="tests">📝 Tests</button><button class="navbtn" data-section="myresults">▤ My Results</button></div></aside><main><div id="main" aria-live="polite"></div></main></div><div class="footer">Your work is saved on this device and syncs to your account when connected.</div><nav class="mobile-learning-nav" aria-label="Primary app navigation"><button class="mobile-learn-tab active" type="button" data-mobile-action="home"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></button><button class="mobile-learn-tab" type="button" data-mobile-action="lessons"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C8 3.5 5 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14"/></svg><span>Lessons</span></button><button class="mobile-learn-tab" type="button" data-mobile-action="tests"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l3 3v15H5V3h3"/><path d="M9 10h6m-6 4h6m-6 4h4M16 3v4h3"/></svg><span>Tests</span></button><button class="mobile-learn-tab" type="button" data-mobile-action="myresults"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-7m7 7V4m7 16v-11"/><path d="M3 20h18"/></svg><span>My Results</span></button><button class="mobile-learn-tab" type="button" data-mobile-action="profile"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Profile</span></button></nav>
@@ -880,6 +924,163 @@ bind=function(){legacyBind();document.querySelectorAll('[data-rd-open-listen]').
  /* Speaking prompts stay model-free until the learner confirms an oral attempt. */
  document.querySelectorAll('[data-answer^="oral:"]').forEach(b=>{const i=Number(b.dataset.answer.split(':')[1]),check=document.querySelector('[data-oral-done="'+i+'"]');if(!check)return;b.disabled=!check.checked;check.addEventListener('change',()=>{b.disabled=!check.checked;if(!check.checked)$('answer_oral_'+i)?.classList.add('hidden')})});
 };
+
+
+/* Guided journey UI, layered over the existing lesson renderers. */
+const journeyUI={key:'',mode:'overview',stage:'recall',extra:false,positions:{},recordStart:0};
+const journeySpec={
+ recall:{label:'Revise',icon:'vocab',color:'#20845d',desc:'Active recall and previous mistakes'},
+ learn:{label:'Learn',icon:'lessons',color:'#3478c8',desc:'Verbs, vocabulary and grammar'},
+ practice:{label:'Practise',icon:'practice',color:'#8653bb',desc:'Build and transform your own sentences'},
+ speak:{label:'Speak',icon:'speaking',color:'#b76e28',desc:'Conversation, recording and role-play'},
+ listen:{label:'Listen & read',icon:'listening',color:'#248c98',desc:'Daily story and comprehension'},
+ finish:{label:'Finish lesson',icon:'check',color:'#20845d',desc:'Notebook correction, score and completion'}
+};
+function journeyKey(){return week().id+':'+displayDayNumber(week(),state.day)}
+function journeyStorageKey(){let uid='guest';try{uid=localStorage.getItem('classroom_active_uid')||'guest'}catch{}return 'classroom_journey_ui_v1:'+uid+':'+journeyKey()}
+function journeyRead(){try{return JSON.parse(localStorage.getItem(journeyStorageKey())||'{}')||{}}catch{return {}}}
+function journeyWrite(data){try{localStorage.setItem(journeyStorageKey(),JSON.stringify(data))}catch{}}
+function journeyStages(d){
+ const story=!!d.listening||!!state.storiesData?.days?.some(x=>x.day===displayDayNumber(week(),state.day));
+ const hasLearn=!!(d.explanation||d.vocab?.length||d.verbs?.length||d.conjugations?.length||d.fixed?.length);
+ const ids=[...(d.recall?.length||priorCards().length?['recall']:[]),...(hasLearn?['learn']:[]),...(['drills','sentences','changes','exit'].some(k=>d[k]?.length)?['practice']:[]),...(d.oral?.length||d.roleplay?['speak']:[]),...(story?['listen']:[]),'finish'];
+ return ids.map(id=>{const pathIndex=['recall','learn','practice','speak','listen'].indexOf(id);const path=redesigned(d)&&pathIndex>=0?d.requiredPath[pathIndex]:null;return {id,...journeySpec[id],minutes:path?.minutes,selection:path?.selection}})
+}
+function journeyDone(stages){if(getForWeek(week(),state.day,'completed')==='yes')return stages.filter(s=>s.id!=='finish').map(s=>s.id);return (journeyRead().done||[]).filter(id=>stages.some(s=>s.id===id&&id!=='finish'))}
+function journeyMark(id){if(id==='finish')return;const data=journeyRead();data.done=Array.from(new Set([...(data.done||[]),id]));journeyWrite(data)}
+function journeySelections(d,kind){
+ if(!redesigned(d)||rdAssessment(d))return null;
+ const n=displayDayNumber(week(),state.day);
+ if(n===22)return {recall:[1,2,3,4,5],drills:[1,2,3],sentences:[1,2],changes:[],oral:[1,2,3]}[kind]??null;
+ if(n>=23&&n<=27)return {recall:({23:[2,3,5],24:[1,3,5],25:[],26:[],27:[]})[n],drills:[1],sentences:[1,3],changes:[1,2],oral:[1,3,4,5]}[kind]??null;
+ if(n>=29&&n<=34)return {recall:[1,3,5],drills:[1],sentences:[1],changes:[1,3],oral:n===29?[1,3,4]:[1,3,4,5]}[kind]??null;
+ return null
+}
+function journeyGo(id,mode='focus'){
+ if(recorderState.recorder?.state==='recording'){alert('Stop the current recording before changing activities.');return}
+ journeyUI.mode=mode;journeyUI.stage=id;journeyUI.extra=false;
+ const target=id==='learn'||mode==='overview'?'lessons':'practice';
+ state.section=target;state.showLesson=true;render();window.scrollTo({top:0,behavior:'instant'});
+}
+function journeyButton(label,action,primary=false){const b=document.createElement('button');b.type='button';b.className='btn'+(primary?' primary':'');b.textContent=label;b.onclick=action;return b}
+function journeyTag(node,stage){if(node)node.dataset.journeyStage=stage}
+function journeyAccent(node,color){if(node){node.classList.add('journey-accent');node.style.setProperty('--accent',color)}}
+function journeyTimerUpdate(){const active=recorderState.recorder?.state==='recording';document.querySelectorAll('.journey-timer').forEach(el=>{const i=Number(el.dataset.journeyTimer);const isActive=active&&recorderState.key===recordingKey(i);const sec=isActive?Math.max(0,Math.floor((Date.now()-journeyUI.recordStart)/1000)):0;el.textContent=String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0');el.hidden=!isActive})}
+const journeyStartRecording=startRecording;
+startRecording=async function(i){await journeyStartRecording(i);if(recorderState.recorder?.state==='recording'){journeyUI.recordStart=Date.now();journeyTimerUpdate()}};
+setInterval(journeyTimerUpdate,500);
+function journeyEnhance(){
+ const main=$('main');if(!main)return;
+ main.classList.remove('journey-scope','journey-focus');
+ if(!state.weeks.length||!['lessons','practice'].includes(state.section)||!released(day())){journeyUI.key='';return}
+ const d=day(),isLesson=state.section==='lessons',assessment=rdAssessment(d),key=journeyKey();
+ if(journeyUI.key!==key){journeyUI.key=key;journeyUI.mode=isLesson?'overview':'all';journeyUI.stage='recall';journeyUI.extra=false;journeyUI.positions={}}
+ if(assessment){const head=main.querySelector('.app-day-head');if(head)head.classList.add('journey-assessment-head');main.classList.add('journey-scope');main.querySelectorAll('.practice').forEach(n=>journeyAccent(n,'#397bca'));return}
+ const panelEl=main.querySelector(':scope > .panel');if(!panelEl)return;
+ const host=isLesson?(panelEl.querySelector('.app-day-screen')||panelEl):panelEl;
+ main.classList.add('journey-scope');
+ const stages=journeyStages(d),valid=stages.map(s=>s.id);if(!valid.includes(journeyUI.stage))journeyUI.stage=valid[0];
+ // A direct navigation to the full practice or notes page remains usable.
+ if(journeyUI.mode==='focus'&&((isLesson&&journeyUI.stage!=='learn')||(!isLesson&&journeyUI.stage==='learn')))journeyUI.mode=isLesson?'overview':'all';
+ if(!isLesson&&journeyUI.mode==='overview')journeyUI.mode='all';
+ const mode=journeyUI.mode,focus=mode==='focus',overview=mode==='overview';
+ main.classList.toggle('journey-focus',focus);
+ const header=host.querySelector('.app-day-head,.app-practice-heading');
+ const root=document.createElement('section');root.className='journey-root';root.setAttribute('aria-label','Daily learning journey');
+ const done=journeyDone(stages),count=stages.filter(s=>s.id!=='finish').length,doneCount=done.length;
+ const duration=redesigned(d)?d.requiredPath.reduce((n,x)=>n+x.minutes,0):null;
+ root.innerHTML='<div class="journey-hero"><div class="journey-kicker"><span>'+esc(week().title)+' · DAY '+displayDayNumber(week(),state.day)+'</span><span>'+(duration?duration+' min':'Original lesson')+'</span></div><h2>'+esc(d.title)+'</h2><p>'+esc(d.focus||'Practise your French today.')+'</p><div class="journey-progress-label"><span>Daily progress</span><span>'+doneCount+' of '+count+' activities marked done</span></div><div class="journey-progress" role="progressbar" aria-label="Daily activities marked done" aria-valuemin="0" aria-valuemax="'+count+'" aria-valuenow="'+doneCount+'"><span style="width:'+(count?Math.round(doneCount/count*100):0)+'%"></span></div></div>';
+ if(header)header.dataset.journeyHidden='true';
+ const toolbar=document.createElement('div');toolbar.className='journey-toolbar';
+ const overviewBtn=journeyButton('Learning journey',()=>journeyGo('learn','overview'));overviewBtn.setAttribute('aria-pressed',String(overview));toolbar.append(overviewBtn);
+ const first=stages.find(s=>s.id!=='finish'&&!done.includes(s.id))||stages[0];
+ const focusBtn=journeyButton('Focus mode',()=>journeyGo(focus?journeyUI.stage:first.id));focusBtn.setAttribute('aria-pressed',String(focus));toolbar.append(focusBtn);
+ const allBtn=journeyButton(isLesson?'All lesson notes':'All questions',()=>{journeyUI.mode='all';journeyUI.extra=true;state.showLesson=true;render()});allBtn.setAttribute('aria-pressed',String(mode==='all'));toolbar.append(allBtn);
+ if(isLesson)toolbar.append(journeyButton('All questions',()=>journeyGo('practice','all')));
+ else toolbar.append(journeyButton('Lesson notes',()=>journeyGo('learn','all')));
+ root.append(toolbar);
+ if(overview){
+  const list=document.createElement('div');list.className='journey-list';
+  stages.forEach(s=>{const b=document.createElement('button');b.type='button';b.className='journey-step'+(done.includes(s.id)?' is-done':'');b.dataset.journeyOpen=s.id;b.style.setProperty('--step-color',s.color);b.innerHTML='<span class="journey-step-icon">'+appIcon(done.includes(s.id)?'check':s.icon)+'</span><span class="journey-step-copy"><strong>'+esc(s.label)+'</strong><small>'+esc(s.desc)+'</small></span><span class="journey-step-time">'+(s.minutes?s.minutes+' min':'')+'</span>'+appIcon('chevron');b.onclick=()=>journeyGo(s.id);list.append(b)});
+  const h=document.createElement('h3');h.textContent=duration?'30-minute required study path':'Today’s learning journey';root.append(h,list);
+  const start=journeyButton('Continue learning →',()=>journeyGo(first.id),true);start.classList.add('journey-start');root.append(start);
+  if(d.extendedPath){const opt=document.createElement('details');opt.className='journey-optional';opt.innerHTML='<summary>Additional practice · optional</summary><p>'+esc(d.extendedPath)+'</p>';root.append(opt)}
+ }
+ if(focus){
+  const s=stages.find(x=>x.id===journeyUI.stage);const cur=document.createElement('div');cur.className='journey-current';cur.innerHTML='<strong>'+esc(s.label)+(s.minutes?' · '+s.minutes+' min':'')+'</strong><p>'+esc(s.selection||s.desc)+'</p>';root.append(cur);
+  const chooser=document.createElement('label');chooser.className='small';chooser.textContent='Jump to activity ';const select=document.createElement('select');select.className='field';select.setAttribute('aria-label','Jump to activity');stages.forEach(x=>{const o=document.createElement('option');o.value=x.id;o.textContent=x.label;select.append(o)});select.value=s.id;select.onchange=()=>journeyGo(select.value);chooser.append(select);root.append(chooser)
+ }
+ host.prepend(root);
+ const allChildren=Array.from(host.children).filter(x=>x!==root&&x!==header);
+ if(isLesson){
+  allChildren.forEach(n=>{
+   if(n.id==='learning'||n.id==='lesson-vocabulary'||n.id==='lesson-grammar'||n.classList.contains('app-day-notes-title'))journeyTag(n,'learn');
+   else if(n.id==='daily-story')journeyTag(n,'listen');
+   else if(n.classList.contains('practice')&&n.querySelector('h3')&&/adjectifs|connecteur/.test(n.querySelector('h3').textContent))journeyTag(n,'learn');
+   else journeyTag(n,'reference');
+  });
+  // The previous notes toggle and direct shortcuts are retained in full notes mode.
+  if(focus){const learning=host.querySelector('#learning');if(learning)learning.classList.remove('hidden')}
+ }else{
+  allChildren.forEach(n=>{
+   if(n.matches('#stage-flashcards,#stage-recall'))journeyTag(n,'recall');
+   else if(n.matches('#stage-drills,#stage-sentences,#stage-changes,#stage-exit')||n.querySelector('h3')?.textContent.startsWith('Writing ('))journeyTag(n,'practice');
+   else if(n.matches('#stage-oral,#rd-role'))journeyTag(n,'speak');
+   else if(n.matches('#daily-story'))journeyTag(n,'listen');
+   else if(n.matches('.ai-homework,#stage-finish'))journeyTag(n,'finish');
+   else journeyTag(n,'reference');
+  });
+ }
+ allChildren.forEach(n=>{
+  const group=n.dataset.journeyStage;
+  if(overview)n.dataset.journeyHidden='true';
+  else if(focus&&group!==journeyUI.stage&&!(group==='reference'&&n.classList.contains('weekly-practice-nav')))n.dataset.journeyHidden='true';
+ });
+ // Keep week/day navigation available in focus mode without making it dominate the lesson.
+ if(focus&&!isLesson){const nav=host.querySelector('.weekly-practice-nav');if(nav){const details=document.createElement('details');details.className='journey-week-compact';details.innerHTML='<summary>Choose another week or day</summary>';nav.before(details);details.append(nav)}}
+ // Subtle section accents and existing conjugation tables remain available.
+ const vocab=host.querySelector('#lesson-vocabulary');journeyAccent(vocab,'#29956b');journeyAccent(host.querySelector('#lesson-grammar'),'#397bca');
+ host.querySelectorAll('table.conj').forEach(n=>n.classList.add('journey-verb-ref'));
+ host.querySelectorAll('.wp-question-section').forEach(n=>journeyAccent(n,'#8960bd'));
+ journeyAccent(host.querySelector('#stage-oral'),'#d58b38');journeyAccent(host.querySelector('#rd-role'),'#d58b38');journeyAccent(host.querySelector('#daily-story'),'#2795a2');
+ host.querySelectorAll('.practice').forEach(n=>{const h=n.querySelector('h3')?.textContent||'';if(/adjectifs/.test(h))journeyAccent(n,'#29956b');if(/connecteur/.test(h))journeyAccent(n,'#397bca')});
+ // Focus mode shows exactly the selected core questions; all mode retains every exercise.
+ host.querySelectorAll('.wp-question-section,.wp-speaking-section').forEach(sec=>{
+  const kind=sec.id.replace('stage-',''),cards=Array.from(sec.querySelectorAll('.wp-question,.wp-speaking-card'));if(!cards.length)return;
+  const selected=journeySelections(d,kind);
+  cards.forEach((card,i)=>{
+   if(selected&&!selected.includes(i+1)){card.dataset.journeyOptional='true';const label=document.createElement('span');label.className='journey-optional-label';label.textContent='Additional practice';card.prepend(label)}
+   if(kind==='oral'){
+    const hint=Array.from(card.querySelectorAll('p')).find(x=>x.textContent.startsWith('English hint:'));
+    if(hint){const details=document.createElement('details');details.className='journey-hint';details.innerHTML='<summary>Show English hint</summary>';hint.before(details);details.append(hint)}
+    const b=card.querySelector('[data-answer^="oral:"]'),check=card.querySelector('[data-oral-done]');if(b&&check){b.disabled=!check.checked;const note=document.createElement('p');note.className='journey-model-note';note.textContent='Model answer unlocks after you answer aloud.';b.parentElement.before(note);check.addEventListener('change',()=>{b.disabled=!check.checked;if(!check.checked)$('answer_oral_'+i)?.classList.add('hidden')})}
+    const timer=document.createElement('div');timer.className='journey-timer';timer.dataset.journeyTimer=String(i);timer.hidden=true;timer.setAttribute('aria-label','Recording elapsed time');card.querySelector('.record-controls')?.before(timer);
+   }
+  });
+  if(!focus)return;
+  if(sec.dataset.journeyHidden==='true')return;
+  const eligible=()=>cards.filter(c=>journeyUI.extra||!c.dataset.journeyOptional);
+  const qnav=document.createElement('div');qnav.className='journey-qnav';const prev=journeyButton('← Previous question',()=>move(-1));const next=journeyButton('Next question →',()=>move(1));const status=document.createElement('span');status.setAttribute('aria-live','polite');qnav.append(prev,status,next);sec.append(qnav);
+  function paint(){const pool=eligible();let pos=Math.min(Math.max(0,journeyUI.positions[kind]||0),Math.max(0,pool.length-1));journeyUI.positions[kind]=pos;cards.forEach(c=>c.dataset.journeyQuestionHidden=String(c!==pool[pos]));status.textContent=pool.length?'Question '+(pos+1)+' of '+pool.length:'No additional question required';prev.disabled=pos===0;next.disabled=pos>=pool.length-1;qnav.hidden=!pool.length;sec.dataset.journeyHidden=String(!pool.length)}
+  function move(delta){if(recorderState.recorder?.state==='recording'){alert('Stop the recording first.');return}journeyUI.positions[kind]=(journeyUI.positions[kind]||0)+delta;paint()}
+  paint();
+ });
+ if(focus&&!isLesson&&['recall','practice','speak'].includes(journeyUI.stage)&&host.querySelector('[data-journey-optional]')){
+  const extra=journeyButton(journeyUI.extra?'Hide additional practice':'Show additional practice (optional)',()=>{if(recorderState.recorder?.state==='recording')return;journeyUI.extra=!journeyUI.extra;journeyUI.positions={};render()});extra.classList.add('journey-extra-toggle');root.append(extra)
+ }
+ if(focus){
+  const idx=stages.findIndex(x=>x.id===journeyUI.stage),s=stages[idx],next=stages[idx+1];
+  const controls=document.createElement('div');controls.className='journey-root journey-controls';controls.setAttribute('aria-label','Activity navigation');
+  const prev=journeyButton('← Previous',()=>idx>0?journeyGo(stages[idx-1].id):journeyGo('learn','overview'));
+  const label=document.createElement('span');label.className='journey-counter';label.textContent=(idx+1)+' / '+stages.length;
+  const proceed=journeyButton(next?'Mark done & continue →':'Back to learning journey',()=>{if(recorderState.recorder?.state==='recording'){alert('Stop the recording first.');return}if(next){journeyMark(s.id);journeyGo(next.id)}else journeyGo('learn','overview')},true);controls.append(prev,label,proceed);host.append(controls)
+ }
+ // Existing jump shortcuts continue to work in workbook mode; in focus mode they select the stage.
+ if(focus)host.querySelectorAll('[data-practice-step]').forEach(b=>b.onclick=()=>{const target=b.dataset.practiceStep;journeyGo(target==='stage-flashcards'?'recall':target==='stage-oral'?'speak':target==='story'?'listen':target==='stage-finish'?'finish':'practice')});
+ journeyTimerUpdate();
+}
+const journeyBaseBind=bind;
+bind=function(){journeyBaseBind();journeyEnhance()};
 
 init();
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
