@@ -515,6 +515,7 @@ html[data-theme="dark"] .app-home .app-quick-myresults .app-quick-symbol{backgro
 .journey-optional p{margin:8px 0 0;line-height:1.55}.journey-current{border-left:4px solid var(--j-blue);background:var(--j-soft);padding:13px 15px;border-radius:12px;margin:12px 0}.journey-current p{margin:5px 0 0;line-height:1.55;color:var(--j-muted)}
 .journey-controls{position:sticky;bottom:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:var(--j-bg);border:1px solid var(--j-line);border-radius:15px;padding:10px;margin-top:15px;box-shadow:0 -4px 22px #20374a13}
 .journey-controls .primary{flex:1}.journey-controls .journey-counter{font-size:.78rem;color:var(--j-muted);font-weight:700}
+.journey-controls[hidden],.journey-timer[hidden]{display:none!important}
 .journey-scope [data-journey-hidden=true]{display:none!important}.journey-scope [data-journey-question-hidden=true]{display:none!important}
 .journey-scope .journey-accent{border-left:4px solid var(--accent,#397bca)!important}
 .journey-scope .journey-accent h3{line-height:1.35}.journey-scope .journey-verb-ref{border-radius:13px;overflow:hidden;margin-bottom:16px}.journey-scope .journey-verb-ref td:first-child{font-weight:700}.journey-scope .journey-verb-ref td:last-child{text-align:right}
@@ -927,7 +928,7 @@ bind=function(){legacyBind();document.querySelectorAll('[data-rd-open-listen]').
 
 
 /* Guided journey UI, layered over the existing lesson renderers. */
-const journeyUI={key:'',mode:'overview',stage:'recall',extra:false,positions:{},recordStart:0};
+const journeyUI={key:'',mode:'overview',stage:'recall',extra:false,positions:{},questionGroup:'',recordStart:0};
 const journeySpec={
  recall:{label:'Revise',icon:'vocab',color:'#20845d',desc:'Active recall and previous mistakes'},
  learn:{label:'Learn',icon:'lessons',color:'#3478c8',desc:'Verbs, vocabulary and grammar'},
@@ -938,8 +939,8 @@ const journeySpec={
 };
 function journeyKey(){return week().id+':'+displayDayNumber(week(),state.day)}
 function journeyStorageKey(){let uid='guest';try{uid=localStorage.getItem('classroom_active_uid')||'guest'}catch{}return 'classroom_journey_ui_v1:'+uid+':'+journeyKey()}
-function journeyRead(){try{return JSON.parse(localStorage.getItem(journeyStorageKey())||'{}')||{}}catch{return {}}}
-function journeyWrite(data){try{localStorage.setItem(journeyStorageKey(),JSON.stringify(data))}catch{}}
+function journeyRead(){try{return JSON.parse(getForWeek(week(),state.day,'journeyStages')||localStorage.getItem(journeyStorageKey())||'{}')||{}}catch{return {}}}
+function journeyWrite(data){setForWeek(week(),state.day,'journeyStages',JSON.stringify(data))}
 function journeyStages(d){
  const story=!!d.listening||!!state.storiesData?.days?.some(x=>x.day===displayDayNumber(week(),state.day));
  const hasLearn=!!(d.explanation||d.vocab?.length||d.verbs?.length||d.conjugations?.length||d.fixed?.length);
@@ -958,6 +959,7 @@ function journeySelections(d,kind){
 }
 function journeyGo(id,mode='focus'){
  if(recorderState.recorder?.state==='recording'){alert('Stop the current recording before changing activities.');return}
+ if(journeyUI.stage!==id){journeyUI.questionGroup='';journeyUI.positions={};if(id==='recall'){const n=displayDayNumber(week(),state.day);state.cardIndex=n===24?2:0;state.cardFlipped=false}}
  journeyUI.mode=mode;journeyUI.stage=id;journeyUI.extra=false;
  const target=id==='learn'||mode==='overview'?'lessons':'practice';
  state.section=target;state.showLesson=true;render();window.scrollTo({top:0,behavior:'instant'});
@@ -974,8 +976,8 @@ function journeyEnhance(){
  main.classList.remove('journey-scope','journey-focus');
  if(!state.weeks.length||!['lessons','practice'].includes(state.section)||!released(day())){journeyUI.key='';return}
  const d=day(),isLesson=state.section==='lessons',assessment=rdAssessment(d),key=journeyKey();
- if(journeyUI.key!==key){journeyUI.key=key;journeyUI.mode=isLesson?'overview':'all';journeyUI.stage='recall';journeyUI.extra=false;journeyUI.positions={}}
- if(assessment){const head=main.querySelector('.app-day-head');if(head)head.classList.add('journey-assessment-head');main.classList.add('journey-scope');main.querySelectorAll('.practice').forEach(n=>journeyAccent(n,'#397bca'));return}
+ if(journeyUI.key!==key){journeyUI.key=key;journeyUI.mode=isLesson?'overview':'all';journeyUI.stage='recall';journeyUI.extra=false;journeyUI.positions={};journeyUI.questionGroup=''}
+ if(assessment){journeyAssessment(main,d);return}
  const panelEl=main.querySelector(':scope > .panel');if(!panelEl)return;
  const host=isLesson?(panelEl.querySelector('.app-day-screen')||panelEl):panelEl;
  main.classList.add('journey-scope');
@@ -1065,6 +1067,7 @@ function journeyEnhance(){
   function move(delta){if(recorderState.recorder?.state==='recording'){alert('Stop the recording first.');return}journeyUI.positions[kind]=(journeyUI.positions[kind]||0)+delta;paint()}
   paint();
  });
+ if(focus&&!isLesson&&journeyUI.stage==='practice')journeyQuestionGroups(host,root);
  if(focus&&!isLesson&&['recall','practice','speak'].includes(journeyUI.stage)&&host.querySelector('[data-journey-optional]')){
   const extra=journeyButton(journeyUI.extra?'Hide additional practice':'Show additional practice (optional)',()=>{if(recorderState.recorder?.state==='recording')return;journeyUI.extra=!journeyUI.extra;journeyUI.positions={};render()});extra.classList.add('journey-extra-toggle');root.append(extra)
  }
@@ -1077,8 +1080,46 @@ function journeyEnhance(){
  }
  // Existing jump shortcuts continue to work in workbook mode; in focus mode they select the stage.
  if(focus)host.querySelectorAll('[data-practice-step]').forEach(b=>b.onclick=()=>{const target=b.dataset.practiceStep;journeyGo(target==='stage-flashcards'?'recall':target==='stage-oral'?'speak':target==='story'?'listen':target==='stage-finish'?'finish':'practice')});
+ if(redesigned(d)){const finish=host.querySelector('.wp-finish-complete p.small');if(finish)finish.textContent='Mark the day complete after the required activities and corrections. Additional practice is optional.'}
  journeyTimerUpdate();
 }
+
+function journeyQuestionGroups(host,root){
+ const sections=Array.from(host.querySelectorAll('#stage-drills,#stage-sentences,#stage-changes,#stage-exit')).filter(n=>n.dataset.journeyHidden!=='true');
+ if(!sections.length)return;
+ if(!sections.some(n=>n.id===journeyUI.questionGroup))journeyUI.questionGroup=sections[0].id;
+ const nav=document.createElement('div');nav.className='journey-toolbar';nav.setAttribute('aria-label','Exercise categories');
+ const tabs=[];
+ function show(id){journeyUI.questionGroup=id;sections.forEach(n=>n.dataset.journeyHidden=String(n.id!==id));tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.group===id)))}
+ const labels={'stage-drills':'Verb practice','stage-sentences':'Sentence building','stage-changes':'Transformations','stage-exit':'Original sentences'};
+ sections.forEach(n=>{const b=journeyButton(labels[n.id]||'Exercises',()=>show(n.id));b.dataset.group=n.id;nav.append(b);tabs.push(b)});
+ // Let Next continue to the first question in the next exercise category.
+ sections.forEach((n,i)=>{const qnav=n.querySelector('.journey-qnav');if(!qnav)return;const buttons=qnav.querySelectorAll('button');if(i>0){const b=journeyButton('← Previous section',()=>show(sections[i-1].id));qnav.prepend(b)}if(i<sections.length-1){const b=journeyButton('Next section →',()=>show(sections[i+1].id));qnav.append(b)}});
+ root.append(nav);show(journeyUI.questionGroup);
+}
+function journeyAssessment(main,d){
+ main.classList.add('journey-scope');const host=main.querySelector(':scope > .panel');if(!host)return;
+ const head=host.querySelector('.app-day-head'),parts=Array.from(host.querySelectorAll(':scope > .practice'));
+ if(!head)return;
+ head.classList.add('journey-assessment-head');
+ const root=document.createElement('section');root.className='journey-root';root.setAttribute('aria-label','Assessment navigation');
+ root.innerHTML='<div class="journey-hero"><div class="journey-kicker"><span>'+esc(week().title)+' · DAY '+displayDayNumber(week(),state.day)+'</span><span>'+d.assessment.durationMinutes+' min · '+d.assessment.totalMarks+' marks</span></div><h2>'+esc(d.title)+'</h2><p>Closed notes · Follow your teacher’s assessment instructions.</p></div>';
+ head.dataset.journeyHidden='true';host.prepend(root);
+ const list=parts.filter(n=>d.assessment.sections.some(s=>n.querySelector('h3')?.textContent.startsWith(s.name)));
+ list.forEach(n=>journeyAccent(n,'#397bca'));
+ const nav=document.createElement('div');nav.className='journey-toolbar';
+ const all=journeyButton('All assessment sections',()=>setMode(false));const focus=journeyButton('Focus mode',()=>setMode(true));nav.append(all,focus);root.append(nav);
+ const select=document.createElement('select');select.className='field';select.setAttribute('aria-label','Jump to assessment section');
+ list.forEach((n,i)=>{const opt=document.createElement('option');opt.value=String(i);opt.textContent=n.querySelector('h3').textContent;select.append(opt)});
+ root.append(select);
+ const controls=document.createElement('div');controls.className='journey-root journey-controls';const previous=journeyButton('← Previous',()=>go(pos-1));const status=document.createElement('span');status.className='journey-counter';const next=journeyButton('Next section →',()=>go(pos+1),true);controls.append(previous,status,next);host.append(controls);
+ let pos=0,focused=false;
+ function go(i){pos=Math.max(0,Math.min(list.length-1,i));select.value=String(pos);if(focused)paint();else list[pos]?.scrollIntoView({block:'start',behavior:'smooth'})}
+ function paint(){list.forEach((n,i)=>n.dataset.journeyHidden=String(focused&&i!==pos));status.textContent=(pos+1)+' / '+list.length;previous.disabled=pos===0;next.disabled=pos===list.length-1}
+ function setMode(value){focused=value;all.setAttribute('aria-pressed',String(!value));focus.setAttribute('aria-pressed',String(value));controls.hidden=!value;paint()}
+ select.onchange=()=>go(Number(select.value));setMode(false);
+}
+
 const journeyBaseBind=bind;
 bind=function(){journeyBaseBind();journeyEnhance()};
 
