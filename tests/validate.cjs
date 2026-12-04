@@ -88,7 +88,10 @@ test('student experience upgrades are connected without changing source lessons'
   assert.match(html,/mobile-learning-nav/);
   assert.match(html,/function practiceRoadmap/);
   assert.match(html,/frenchportal_v2_saved_words/);
-  assert.match(html,/function weeklyRevisionView/);
+  assert.match(html,/function dailyScheduledRecall/);
+  assert.match(html,/function dailyRecallPlan/);
+  assert.doesNotMatch(html,/data-learning-revision/);
+  assert.doesNotMatch(html,/function weeklyRevisionView/);
   assert.match(html,/frenchportal_v2_story_/);
   assert.match(html,/function restoreCurrentView/);
   const stories=JSON.parse(read('stories.json'));
