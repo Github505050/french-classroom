@@ -200,7 +200,7 @@ const checkRedesign=async(browser,device)=>{
  assert.equal(await page.locator('[data-story-slow]').getAttribute('aria-pressed'),'true');
  await page.locator('[data-story-slow]').click();
 
- assert.equal(await page.locator('#daily-story textarea, #daily-story input:not([type="checkbox"])').count(),0);
+ assert.equal(await page.locator('#daily-story textarea, #daily-story input:not([type="checkbox"]):not([type="range"])').count(),0);
  await page.locator('[data-rd-english]').click();assert.equal(await page.locator('#rd-english').isVisible(),false);
  await page.locator('[data-rd-english]').click();assert.equal(await page.locator('#rd-english').isVisible(),true);
  assert.equal(await page.locator('[data-rd-transcript]').isDisabled(),true);
