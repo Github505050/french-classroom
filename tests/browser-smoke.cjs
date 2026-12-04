@@ -133,6 +133,9 @@ await page.locator('#daily-story').waitFor();
 const storyWord=page.locator('.story-word').first();
 await storyWord.click();
 await page.locator('#story-lookup button').last().click();
+// The current story lookup pronounces words; it no longer includes a save button.
+// Seed a pre-existing notebook entry to verify compatibility with saved vocabulary.
+await page.evaluate(()=>localStorage.setItem('frenchportal_v2_saved_words',JSON.stringify([{fr:'maison',en:'house'}])));
 await page.locator('#story-writing').fill('Je comprends cette histoire.');
 assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v2_story_week1_day5_writing')),'Je comprends cette histoire.');
 const lessonHash=await page.evaluate(()=>location.hash);
@@ -187,7 +190,7 @@ await page.screenshot({path:path.join(shots,'student-'+device+'.png'),fullPage:t
  });
  assert.match(appearance.gradient,/linear-gradient/,'Home hero must remain styled when external CSS fails');
  assert.ok(appearance.ringWidth>60,'Home progress ring must remain styled without external CSS');
- assert.equal(appearance.tools,5,'All five app study areas must remain present');
+ assert.equal(appearance.tools,4,'All four current quick-practice shortcuts must remain present');
  assert.ok(await fallback.evaluate(()=>!!document.querySelector('link[href*="app-mobile.css"]')),'App stylesheet must be referenced');
  await fallback.screenshot({path:path.join(shots,'home-css-fallback-'+device+'.png'),fullPage:true});
  await fallback.close();
@@ -274,6 +277,10 @@ const checkRedesign=async(browser,device)=>{
  assert.equal(await page.locator('#response_drills_1').isVisible(),true);
  await page.locator('[data-practice-day="6"]').click();
  assert.match(await page.locator('#main').innerText(),/Week 5 — Day 35 cumulative assessment/);
+ await page.getByRole('button',{name:'Focus mode',exact:true}).click();
+ assert.equal(await page.locator('select[aria-label="Jump to assessment section"]').count(),1);
+ await page.getByRole('button',{name:'Next section →',exact:true}).click();
+ await page.getByRole('button',{name:'All assessment sections',exact:true}).click();
  assert.match(await page.locator('#ai-prompt-manual').inputValue(),/WRITTEN SUBTOTAL: X \/ 30/);
  assert.match(await page.locator('#ai-prompt-manual').inputValue(),/origin and the item received/);
  assert.equal(await page.locator('[data-answer]').count(),0);
