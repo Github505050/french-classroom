@@ -89,3 +89,8 @@ Commit the file to publish it on GitHub Pages. Students see only active entries 
 - Teacher student-profile presentation, Week 1 and Week 2 navigation, story writing persistence, refresh continuity, personal vocabulary and mobile overflow checks.
 
 Browser smoke tests are not a substitute for signed-in Firebase/Firestore end-to-end tests. Check GitHub Actions results before treating a release as verified.
+
+### Personalized revision and progress safety
+The daily journey is unchanged. My Progress → Revision schedules checked answers at 1, 3, 7, 14 and 30 days; model mismatches are not teacher-confirmed errors. Vocabulary may be saved from daily word lists and story definitions. The teacher profile includes collapsed exact-match learning insights, not CEFR ratings.
+
+Progress sync uses a transaction and per-key three-way merge inside the existing Firestore progress document. Non-overlapping changes merge; same-key conflicts keep the cloud value and preserve both versions in an account-specific local recovery export. Firebase rules must be verified/deployed separately. Test with two real accounts/devices before relying on conflict recovery. DOB is optional for new signups. No private audio storage or teacher-comment backend is introduced.

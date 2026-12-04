@@ -233,6 +233,13 @@ const checkRedesign=async(browser,device)=>{
  assert.match(await page.locator('#stage-drills [data-daily-counter]').innerText(),/0 \/ 6 answered/);
  await page.locator('#response_drills_0').fill('prenons');
  assert.match(await page.locator('#stage-drills [data-daily-counter]').innerText(),/1 \/ 6 answered/);
+ await page.locator('#response_drills_0').fill('incorrect');
+ await page.locator('[data-validate="drills:0"]').click();
+ assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('frenchportal_v2_learning_week4_day2_drills_0')).outcome),'review');
+ await page.locator('#response_drills_0').fill('prenons');
+ await page.locator('[data-validate="drills:0"]').click();
+ assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('frenchportal_v2_learning_week4_day2_drills_0')).outcome),'match');
+
 
  assert.equal(await page.locator('#stage-sentences .wp-question:visible').count(),6);
  assert.equal(await page.locator('#stage-changes .wp-question:visible').count(),8);

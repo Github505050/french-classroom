@@ -141,6 +141,8 @@
   function detail(){
     var r=records.find(function(x){return x.uid===state.selected});
     if(!r)return '<div class="tp-card">Student record unavailable. <button type="button" class="tp-link" data-tp-tab="students">Back to students</button></div>';
+    var source=sourceRows.find(function(x){return x.uid===r.uid}),entries=source?.entries||{},checks=Object.entries(entries).filter(function(x){return /^frenchportal_v2_learning_/.test(x[0])}).map(function(x){try{return {key:x[0],record:JSON.parse(x[1])}}catch{return null}}).filter(function(x){return x&&x.record?.checkedAt});
+    var insights='<details class="tp-card"><summary>Learning insights · '+checks.length+' checked questions</summary><p class="tp-faint">Latest exact matches, not teacher-certified marks. Oral and listening participation does not establish proficiency.</p>'+[['Recall','recall'],['Verb / grammar','drills'],['Sentence building','sentences'],['Transformations','changes']].map(function(pair){var selected=checks.filter(function(x){return x.key.includes('_'+pair[1]+'_')});return '<p>'+E(pair[0])+': <strong>'+(selected.length?selected.filter(function(x){return x.record.outcome==='match'}).length+' / '+selected.length+' matched':'Not checked yet')+'</strong></p>'}).join('')+'</details>';
     var foundation=r.foundation.map(function(d){
       return '<div class="tp-lesson '+(d.done?'is-done':'')+'"><span class="tp-lesson-index">'+d.day+'</span><div class="tp-lesson-info"><strong>'+E(d.title)+'</strong><small>'+E(d.total==null?d.answered+' answers saved':d.answered+' / '+d.total+' responses saved · '+d.correct+' correct')+'</small></div><span class="tp-chip '+(d.done?'active':'muted')+'">'+(d.done?'Completed':'Not complete')+'</span></div>';
     }).join('');
@@ -159,7 +161,7 @@
     '<div class="tp-metrics">'+metric('Completed lessons',r.completed,'Out of '+r.possible+' Foundation + Weekly','✓')+
     metric('Foundation progress',r.foundationDone+'/14','Two beginner weeks','✦')+metric('Recorded scores',r.scored,'Student-entered results','▤')+
     metric('Weighted average',r.average===null?'—':r.average+'%',r.average===null?'No scores recorded':'Across recorded scores','◫')+'</div>'+
-    '<section class="tp-card"><div class="tp-section-head"><div><h3>French Foundations</h3><p>Days 1–14 · Foundation Week 1 and 2</p></div><span class="tp-emphasis">'+r.foundationDone+' / 14</span></div>'+
+    insights+'<section class="tp-card"><div class="tp-section-head"><div><h3>French Foundations</h3><p>Days 1–14 · Foundation Week 1 and 2</p></div><span class="tp-emphasis">'+r.foundationDone+' / 14</span></div>'+
     progressBar(r.foundationDone,14)+'<div class="tp-lesson-grid">'+foundation+'</div></section>'+weekly;
   }
   function render(){
