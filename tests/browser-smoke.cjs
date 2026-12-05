@@ -11,7 +11,30 @@ const check=async(browser,device)=>{
  await page.route(url=>url.origin===new URL(base).origin&&url.pathname==='/firebase-auth.js',route=>route.fulfill({status:200,contentType:'text/javascript',body:'/* isolated UI smoke test */'}));
  page.on('pageerror',error=>errors.push(error.message));
  await page.goto(base,{waitUntil:'domcontentloaded'});
+ await page.locator('#auth-loading').waitFor({state:'visible'});
+ assert.equal(await page.locator('.startup-tower path[pathLength="1"]').count(),2);
+ assert.match(await page.locator('#startup-status').innerText(),/Checking your account/);
+ assert.equal(await page.locator('#startup-retry').isVisible(),false);
+ assert.equal(await page.locator('#auth-gate').isVisible(),false);
+ await page.emulateMedia({reducedMotion:'reduce'});
+ assert.equal(await page.locator('.startup-tower path').first().evaluate(el=>getComputedStyle(el).strokeDashoffset),'0px');
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ await page.screenshot({path:path.join(shots,'startup-'+device+'.png'),fullPage:false});
+
  await page.waitForFunction(()=>window.classroomTeacherPortal && window.classroomFoundationOutline && window.classroomGetSyllabus()?.length>=5,{timeout:20000});
+ await page.waitForFunction(()=>!document.body.classList.contains('startup-lessons'));
+ // When auth resolves without a signed-in user, show the existing sign-in form immediately.
+ await page.evaluate(()=>document.body.classList.remove('auth-checking'));
+ await page.locator('#auth-loading').waitFor({state:'hidden'});
+ assert.equal(await page.locator('#auth-gate').isVisible(),true);
+ // If authenticated while lessons are still loading, only the startup screen is shown.
+ await page.evaluate(()=>{document.body.classList.remove('classroom-locked');document.body.classList.add('startup-lessons')});
+ await page.locator('#auth-loading').waitFor({state:'visible'});
+ assert.doesNotMatch(await page.locator('#startup-status').innerText(),/Checking your account/);
+ await page.evaluate(()=>document.body.classList.remove('startup-lessons'));
+ await page.locator('#auth-loading').waitFor({state:'hidden'});
+ assert.equal(await page.locator('#auth-loading').evaluate(el=>getComputedStyle(el).pointerEvents),'none');
+
  await page.evaluate(()=>{
    document.body.classList.remove('classroom-locked','auth-checking');
    window.classroomTeacherDashboard=()=>window.classroomTeacherPortal.render();
@@ -45,6 +68,7 @@ const check=async(browser,device)=>{
  assert.match(await page.locator('#teacher-portal').innerText(),/Student directory/);
  await page.evaluate(()=>{window.classroomSetTeacherRole(false);window.classroomSetSection('home')});
  assert.ok(await page.locator('.classroom-home').count()>0,'Student home should remain available');
+ assert.equal(await page.locator('#auth-loading').isVisible(),false,'Startup does not replay during menu navigation');
  assert.equal(await page.locator('#navigation [data-section="teacher"]').count(),0);
  assert.equal(await page.locator('#navigation .navbtn[data-nav-tone]').count(),7);
  assert.equal(await page.locator('#navigation .classroom-nav-icon svg').count(),7);
