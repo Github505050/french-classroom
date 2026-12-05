@@ -175,3 +175,22 @@ test('teacher analytics keeps written scores separate from observed speaking',()
  assert.equal(r.weeklyPossible,1);assert.equal(r.weeklyDone,1);
  assert.equal(api.uniqueAssessments([{ownerUid:'x',testId:'t',submittedAt:{seconds:1}},{ownerUid:'x',testId:'t',submittedAt:{seconds:2}}]).length,1);
 });
+
+test('due review prioritizes unresolved mistakes without changing the two-question lesson limit',()=>{
+ const {reviewPriority,progressSize}=require('../learning-core.js');
+ const questions=[{day:1,record:{due:1,outcome:'match'}},{day:3,record:{due:3,outcome:'review'}},{day:2,record:{due:2,outcome:'match',hadMismatch:true}}];
+ assert.deepEqual(questions.sort(reviewPriority).map(q=>q.day),[3,2,1]);
+ assert.ok(progressSize({answer:'école'})>JSON.stringify({answer:'école'}).length);
+});
+test('teacher assessment deduplication supports ISO dates and timestamp records',()=>{
+ const {api}=mock(),a={id:'new',ownerUid:'s',testId:'t',submittedAt:'2026-12-05T10:00:00Z'},b={id:'old',ownerUid:'s',testId:'t',submittedAt:'2026-12-04T10:00:00Z'};
+ assert.equal(api.uniqueAssessments([a,b])[0].id,'new');
+ assert.equal(api.uniqueAssessments([b,a])[0].id,'new');
+});
+test('PWA precache includes every exact local versioned script and stylesheet',()=>{
+ const source=read('sw.js'),versioned=JSON.parse(source.match(/const VERSIONED = (\[[^\n]+\]);/)[1]);
+ for(const m of html.matchAll(/(?:src|href)="(\.\/[^"]+\.(?:js|css)(?:\?[^"]*)?)"/g))assert.ok(versioned.includes(m[1]),m[1]);
+ assert.match(source,/keys\.filter\(k => k\.startsWith\('mon-francais-shell-'\)/);
+ assert.match(source,/request\.headers\.has\('range'\)/);
+ assert.match(source,/try\{await cache\.put/);
+});

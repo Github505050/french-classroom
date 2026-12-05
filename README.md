@@ -4,6 +4,15 @@ A mobile-friendly French classroom with student learning and a **teacher reporti
 
 **Website:** https://github505050.github.io/french-classroom/
 
+## Current release notes (December 2026)
+
+- The daily journey contains required and optional activities; clicking Next records participation, not demonstrated mastery.
+- Assessments accept notebook photos and teacher-published corrections through the separate Supabase service. Daily speaking clips are local until downloaded; they are not submitted automatically.
+- The teacher portal has five tabs, separate Foundation and weekly progress, collapsible histories, published assessment analytics and downloadable text/printable HTML reports. Report notes are not student assignments.
+- The service worker pre-caches exact versioned shell resources and all configured weekly files. Offline authentication still depends on the Firebase SDK and connection/session state; do not promise full offline launch.
+- Account deletion removes Firebase identity, profile and progress plus account-specific local copies on this device. Supabase assessments and other devices are not erased by that action; agree on retention/removal with the teacher first.
+- Before production expansion, verify deployed database permissions and implement a documented cross-system retention/deletion workflow, paginated assessment retrieval, and per-week progress storage.
+
 ## Student experience
 - Email/password account with email verification, profile, and password reset.
 - **French Foundations:** 14 pronunciation-first lessons split into two selectable weeks. Completion and practice answers are saved.
@@ -42,7 +51,7 @@ Browser smoke tests use **simulated teacher access and sample records**. They ar
 For local preview, serve the repository root with python -m http.server 8000 and visit http://localhost:8000. Firebase sign-in also requires the local hostname to be authorized.
 
 ## Limitations
-The site cannot independently grade handwritten work, upload notebook photos to teachers or guarantee speech audio on every device. Daily written scores are student-entered after external feedback.
+The site cannot independently grade handwritten work or guarantee speech audio on every device. Notebook-photo assessment uploads use the protected Supabase service. Daily written scores are student-entered after external feedback.
 
 
 ## Classroom experience upgrade

@@ -12,5 +12,8 @@
  }
  function initialReview(now=Date.now()){return {stage:0,anchor:now,due:now+DAY}}
  function afterReview(previous,good,now=Date.now()){const stage=good?Math.min((previous?.stage??-1)+1,intervals.length):-1,anchor=good&&previous?.stage>=0?previous.anchor||now:now;return {stage,anchor,due:stage>=intervals.length?null:good?Math.max(now+DAY,anchor+intervals[stage]*DAY):now+DAY}}
- const api={mergeProgress,initialReview,afterReview,intervals};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.classroomLearning=api;
+ // Repeated mismatches take precedence among due questions; age breaks ties.
+ function reviewPriority(a,b){const severity=q=>q.record?.outcome==='review'?2:q.record?.hadMismatch||q.legacy==='again'?1:0;return severity(b)-severity(a)||(a.record?.due||0)-(b.record?.due||0)||a.day-b.day}
+ function progressSize(entries){return new TextEncoder().encode(JSON.stringify(entries||{})).length}
+ const api={mergeProgress,initialReview,afterReview,intervals,reviewPriority,progressSize};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.classroomLearning=api;
 })(globalThis);

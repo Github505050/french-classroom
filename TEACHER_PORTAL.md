@@ -14,6 +14,13 @@ Use the teacher account registered in Firebase Authentication. Create a separate
 
 **Export CSV:** Overview offers a read-only CSV export of roster and summary progress. The export does not include birth dates or full student answers. Treat exported files as confidential.
 
+## Current dashboard and privacy notes
+
+- Foundation completion and weekly completion are displayed separately. Self-reported daily scores are not published assessment grades.
+- Published section marks are evidence for the relevant assessed skill, not inferred CEFR proficiency. The current teacher endpoint returns at most 200 submissions; when that boundary is reached, reports disclose that earlier results may be missing.
+- Individual report comments and learning targets are temporary teacher-side notes for export. Download text or printable HTML; open the HTML locally and use Print to save a PDF. These files contain private student information.
+- The account deletion UI explicitly distinguishes Firebase deletion from retained Supabase assessment records. Do not delete live educational records without an authorized retention/deletion decision. Test production rules with separate test accounts, not real student data.
+
 ## Interpretation
 - A completed lesson means the student selected the completion button. It is not automatically proof of proficiency.
 - Written scores are self-reported by students following feedback from an external checker. They are not verified or editable from the teacher portal.
