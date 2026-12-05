@@ -48,9 +48,23 @@ const check=async(browser,device)=>{
  assert.equal(await page.locator('#navigation [data-section="teacher"]').count(),0);
  assert.equal(await page.locator('#navigation .navbtn[data-nav-tone]').count(),7);
  assert.equal(await page.locator('#navigation .classroom-nav-icon svg').count(),7);
+ const colors=await page.locator('#navigation .navbtn:not(.active) .classroom-nav-icon').evaluateAll(els=>els.map(el=>getComputedStyle(el).backgroundColor));
+ assert.equal(new Set(colors).size,6,'All inactive navigation icons have different rendered colors');
+ assert.equal(await page.locator('#foundations-nav .classroom-nav-icon').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(108, 57, 157)');
+ assert.equal(await page.locator('#navigation [data-section="lessons"] .classroom-nav-icon').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(23, 109, 85)');
+ assert.equal(await page.locator('#navigation .classroom-nav-label').first().evaluate(el=>getComputedStyle(el).overflowWrap),'normal');
+
  assert.equal(await page.locator('#navigation [data-section="home"]').getAttribute('aria-current'),'page');
  if(!isMobile){
    assert.equal(await page.locator('#navigation').isVisible(),true);
+   for(const width of [1365,1024]){
+     await page.setViewportSize({width,height:768});
+     const metrics=await page.locator('#navigation .classroom-nav-label').evaluateAll(els=>els.map(el=>({label:el.textContent,scroll:el.scrollWidth,width:el.clientWidth,wordBreak:getComputedStyle(el).wordBreak})));
+     assert.ok(metrics.every(m=>m.scroll<=m.width+1&&m.wordBreak==='normal'),'Sidebar labels must fit without splitting: '+JSON.stringify(metrics));
+   }
+   await page.setViewportSize({width:1365,height:768});
+   await page.screenshot({path:path.join(shots,'sidebar-desktop.png'),fullPage:false});
+
    await page.locator('#navigation [data-section="listening"]').click();
    assert.equal(await page.locator('#navigation [data-section="listening"]').getAttribute('aria-current'),'page');
    await page.locator('#navigation [data-section="lessons"]').click();
