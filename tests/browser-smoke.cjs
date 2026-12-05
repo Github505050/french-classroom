@@ -29,6 +29,8 @@ const check=async(browser,device)=>{
  });
  await page.locator('#teacher-portal').waitFor();
  assert.match(await page.locator('#teacher-portal').innerText(),/Teacher workspace/);
+ assert.equal(await page.locator('#navigation [data-section="teacher"] .classroom-nav-icon svg').count(),1);
+ assert.equal(await page.locator('#navigation [data-section="teacher"]').getAttribute('aria-current'),'page');
  assert.match(await page.locator('#teacher-portal').innerText(),/Student profiles|Students/);
  await page.screenshot({path:path.join(shots,'teacher-'+device+'.png'),fullPage:true});
  await page.locator('[data-tp-tab="students"]').first().click();
@@ -43,6 +45,19 @@ const check=async(browser,device)=>{
  assert.match(await page.locator('#teacher-portal').innerText(),/Student directory/);
  await page.evaluate(()=>{window.classroomSetTeacherRole(false);window.classroomSetSection('home')});
  assert.ok(await page.locator('.classroom-home').count()>0,'Student home should remain available');
+ assert.equal(await page.locator('#navigation [data-section="teacher"]').count(),0);
+ assert.equal(await page.locator('#navigation .navbtn[data-nav-tone]').count(),7);
+ assert.equal(await page.locator('#navigation .classroom-nav-icon svg').count(),7);
+ assert.equal(await page.locator('#navigation [data-section="home"]').getAttribute('aria-current'),'page');
+ if(!isMobile){
+   assert.equal(await page.locator('#navigation').isVisible(),true);
+   await page.locator('#navigation [data-section="listening"]').click();
+   assert.equal(await page.locator('#navigation [data-section="listening"]').getAttribute('aria-current'),'page');
+   await page.locator('#navigation [data-section="lessons"]').click();
+   assert.equal(await page.locator('#navigation [data-section="lessons"]').getAttribute('aria-current'),'page');
+   await page.locator('#navigation [data-section="home"]').click();
+ }
+
  assert.equal(await page.locator('.classroom-ring').count(),1,'Weekly progress dial should appear');
  assert.equal(await page.locator('.app-quick-item').count(),4,'Home should have its four current learning shortcuts');
  assert.equal(await page.locator('[data-learning-revision],.learning-due').count(),0);
@@ -70,6 +85,7 @@ const check=async(browser,device)=>{
  }
  await page.locator('[data-go="foundations"]').first().click();
  await page.locator('#foundation-week-select').waitFor();
+ assert.equal(await page.locator('#foundations-nav').getAttribute('aria-current'),'page');
  await page.locator('#foundation-week-select').selectOption('1');
  assert.match(await page.locator('#foundation-lesson').innerText(),/DAY 8/);
  await page.locator('#foundation-back-home').click();
