@@ -99,10 +99,23 @@ assert.ok(await page.locator('#journey-body-practice .wp-question:visible').coun
 await page.evaluate(()=>{localStorage.setItem('frenchportal_v2_learning_week1_day1_drills_0',JSON.stringify({stage:0,anchor:Date.now()-86400000,due:Date.now()-1000,outcome:'match',checkedAt:Date.now()-86400000,attempts:1}));window.classroomRefresh()});
 await page.locator('[data-journey-open="recall"]').click();
 assert.equal(await page.locator('#journey-body-recall #daily-scheduled-recall').isVisible(),true);
+assert.equal(await page.locator('#journey-body-recall').evaluate(el=>el.classList.contains('motion-opening')),true);
+const flip=page.locator('#flashcard');
+assert.equal(await flip.getAttribute('aria-pressed'),'false');
+await page.locator('#stage-flashcards .fc-controls [data-card-flip]').click();
+assert.equal(await flip.getAttribute('aria-pressed'),'true');
+assert.equal(await flip.locator('.daily-flip-back').getAttribute('aria-hidden'),'false');
+await flip.click();
+assert.equal(await flip.getAttribute('aria-pressed'),'false');
+await page.emulateMedia({reducedMotion:'reduce'});
+assert.equal(await flip.locator('.daily-flip-inner').evaluate(el=>getComputedStyle(el).transitionDuration),'0s');
+await page.emulateMedia({reducedMotion:'no-preference'});
+
 assert.equal(await page.locator('#daily-scheduled-recall [data-daily-review-key]').count(),1);
 await page.locator('#daily-scheduled-recall textarea').fill('test');
 await page.locator('[data-daily-review-check]').click();
 assert.equal(await page.locator('[data-daily-review-check]').isDisabled(),true);
+assert.equal(await page.locator('#daily-scheduled-recall .validation').evaluate(el=>el.classList.contains('motion-feedback')),true);
 await page.locator('#response_recall_0').fill('test draft in French');
 await page.locator('[data-journey-open="speak"]').click();
 await page.locator('[data-oral-done="0"]').check();
@@ -122,6 +135,12 @@ assert.equal(await page.locator('.wp-finish-card').count(),2);
 await page.locator('#daily-score').fill('3.5');
 await page.locator('[data-save-score]').click();
 assert.equal(await page.locator('#daily-score').inputValue(),'3.5');
+await page.locator('#journey-body-finish [data-complete]').click();
+assert.match(await page.locator('.daily-completion-notice').innerText(),/Day 5 completed/);
+assert.equal(await page.locator('.daily-confetti').count(),1);
+await page.locator('#journey-body-finish [data-complete]').click();
+assert.equal(await page.locator('.daily-completion-notice').count(),0);
+
 await page.reload({waitUntil:'domcontentloaded'});
 await page.waitForFunction(()=>window.classroomGetSyllabus()?.length>=5,{timeout:20000});
 await page.evaluate(()=>{document.body.classList.remove('classroom-locked','auth-checking');const gate=document.getElementById('auth-gate');if(gate){gate.hidden=true;gate.style.display='none'}});
@@ -234,6 +253,7 @@ const checkRedesign=async(browser,device)=>{
  assert.equal(await page.locator('.wp-speaking-card:visible').count(),7);
  assert.equal(await page.locator('.wp-speaking-card').first().locator('[data-record-start]').isVisible(),true);
  assert.equal(await page.locator('.wp-speaking-card').first().locator('[data-record-stop]').isVisible(),false);
+ assert.equal(await page.locator('.wp-speaking-card').first().locator('.daily-waveform').isVisible(),false);
  assert.equal(await page.locator('.wp-speaking-card').first().locator('.journey-timer').innerText(),'00:00');
 
  assert.equal(await page.locator('.wp-speaking-card').first().locator('.journey-hint').count(),1);
