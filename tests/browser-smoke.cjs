@@ -86,7 +86,15 @@ const check=async(browser,device)=>{
 
  assert.equal(await page.locator('.app-quick-item').count(),4);
  assert.equal(await page.locator('.app-stats .app-stat').count(),3,'Streak, weekly, course progress must be shown');
- assert.ok(await page.locator('.app-student-illustration').evaluate(img=>img.complete&&img.naturalWidth>0),'Illustrated student asset must load');
+ assert.equal(await page.locator('.app-student-illustration svg.home-student-svg').count(),1,'Existing student illustration is inline for layer animation');
+ assert.equal(await page.locator('.home-paris-tower path[pathLength="1"]').count(),3);
+ assert.equal(await page.locator('.home-week-journey [data-week-day]').count(),7);
+ assert.equal(await page.locator('.app-home [data-home-count]').count(),3);
+ await page.waitForFunction(()=>[...document.querySelectorAll('[data-home-count]')].every(el=>el.textContent===el.dataset.homeCount+(el.dataset.homeSuffix||'')));
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await page.evaluate(()=>window.classroomRefresh());
+ assert.equal(await page.locator('.home-card-shine').evaluate(el=>getComputedStyle(el).display),'none');
+ await page.emulateMedia({reducedMotion:'no-preference'});
  await page.screenshot({path:path.join(shots,'home-'+device+'.png'),fullPage:true});
  if(isMobile){
    const nav=page.locator('.mobile-learning-nav');
