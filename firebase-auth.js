@@ -11,7 +11,7 @@ const PREFIX=/^(?:frenchportal_v[12]_|french_foundations_v1_)/;
 let user=null,role='student',cloudEnabled=false,writeTimer=null,session=0,students=[],listMessage='Loading students…';
 const html=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const friendly=e=>({'auth/invalid-credential':'Email or password is incorrect.','auth/invalid-email':'Enter a valid email address.','auth/too-many-requests':'Too many attempts. Try again later.','auth/operation-not-allowed':'Enable email/password in Firebase Console.','auth/unauthorized-domain':'Add github505050.github.io to Firebase authorized domains.','permission-denied':'Firestore permission denied. Check the published rules.'}[e?.code]||e?.message||'Something went wrong.');
-const status=s=>{const e=document.getElementById('account-status');if(e)e.textContent=s};
+const status=(s,success=false)=>{const e=document.getElementById('account-status');if(!e)return;e.classList.toggle('profile-success',success);e.textContent=s;if(success){e.classList.remove('profile-feedback-pop');void e.offsetWidth;e.classList.add('profile-feedback-pop')}};
 function entries(){const e={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(PREFIX.test(k))e[k]=localStorage.getItem(k)}return e}
 function clearEntries(){for(const k of Object.keys(entries()))localStorage.removeItem(k)}
 function restoreEntries(e){clearEntries();for(const [k,v] of Object.entries(e||{}))if(PREFIX.test(k)&&typeof v==='string')localStorage.setItem(k,v)}
@@ -60,30 +60,58 @@ form.addEventListener('submit',async e=>{
  }catch(err){freshSignIn=false;gateStatus(friendly(err))}finally{submit.disabled=false}
 });
 if(resend)resend.hidden=true;if(refresh)refresh.hidden=true;
-function show(){modal.hidden=false;modal.classList.remove('hidden');trigger.setAttribute('aria-expanded','true');paint()}
-function hide(){modal.hidden=true;modal.classList.add('hidden');trigger.setAttribute('aria-expanded','false');trigger.focus()}
+
+const profileIcons={camera:'<path d="M4 7h4l2-3h4l2 3h4a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="3"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/>',shield:'<path d="m12 2 9 4v6c0 5-4 8-9 10-5-2-9-5-9-10V6z"/><path d="m8 12 3 3 5-6"/>',cloud:'<path d="M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-2 6 6 0 0 1 0 12h-3"/><path d="m8 17 3 3 5-6"/>',teacher:'<path d="m2 9 10-5 10 5-10 5zM6 11v6q6 4 12 0v-6M22 9v8"/>',logout:'<path d="M10 4H4v16h6m4-12 4 4-4 4m-6-4h10"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8 3 3M5 19l3-3m8-8 3-3"/>',chevron:'<path d="m9 6 6 6-6 6"/>'};
+function profileIcon(name){return '<svg class="profile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(profileIcons[name]||profileIcons.user)+'</svg>'}
+function profileRow(icon,title,description,tone){return '<span class="profile-tile '+tone+'">'+profileIcon(icon)+'</span><span class="profile-row-copy"><strong>'+title+'</strong><small>'+description+'</small></span><span class="profile-chevron">'+profileIcon('chevron')+'</span>'}
+let accountCloseTimer=0,accountPreviousFocus=null;
+function show(){
+ if(!user)return;clearTimeout(accountCloseTimer);accountPreviousFocus=document.activeElement;paint();status('');
+ modal.hidden=false;modal.classList.remove('hidden','is-closing');document.body.classList.add('account-open');trigger.setAttribute('aria-expanded','true');
+ modal.querySelector('.account-scroll').scrollTop=0;document.getElementById('account-close')?.focus({preventScroll:true})
+}
+function hide(){
+ if(modal.hidden||modal.classList.contains('is-closing'))return;
+ trigger.setAttribute('aria-expanded','false');modal.classList.add('is-closing');document.body.classList.remove('account-open');
+ const finish=()=>{modal.hidden=true;modal.classList.add('hidden');modal.classList.remove('is-closing');body.querySelector('#profile-password-form')?.reset()};
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)finish();else accountCloseTimer=setTimeout(finish,190);
+ const target=accountPreviousFocus?.isConnected?accountPreviousFocus:trigger;target?.focus({preventScroll:true})
+}
 trigger?.addEventListener('click',show);document.getElementById('account-close')?.addEventListener('click',hide);
-modal?.addEventListener('click',e=>{if(e.target===modal)hide()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)hide()});
+modal?.addEventListener('click',e=>{if(e.target===modal)hide()});
+document.addEventListener('keydown',e=>{
+ if(modal.hidden||modal.classList.contains('is-closing'))return;
+ if(e.key==='Escape'){e.preventDefault();hide();return}
+ if(e.key!=='Tab')return;
+ const items=[...modal.querySelectorAll('button:not([disabled]),input:not([disabled]),summary,a[href]')].filter(el=>el.getClientRects().length&&getComputedStyle(el).visibility!=='hidden'&&el.tabIndex>=0);
+ const first=items[0],last=items[items.length-1];if(!first)return;
+ if(e.shiftKey&&(document.activeElement===first||!modal.contains(document.activeElement))){e.preventDefault();last.focus()}
+ else if(!e.shiftKey&&(document.activeElement===last||!modal.contains(document.activeElement))){e.preventDefault();first.focus()}
+});
+function profileSuccess(message){status(message,true)}
 function paint(){
  if(!user)return;
  const localPic=localStorage.getItem('classroom_avatar_'+user.uid)||user.photoURL||'';const pic=localPic?html(localPic):'',photo=pic?'<img src="'+pic+'" alt="Profile photo" class="profile-picture">':'<span class="profile-initial">'+html((user.displayName||user.email||'S')[0].toUpperCase())+'</span>';
- body.innerHTML=`<div class="profile-header"><div class="profile-avatar">${photo}</div><div><h2>My profile</h2><p class="account-email">${html(user.email)}</p><span class="account-role">${role==='teacher'?'Teacher':'Student'}</span></div></div>
- <form id="profile-name-form"><label>Display name<input class="field" id="profile-name" maxlength="60" value="${html(user.displayName||'')}" placeholder="Your name"></label><button class="btn" type="submit">Save name</button></form>
- <div class="profile-photo-picker"><label>Profile photo<input id="profile-photo-file" type="file" accept="image/jpeg,image/png,image/webp"></label></div><p class="profile-hint">Choose an image up to 3 MB.</p>
- <details class="profile-details"><summary>Change password</summary><form id="profile-password-form"><label>Current password<input class="field" id="profile-old-password" type="password" autocomplete="current-password" required></label><label>New password<input class="field" id="profile-new-password" type="password" autocomplete="new-password" minlength="8" required></label><button class="btn" type="submit">Change password</button></form></details>
- <div class="account-actions">${role==='teacher'?'<button id="teacher-open" class="btn primary" type="button">Teacher dashboard</button>':''}<button id="account-signout" class="btn" type="button">Sign out</button><button id="account-delete" class="btn profile-danger" type="button">Delete my account</button></div>
- <p id="account-status" role="status" class="account-status">${html(syncMessage)}</p><button class="btn" type="button" id="account-conflicts" hidden>Download recovered progress versions</button>`;
+ body.innerHTML=`<div class="profile-header profile-hero"><div class="profile-avatar">${photo}</div><h2 id="profile-display-name">${html(user.displayName||'My profile')}</h2><p class="account-email">${html(user.email)}</p><span class="account-role">${role==='teacher'?'Teacher':'Student'}</span><input id="profile-photo-file" class="profile-file" type="file" accept="image/jpeg,image/png,image/webp" tabindex="-1" aria-label="Choose profile photo"><button id="profile-photo-button" class="btn profile-photo-button" type="button">${profileIcon('camera')} Change photo</button><small class="profile-photo-hint">JPG, PNG or WebP · up to 3 MB</small></div>
+ <section class="profile-section"><h3>Personal information</h3><form id="profile-name-form"><label for="profile-name">Display name</label><div class="profile-name-wrap">${profileIcon('user')}<input class="field" id="profile-name" maxlength="60" autocomplete="name" value="${html(user.displayName||'')}" placeholder="Your name"></div><button class="btn primary profile-save" type="submit">Save changes</button></form></section>
+ <section class="profile-section profile-settings"><h3>Account settings</h3>
+ <details class="profile-details"><summary class="profile-setting-row">${profileRow('shield','Change password','Manage your account security','purple')}</summary><form id="profile-password-form"><label for="profile-old-password">Current password</label><input class="field" id="profile-old-password" type="password" autocomplete="current-password" required><label for="profile-new-password">New password</label><input class="field" id="profile-new-password" type="password" autocomplete="new-password" minlength="8" required><button class="btn primary profile-save" type="submit">Change password</button></form></details>
+ <div class="profile-setting-row profile-sync-row"><span class="profile-tile green">${profileIcon('cloud')}</span><span class="profile-row-copy"><strong>Progress synchronization</strong><small id="profile-sync-status" role="status">${html(syncMessage)}</small></span></div>
+ ${role==='teacher'?'<button id="teacher-open" class="profile-setting-row" type="button">'+profileRow('teacher','Teacher dashboard','Manage students and assessments','blue')+'</button>':''}
+ <button id="account-signout" class="profile-setting-row" type="button">${profileRow('logout','Sign out','Sign out of this device','red')}</button>
+ <details class="profile-details profile-advanced"><summary class="profile-setting-row">${profileRow('settings','Advanced settings','Account recovery and deletion','slate')}</summary><div class="profile-advanced-body"><button class="btn" type="button" id="account-conflicts" hidden>Download recovered progress versions</button><p class="profile-hint">Deleting your account is permanent.</p><button id="account-delete" class="btn profile-danger" type="button">Delete my account</button></div></details></section>`;
+ document.getElementById('profile-photo-button').onclick=()=>document.getElementById('profile-photo-file').click();
  document.getElementById('teacher-open')?.addEventListener('click',()=>{hide();window.classroomGoTeacher?.()});
  document.getElementById('account-signout').onclick=async()=>{try{saveBackup()}catch{}hide();await window.classroomDisablePhonePush?.();await signOut(auth)};
- document.getElementById('profile-name-form').onsubmit=async e=>{e.preventDefault();try{const name=document.getElementById('profile-name').value.trim();if(name.length<2||name.length>60)throw Error('Enter a name of 2–60 characters.');await updateProfile(auth.currentUser,{displayName:name});await setDoc(doc(db,'profiles',auth.currentUser.uid),{email:auth.currentUser.email||'',name:name,lastSeen:serverTimestamp()},{merge:true});status('Name saved to your profile and classroom roster.')}catch(e){status(friendly(e))}};
- document.getElementById('profile-photo-file').onchange=async e=>{const file=e.target.files?.[0];if(!file)return;if(file.size>3_000_000||!['image/jpeg','image/png','image/webp'].includes(file.type))return status('Use a JPG, PNG, or WebP image under 3 MB.');try{const bitmap=await createImageBitmap(file);const canvas=document.createElement('canvas');canvas.width=160;canvas.height=160;const ctx=canvas.getContext('2d');const side=Math.min(bitmap.width,bitmap.height);ctx.drawImage(bitmap,(bitmap.width-side)/2,(bitmap.height-side)/2,side,side,0,0,160,160);bitmap.close?.();const data=canvas.toDataURL('image/jpeg',.78);await setDoc(doc(db,'profiles',user.uid),{email:user.email||'',avatar:data,lastSeen:serverTimestamp()},{merge:true});localStorage.setItem('classroom_avatar_'+user.uid,data);paint();status('Photo saved to your account.')}catch(err){status('Could not process this photo.')}};
- document.getElementById('profile-password-form').onsubmit=async e=>{e.preventDefault();const old=document.getElementById('profile-old-password').value,next=document.getElementById('profile-new-password').value;if(next.length<8)return status('Use at least 8 characters.');try{await reauthenticateWithCredential(auth.currentUser,EmailAuthProvider.credential(auth.currentUser.email,old));await updatePassword(auth.currentUser,next);e.target.reset();status('Password changed successfully.')}catch(e){status(friendly(e))}};
+ document.getElementById('profile-name-form').onsubmit=async e=>{e.preventDefault();try{const name=document.getElementById('profile-name').value.trim();if(name.length<2||name.length>60)throw Error('Enter a name of 2–60 characters.');await updateProfile(auth.currentUser,{displayName:name});await setDoc(doc(db,'profiles',auth.currentUser.uid),{email:auth.currentUser.email||'',name:name,lastSeen:serverTimestamp()},{merge:true});const heading=document.getElementById('profile-display-name');if(heading)heading.textContent=name;profileSuccess('Name saved successfully.')}catch(e){status(friendly(e))}};
+ document.getElementById('profile-photo-file').onchange=async e=>{const file=e.target.files?.[0];if(!file)return;if(file.size>3_000_000||!['image/jpeg','image/png','image/webp'].includes(file.type))return status('Use a JPG, PNG, or WebP image under 3 MB.');try{const bitmap=await createImageBitmap(file);const canvas=document.createElement('canvas');canvas.width=160;canvas.height=160;const ctx=canvas.getContext('2d');const side=Math.min(bitmap.width,bitmap.height);ctx.drawImage(bitmap,(bitmap.width-side)/2,(bitmap.height-side)/2,side,side,0,0,160,160);bitmap.close?.();const data=canvas.toDataURL('image/jpeg',.78);await setDoc(doc(db,'profiles',user.uid),{email:user.email||'',avatar:data,lastSeen:serverTimestamp()},{merge:true});localStorage.setItem('classroom_avatar_'+user.uid,data);if(!modal.hidden&&!modal.classList.contains('is-closing')){const avatar=body.querySelector('.profile-avatar');if(avatar){const img=document.createElement('img');img.className='profile-picture';img.alt='Profile photo';img.src=data;avatar.replaceChildren(img)}profileSuccess('Photo saved to your account.')}}catch(err){status('Could not process this photo.')}};
+ document.getElementById('profile-password-form').onsubmit=async e=>{e.preventDefault();const old=document.getElementById('profile-old-password').value,next=document.getElementById('profile-new-password').value;if(next.length<8)return status('Use at least 8 characters.');try{await reauthenticateWithCredential(auth.currentUser,EmailAuthProvider.credential(auth.currentUser.email,old));await updatePassword(auth.currentUser,next);e.target.reset();profileSuccess('Password changed successfully.')}catch(e){status(friendly(e))}};
  setupConflictDownload();
  document.getElementById('account-delete').onclick=async()=>{if(!confirm('Permanently delete your account and cloud progress? This cannot be undone.'))return;const pw=prompt('Enter your current password to confirm deletion:');if(!pw)return;try{const u=auth.currentUser;await reauthenticateWithCredential(u,EmailAuthProvider.credential(u.email,pw));await Promise.all([deleteDoc(doc(db,'progress',u.uid)),deleteDoc(doc(db,'profiles',u.uid))]);await window.classroomDisablePhonePush?.();await deleteUser(u);localStorage.removeItem('classroom_avatar_'+u.uid);hide();status('Account deleted.')}catch(e){status('Account deletion failed: '+friendly(e))}};
 }
 
 let syncMessage='Checking progress…',syncBusy=false,syncAgain=false;
-function syncStatus(message){syncMessage=message;status(message);trigger.title=message;document.querySelectorAll('[data-cloud-status]').forEach(x=>x.textContent=message);const b=document.getElementById('account-conflicts');if(b)b.hidden=!user||!localStorage.getItem('classroom_sync_conflicts_'+user.uid)}
+function syncStatus(message){syncMessage=message;const indicator=document.getElementById('profile-sync-status');if(indicator)indicator.textContent=message;trigger.title=message;document.querySelectorAll('[data-cloud-status]').forEach(x=>x.textContent=message);const b=document.getElementById('account-conflicts');if(b)b.hidden=!user||!localStorage.getItem('classroom_sync_conflicts_'+user.uid)}
 function safeJson(key,fallback){try{return JSON.parse(localStorage.getItem(key)||'null')??fallback}catch{return fallback}}
 function snapshotData(value){const out={};for(const [key,val] of Object.entries(value||{}))if(PREFIX.test(key)&&typeof val==='string')out[key]=val;return out}
 function setupConflictDownload(){const b=document.getElementById('account-conflicts');if(!b)return;b.hidden=!user||!localStorage.getItem('classroom_sync_conflicts_'+user.uid);b.onclick=()=>{if(!user)return;const raw=localStorage.getItem('classroom_sync_conflicts_'+user.uid);if(!raw)return;const u=URL.createObjectURL(new Blob([raw],{type:'application/json'})),link=document.createElement('a');link.href=u;link.download='french-progress-recovered-versions.json';link.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}}
@@ -155,6 +183,7 @@ async function handleAuthState(u){
  try{
   clearTimeout(writeTimer);cloudEnabled=false;
   if(!u){
+   if(!modal.hidden)hide();
    if(resend)resend.hidden=true;if(refresh)refresh.hidden=true;toggle.hidden=false;
    if(user||localStorage.getItem(STORAGE_USER))leaveLocal();
    user=null;role='student';teacherLoadSeq++;students=[];window.classroomTeacherPortal?.clear();window.classroomSetTeacherRole?.(false);

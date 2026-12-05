@@ -389,8 +389,39 @@ const checkRedesign=async(browser,device)=>{
  console.log('Week 4 '+device+' regression passed');
 };
 
+
+async function checkProfile(browser,device){
+ const mobile=device==='mobile',context=await browser.newContext({viewport:mobile?{width:390,height:844}:{width:1365,height:768},serviceWorkers:'block'}),page=await context.newPage();
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ // Isolated mock Firebase methods exercise the real UI without production writes.
+ const authSource=fs.readFileSync(path.join(__dirname,'../firebase-auth.js'),'utf8').replace(/^import .*;\s*$/gm,'');
+ const mock='const firebaseConfig={};const mockUser={uid:"profile-smoke",email:"student@example.org",displayName:"Camille",emailVerified:true};const mockAuth={currentUser:mockUser};const initializeApp=()=>({}),getAuth=()=>mockAuth,getFirestore=()=>({}),doc=(db,...parts)=>parts,collection=(db,...parts)=>parts,serverTimestamp=()=>0,getDoc=async ref=>({data:()=>ref[0]==="roles"?{role:"'+(mobile?'student':'teacher')+'"}:{}}),setDoc=async()=>{},getDocs=async()=>[],runTransaction=async(db,fn)=>fn({get:async()=>({exists:()=>false}),set:()=>{}}),onAuthStateChanged=(auth,fn)=>setTimeout(()=>fn(mockUser),0),updateProfile=async(u,p)=>Object.assign(u,p),updatePassword=async()=>{},reauthenticateWithCredential=async()=>{},EmailAuthProvider={credential:()=>({})},signOut=async()=>{},deleteDoc=async()=>{},deleteUser=async()=>{};';
+ await page.route(url=>url.origin===new URL(base).origin&&url.pathname==='/firebase-auth.js',route=>route.fulfill({status:200,contentType:'text/javascript',body:mock+'\n'+authSource}));
+ await page.goto(base,{waitUntil:'domcontentloaded'});
+ await page.waitForFunction(()=>!document.body.classList.contains('classroom-locked')&&!document.body.classList.contains('startup-lessons'));
+ if(mobile&&!(await page.locator('#account-trigger').isVisible()))await page.locator('[data-mobile-action="profile"]').click();else await page.locator('#account-trigger').click();
+ const modal=page.locator('#account-modal');await modal.waitFor({state:'visible'});
+ assert.equal(await modal.locator('#account-close').isVisible(),true);
+ assert.match(await modal.locator('.profile-hero').innerText(),/Camille/);
+ assert.equal(await modal.locator('#teacher-open').count(),mobile?0:1);
+ assert.equal(await modal.locator('#account-delete').isVisible(),false);
+ await modal.locator('.profile-advanced summary').click();assert.equal(await modal.locator('#account-delete').isVisible(),true);
+ await modal.locator('.profile-advanced summary').click();
+ await modal.locator('#profile-name').fill('Camille Martin');await modal.locator('#profile-name-form button[type=submit]').click();
+ await page.waitForFunction(()=>document.getElementById('account-status').textContent.includes('Name saved'));
+ assert.equal(await modal.locator('#profile-display-name').innerText(),'Camille Martin');
+ await modal.locator('.profile-details').first().locator('summary').click();assert.equal(await modal.locator('#profile-old-password').isVisible(),true);
+ await modal.locator('.profile-details').first().locator('summary').click();
+ const dims=await modal.locator('.account-sheet').evaluate(el=>({width:el.clientWidth,scroll:el.scrollWidth,height:el.getBoundingClientRect().height,viewport:innerHeight}));
+ assert.ok(dims.scroll<=dims.width+1&&dims.height<=dims.viewport,'Account dialog fits viewport');
+ await page.screenshot({path:path.join(shots,'profile-'+device+'.png'),fullPage:false});
+ await page.keyboard.press('Escape');await modal.waitFor({state:'hidden'});
+ assert.equal(await page.evaluate(()=>document.body.classList.contains('account-open')),false);
+ assert.equal(errors.length,0,'Profile errors: '+errors.join('; '));await context.close();
+}
+
 (async()=>{
  const browser=await chromium.launch({headless:true,channel:process.env.CI?'chrome':undefined,args:['--no-sandbox']});
- try{await checkRedesign(browser,'desktop');await checkRedesign(browser,'mobile');await check(browser,'desktop');await check(browser,'mobile');console.log('Desktop and mobile teacher/student browser smoke tests passed');}
+ try{await checkProfile(browser,'desktop');await checkProfile(browser,'mobile');await checkRedesign(browser,'desktop');await checkRedesign(browser,'mobile');await check(browser,'desktop');await check(browser,'mobile');console.log('Desktop and mobile teacher/student browser smoke tests passed');}
  finally{await browser.close()}
 })().catch(error=>{console.error(error);process.exitCode=1});
