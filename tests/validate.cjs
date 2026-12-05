@@ -164,3 +164,14 @@ test('per-key progress merge retains unrelated changes and overlapping versions'
 });
 test('review intervals and reset',()=>{const {initialReview,afterReview}=require('../learning-core.js'),d=86400000,n=1000000000;let r=initialReview(n);assert.equal(r.due,n+d);for(const i of [3,7,14,30]){r=afterReview(r,true,r.due);assert.equal(r.due,n+d*i)}assert.equal(afterReview(r,true,r.due).due,null);assert.equal(afterReview(r,false,n).due,n+d)});
 test('legacy Firestore rule has complete anchored test ID pattern',()=>{assert.match(read('firestore.rules'),/testId\.matches\('\^\[A-Za-z0-9_-\]\{1,75\}\$'\)/)});
+
+test('teacher analytics keeps written scores separate from observed speaking',()=>{
+ const {api}=mock();
+ const rows=api.skillRows([{row:{result:{sectionScores:{oral:4,speaking:9,grammar:7}}},test:{sections:[{id:'oral',maxMarks:4},{id:'speaking',maxMarks:15},{id:'grammar',maxMarks:10}]}}]);
+ assert.equal(rows.find(x=>x.label==='Speaking').earned,9);
+ assert.equal(rows.find(x=>x.label==='Speaking').max,15);
+ assert.equal(rows.find(x=>x.label==='Listening').max,0);
+ const r=api.compute({uid:'x',entries:{frenchportal_v2_week1_day1_completed:'yes'}});
+ assert.equal(r.weeklyPossible,1);assert.equal(r.weeklyDone,1);
+ assert.equal(api.uniqueAssessments([{ownerUid:'x',testId:'t',submittedAt:{seconds:1}},{ownerUid:'x',testId:'t',submittedAt:{seconds:2}}]).length,1);
+});
