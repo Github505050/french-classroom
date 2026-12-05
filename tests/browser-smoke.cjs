@@ -37,6 +37,7 @@ const check=async(browser,device)=>{
 
  await page.evaluate(()=>{
    document.body.classList.remove('classroom-locked','auth-checking');
+   window.classroomTestUploads={teacherList:async()=>[{id:'mock-published',ownerUid:'student-test-1',testId:'week4-day28-cumulative-oral',submittedAt:{seconds:1},result:{status:'published',total:36,sectionScores:{recall:4,grammar:8,sentences:4,reading:4,listening:3,writing:3,speaking:10},feedback:'Practise spontaneous answers.',publishedAt:'2026-12-01'}},{id:'mock-pending',ownerUid:'student-test-2',testId:'week4-day28-cumulative-oral',submittedAt:{seconds:2},result:null}]};
    window.classroomTeacherDashboard=()=>window.classroomTeacherPortal.render();
    window.classroomSetTeacherRole(true);
    window.classroomSetSection('teacher');
@@ -57,6 +58,7 @@ const check=async(browser,device)=>{
  assert.match(await page.locator('#teacher-portal').innerText(),/Student profiles|Students/);
  assert.equal(await page.locator('.tp-tabbar button').count(),5);
  assert.equal(await page.locator('.tp-progress-metric').count(),2);
+ await page.waitForFunction(()=>document.querySelector('.tp-priority-actions')?.textContent.includes('1 student/test pairs awaiting review'));
  assert.doesNotMatch(await page.locator('#teacher-portal').innerText(),/Edit announcements on GitHub/);
  await page.screenshot({path:path.join(shots,'teacher-'+device+'.png'),fullPage:true});
  await page.locator('[data-tp-tab="students"]').first().click();
@@ -73,6 +75,10 @@ const check=async(browser,device)=>{
  assert.equal(await page.locator('.tp-tabbar button').count(),5);
  assert.match(await page.locator('.tp-analytics').innerText(),/Learning performance/);
  assert.equal(await page.locator('.tp-hero').count(),0);
+ assert.match(await page.locator('.tp-chart-values').last().innerText(),/72%/);
+ await page.locator('.tp-analytics-detail').first().locator('summary').click();
+ assert.match(await page.locator('.tp-skill').filter({hasText:'Speaking'}).innerText(),/10 \/ 15/);
+ await page.locator('.tp-analytics-detail').first().locator('summary').click();
  await page.locator('.tp-analytics-detail').last().locator('summary').click();
  await page.locator('#tp-report-target').fill('Practise five spontaneous questions.');
  const report=page.waitForEvent('download');

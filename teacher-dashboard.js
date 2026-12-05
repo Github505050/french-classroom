@@ -90,13 +90,14 @@
   function verifiedAssessments(r){
     return uniqueAssessments(assessmentRows).filter(x=>x.ownerUid===r.uid&&x.result?.status==='published').map(x=>({row:x,test:assessmentTests.find(t=>t.id===x.testId)})).filter(x=>x.test&&Number.isFinite(x.row.result.total)&&x.row.result.total>=0&&x.row.result.total<=x.test.maxMarks).sort((a,b)=>String(a.row.result.publishedAt||'').localeCompare(String(b.row.result.publishedAt||'')));
   }
+  function updateAssessmentDisplay(){if(state.tab==='overview'||(state.tab==='student'&&!document.querySelector('.tp-analytics-detail[open]')))refresh()}
   function refreshAssessments(){
     if(!window.classroomIsTeacher||assessmentState!=='idle'||!window.classroomTestUploads?.teacherList)return;
     assessmentState='loading';const epoch=++assessmentEpoch;
     Promise.all([window.classroomTestUploads.teacherList(),fetch('./tests.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Assessment catalogue unavailable');return r.json()})]).then(([rows,source])=>{
       if(epoch!==assessmentEpoch||!window.classroomIsTeacher)return;
-      assessmentRows=Array.isArray(rows)?rows:[];assessmentTests=source.tests||[];assessmentState='ready';refresh()
-    }).catch(()=>{if(epoch!==assessmentEpoch||!window.classroomIsTeacher)return;assessmentState='error';refresh()})
+      assessmentRows=Array.isArray(rows)?rows:[];assessmentTests=source.tests||[];assessmentState='ready';updateAssessmentDisplay()
+    }).catch(()=>{if(epoch!==assessmentEpoch||!window.classroomIsTeacher)return;assessmentState='error';updateAssessmentDisplay()})
   }
   window.addEventListener?.('classroom-test-uploads-ready',refreshAssessments);
   window.addEventListener?.('classroom-assessment-changed',()=>{assessmentEpoch++;assessmentState='idle';assessmentRows=[];assessmentTests=[];});
@@ -105,16 +106,16 @@
   function metricTone(name){return {users:'blue',activity:'purple',check:'green',chart:'amber',book:'purple',tests:'blue'}[name]||'green'}
   function tabbar(){return '<div class="tp-tabbar" role="group" aria-label="Teacher workspace sections">'+[['overview','Overview','home','blue'],['students','Students','users','purple'],['results','Results','chart','green'],['tests','Tests & Submissions','tests','amber'],['announcements','Announcements','notice','teal']].map(([id,label,ico,tone])=>{const active=(state.tab==='student'?'students':state.tab)===id;return '<button type="button" data-tp-tab="'+id+'" data-tp-tone="'+tone+'" class="'+(active?'selected':'')+'" aria-pressed="'+active+'">'+svgIcon(ico)+'<span>'+label+'</span></button>'}).join('')+'</div>'}
   function scoreChart(points,title,detail){
-    if(!points.length)return '<p class="tp-faint">No '+E(title.toLowerCase())+' recorded yet.</p>';
+    if(!points.length)return '<div class="tp-chart"><h4>'+E(title)+'</h4><p>'+E(detail)+'</p><p>No available scores to chart.</p></div>';
     const w=480,h=132,coords=points.map((p,i)=>({x:points.length===1?240:26+i*428/(points.length-1),y:110-p.value*.9,p}));
-    return '<div class="tp-chart"><h4>'+E(title)+'</h4><p>'+E(detail)+'</p><svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="'+E(title+': '+points.map(p=>p.label+' '+p.value+'%').join(', '))+'"><g stroke="currentColor" opacity=".14">'+[20,65,110].map(y=>'<path d="M26 '+y+'H454"/>').join('')+'</g><path class="tp-chart-line" d="'+coords.map((p,i)=>(i?'L':'M')+p.x+' '+p.y).join(' ')+'" stroke="#248d77" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'+coords.map(p=>'<circle cx="'+p.x+'" cy="'+p.y+'" r="4" fill="#248d77"><title>'+E(p.p.label+': '+p.p.value+'%')+'</title></circle>').join('')+'</svg><div class="tp-chart-values">'+points.map(p=>'<span>'+E(p.label)+' <strong>'+p.value+'%</strong></span>').join('')+'</div></div>'
+    return '<div class="tp-chart"><h4>'+E(title)+'</h4><p>'+E(detail)+'</p><svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="'+E(title+': '+points.map(p=>(p.name||p.label)+' '+p.value+'%').join(', '))+'"><g stroke="currentColor" opacity=".14">'+[20,65,110].map(y=>'<path d="M26 '+y+'H454"/>').join('')+'</g><path class="tp-chart-line" d="'+coords.map((p,i)=>(i?'L':'M')+p.x+' '+p.y).join(' ')+'" stroke="#248d77" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'+coords.map(p=>'<circle cx="'+p.x+'" cy="'+p.y+'" r="4" fill="#248d77"><title>'+E((p.p.name||p.p.label)+': '+p.p.value+'%')+'</title></circle>').join('')+'</svg><div class="tp-chart-values">'+points.map(p=>'<span title="'+E(p.name||p.label)+'">'+E(p.label)+' <strong>'+p.value+'%</strong></span>').join('')+'</div></div>'
   }
   function skillRows(items){
     const groups=[['Vocabulary / recall',['vocabulary','recall']],['Grammar / verbs',['conjugation','foundation','correction','repair','verbs','negation','grammar']],['Sentence construction',['sentence_building','thinking','sentences']],['Reading',['reading']],['Listening',['listening']],['Writing',['writing']],['Speaking',['speaking']]];
     return groups.map(([label,ids])=>{let earned=0,max=0,count=0;items.forEach(({row,test})=>test.sections.forEach(s=>{const score=row.result.sectionScores?.[s.id];if(ids.includes(s.id)&&typeof score==='number'&&Number.isFinite(score)&&score>=0&&score<=s.maxMarks){earned+=score;max+=s.maxMarks;count++}}));return {label,earned,max,count}})}
   function analytics(r){
     const checks=readChecks(r),verified=verifiedAssessments(r),weekly=r.weekly.map((w,i)=>{let n=0,m=0;w.lessons.forEach(d=>{if(d.score!==null&&d.max>0){n+=d.score;m+=d.max}});return {label:'W'+(i+1),value:m?pct(n,m):null}}).filter(x=>x.value!==null);
-    const assessed=verified.map(({row,test},i)=>({label:'Test '+(i+1),value:pct(row.result.total,test.maxMarks)}));
+    const assessed=verified.map(({row,test},i)=>({label:'Test '+(i+1),name:test.title,value:pct(row.result.total,test.maxMarks)}));
     const skills=skillRows(verified);
     const checkGroups=[['Recall','recall'],['Verb / grammar','drills'],['Sentence building','sentences'],['Transformations','changes']].map(([label,k])=>{const rows=checks.filter(x=>x.key.includes('_'+k+'_'));return {label,rows,matched:rows.filter(x=>x.record.outcome==='match').length}});
     const review=checks.filter(x=>x.record.outcome==='review'),weak=checkGroups.filter(x=>x.rows.length).sort((a,b)=>a.matched/a.rows.length-b.matched/b.rows.length)[0];
@@ -183,7 +184,7 @@
   }
   function overview(){
     var rows=records.slice().sort((a,b)=>daysAgo(a.lastSeen)-daysAgo(b.lastSeen)).slice(0,5);
-    const pending=assessmentState==='ready'?countPending()+' awaiting review':assessmentState==='error'?'Records unavailable · open assessments':'Open assessment queue';
+    const pending=assessmentState==='ready'?countPending()+' student/test pairs awaiting review':assessmentState==='error'?'Records unavailable · open assessments':'Open assessment queue';
     return '<div class="tp-overview-grid"><section class="tp-card"><div class="tp-section-head"><div><h3>Learning progress</h3><p>Completion across registered students</p></div></div>'+progressMetric('French Foundations',total('foundationDone'),records.length*14)+progressMetric('Weekly curriculum',total('weeklyDone'),total('weeklyPossible'))+'</section><section class="tp-card"><div class="tp-section-head"><div><h3>Teaching priorities</h3><p>Focus on the next useful action.</p></div></div><div class="tp-priority-actions"><button type="button" data-tp-tab="tests">'+icon('tests')+'<span><strong>Assessments</strong><small>'+E(pending)+'</small></span>'+svgIcon('chevron')+'</button><button type="button" data-tp-tab="students">'+icon('users')+'<span><strong>Student learning progress</strong><small>Profiles and individual learning insights</small></span>'+svgIcon('chevron')+'</button><button type="button" data-tp-tab="results">'+icon('chart')+'<span><strong>Review recorded scores</strong><small>Self-reported written practice</small></span>'+svgIcon('chevron')+'</button></div></section></div><section class="tp-card"><div class="tp-section-head"><div><h3>Recent student sign-ins</h3><p>Sign-in dates are not a measure of study time.</p></div><button class="tp-link" data-tp-tab="students">View all →</button></div>'+summaryTable(rows)+'<div class="tp-admin-actions"><button type="button" id="tp-export-overview">'+svgIcon('download')+' Export CSV</button><button type="button" id="teacher-copy-link">'+svgIcon('link')+' Copy registration link</button></div></section>';
   }
   function detail(){
