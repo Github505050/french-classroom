@@ -386,6 +386,10 @@ const checkRedesign=async(browser,device)=>{
    window.Audio=class {play(){setTimeout(()=>this.onended?.(),35);return Promise.resolve()}pause(){}};
    window.speechSynthesis.speak=function(u){setTimeout(()=>u.onend?.(),35)};
   });
+  assert.equal(await page.locator('.warmup-gate .warmup-audio-card').evaluate(e=>e.open),false);
+  assert.equal(await page.locator('#journey-body-listen .journey-current').count(),0);
+  assert.equal(await page.locator('[data-warmup-video]').isVisible(),true);
+  await page.locator('.warmup-audio-card summary').click();
   await page.locator('[data-warmup-audio]').click();
   await page.locator('#warmup-unlocked').waitFor();
   assert.equal(await page.locator('[data-journey-open="learn"]').isEnabled(),true);
