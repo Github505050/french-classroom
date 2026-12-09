@@ -374,6 +374,8 @@ const checkRedesign=async(browser,device)=>{
  async function checkWarmupAudio(){
   assert.equal(await page.locator('[data-journey-open="learn"]').isDisabled(),true);
   assert.equal(await page.locator('[data-journey-open="speak"]').isDisabled(),true);
+  assert.equal(await page.locator('[data-journey-open="story"]').isDisabled(),true);
+  assert.equal(await page.locator('#journey-body-listen #daily-story').count(),0);
   assert.equal(await page.locator('[data-journey-open="finish"]').isDisabled(),true);
   assert.equal(await page.locator('#journey-body-learn').innerHTML(),'');
   assert.equal(await page.locator('#journey-body-listen [data-journey-next]').count(),0);
@@ -389,6 +391,17 @@ const checkRedesign=async(browser,device)=>{
   assert.equal(await page.locator('[data-journey-open="learn"]').isEnabled(),true);
   assert.equal(await page.locator('[data-journey-open="speak"]').isEnabled(),true);
   assert.equal(await page.locator('#journey-body-recall').isVisible(),true);
+  assert.equal(await page.locator('[data-journey-open="story"]').isEnabled(),true);
+  assert.equal(await page.locator('#journey-body-listen #daily-story').count(),0);
+  assert.equal(await page.locator('#journey-body-story #daily-story').count(),1);
+  assert.deepEqual(await page.locator('[data-journey-open]').evaluateAll(nodes=>nodes.map(n=>n.dataset.journeyOpen)),['listen','recall','learn','practice','speak','story','finish']);
+  assert.match(await page.locator('.journey-title').innerText(),/35-minute/);
+  await page.locator('[data-journey-open="story"]').click();
+  assert.equal(await page.locator('#rd-english').isVisible(),true);
+  assert.equal(await page.locator('[data-rd-transcript]').isDisabled(),true);
+  assert.equal(await page.locator('#rd-transcript').innerText(),'');
+  assert.equal(await page.locator('[data-journey-open="story"]').evaluate(n=>n.classList.contains('is-done')),false);
+
   await page.evaluate(()=>{window.Audio=window.__nativeWarmupAudio;window.speechSynthesis.speak=window.__nativeWarmupSpeak});
  }
  await openDay(3,3);
