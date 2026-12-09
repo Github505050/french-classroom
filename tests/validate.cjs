@@ -194,3 +194,25 @@ test('PWA precache includes every exact local versioned script and stylesheet',(
  assert.match(source,/request\.headers\.has\('range'\)/);
  assert.match(source,/try\{await cache\.put/);
 });
+
+test('listening warm-up does not count seeks, pauses, or hidden timer gaps',()=>{
+ const source=html.match(/function warmupPlaybackCredit\([^]*?\n\}/)[0];
+ const credit=new Function(source+';return warmupPlaybackCredit')();
+ assert.equal(credit(1,1.25,.25,1),.25);
+ assert.equal(credit(1,100,.25,1),0);
+ assert.equal(credit(8,2,.25,1),0);
+ assert.equal(credit(2,2,.25,1),0);
+ assert.equal(credit(1,4,3,1),0);
+ assert.equal(credit(1,1.5,.25,2),.25);
+ assert.match(html,/function warmupLocked/);
+ assert.match(html,/listeningWarmupComplete/);
+ const library=JSON.parse(read('listening.json'));
+ for(const week of [4,5]){
+  const w=JSON.parse(read('weeks/week'+week+'.json'));
+  for(const d of w.days.filter(d=>d.day>=25&&d.lessonType!=='assessment')){
+   assert.equal(d.requiredPath[0].activity,'Easy French video');
+   assert.equal(d.requiredPath.reduce((n,x)=>n+x.minutes,0),30);
+   assert.equal(library.weeks.find(x=>x.weekId===w.id).days.find(x=>x.day===d.day).videos.length,1);
+  }
+ }
+});

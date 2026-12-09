@@ -370,6 +370,72 @@ const checkRedesign=async(browser,device)=>{
  await page.locator('#journey-body-practice [data-journey-next]').click();
  assert.equal(await page.locator('.wp-speaking-card:visible').count(),7);
  assert.equal(await page.locator('.journey-body:visible').count(),1);
+ // Required listening gate: normal UI, seek protection, automatic unlock and persistence.
+ async function checkWarmupAudio(){
+  assert.equal(await page.locator('[data-journey-open="learn"]').isDisabled(),true);
+  assert.equal(await page.locator('[data-journey-open="speak"]').isDisabled(),true);
+  assert.equal(await page.locator('[data-journey-open="finish"]').isDisabled(),true);
+  assert.equal(await page.locator('#journey-body-learn').innerHTML(),'');
+  assert.equal(await page.locator('#journey-body-listen [data-journey-next]').count(),0);
+  assert.equal(await page.evaluate(()=>journeyOpen('learn')),false);
+  await page.evaluate(()=>{
+   window.__nativeWarmupAudio=window.Audio;
+   window.__nativeWarmupSpeak=window.speechSynthesis.speak;
+   window.Audio=class {play(){setTimeout(()=>this.onended?.(),35);return Promise.resolve()}pause(){}};
+   window.speechSynthesis.speak=function(u){setTimeout(()=>u.onend?.(),35)};
+  });
+  await page.locator('[data-warmup-audio]').click();
+  await page.locator('#warmup-unlocked').waitFor();
+  assert.equal(await page.locator('[data-journey-open="learn"]').isEnabled(),true);
+  assert.equal(await page.locator('[data-journey-open="speak"]').isEnabled(),true);
+  assert.equal(await page.locator('#journey-body-recall').isVisible(),true);
+  await page.evaluate(()=>{window.Audio=window.__nativeWarmupAudio;window.speechSynthesis.speak=window.__nativeWarmupSpeak});
+ }
+ await openDay(3,3);
+ assert.equal(await page.locator('#journey-body-listen').isVisible(),true);
+ assert.equal(await page.locator('[data-journey-continue]').isDisabled(),true);
+ await page.evaluate(()=>{window.classroomSetSection('story')});
+ assert.equal(await page.locator('[data-journey-open="learn"]').isDisabled(),true);
+ await checkWarmupAudio();
+ assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v2_week4_day4_listeningWarmupComplete')),'classroom-audio');
+ await openDay(3,3);
+ assert.equal(await page.locator('[data-journey-open="learn"]').isEnabled(),true);
+ await openDay(3,4);
+ // The embedded player is mocked; exercise its actual callbacks without needing a network video.
+ await page.evaluate(()=>{
+  window.YT={Player:class{
+   constructor(id,options){this.options=options;this.position=0;this.state=2;window.__warmupTestPlayer=this;setTimeout(()=>options.events.onReady({target:this}),0)}
+   getCurrentTime(){return this.position}
+   getDuration(){return 360}
+   getPlaybackRate(){return 1}
+   getPlayerState(){return this.state}
+   pauseVideo(){this.state=2;this.options.events.onStateChange({target:this,data:2})}
+   destroy(){}
+  }};
+ });
+ await page.locator('[data-warmup-video]').click();
+ await page.waitForFunction(()=>!!window.__warmupTestPlayer&&!!warmupRun.timer);
+ assert.equal(await page.locator('[data-journey-open="learn"]').isDisabled(),true);
+ await page.evaluate(()=>{
+  clearInterval(warmupRun.timer);
+  const p=window.__warmupTestPlayer;p.state=1;
+  p.position=100;warmupRun.last={time:0,now:performance.now()-250};warmupVideoTick(p);
+ });
+ assert.equal(await page.evaluate(()=>warmupRun.seconds),0);
+ assert.equal(await page.locator('[data-journey-open="learn"]').isDisabled(),true);
+ await page.evaluate(()=>{
+  const p=window.__warmupTestPlayer;
+  for(let i=0;i<1201;i++){
+   p.position=100+(i+1)*.25;
+   warmupRun.last={time:p.position-.25,now:performance.now()-250};
+   warmupVideoTick(p);
+   if(!warmupLocked(day()))break;
+  }
+ });
+ await page.locator('#warmup-unlocked').waitFor();
+ assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v2_week4_day5_listeningWarmupComplete')),'video');
+ assert.equal(await page.locator('[data-journey-open="learn"]').isEnabled(),true);
+
  await openDay(3,6);
  assert.match(await page.locator('#main').innerText(),/50 marks/);
  assert.equal(await page.locator('[data-answer]').count(),0);
@@ -377,10 +443,12 @@ const checkRedesign=async(browser,device)=>{
  assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week4_day2_sentences_0')),'legacy response');
  await page.evaluate(()=>{localStorage.setItem('frenchportal_v1_week5_day2_sentences_0','legacy week5');localStorage.setItem('frenchportal_v2_week5_day2_score','14')});
  await openDay(4,0);
+ await checkWarmupAudio();
  await page.locator('[data-journey-open="learn"]').click();
  assert.match(await page.locator('#main').innerText(),/À et DE/);
  assert.equal(await page.locator('#daily-story').isVisible(),false);
  await openDay(4,1);
+ await checkWarmupAudio();
  assert.match(await page.locator('#main').innerText(),/Pouvoir et vouloir/);
  await page.locator('[data-journey-open="finish"]').click();
  assert.match(await page.locator('#ai-prompt-manual').inputValue(),/TOTAL WRITTEN SCORE: X \/ 26/);

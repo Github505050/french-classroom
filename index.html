@@ -7,6 +7,9 @@
 .audio-btn{display:inline-flex;align-items:center;justify-content:center;min-width:32px;min-height:32px;padding:4px 7px;margin-left:6px;border:1px solid #c9dbe7;border-radius:9px;background:#f1f7fc;color:#235779;vertical-align:middle;font-size:1rem;line-height:1.1}.audio-btn:hover{background:#e2f0fa}.audio-btn:focus-visible{outline:3px solid #4ba0ca;outline-offset:2px} .record-controls{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:9px 0}.record-status{font-size:.82rem;color:#52677a}.record-playback{max-width:100%;width:min(270px,100%);height:36px}.record-download{font-size:.84rem}.record-controls button:disabled{opacity:.55;cursor:not-allowed}
 .teacher-notes{margin:12px 0 20px}.teacher-notes-section{padding:13px 14px;margin:0 0 11px;background:#fff;border:1px solid #d8e5ee;border-radius:11px}.teacher-notes-section:first-child{background:#eaf4fb}.teacher-notes-title{font-size:1.05rem;color:#174b6b;margin:0;line-height:1.4}.teacher-notes-heading{font-size:.96rem;color:#184d6b;margin:0 0 7px;line-height:1.4}.teacher-notes-line{margin:0}.teacher-notes-body{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;line-height:1.65}.teacher-notes-section:last-child{margin-bottom:0}.teacher-notes>.teacher-notes-title{font-size:1.1rem;line-height:1.5;margin:0 0 14px;padding:12px 14px;background:#e8f3fc;border-left:4px solid #2371aa;border-radius:8px}.teacher-notes-section>.teacher-notes-heading{font-size:1.01rem;font-weight:750;margin:0 0 10px;color:#16486b}.teacher-notes-section>.teacher-notes-body{white-space:pre-line;line-height:1.75;font-size:.96rem;color:#263e51}.teacher-notes-section{background:#fff;padding:16px 18px;margin:0 0 14px;border-radius:12px;box-shadow:0 2px 6px #143b5709}
 
+
+/* Listening gate: all locked activities remain visible but cannot be opened. */
+.journey-step.warmup-locked{opacity:.64;cursor:not-allowed;box-shadow:none;transform:none!important}.warmup-player:not(:empty){width:100%;aspect-ratio:16/9;min-height:200px;margin:12px 0;overflow:hidden;border-radius:12px;background:#000}.warmup-player iframe{width:100%;height:100%;min-height:200px;border:0}.warmup-gate progress{display:block;width:100%;height:12px;margin-top:12px;accent-color:#248c98}.warmup-video-card,.warmup-audio-card{padding:14px 0;border-bottom:1px solid var(--line,#cbd5e1)}.warmup-gate .btn{white-space:normal;margin:4px 0}.warmup-lock-notice,.warmup-unlock-notice{margin:12px 0}.warmup-gate #warmup-status{font-size:.9rem;margin-top:12px}
 /* Listening video library: week/day groups; mobile first, no embedded trackers */
 .listen-header{padding:clamp(18px,3vw,28px);border-radius:18px;background:linear-gradient(115deg,#123b55,#246c82);color:white;margin-bottom:18px}
 .listen-header .eyebrow{color:#b9e9ed}.listen-header h2{font-size:clamp(1.4rem,3vw,2rem);margin:8px 0}.listen-header p{color:#e0f0f4;margin:0;max-width:630px}
@@ -1389,7 +1392,7 @@ function savedViewFromUrl(){try{const hash=window.location.hash;if(!hash.startsW
 function saveCurrentView(){if(!state.weeks.length)return;const data={section:state.section,weekId:week().id,day:state.day,listenDay:state.listenDay,showLesson:state.showLesson,progressTab:state.progressTab,scrollY:window.scrollY||0};try{sessionStorage.setItem(VIEW_STATE_KEY,JSON.stringify(data))}catch{}try{const params=new URLSearchParams({section:data.section,week:data.weekId,day:String(data.day),listen:String(data.listenDay),notes:data.showLesson?'1':'0',tab:data.progressTab||'overview'});const hash='#classroom='+params.toString();if(window.location.hash!==hash)window.history.replaceState(window.history.state,'',window.location.pathname+window.location.search+hash)}catch{}}
 function restoreCurrentView(){let saved=savedViewFromUrl();let stored=null;try{stored=JSON.parse(sessionStorage.getItem(VIEW_STATE_KEY)||sessionStorage.getItem('frenchclassroom_current_view_v1')||'null')}catch{}if(saved&&stored&&saved.section===stored.section&&saved.weekId===stored.weekId&&saved.day===stored.day)saved.scrollY=stored.scrollY;else if(!saved)saved=stored;if(!saved||typeof saved!=='object'||!CLASSROOM_SECTIONS.includes(saved.section))return false;const index=state.weeks.findIndex(w=>w.id===saved.weekId);if(index<0)return false;const max=Math.max(0,state.weeks[index].days.length-1),dayIndex=Number.isInteger(saved.day)?Math.max(0,Math.min(max,saved.day)):0;const requested=['lessons','practice','speaking'].includes(saved.section)&&!released(state.weeks[index].days[dayIndex])?'weekoverview':saved.section;state.week=index;state.day=dayIndex;state.listenDay=Number.isInteger(saved.listenDay)?Math.max(0,Math.min(max,saved.listenDay)):0;state.showLesson=saved.showLesson!==false;state.progressTab=['overview','words','revision'].includes(saved.progressTab)?saved.progressTab:'overview';state.restoredScroll=Number.isFinite(saved.scrollY)?Math.max(0,saved.scrollY):0;state.section=requested;return true}
 window.addEventListener('pagehide',()=>saveCurrentView());
-function render(){saveCurrentView();const main=$('main');main.innerHTML=state.section==='teacher'&&window.classroomTeacherDashboard?window.classroomTeacherDashboard():state.section==='home'?dashboard():state.section==='weekoverview'?weekOverview():state.section==='lessons'?lessonView():state.section==='practice'?practiceView():state.section==='story'?storyReadingView():state.section==='speaking'?speakingView():state.section==='listening'?listeningView():state.section==='tests'?window.classroomTestsView():state.section==='myresults'?window.classroomMyResultsView():state.section==='vocabulary'?vocabularyLibrary():progressView();if(state.section!=='home')main.insertAdjacentHTML('afterbegin',backBar());document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.section===sidebarSection(state.section)));document.querySelectorAll('.mobile-learn-tab').forEach(b=>{const a=b.dataset.mobileAction;b.classList.toggle('active',(a==='home'&&state.section==='home')||(a==='lessons'&&['weekoverview','lessons'].includes(state.section))||(a==='tests'&&state.section==='tests')||(a==='myresults'&&state.section==='myresults'))});bind();if(state.section==='vocabulary')openVocabCategory(0,false)}
+function render(){warmupStop();if(state.weeks.length&&state.section==='story'&&warmupLocked(day()))state.section='lessons';saveCurrentView();const main=$('main');main.innerHTML=state.section==='teacher'&&window.classroomTeacherDashboard?window.classroomTeacherDashboard():state.section==='home'?dashboard():state.section==='weekoverview'?weekOverview():state.section==='lessons'?lessonView():state.section==='practice'?practiceView():state.section==='story'?storyReadingView():state.section==='speaking'?speakingView():state.section==='listening'?listeningView():state.section==='tests'?window.classroomTestsView():state.section==='myresults'?window.classroomMyResultsView():state.section==='vocabulary'?vocabularyLibrary():progressView();if(state.section!=='home')main.insertAdjacentHTML('afterbegin',backBar());document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.section===sidebarSection(state.section)));document.querySelectorAll('.mobile-learn-tab').forEach(b=>{const a=b.dataset.mobileAction;b.classList.toggle('active',(a==='home'&&state.section==='home')||(a==='lessons'&&['weekoverview','lessons'].includes(state.section))||(a==='tests'&&state.section==='tests')||(a==='myresults'&&state.section==='myresults'))});bind();if(state.section==='vocabulary')openVocabCategory(0,false)}
 function updateProgressBadge(){};
 function exportAnswers(){let lines=['FRENCH STUDENT ANSWERS','Student: '+(state.config.studentName||'Student'),''];for(const w of state.weeks){lines.push('==== '+w.title+' ====');for(let di=0;di<w.days.length;di++){let d=w.days[di];if(d.status!=='ready')continue;lines.push('DAY '+displayDayNumber(w,di)+': '+d.title);for(const kind of ['recall','drills','sentences','changes','exit']){lines.push(kind.toUpperCase());(d[kind]||[]).forEach((q,i)=>{let v='';try{v=localStorage.getItem(`frenchportal_v1_${w.id}_day${di+1}_${redesigned(d)?'redesign_':''}${kind}_${i}`)||''}catch{}lines.push((i+1)+'. '+(Array.isArray(q)?q[0]:q.prompt)+'\nAnswer: '+(v||'(blank)'))})}lines.push('')}}const blob=new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');const url=URL.createObjectURL(blob);a.href=url;a.download='French_Student_Answers.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 function bind(){document.querySelectorAll('[data-vocab-category]').forEach(el=>el.onclick=()=>openVocabCategory(Number(el.dataset.vocabCategory)));document.querySelectorAll('[data-practice-week]').forEach(el=>el.onclick=()=>{const n=Number(el.dataset.practiceWeek);if(!state.weeks[n])return;state.week=n;state.day=Math.max(0,week().days.findIndex(released));state.cardIndex=0;state.cardFlipped=false;render()});document.querySelectorAll('[data-practice-day]').forEach(el=>el.onclick=()=>{const n=Number(el.dataset.practiceDay);if(!Number.isInteger(n)||!released(week().days[n]))return;state.day=n;state.cardIndex=0;state.cardFlipped=false;render()});document.querySelectorAll('[data-practice-step]').forEach(el=>el.onclick=()=>{const id=el.dataset.practiceStep;if(id==='story'){state.section='story';render();window.scrollTo({top:0,behavior:'instant'});return}document.getElementById(id)?.scrollIntoView({behavior:'smooth',block:'start'})});document.querySelectorAll('[data-daily-stage]').forEach(el=>el.onclick=()=>{const stage=el.dataset.dailyStage;if(stage==='story'){state.section='story';render();window.scrollTo({top:0,behavior:'instant'});return}if(stage==='speaking'||stage==='exercises'){state.section='practice';render();const target=stage==='speaking'?'stage-oral':(['recall','drills','sentences','changes','exit'].find(k=>day()[k]?.length)||'flashcards');requestAnimationFrame(()=>document.getElementById(stage==='speaking'?target:'stage-'+target)?.scrollIntoView({behavior:'smooth',block:'start'}));return}if(!state.showLesson){state.showLesson=true;render()}requestAnimationFrame(()=>document.getElementById(stage==='vocab'?'lesson-vocabulary':'lesson-grammar')?.scrollIntoView({behavior:'smooth',block:'start'}))});document.querySelectorAll('[data-app-week]').forEach(el=>el.onclick=()=>{const i=Number(el.dataset.appWeek);if(!Number.isInteger(i)||!state.weeks[i])return;state.week=i;state.day=Math.max(0,week().days.findIndex(released));state.listenDay=0;state.cardIndex=0;state.cardFlipped=false;render()});document.querySelectorAll('[data-home-action]').forEach(el=>el.onclick=()=>{const action=el.dataset.homeAction;if(action==='words'){state.progressTab='words';state.section='progress'}else if(action==='story'){const dayIndex=week().days.findIndex((d,i)=>released(d)&&state.storiesData?.days?.some(x=>x.day===displayDayNumber(week(),i)));if(dayIndex>=0){state.day=dayIndex;state.section='story'}else{state.section='weekoverview'}}else if(action==='vocabulary'){state.section='vocabulary'}else if(action==='lessons'){state.section='weekoverview'}else if(action==='practice'){state.section='practice';const di=week().days.findIndex((d,i)=>released(d)&&getForWeek(week(),i,'completed')!=='yes');if(di>=0)state.day=di}else{state.section=action}render();if(action==='story'&&state.section==='practice')requestAnimationFrame(()=>document.getElementById('daily-story')?.scrollIntoView({block:'start',behavior:'smooth'}));else window.scrollTo({top:0,behavior:'instant'})});document.querySelectorAll('[data-home-words]').forEach(el=>el.onclick=()=>{state.section='progress';state.progressTab='words';render();window.scrollTo({top:0,behavior:'smooth'})});document.querySelectorAll('[data-speaking-open]').forEach(el=>el.onclick=()=>{state.day=Number(el.dataset.speakingOpen);state.section='practice';render();requestAnimationFrame(()=>document.getElementById('stage-oral')?.scrollIntoView({behavior:'smooth',block:'start'}))});document.querySelectorAll('[data-mobile-action]').forEach(el=>el.onclick=()=>{const action=el.dataset.mobileAction;if(action==='profile'){$('account-trigger')?.click();return}if(action==='lessons'){state.section='weekoverview'}else if(action==='tests'||action==='myresults'){state.section=action}else{state.section='home'}render();window.scrollTo({top:0,behavior:'instant'})});const themeButton=$('theme-toggle');if(themeButton)themeButton.onclick=()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';setClassroomTheme(next)};document.querySelectorAll('[data-vocab-add]').forEach(el=>el.onclick=()=>{addWordToBook(el.dataset.vocabAdd,el.dataset.vocabMeaning);el.textContent=el.classList.contains('learning-bookmark')?'✓':'✓ Saved';el.disabled=true});document.querySelectorAll('[data-word-remove]').forEach(el=>el.onclick=()=>{removeWordFromBook(el.dataset.wordRemove);render()});document.querySelectorAll('[data-progress-tab]').forEach(el=>el.onclick=()=>{state.progressTab=el.dataset.progressTab;render()});document.querySelectorAll('[data-study-jump]').forEach(el=>el.onclick=()=>document.getElementById(el.dataset.studyJump)?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelectorAll('[data-story-jump]').forEach(el=>el.onclick=()=>{state.section='story';render();window.scrollTo({top:0,behavior:'instant'})});if(document.querySelector('[data-story-play]'))bindStoryAudio();else if(storyAudio.playing||storyAudio.paused)storyAudioStop();document.querySelectorAll('[data-story-word]').forEach(el=>el.onclick=()=>{const word=el.dataset.storyWord;const meaning=el.dataset.storyMeaning;const out=$('story-lookup');if(out){out.replaceChildren();const label=document.createElement('strong');label.textContent=word+' — '+meaning+' ';const play=document.createElement('button');play.type='button';play.className='btn';play.textContent='🔊 Pronounce';play.onclick=()=>speakFrench(word);const save=document.createElement('button');save.type='button';save.className='btn learning-bookmark';save.textContent='☆ Save';save.disabled=readWordbook().some(x=>audioKey(x.fr)===audioKey(word));save.onclick=()=>{addWordToBook(word,meaning);save.textContent='✓ Saved';save.disabled=true};out.append(label,save,play)}});document.querySelectorAll('[data-story-listen]').forEach(el=>el.onclick=()=>{const n=displayDayNumber(week(),state.day);const story=state.storiesData?.days?.find(x=>x.day===n);if(story)speakFrench(story.text)});document.querySelectorAll('#story-writing').forEach(el=>el.oninput=()=>{const key='frenchportal_v2_story_'+week().id+'_day'+(state.day+1)+'_writing';try{localStorage.setItem(key,el.value);window.classroomCloud?.schedule();const status=$('story-save-status');if(status)status.textContent='Saved on this device'}catch{}});document.querySelectorAll('[data-back-section]').forEach(x=>x.onclick=()=>{state.section=x.dataset.backSection;render();window.scrollTo({top:0,behavior:'smooth'})});document.querySelectorAll('[data-continue-day]').forEach(x=>x.onclick=()=>{if(x.dataset.continueWeek!==undefined)state.week=Number(x.dataset.continueWeek);state.day=Number(x.dataset.continueDay);state.cardIndex=0;state.cardFlipped=false;state.showLesson=true;state.section='lessons';render();window.scrollTo({top:0,behavior:'smooth'})});bindRecordingControls();document.querySelectorAll('[data-listen-day]').forEach(x=>x.onclick=()=>{state.listenDay=Number(x.dataset.listenDay);render()});document.querySelectorAll('.navbtn[data-section]:not(#foundations-nav)').forEach(x=>x.onclick=()=>{state.section=x.dataset.section==='lessons'?'weekoverview':x.dataset.section;render();if(state.section==='teacher')window.classroomLoadStudents?.();window.scrollTo({top:0,behavior:'smooth'})});document.querySelectorAll('[data-audio]').forEach(x=>x.onclick=()=>speakFrench(x.dataset.audio,x.dataset.audioLang||'fr-FR'));document.querySelectorAll('[data-response]').forEach(x=>x.oninput=()=>{const [k,i]=x.dataset.response.split(':');save(k,+i,x.value);updatePracticeSaveStatus()});document.querySelectorAll('[data-validate]').forEach(x=>x.onclick=()=>{const [k,i]=x.dataset.validate.split(':');validateAnswer(k,+i)});document.querySelectorAll('[data-day]').forEach(x=>x.onclick=()=>{state.day=+x.dataset.day;state.cardIndex=0;state.cardFlipped=false;state.showLesson=true;state.section='lessons';render()});document.querySelectorAll('[data-go]').forEach(x=>x.onclick=()=>{if(x.dataset.go==='foundations'){window.classroomOpenFoundations?.();return}state.section=x.dataset.go==='lessons'?'weekoverview':x.dataset.go;render();if(state.section==='teacher')window.classroomLoadStudents?.()});document.querySelectorAll('[data-toggle]').forEach(x=>x.onclick=()=>{state.showLesson=!state.showLesson;render()});document.querySelectorAll('[data-answer]').forEach(x=>x.onclick=()=>{let [k,i]=x.dataset.answer.split(':');checkAnswer(k,+i)});document.querySelectorAll('[data-oral-done]').forEach(x=>x.onchange=()=>save('oral',+x.dataset.oralDone,x.checked?'1':''));document.querySelectorAll('[data-ai-copy]').forEach(x=>x.onclick=copyAiInstructions);document.querySelectorAll('[data-ai-select]').forEach(x=>x.onclick=()=>{const field=$('ai-prompt-manual');if(field){field.focus();field.select()}});document.querySelectorAll('[data-card-flip]').forEach(x=>x.onclick=()=>{state.cardFlipped=!state.cardFlipped;render()});document.querySelectorAll('[data-card-next]').forEach(x=>x.onclick=()=>{state.cardIndex=(state.cardIndex+1)%priorCards().length;state.cardFlipped=false;render()});document.querySelectorAll('[data-card-prev]').forEach(x=>x.onclick=()=>{state.cardIndex=(state.cardIndex-1+priorCards().length)%priorCards().length;state.cardFlipped=false;render()});const card=$('flashcard');if(card){let startX=0;card.addEventListener('touchstart',e=>{startX=e.changedTouches[0].screenX},{passive:true});card.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-startX;if(Math.abs(dx)>45){state.cardIndex=(state.cardIndex+(dx<0?1:-1)+priorCards().length)%priorCards().length;state.cardFlipped=false;render()}},{passive:true})}document.querySelectorAll('[data-save-score]').forEach(x=>x.onclick=()=>{const inp=$('daily-score'),v=inp.value,max=writtenTotal(day()),status=$('score-status');if(v===''||!Number.isFinite(Number(v))||Number(v)<0||Number(v)>max||Number(v)*2%1!==0){status.textContent=`Enter a score from 0 to ${max}, in 0.5-point increments.`;return}setForWeek(week(),state.day,'score',String(Number(v)));render()});document.querySelectorAll('[data-complete]').forEach(x=>x.onclick=()=>{const was=getForWeek(week(),state.day,'completed')==='yes';setForWeek(week(),state.day,'completed',was?'':'yes');if(was){setForWeek(week(),state.day,'completedAt','')}else{setForWeek(week(),state.day,'completedAt',new Date().toISOString())}render()});const sel=$('weekselect');if(sel)sel.onchange=()=>{state.week=+sel.value;state.day=Math.max(0,week().days.findIndex(released));state.cardIndex=0;state.cardFlipped=false;state.listenDay=0;render()}}
@@ -1475,16 +1478,154 @@ function dailyVideoWarmup(d){
  const id=youtubeId(v.url),url=youtubeUrl(v.url),assessment=rdAssessment(d);
  return '<section class="practice daily-learning-card daily-video-warmup" aria-label="Easy French video warm-up"><h3>🎧 Ma pause française — Easy French</h3><p class="small muted">'+(assessment?'Optional before the timed assessment · up to 5 minutes · no marks.':'Start here · up to 5 minutes · A1 listening')+'</p><div class="listen-list"><article class="listen-video"><a class="listen-thumb" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="Watch '+esc(v.title)+' on YouTube"><img loading="lazy" src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg" alt=""><span class="listen-play" aria-hidden="true">▶</span></a><div class="listen-detail"><div class="listen-tags"><span class="listen-tag">A1</span><span class="listen-tag">Easy French</span></div><h3>'+esc(v.title)+'</h3><p>'+esc(v.description||'')+'</p><a class="listen-youtube" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">▶ Watch on YouTube ↗</a></div></article></div><p>Watch up to 5 minutes, then continue your lesson. Use French subtitles if helpful. No notes, translation, questions or need to finish the whole video.</p></section>';
 }
+// Required listening warm-up. YouTube and the classroom audio are alternative routes.
+const warmupRun={token:0,player:null,timer:null,audio:null,utterance:null,session:null,seconds:0,last:null,saved:0};
+let warmupYoutubePromise=null;
+function warmupRequired(d){
+ return !!(d&&displayDayNumber(week(),state.day)>=25&&!rdAssessment(d)&&(d.requiredPath?.[0]?.activity==='Easy French video'||dailyVideoForDay(d)));
+}
+function warmupLocked(d){
+ return warmupRequired(d)&&!window.classroomIsTeacher&&getForWeek(week(),state.day,'completed')!=='yes'&&!getForWeek(week(),state.day,'listeningWarmupComplete');
+}
+function warmupUid(){try{return localStorage.getItem('classroom_active_uid')||'guest'}catch{return 'guest'}}
+function warmupSession(){return {w:week(),di:state.day,uid:warmupUid(),key:journeyKey()}}
+function warmupCurrent(s){return !!(s&&state.weeks.length&&s.uid===warmupUid()&&s.key===journeyKey()&&['lessons','practice'].includes(state.section))}
+function warmupPersist(){
+ const s=warmupRun.session;
+ if(s&&s.uid===warmupUid()&&warmupRun.seconds>warmupRun.saved){setForWeek(s.w,s.di,'listeningWarmupSeconds',String(Math.floor(warmupRun.seconds)));warmupRun.saved=Math.floor(warmupRun.seconds)}
+}
+function warmupStop(){
+ warmupPersist();warmupRun.token++;clearInterval(warmupRun.timer);warmupRun.timer=null;
+ const player=warmupRun.player;warmupRun.player=null;try{player?.destroy()}catch{}
+ const audio=warmupRun.audio;warmupRun.audio=null;if(audio){audio.onended=audio.onerror=null;audio.pause()}
+ if(warmupRun.utterance){warmupRun.utterance.onend=warmupRun.utterance.onerror=null;warmupRun.utterance=null;window.speechSynthesis?.cancel()}
+ warmupRun.session=null;warmupRun.last=null;
+}
+function warmupComplete(s,route){
+ if(!warmupCurrent(s)||!warmupLocked(day()))return;
+ warmupPersist();setForWeek(s.w,s.di,'listeningWarmupComplete',route);
+ const data=journeyRead();data.done=Array.from(new Set([...(data.done||[]),'listen']));journeyWrite(data);
+ warmupStop();journeyUI.stage='recall';journeySaveStage();render();journeyOpen('recall',true);
+ const notice=document.getElementById('warmup-unlocked');if(notice)notice.focus({preventScroll:true});
+}
+function warmupStatus(message){const node=document.getElementById('warmup-status');if(node)node.textContent=message}
+function warmupClock(n){return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')}
+function warmupShowProgress(target){
+ const goal=Math.max(1,target||300),value=Math.min(goal,warmupRun.seconds),bar=document.getElementById('warmup-progress');
+ if(bar){bar.max=goal;bar.value=value}
+ const label=document.getElementById('warmup-time');if(label)label.textContent=warmupClock(value)+' / '+warmupClock(goal)+' listened';
+}
+// Count actual playback, not jumps in the playhead or time spent paused.
+function warmupPlaybackCredit(previous,current,wall,rate){
+ if(!Number.isFinite(previous)||!Number.isFinite(current)||!Number.isFinite(wall)||wall<=0||wall>1.5)return 0;
+ const delta=current-previous,expected=wall*Math.max(.25,Math.min(2,rate||1));
+ if(delta<=0||delta>expected+.35)return 0;
+ return Math.min(delta,wall);
+}
+function warmupLoadYouTube(){
+ if(window.YT?.Player)return Promise.resolve();
+ if(warmupYoutubePromise)return warmupYoutubePromise;
+ warmupYoutubePromise=new Promise((resolve,reject)=>{
+  const previous=window.onYouTubeIframeAPIReady;
+  let timer;const fail=()=>{clearTimeout(timer);warmupYoutubePromise=null;reject(new Error('YouTube is unavailable'))};
+  window.onYouTubeIframeAPIReady=()=>{clearTimeout(timer);try{previous?.()}catch{};resolve()};
+  const script=document.createElement('script');script.src='https://www.youtube.com/iframe_api';script.async=true;script.onerror=fail;document.head.append(script);
+  timer=setTimeout(fail,15000);
+ });
+ return warmupYoutubePromise;
+}
+function warmupVideoTick(player,ended=false){
+ if(!warmupCurrent(warmupRun.session)||!warmupLocked(day()))return;
+ if(document.visibilityState!=='visible'){warmupRun.last=null;return}
+ try{
+  const time=player.getCurrentTime(),now=performance.now(),duration=player.getDuration(),target=Number.isFinite(duration)&&duration>0?Math.min(300,duration):300;
+  const playing=player.getPlayerState()===1;
+  const prior=warmupRun.last;
+  if(prior&&(playing||ended)){warmupRun.seconds+=warmupPlaybackCredit(prior.time,time,(now-prior.now)/1000,player.getPlaybackRate())}
+  warmupRun.last=playing?{time,now}:null;
+  warmupShowProgress(target);
+  if(warmupRun.seconds-warmupRun.saved>=5)warmupPersist();
+  if(duration>0&&(warmupRun.seconds>=target||(ended&&target<300&&warmupRun.seconds>=target-1.5))){
+   warmupComplete(warmupRun.session,'video');return;
+  }
+  if(ended){warmupPersist();warmupStatus('Playback ended. Replay if you still have listening time remaining, or use the classroom audio.')}
+ }catch{}
+}
+async function warmupStartVideo(){
+ const v=dailyVideoForDay(day());if(!v||!warmupLocked(day()))return;
+ warmupStop();const token=warmupRun.token,s=warmupSession();warmupRun.session=s;
+ warmupRun.seconds=Math.max(0,Math.min(300,Number(getForWeek(s.w,s.di,'listeningWarmupSeconds'))||0));warmupRun.saved=warmupRun.seconds;
+ const area=document.getElementById('warmup-video-area');if(!area)return;
+ area.innerHTML='<div id="warmup-youtube-player"></div>';warmupStatus('Loading the player…');warmupShowProgress(300);
+ try{
+  await warmupLoadYouTube();
+  if(token!==warmupRun.token||!warmupCurrent(s)||!document.getElementById('warmup-youtube-player'))return;
+  warmupRun.player=new window.YT.Player('warmup-youtube-player',{
+   width:'100%',height:'100%',videoId:youtubeId(v.url),host:'https://www.youtube-nocookie.com',
+   playerVars:{playsinline:1,autoplay:0,rel:0,origin:location.origin},
+   events:{
+    onReady:e=>{if(token!==warmupRun.token)return;warmupStatus('Press Play. Only actual playback counts.');warmupRun.timer=setInterval(()=>warmupVideoTick(e.target),250)},
+    onStateChange:e=>{if(token!==warmupRun.token)return;if(e.data===0)warmupVideoTick(e.target,true);else if(e.data===1){warmupRun.last=null;warmupVideoTick(e.target);warmupStatus('Listening… pause whenever needed.')}else{warmupRun.last=null;warmupPersist();warmupStatus('Playback paused. Your listening progress is saved.')}},
+    onError:()=>{if(token===warmupRun.token){warmupStop();warmupStatus('This video cannot play here. Use the classroom audio option below.');const a=document.getElementById('warmup-video-area');if(a)a.innerHTML=''}}
+   }
+  });
+ }catch{if(token===warmupRun.token){warmupStop();warmupStatus('YouTube did not load. Try again or use the classroom audio.');area.innerHTML=''}}
+}
+function warmupStartAudio(){
+ if(!warmupLocked(day()))return;
+ const sentences=storyAudioSentences();if(!sentences.length){warmupStatus('No classroom recording is available. Ask your teacher for assistance.');return}
+ warmupStop();const token=warmupRun.token,s=warmupSession();warmupRun.session=s;warmupRun.seconds=0;warmupRun.saved=0;
+ const area=document.getElementById('warmup-video-area');if(area)area.innerHTML='';
+ let index=Math.max(0,Math.min(sentences.length-1,Number(getForWeek(s.w,s.di,'listeningWarmupAudioIndex'))||0));
+ const current=()=>token===warmupRun.token&&warmupCurrent(s)&&warmupLocked(day());
+ const fail=()=>{if(current()){warmupStop();warmupStatus('Audio could not play. Try the video or restart classroom audio.')}};
+ function next(){
+  if(!current())return;
+  if(index>=sentences.length){warmupComplete(s,'classroom-audio');return}
+  if(document.visibilityState!=='visible'){warmupStop();warmupStatus('Audio paused. Resume when you return.');return}
+  const position=index;
+  warmupStatus('Classroom audio · sentence '+(index+1)+' of '+sentences.length+'. Listen to the complete story.');
+  const ended=()=>{if(!current()||position!==index)return;index++;warmupRun.audio=null;warmupRun.utterance=null;setForWeek(s.w,s.di,'listeningWarmupAudioIndex',String(index));next()};
+  const speak=()=>{
+   if(!current())return;
+   if(!('speechSynthesis' in window)){fail();return}
+   const u=new SpeechSynthesisUtterance(sentences[index]);u.lang='fr-FR';u.rate=.86;const voice=speechVoice();if(voice)u.voice=voice;
+   warmupRun.utterance=u;u.onend=ended;u.onerror=fail;window.speechSynthesis.speak(u);
+  };
+  const path=getRecordedFrench(sentences[index]);if(!path){speak();return}
+  const audio=new Audio(path);warmupRun.audio=audio;audio.playbackRate=.9;let fallback=false;
+  const onFail=()=>{if(!fallback&&current()&&position===index){fallback=true;audio.onended=audio.onerror=null;audio.pause();warmupRun.audio=null;speak()}};
+  audio.onended=ended;audio.onerror=onFail;audio.play().catch(onFail);
+ }
+ next();
+}
+function warmupBind(root){
+ if(!warmupLocked(day()))return;
+ root.querySelector('[data-warmup-video]')?.addEventListener('click',warmupStartVideo);
+ root.querySelector('[data-warmup-audio]')?.addEventListener('click',warmupStartAudio);
+ root.querySelector('[data-warmup-pause]')?.addEventListener('click',()=>{warmupStop();const area=document.getElementById('warmup-video-area');if(area)area.innerHTML='';warmupStatus('Listening paused. Choose a listening option to resume.')});
+ const seconds=Math.max(0,Math.min(300,Number(getForWeek(week(),state.day,'listeningWarmupSeconds'))||0));
+ warmupRun.seconds=seconds;warmupRun.saved=seconds;warmupShowProgress(300);
+}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&warmupRun.session){if(warmupRun.player){try{warmupRun.player.pauseVideo()}catch{}warmupRun.last=null;warmupPersist()}else{warmupStop();warmupStatus('Audio paused. Resume when you return.')}}});
+window.addEventListener('pagehide',warmupStop);
+function warmupGateMarkup(d){
+ const v=dailyVideoForDay(d);
+ return '<section class="practice daily-learning-card warmup-gate" aria-label="Required listening warm-up"><h3>🎧 Ma pause française</h3><p>Choose one listening option. Complete it to unlock revision, lesson, practice and speaking automatically. No notes or quiz.</p>'+
+ (v?'<div class="warmup-video-card"><strong>'+esc(v.title)+'</strong><p class="small muted">Easy French · A1 · Listen for five minutes, or finish the video if shorter.</p><button type="button" class="btn primary" data-warmup-video>▶ Load Easy French video</button><div id="warmup-video-area" class="warmup-player"></div><progress id="warmup-progress" max="300" value="0" aria-label="Video listening progress"></progress><p id="warmup-time" class="small muted">0:00 / 5:00 listened</p></div>':'')+
+ '<div class="warmup-audio-card"><strong>Classroom audio alternative</strong><p class="small muted">Listen to the complete French story. The same lesson unlocks when it finishes. Useful if the video cannot play or you prefer audio.</p><button type="button" class="btn" data-warmup-audio>🔊 Listen to classroom audio</button> <button type="button" class="btn" data-warmup-pause>Pause listening</button></div><p id="warmup-status" role="status" aria-live="polite">Start your listening activity. Skipping the warm-up is not available.</p></section>';
+}
+
 function journeyStages(d){
  const story=!!d.listening||!!state.storiesData?.days?.some(x=>x.day===displayDayNumber(week(),state.day));
  const hasLearn=!!(d.explanation||d.vocab?.length||d.verbs?.length||d.conjugations?.length||d.fixed?.length);
  const ids=[...(d.recall?.length||priorCards().length||dailyRecallPlan(d).length?['recall']:[]),...(hasLearn?['learn']:[]),...(['drills','sentences','changes','exit'].some(k=>d[k]?.length)||d.writing?['practice']:[]),...(d.oral?.length||d.roleplay?['speak']:[]),...(story?['listen']:[]),'finish'];
  const video=dailyVideoForDay(d),videoPath=redesigned(d)&&d.requiredPath[0]?.activity==='Easy French video';
- const ordered=video?['listen',...ids.filter(id=>id!=='listen')]:ids;
- return ordered.map(id=>{const pathIndex=(videoPath?['listen','recall','learn','practice','speak']:['recall','learn','practice','speak','listen']).indexOf(id);const path=redesigned(d)&&pathIndex>=0?d.requiredPath[pathIndex]:null;const spec=video&&id==='listen'?{...journeySpec.listen,label:'French video',desc:'Ma pause française · Easy French · A1'}:journeySpec[id];return {id,...spec,minutes:path?.minutes,selection:path?.selection}})
+ const ordered=video||videoPath?['listen',...ids.filter(id=>id!=='listen')]:ids;
+ return ordered.map(id=>{const pathIndex=(videoPath?['listen','recall','learn','practice','speak']:['recall','learn','practice','speak','listen']).indexOf(id);const path=redesigned(d)&&pathIndex>=0?d.requiredPath[pathIndex]:null;const spec=(video||videoPath)&&id==='listen'?{...journeySpec.listen,label:'Listening warm-up',desc:'Ma pause française · Easy French · A1'}:journeySpec[id];return {id,...spec,minutes:path?.minutes,selection:path?.selection}})
 }
-function journeyDone(stages){if(getForWeek(week(),state.day,'completed')==='yes')return stages.filter(s=>s.id!=='finish').map(s=>s.id);return (journeyRead().done||[]).filter(id=>stages.some(s=>s.id===id&&id!=='finish'))}
-function journeyMark(id){if(id==='finish')return;const data=journeyRead();data.done=Array.from(new Set([...(data.done||[]),id]));journeyWrite(data)}
+function journeyDone(stages){if(getForWeek(week(),state.day,'completed')==='yes')return stages.filter(s=>s.id!=='finish').map(s=>s.id);const ids=new Set(journeyRead().done||[]);if(warmupRequired(day())&&getForWeek(week(),state.day,'listeningWarmupComplete'))ids.add('listen');return [...ids].filter(id=>stages.some(s=>s.id===id&&id!=='finish')&&!(id==='listen'&&warmupLocked(day())))}
+function journeyMark(id){if(id==='finish'||warmupLocked(day()))return;const data=journeyRead();data.done=Array.from(new Set([...(data.done||[]),id]));journeyWrite(data)}
 
 function journeyButton(label,action,primary=false){const b=document.createElement('button');b.type='button';b.className='btn'+(primary?' primary':'');b.textContent=label;b.onclick=action;return b}
 function journeyAccent(node,color){if(node){node.classList.add('journey-accent');node.style.setProperty('--accent',color)}}
@@ -1552,6 +1693,7 @@ function journeyContents(d,id){
  if(id==='practice')return questions('drills',d.drills,{title:rd?'B. Verb and grammar practice':'B. Verb forms',instructions:rd?'Follow each prompt.':'Write the whole pronoun + verb.'})+questions('sentences',d.sentences,{title:rd?'C. Independent sentence construction':'C. Sentence building',instructions:rd?'Create an original answer when requested.':'Translate the sentences.'})+questions('changes',d.changes,{title:rd?'D. Questions, negatives and flexibility':'D. Change the subject',instructions:rd?'Follow the transformation requested.':'Rewrite each sentence with the new subject.'})+questions('exit',d.exit,{title:'F. Exit ticket',instructions:'Write two original sentences.'})+(d.writing?'<section class="practice"><h3>Writing (within sentence practice)</h3><p>'+esc(d.writing)+'</p></section>':'');
  if(id==='speak')return dailySpeaking()+(rd?rdRole(d):'');
  if(id==='listen'){
+  if(warmupLocked(d))return warmupGateMarkup(d);
   const story=rd?rdListening(d):storyView();
   if(dailyVideoForDay(d))return dailyVideoWarmup(d)+(story?'<details class="journey-hint"><summary>Optional classroom story and listening practice</summary>'+story+'</details>':'');
   return story+dailyListeningShortcut();
@@ -1566,19 +1708,21 @@ function journeyReadStage(){try{return sessionStorage.getItem(journeySessionKey(
 function journeySaveStage(){try{sessionStorage.setItem(journeySessionKey(),journeyUI.stage)}catch{}}
 function journeyPage(){
  const d=day();if(!released(d))return panel('<h2>Lesson not yet available</h2>');
- const assessment=rdAssessment(d),stages=journeyGetStages(d),key=journeyKey();
+ const assessment=rdAssessment(d),stages=journeyGetStages(d),key=journeyKey(),locked=warmupLocked(d);
  if(journeyUI.key!==key){journeyUI.key=key;journeyUI.stage=journeyReadStage()||(!assessment&&dailyVideoForDay(d)&&!journeyDone(stages).includes('listen')?'listen':'')}
+ if(locked)journeyUI.stage='listen';
  if(!stages.some(s=>s.id===journeyUI.stage))journeyUI.stage='';
  const done=journeyDone(stages),count=stages.filter(s=>s.id!=='finish').length;
  const duration=redesigned(d)?d.requiredPath.reduce((n,x)=>n+x.minutes,0):null;
- return panel('<section class="app-day-screen journey-root" aria-label="Daily learning journey"><div class="journey-hero"><div class="journey-kicker"><span>'+esc(week().title)+' · DAY '+displayDayNumber(week(),state.day)+'</span><span>'+(duration?duration+' min':'Original lesson')+(assessment?' · '+d.assessment.totalMarks+' marks':'')+'</span></div><h2>'+esc(d.title)+'</h2><p>'+esc(assessment?'Closed notes · Teacher-administered assessment':d.focus||'Practise your French today.')+'</p><div class="journey-progress-label"><span>Daily progress</span><span id="journey-progress-text">'+done.length+' of '+count+' activities marked done</span></div><div class="journey-progress" role="progressbar" aria-label="Daily activities marked done" aria-valuemin="0" aria-valuemax="'+count+'" aria-valuenow="'+done.length+'"><span style="width:'+(count?Math.round(done.length/count*100):0)+'%"></span></div></div>'+(assessment?dailyVideoWarmup(d)+'<div class="hint">'+esc(d.assessment.rules)+'</div>':'')+'<h3 class="journey-title">'+(duration?'30-minute required study path':'Today’s learning journey')+'</h3><div class="journey-list">'+stages.map((s,i)=>{
- const open=s.id===journeyUI.stage,completed=done.includes(s.id)||(s.id==='finish'&&getForWeek(week(),state.day,'completed')==='yes');
- return '<div class="journey-item"><button type="button" class="journey-step'+(completed?' is-done':'')+'" data-journey-open="'+s.id+'" aria-expanded="'+open+'" aria-controls="journey-body-'+s.id+'" style="--step-color:'+s.color+'"><span class="journey-step-icon">'+appIcon(completed?'check':s.icon)+'</span><span class="journey-step-copy"><strong>'+esc(s.label)+'</strong><small>'+esc(s.desc)+'</small></span><span class="journey-step-time">'+(s.minutes?s.minutes+' min':'')+'</span>'+appIcon('chevron')+'</button><div class="journey-body" id="journey-body-'+s.id+'" data-journey-body="'+s.id+'" '+(open?'':'hidden')+'>'+(s.selection?'<div class="journey-current"><strong>Required activity · '+s.minutes+' min</strong><p>'+esc(s.selection)+'</p>'+(!assessment&&['recall','practice','speak','listen'].includes(s.id)?'<p>All related exercises are below. Only the assigned selection is required.</p>':'')+'</div>':'')+(assessment?s.content:journeyContents(d,s.id))+'<div class="journey-section-footer">'+(i>0?'<button type="button" class="btn" data-journey-prev="'+stages[i-1].id+'">← Previous section</button>':'')+'<button type="button" class="btn primary" data-journey-next="'+(stages[i+1]?.id||'overview')+'" data-journey-complete="'+s.id+'">'+(stages[i+1]?'Next section →':'Back to lesson ↑')+'</button></div></div></div>'
- }).join('')+'</div><button type="button" class="btn primary journey-start" data-journey-continue>Continue learning →</button></section>');
+ return panel('<section class="app-day-screen journey-root" aria-label="Daily learning journey"><div class="journey-hero"><div class="journey-kicker"><span>'+esc(week().title)+' · DAY '+displayDayNumber(week(),state.day)+'</span><span>'+(duration?duration+' min':'Original lesson')+(assessment?' · '+d.assessment.totalMarks+' marks':'')+'</span></div><h2>'+esc(d.title)+'</h2><p>'+esc(assessment?'Closed notes · Teacher-administered assessment':d.focus||'Practise your French today.')+'</p><div class="journey-progress-label"><span>Daily progress</span><span id="journey-progress-text">'+done.length+' of '+count+' activities marked done</span></div><div class="journey-progress" role="progressbar" aria-label="Daily activities marked done" aria-valuemin="0" aria-valuemax="'+count+'" aria-valuenow="'+done.length+'"><span style="width:'+(count?Math.round(done.length/count*100):0)+'%"></span></div></div>'+(assessment?dailyVideoWarmup(d)+'<div class="hint">'+esc(d.assessment.rules)+'</div>':'')+(locked?'<p class="hint warmup-lock-notice">🔒 Complete your listening warm-up to unlock today’s lesson.</p>':warmupRequired(d)&&getForWeek(week(),state.day,'listeningWarmupComplete')?'<p id="warmup-unlocked" tabindex="-1" class="hint warmup-unlock-notice" role="status">✓ Listening complete — all lesson sections are unlocked.</p>':'')+'<h3 class="journey-title">'+(duration?'30-minute required study path':'Today’s learning journey')+'</h3><div class="journey-list">'+stages.map((s,i)=>{
+ const blocked=locked&&s.id!=='listen',open=!blocked&&s.id===journeyUI.stage,completed=done.includes(s.id)||(s.id==='finish'&&getForWeek(week(),state.day,'completed')==='yes');
+ return '<div class="journey-item"><button type="button" class="journey-step'+(completed?' is-done':'')+(blocked?' warmup-locked':'')+'" '+(blocked?'disabled aria-disabled="true"':'')+' data-journey-open="'+s.id+'" aria-expanded="'+open+'" aria-controls="journey-body-'+s.id+'" style="--step-color:'+s.color+'"><span class="journey-step-icon">'+appIcon(blocked?'lock':completed?'check':s.icon)+'</span><span class="journey-step-copy"><strong>'+esc(s.label)+'</strong><small>'+esc(blocked?'Locked — complete listening first':s.desc)+'</small></span><span class="journey-step-time">'+(s.minutes?s.minutes+' min':'')+'</span>'+appIcon('chevron')+'</button><div class="journey-body" id="journey-body-'+s.id+'" data-journey-body="'+s.id+'" '+(open?'':'hidden')+'>'+(blocked?'':(s.selection?'<div class="journey-current"><strong>Required activity · '+s.minutes+' min</strong><p>'+esc(s.selection)+'</p>'+(!assessment&&['recall','practice','speak','listen'].includes(s.id)?'<p>All related exercises are below. Only the assigned selection is required.</p>':'')+'</div>':'')+(assessment?s.content:journeyContents(d,s.id))+(locked?'':'<div class="journey-section-footer">'+(i>0?'<button type="button" class="btn" data-journey-prev="'+stages[i-1].id+'">← Previous section</button>':'')+'<button type="button" class="btn primary" data-journey-next="'+(stages[i+1]?.id||'overview')+'" data-journey-complete="'+s.id+'">'+(stages[i+1]?'Next section →':'Back to lesson ↑')+'</button></div>'))+'</div></div>'
+ }).join('')+'</div><button type="button" class="btn primary journey-start" data-journey-continue '+(locked?'disabled':'')+'>Continue learning →</button></section>');
 }
 lessonView=journeyPage;
 practiceView=journeyPage;
 function journeyOpen(id,scroll=true){
+ if(warmupLocked(day())&&id!=='listen')return false;
  if(recorderState.recorder?.state==='recording'){alert('Stop the current recording before changing sections.');return false}
  const root=document.querySelector('.journey-root.app-day-screen');if(!root)return false;
  if(journeyUI.stage==='listen'&&id!=='listen'){stopFrenchAudio();if(storyAudio.playing||storyAudio.paused)storyAudioStop()}
@@ -1601,8 +1745,9 @@ function journeyEnhance(){
  main.classList.add('journey-scope');
  const d=day(),stages=journeyGetStages(d);
  root.querySelectorAll('[data-journey-open]').forEach(b=>b.onclick=()=>journeyOpen(journeyUI.stage===b.dataset.journeyOpen?'overview':b.dataset.journeyOpen));
+ warmupBind(root);
  root.querySelectorAll('[data-journey-prev]').forEach(b=>b.onclick=()=>journeyOpen(b.dataset.journeyPrev));
- root.querySelectorAll('[data-journey-next]').forEach(b=>b.onclick=()=>{if(recorderState.recorder?.state==='recording'){alert('Stop the recording first.');return}journeyMark(b.dataset.journeyComplete);journeyRefreshProgress(stages);journeyOpen(b.dataset.journeyNext)});
+ root.querySelectorAll('[data-journey-next]').forEach(b=>b.onclick=()=>{if(warmupLocked(day()))return;if(recorderState.recorder?.state==='recording'){alert('Stop the recording first.');return}journeyMark(b.dataset.journeyComplete);journeyRefreshProgress(stages);journeyOpen(b.dataset.journeyNext)});
  root.querySelector('[data-journey-continue]').onclick=()=>{const done=journeyDone(stages);journeyOpen(stages.find(s=>!done.includes(s.id)&&s.id!=='finish')?.id||'finish')};
  // Only one back route is needed for the unified daily page.
  const back=main.querySelector('.back-navigation');if(back){back.innerHTML='<button type="button" class="btn" data-back-section="weekoverview">← Back to week and days</button>';back.firstElementChild.onclick=()=>{state.section='weekoverview';render();window.scrollTo({top:0,behavior:'instant'})}}
