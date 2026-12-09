@@ -458,6 +458,11 @@
       },
       "requiredPath": [
         {
+          "minutes": 5,
+          "activity": "Easy French video",
+          "selection": "Watch up to 5 minutes of the assigned Easy French video. Follow the French subtitles if helpful. No notes, translation, quiz or need to finish the full video. The classroom story is optional."
+        },
+        {
           "minutes": 4,
           "activity": "Recall",
           "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
@@ -476,11 +481,6 @@
           "minutes": 5,
           "activity": "Speaking",
           "selection": "E1, E3 and E4; combine E4 with the role-play. Retry one error."
-        },
-        {
-          "minutes": 5,
-          "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
       "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 60 minutes; unfinished extra practice is optional.",
@@ -973,6 +973,11 @@
       },
       "requiredPath": [
         {
+          "minutes": 5,
+          "activity": "Easy French video",
+          "selection": "Watch up to 5 minutes of the assigned Easy French video. Follow the French subtitles if helpful. No notes, translation, quiz or need to finish the full video. The classroom story is optional."
+        },
+        {
           "minutes": 4,
           "activity": "Recall",
           "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
@@ -991,11 +996,6 @@
           "minutes": 9,
           "activity": "Speaking",
           "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
-        },
-        {
-          "minutes": 5,
-          "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
       "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 60 minutes; unfinished extra practice is optional.",
@@ -1488,6 +1488,11 @@
       },
       "requiredPath": [
         {
+          "minutes": 5,
+          "activity": "Easy French video",
+          "selection": "Watch up to 5 minutes of the assigned Easy French video. Follow the French subtitles if helpful. No notes, translation, quiz or need to finish the full video. The classroom story is optional."
+        },
+        {
           "minutes": 4,
           "activity": "Recall",
           "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
@@ -1506,11 +1511,6 @@
           "minutes": 9,
           "activity": "Speaking",
           "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
-        },
-        {
-          "minutes": 5,
-          "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
       "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 60 minutes; unfinished extra practice is optional.",
@@ -2005,6 +2005,11 @@
       },
       "requiredPath": [
         {
+          "minutes": 5,
+          "activity": "Easy French video",
+          "selection": "Watch up to 5 minutes of the assigned Easy French video. Follow the French subtitles if helpful. No notes, translation, quiz or need to finish the full video. The classroom story is optional."
+        },
+        {
           "minutes": 4,
           "activity": "Recall",
           "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
@@ -2023,11 +2028,6 @@
           "minutes": 9,
           "activity": "Speaking",
           "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
-        },
-        {
-          "minutes": 5,
-          "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
       "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 60 minutes; unfinished extra practice is optional.",
@@ -2522,6 +2522,11 @@
       },
       "requiredPath": [
         {
+          "minutes": 5,
+          "activity": "Easy French video",
+          "selection": "Watch up to 5 minutes of the assigned Easy French video. Follow the French subtitles if helpful. No notes, translation, quiz or need to finish the full video. The classroom story is optional."
+        },
+        {
           "minutes": 4,
           "activity": "Recall",
           "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
@@ -2540,11 +2545,6 @@
           "minutes": 9,
           "activity": "Speaking",
           "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
-        },
-        {
-          "minutes": 5,
-          "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
       "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 60 minutes; unfinished extra practice is optional.",
@@ -3043,6 +3043,11 @@
       },
       "requiredPath": [
         {
+          "minutes": 5,
+          "activity": "Easy French video",
+          "selection": "Watch up to 5 minutes of the assigned Easy French video. Follow the French subtitles if helpful. No notes, translation, quiz or need to finish the full video. The classroom story is optional."
+        },
+        {
           "minutes": 4,
           "activity": "Recall",
           "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
@@ -3061,11 +3066,6 @@
           "minutes": 9,
           "activity": "Speaking",
           "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
-        },
-        {
-          "minutes": 5,
-          "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
       "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 60 minutes; unfinished extra practice is optional.",

@@ -1464,11 +1464,24 @@ function journeyKey(){return week().id+':'+displayDayNumber(week(),state.day)}
 function journeyStorageKey(){let uid='guest';try{uid=localStorage.getItem('classroom_active_uid')||'guest'}catch{}return 'classroom_journey_ui_v1:'+uid+':'+journeyKey()}
 function journeyRead(){try{return JSON.parse(getForWeek(week(),state.day,'journeyStages')||localStorage.getItem(journeyStorageKey())||'{}')||{}}catch{return {}}}
 function journeyWrite(data){setForWeek(week(),state.day,'journeyStages',JSON.stringify(data))}
+// Day 25+ authentic French warm-up: keep the existing listening stage ID and saved progress.
+function dailyVideoForDay(d){
+ if(!d||displayDayNumber(week(),state.day)<25)return null;
+ const n=displayDayNumber(week(),state.day),group=state.listeningData?.weeks?.find(x=>x.weekId===week().id)?.days?.find(x=>x.day===n);
+ return group?.videos?.find(v=>youtubeId(v.url))||null;
+}
+function dailyVideoWarmup(d){
+ const v=dailyVideoForDay(d);if(!v)return '';
+ const id=youtubeId(v.url),url=youtubeUrl(v.url),assessment=rdAssessment(d);
+ return '<section class="practice daily-learning-card daily-video-warmup" aria-label="Easy French video warm-up"><h3>🎧 Ma pause française — Easy French</h3><p class="small muted">'+(assessment?'Optional before the timed assessment · up to 5 minutes · no marks.':'Start here · up to 5 minutes · A1 listening')+'</p><div class="listen-list"><article class="listen-video"><a class="listen-thumb" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="Watch '+esc(v.title)+' on YouTube"><img loading="lazy" src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg" alt=""><span class="listen-play" aria-hidden="true">▶</span></a><div class="listen-detail"><div class="listen-tags"><span class="listen-tag">A1</span><span class="listen-tag">Easy French</span></div><h3>'+esc(v.title)+'</h3><p>'+esc(v.description||'')+'</p><a class="listen-youtube" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">▶ Watch on YouTube ↗</a></div></article></div><p>Watch up to 5 minutes, then continue your lesson. Use French subtitles if helpful. No notes, translation, questions or need to finish the whole video.</p></section>';
+}
 function journeyStages(d){
  const story=!!d.listening||!!state.storiesData?.days?.some(x=>x.day===displayDayNumber(week(),state.day));
  const hasLearn=!!(d.explanation||d.vocab?.length||d.verbs?.length||d.conjugations?.length||d.fixed?.length);
  const ids=[...(d.recall?.length||priorCards().length||dailyRecallPlan(d).length?['recall']:[]),...(hasLearn?['learn']:[]),...(['drills','sentences','changes','exit'].some(k=>d[k]?.length)||d.writing?['practice']:[]),...(d.oral?.length||d.roleplay?['speak']:[]),...(story?['listen']:[]),'finish'];
- return ids.map(id=>{const pathIndex=['recall','learn','practice','speak','listen'].indexOf(id);const path=redesigned(d)&&pathIndex>=0?d.requiredPath[pathIndex]:null;return {id,...journeySpec[id],minutes:path?.minutes,selection:path?.selection}})
+ const video=dailyVideoForDay(d),videoPath=redesigned(d)&&d.requiredPath[0]?.activity==='Easy French video';
+ const ordered=video?['listen',...ids.filter(id=>id!=='listen')]:ids;
+ return ordered.map(id=>{const pathIndex=(videoPath?['listen','recall','learn','practice','speak']:['recall','learn','practice','speak','listen']).indexOf(id);const path=redesigned(d)&&pathIndex>=0?d.requiredPath[pathIndex]:null;const spec=video&&id==='listen'?{...journeySpec.listen,label:'French video',desc:'Ma pause française · Easy French · A1'}:journeySpec[id];return {id,...spec,minutes:path?.minutes,selection:path?.selection}})
 }
 function journeyDone(stages){if(getForWeek(week(),state.day,'completed')==='yes')return stages.filter(s=>s.id!=='finish').map(s=>s.id);return (journeyRead().done||[]).filter(id=>stages.some(s=>s.id===id&&id!=='finish'))}
 function journeyMark(id){if(id==='finish')return;const data=journeyRead();data.done=Array.from(new Set([...(data.done||[]),id]));journeyWrite(data)}
@@ -1538,7 +1551,11 @@ function journeyContents(d,id){
  if(id==='learn')return journeyLearn(d);
  if(id==='practice')return questions('drills',d.drills,{title:rd?'B. Verb and grammar practice':'B. Verb forms',instructions:rd?'Follow each prompt.':'Write the whole pronoun + verb.'})+questions('sentences',d.sentences,{title:rd?'C. Independent sentence construction':'C. Sentence building',instructions:rd?'Create an original answer when requested.':'Translate the sentences.'})+questions('changes',d.changes,{title:rd?'D. Questions, negatives and flexibility':'D. Change the subject',instructions:rd?'Follow the transformation requested.':'Rewrite each sentence with the new subject.'})+questions('exit',d.exit,{title:'F. Exit ticket',instructions:'Write two original sentences.'})+(d.writing?'<section class="practice"><h3>Writing (within sentence practice)</h3><p>'+esc(d.writing)+'</p></section>':'');
  if(id==='speak')return dailySpeaking()+(rd?rdRole(d):'');
- if(id==='listen')return (rd?rdListening(d):storyView())+dailyListeningShortcut();
+ if(id==='listen'){
+  const story=rd?rdListening(d):storyView();
+  if(dailyVideoForDay(d))return dailyVideoWarmup(d)+(story?'<details class="journey-hint"><summary>Optional classroom story and listening practice</summary>'+story+'</details>':'');
+  return story+dailyListeningShortcut();
+ }
  if(id==='finish')return '<p class="small muted" role="status" data-cloud-status>'+esc(window.classroomCloud?.status?.()||'Progress saved on this device')+'</p>'+dailyProgressChecklist()+(rd?rdAiBox(d):aiHomeworkBox())+scoreBox();
  return '';
 }
@@ -1550,11 +1567,11 @@ function journeySaveStage(){try{sessionStorage.setItem(journeySessionKey(),journ
 function journeyPage(){
  const d=day();if(!released(d))return panel('<h2>Lesson not yet available</h2>');
  const assessment=rdAssessment(d),stages=journeyGetStages(d),key=journeyKey();
- if(journeyUI.key!==key){journeyUI.key=key;journeyUI.stage=journeyReadStage()}
+ if(journeyUI.key!==key){journeyUI.key=key;journeyUI.stage=journeyReadStage()||(!assessment&&dailyVideoForDay(d)&&!journeyDone(stages).includes('listen')?'listen':'')}
  if(!stages.some(s=>s.id===journeyUI.stage))journeyUI.stage='';
  const done=journeyDone(stages),count=stages.filter(s=>s.id!=='finish').length;
  const duration=redesigned(d)?d.requiredPath.reduce((n,x)=>n+x.minutes,0):null;
- return panel('<section class="app-day-screen journey-root" aria-label="Daily learning journey"><div class="journey-hero"><div class="journey-kicker"><span>'+esc(week().title)+' · DAY '+displayDayNumber(week(),state.day)+'</span><span>'+(duration?duration+' min':'Original lesson')+(assessment?' · '+d.assessment.totalMarks+' marks':'')+'</span></div><h2>'+esc(d.title)+'</h2><p>'+esc(assessment?'Closed notes · Teacher-administered assessment':d.focus||'Practise your French today.')+'</p><div class="journey-progress-label"><span>Daily progress</span><span id="journey-progress-text">'+done.length+' of '+count+' activities marked done</span></div><div class="journey-progress" role="progressbar" aria-label="Daily activities marked done" aria-valuemin="0" aria-valuemax="'+count+'" aria-valuenow="'+done.length+'"><span style="width:'+(count?Math.round(done.length/count*100):0)+'%"></span></div></div>'+(assessment?'<div class="hint">'+esc(d.assessment.rules)+'</div>':'')+'<h3 class="journey-title">'+(duration?'30-minute required study path':'Today’s learning journey')+'</h3><div class="journey-list">'+stages.map((s,i)=>{
+ return panel('<section class="app-day-screen journey-root" aria-label="Daily learning journey"><div class="journey-hero"><div class="journey-kicker"><span>'+esc(week().title)+' · DAY '+displayDayNumber(week(),state.day)+'</span><span>'+(duration?duration+' min':'Original lesson')+(assessment?' · '+d.assessment.totalMarks+' marks':'')+'</span></div><h2>'+esc(d.title)+'</h2><p>'+esc(assessment?'Closed notes · Teacher-administered assessment':d.focus||'Practise your French today.')+'</p><div class="journey-progress-label"><span>Daily progress</span><span id="journey-progress-text">'+done.length+' of '+count+' activities marked done</span></div><div class="journey-progress" role="progressbar" aria-label="Daily activities marked done" aria-valuemin="0" aria-valuemax="'+count+'" aria-valuenow="'+done.length+'"><span style="width:'+(count?Math.round(done.length/count*100):0)+'%"></span></div></div>'+(assessment?dailyVideoWarmup(d)+'<div class="hint">'+esc(d.assessment.rules)+'</div>':'')+'<h3 class="journey-title">'+(duration?'30-minute required study path':'Today’s learning journey')+'</h3><div class="journey-list">'+stages.map((s,i)=>{
  const open=s.id===journeyUI.stage,completed=done.includes(s.id)||(s.id==='finish'&&getForWeek(week(),state.day,'completed')==='yes');
  return '<div class="journey-item"><button type="button" class="journey-step'+(completed?' is-done':'')+'" data-journey-open="'+s.id+'" aria-expanded="'+open+'" aria-controls="journey-body-'+s.id+'" style="--step-color:'+s.color+'"><span class="journey-step-icon">'+appIcon(completed?'check':s.icon)+'</span><span class="journey-step-copy"><strong>'+esc(s.label)+'</strong><small>'+esc(s.desc)+'</small></span><span class="journey-step-time">'+(s.minutes?s.minutes+' min':'')+'</span>'+appIcon('chevron')+'</button><div class="journey-body" id="journey-body-'+s.id+'" data-journey-body="'+s.id+'" '+(open?'':'hidden')+'>'+(s.selection?'<div class="journey-current"><strong>Required activity · '+s.minutes+' min</strong><p>'+esc(s.selection)+'</p>'+(!assessment&&['recall','practice','speak','listen'].includes(s.id)?'<p>All related exercises are below. Only the assigned selection is required.</p>':'')+'</div>':'')+(assessment?s.content:journeyContents(d,s.id))+'<div class="journey-section-footer">'+(i>0?'<button type="button" class="btn" data-journey-prev="'+stages[i-1].id+'">← Previous section</button>':'')+'<button type="button" class="btn primary" data-journey-next="'+(stages[i+1]?.id||'overview')+'" data-journey-complete="'+s.id+'">'+(stages[i+1]?'Next section →':'Back to lesson ↑')+'</button></div></div></div>'
  }).join('')+'</div><button type="button" class="btn primary journey-start" data-journey-continue>Continue learning →</button></section>');
