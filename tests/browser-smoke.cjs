@@ -399,7 +399,7 @@ const checkRedesign=async(browser,device)=>{
   assert.equal(await page.locator('#journey-body-listen #daily-story').count(),0);
   assert.equal(await page.locator('#journey-body-story #daily-story').count(),1);
   assert.deepEqual(await page.locator('[data-journey-open]').evaluateAll(nodes=>nodes.map(n=>n.dataset.journeyOpen)),['listen','recall','learn','practice','speak','story','finish']);
-  assert.match(await page.locator('.journey-title').innerText(),/35-minute/);
+  assert.match(await page.locator('.journey-title').innerText(),/30 minutes \+ full video/);
   await page.locator('[data-journey-open="story"]').click();
   assert.equal(await page.locator('#rd-english').isVisible(),true);
   assert.equal(await page.locator('[data-rd-transcript]').isDisabled(),true);
@@ -427,7 +427,7 @@ const checkRedesign=async(browser,device)=>{
    getPlaybackRate(){return 1}
    getPlayerState(){return this.state}
    pauseVideo(){this.state=2;this.options.events.onStateChange({target:this,data:2})}
-   destroy(){}
+   destroy(){this.destroyed=true}
   }};
  });
  await page.locator('[data-warmup-video]').click();
@@ -440,17 +440,38 @@ const checkRedesign=async(browser,device)=>{
  });
  assert.equal(await page.evaluate(()=>warmupRun.seconds),0);
  assert.equal(await page.locator('[data-journey-open="learn"]').isDisabled(),true);
+ // Simulate 70% of a 360-second video without sleeping through six minutes.
  await page.evaluate(()=>{
   const p=window.__warmupTestPlayer;
-  for(let i=0;i<1201;i++){
-   p.position=100+(i+1)*.25;
-   warmupRun.last={time:p.position-.25,now:performance.now()-250};
-   warmupVideoTick(p);
-   if(!warmupLocked(day()))break;
-  }
+  function watch(start,end){for(let pos=start+.25;pos<=end;pos+=.25){p.position=pos;warmupRun.last={time:pos-.25,now:performance.now()-250};warmupVideoTick(p)}}
+  watch(0,180);watch(0,180); // repeat: still only 50% of distinct content
  });
+ assert.equal(await page.evaluate(()=>warmupRun.seconds),180);
+ assert.equal(await page.locator('[data-journey-open="learn"]').isDisabled(),true);
+ await page.evaluate(()=>{
+  const p=window.__warmupTestPlayer;
+  for(let pos=180.25;pos<=251.75;pos+=.25){p.position=pos;warmupRun.last={time:pos-.25,now:performance.now()-250};warmupVideoTick(p)}
+ });
+ assert.equal(await page.locator('[data-journey-open="learn"]').isDisabled(),true);
+ await page.evaluate(()=>{const p=window.__warmupTestPlayer;p.position=252;warmupRun.last={time:251.75,now:performance.now()-250};warmupVideoTick(p)});
  await page.locator('#warmup-unlocked').waitFor();
  assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v2_week4_day5_listeningWarmupComplete')),'video');
+ assert.equal(await page.locator('[data-journey-open="learn"]').isEnabled(),true);
+ assert.equal(await page.locator('#journey-body-listen').isVisible(),true);
+ assert.equal(await page.evaluate(()=>warmupRun.player===window.__warmupTestPlayer&&!warmupRun.player.destroyed),true);
+ assert.equal(await page.locator('#warmup-time').innerText(),'70% · 4:12 / 6:00');
+ await page.evaluate(()=>{const p=warmupRun.player;for(let pos=252.25;pos<=360;pos+=.25){p.position=pos;warmupRun.last={time:pos-.25,now:performance.now()-250};warmupVideoTick(p)}p.state=0;warmupVideoTick(p,true)});
+ assert.equal(await page.locator('#warmup-time').innerText(),'100% · 6:00 / 6:00');
+ assert.equal(await page.locator('#journey-body-listen').isVisible(),true);
+ await page.locator('#journey-body-listen [data-journey-next]').click();
+ assert.equal(await page.locator('#journey-body-recall').isVisible(),true);
+ await openDay(3,4);
+ await page.locator('[data-journey-open="listen"]').click();
+ assert.equal(await page.locator('#journey-body-listen a[href*="youtube.com"]').count(),0);
+ assert.equal(await page.locator('[data-warmup-video]').isVisible(),true);
+ await page.locator('[data-warmup-video]').click();
+ await page.waitForFunction(()=>!!warmupRun.player&&!!warmupRun.timer);
+ assert.equal(await page.locator('#warmup-time').innerText(),'100% · 6:00 / 6:00');
  assert.equal(await page.locator('[data-journey-open="learn"]').isEnabled(),true);
 
  await openDay(3,6);

@@ -1956,9 +1956,10 @@
       },
       "requiredPath": [
         {
-          "minutes": 5,
+          "minutes": 0,
           "activity": "Easy French video",
-          "selection": "Complete the listening warm-up before opening the lesson: listen to up to five minutes of Easy French, or play the complete classroom review audio. No notes or quiz."
+          "selection": "Watch the full Easy French video inside the classroom. The lesson unlocks once 70% of distinct video content has played; you may keep watching or replay. Alternatively, complete the classroom review audio.",
+          "variableDuration": true
         },
         {
           "minutes": 4,
@@ -2478,9 +2479,10 @@
       },
       "requiredPath": [
         {
-          "minutes": 5,
+          "minutes": 0,
           "activity": "Easy French video",
-          "selection": "Complete the listening warm-up before opening the lesson: listen to up to five minutes of Easy French, or play the complete classroom review audio. No notes or quiz."
+          "selection": "Watch the full Easy French video inside the classroom. The lesson unlocks once 70% of distinct video content has played; you may keep watching or replay. Alternatively, complete the classroom review audio.",
+          "variableDuration": true
         },
         {
           "minutes": 4,
@@ -2997,9 +2999,10 @@
       },
       "requiredPath": [
         {
-          "minutes": 5,
+          "minutes": 0,
           "activity": "Easy French video",
-          "selection": "Complete the listening warm-up before opening the lesson: listen to up to five minutes of Easy French, or play the complete classroom review audio. No notes or quiz."
+          "selection": "Watch the full Easy French video inside the classroom. The lesson unlocks once 70% of distinct video content has played; you may keep watching or replay. Alternatively, complete the classroom review audio.",
+          "variableDuration": true
         },
         {
           "minutes": 4,

@@ -119,7 +119,7 @@ test('redesigned Week 4 lesson schema and question-only assessment',()=>{
  const w=JSON.parse(read('weeks/week4.json'));assert.equal(w.id,'week4');
  assert.deepEqual(w.days.map(x=>x.day),[22,23,24,25,26,27,28]);
  assert.deepEqual(w.days.map(x=>x.lessonType),['grammar','regular','regular','regular','regular','regular','assessment']);
- for(const d of w.days){assert.equal(d.requiredPath.reduce((n,x)=>n+x.minutes,0),d.day>=25&&d.lessonType!=='assessment'?35:30);assert.equal(d.exit.length,0);}
+ for(const d of w.days){assert.equal(d.requiredPath.reduce((n,x)=>n+x.minutes,0),30);assert.equal(d.exit.length,0);}
  for(const d of w.days.slice(1,6)){
   assert.equal(d.flashcards.length,5);assert.equal(d.recall.length,6);assert.equal(d.drills.length,6);
   assert.equal(d.sentences.length,6);assert.equal(d.changes.length,8);assert.equal(d.oral.length,7);assert.equal(d.listening.questions.length,2);
@@ -146,7 +146,7 @@ test('Week 5 approved lesson schema, cumulative review and assessment registrati
  assert.equal(w.id,'week5');assert.deepEqual(w.days.map(d=>d.day),[29,30,31,32,33,34,35]);
  assert.deepEqual(w.days.map(d=>d.lessonType),['grammar','regular','regular','regular','regular','regular','assessment']);
  assert.deepEqual(w.days.flatMap(d=>d.verbs.map(v=>v.fr)),['pouvoir','vouloir','devoir','attendre','savoir','connaître','voir','boire','venir','recevoir']);
- for(const d of w.days){assert.equal(d.requiredPath.reduce((n,x)=>n+x.minutes,0),d.day>=25&&d.lessonType!=='assessment'?35:30);assert.equal(d.exit.length,0);assert.deepEqual(d.spacedReview.dueDays,[1,3,7,14,30].map(i=>d.day-i).filter(n=>n>=1));}
+ for(const d of w.days){assert.equal(d.requiredPath.reduce((n,x)=>n+x.minutes,0),30);assert.equal(d.exit.length,0);assert.deepEqual(d.spacedReview.dueDays,[1,3,7,14,30].map(i=>d.day-i).filter(n=>n>=1));}
  for(const d of w.days.slice(0,6)){assert.deepEqual([d.recall.length,d.drills.length,d.sentences.length,d.changes.length,d.oral.length,d.speakingHints.length,d.flashcards.length],[6,6,6,8,7,7,5]);assert.ok(d.noteSections.length&&d.listening.englishStory&&d.listening.transcript&&d.listening.questions.length===2&&d.previousWrittenMax>0);assert.equal(d.scoreRevision,'expanded');}
  assert.equal(a.sections.reduce((n,s)=>n+s.marks,0),50);assert.equal(a.sections.reduce((n,s)=>n+s.minutes,0),30);
  for(const s of a.sections)assert.equal(s.items.reduce((n,q)=>n+q.marks,0),s.marks);
@@ -211,7 +211,7 @@ test('listening warm-up does not count seeks, pauses, or hidden timer gaps',()=>
   const w=JSON.parse(read('weeks/week'+week+'.json'));
   for(const d of w.days.filter(d=>d.day>=25&&d.lessonType!=='assessment')){
    assert.equal(d.requiredPath[0].activity,'Easy French video');
-   assert.equal(d.requiredPath.reduce((n,x)=>n+x.minutes,0),d.day>=25&&d.lessonType!=='assessment'?35:30);
+   assert.equal(d.requiredPath.reduce((n,x)=>n+x.minutes,0),30);
    assert.equal(library.weeks.find(x=>x.weekId===w.id).days.find(x=>x.day===d.day).videos.length,1);
   }
  }
@@ -221,4 +221,14 @@ test('video warm-up and original story translation are independent required sect
  assert.match(html,/story:\{label:'Story translation'/);
  assert.match(html,/if\(id==='story'\)return rd\?rdListening\(d\):storyView\(\)/);
  for(const week of [4,5]){const w=JSON.parse(read('weeks/week'+week+'.json'));for(const d of w.days.filter(d=>d.day>=25&&d.lessonType!=='assessment')){assert.equal(d.requiredPath[0].activity,'Easy French video');assert.equal(d.requiredPath.at(-1).activity,'Story / listening');assert.equal(d.requiredPath.at(-1).minutes,5);assert.ok(d.listening.englishStory&&d.listening.transcript);}}
+});
+
+test('unique video coverage cannot be inflated by repeating a watched segment',()=>{
+ const code=html.match(/function warmupMergeRanges\([^]*?\n\}/)[0]+'\n'+html.match(/function warmupWatched\([^]*?\n(?=function warmupReadVideo)/)[0];
+ const {merge,watched}=new Function(code+';return {merge:warmupMergeRanges,watched:warmupWatched}')();
+ let ranges=merge([],0,20);ranges=merge(ranges,0,20);ranges=merge(ranges,10,30);
+ assert.equal(watched(ranges,100),30);ranges=merge(ranges,70,100);assert.equal(watched(ranges,100),60);
+ assert.match(html,/warmupRun\.seconds>=warmupRun\.duration\*\.70/);
+ assert.match(html,/if\(route==='video'\)/);
+ for(const week of [4,5])for(const d of JSON.parse(read('weeks/week'+week+'.json')).days.filter(d=>d.day>=25&&d.lessonType!=='assessment')){assert.equal(d.requiredPath[0].variableDuration,true);assert.equal(d.requiredPath[0].minutes,0)}
 });

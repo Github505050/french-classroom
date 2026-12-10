@@ -1403,7 +1403,7 @@ function listeningLink(dayNumber){const w=week(),set=state.listeningData?.weeks?
 function youtubeUrl(url){try{const u=new URL(url);const host=u.hostname.toLowerCase().replace(/^www\./,'');if(!['youtube.com','m.youtube.com','youtu.be'].includes(host))return '';const id=youtubeId(url);if(id)return 'https://www.youtube.com/watch?v='+id;if((host==='youtube.com'||host==='m.youtube.com')&&u.pathname==='/results'&&u.searchParams.has('search_query'))return u.href;return ''}catch{return ''}}
 function dailyListeningShortcut(){const n=displayDayNumber(week(),state.day),group=state.listeningData?.weeks?.find(x=>x.weekId===week().id)?.days?.find(x=>x.day===n),videos=(group?.videos||[]).filter(v=>youtubeUrl(v.url));return `<div class="daily-listen-shortcut"><div><strong>🎧 Day ${n} listening practice</strong><div class="small muted">${videos.length?videos.length+' assigned video'+(videos.length===1?'':'s'):'No videos assigned yet'}</div></div><div class="daily-listen-links">${videos.length?videos.map((v,i)=>`<a class="daily-listen-action" href="${esc(youtubeUrl(v.url))}" target="_blank" rel="noopener noreferrer">▶ ${videos.length>1?'Video '+(i+1)+' — '+esc(v.title):'Watch listening video'} ↗</a>`).join(''):`<span class="small muted">Video coming soon</span>`}</div></div>`}
 function listeningView(){const w=week(),li=state.listeningData?.weeks?.find(x=>x.weekId===w.id),days=li?.days||[];const active=Math.max(0,Math.min(6,state.listenDay));const group=days.find(x=>x.day===displayDayNumber(w,active));const videos=(group?.videos||[]).filter(v=>youtubeUrl(v.url));const count=days.reduce((sum,x)=>sum+(x.videos||[]).filter(v=>youtubeUrl(v.url)).length,0);const activeLesson=w.days[active],hasStory=released(activeLesson)&&(!!activeLesson.listening||!!state.storiesData?.days?.some(x=>x.day===displayDayNumber(w,active)));return panel(`<div class="listen-header"><div class="eyebrow">LISTENING LIBRARY</div><h2>🎧 Listen, understand & repeat</h2><p>${count?'Choose a day to open your assigned listening practice or videos.':'Choose a day to listen to its assigned French story in the lesson.'}</p></div><div class="listen-top"><div><strong>${esc(w.title)} · Listening</strong><div class="small muted">${count?count+' video'+(count===1?'':'s')+' available':'Daily lesson listening'}</div></div>${chooseWeek()}</div><div class="listen-days" role="group" aria-label="Choose listening day">${Array.from({length:7},(_,i)=>{const n=(days.find(x=>x.day===displayDayNumber(w,i))?.videos||[]).filter(v=>youtubeUrl(v.url)).length;return `<button class="listen-day ${active===i?'active':''}" type="button" data-listen-day="${i}" aria-pressed="${active===i}"><strong>Day ${displayDayNumber(w,i)}</strong><small>${n?n+' video'+(n===1?'':'s'):released(w.days[i])&&(w.days[i].listening||state.storiesData?.days?.some(x=>x.day===displayDayNumber(w,i)))?'Daily story':'Not assigned'}</small></button>`}).join('')}</div><div class="row" style="margin:0 0 13px"><h2 style="margin:0">Day ${displayDayNumber(w,active)} ${esc(group?.title?'— '+group.title:hasStory?'— Listening practice':'— Listening videos')}</h2>${videos.length?`<span class="pill">${videos.length} video${videos.length===1?'':'s'}</span>`:''}</div>${videos.length?`<div class="listen-list">${videos.map(v=>{const id=youtubeId(v.url),url=youtubeUrl(v.url);return `<article class="listen-video"><a class="listen-thumb" href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="Watch ${esc(v.title)} on YouTube">${id?`<img loading="lazy" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="Thumbnail: ${esc(v.title)}">`:`<span class="listen-search-icon" aria-hidden="true">🔎</span>`}<span class="listen-play" aria-hidden="true">${id?'▶':'⌕'}</span></a><div class="listen-detail"><div class="listen-tags"><span class="listen-tag">Day ${displayDayNumber(w,active)}</span>${v.level?`<span class="listen-tag">${esc(v.level)}</span>`:''}${v.duration?`<span class="listen-tag">⏱ ${esc(v.duration)}</span>`:''}</div><h3>${esc(v.title)}</h3>${v.description?`<p>${esc(v.description)}</p>`:''}<a class="listen-youtube" href="${esc(url)}" target="_blank" rel="noopener noreferrer">▶ ${id?'Watch on YouTube':'Find video on YouTube'} ↗</a></div></article>`}).join('')}</div>`:`<div class="listen-empty"><h3>${hasStory?"Daily listening practice":"No listening activity assigned"}</h3><p>${hasStory?"Listen to the story and answer the comprehension questions in your daily lesson.":"Choose a released lesson."}</p>${hasStory?`<button class="btn primary" data-learning-story="${active}">Open daily listening</button>`:""}</div>`}${videos.length?'<div class="listen-helper">Videos open on YouTube. Your lesson scores and daily completion are not affected.</div>':''}`)}
-window.classroomRefresh=()=>render();
+window.classroomRefresh=()=>{if(warmupRun.player&&warmupCurrent(warmupRun.session))return;render()};
 window.classroomSetSection=section=>{if(section==='teacher'&&!window.classroomIsTeacher)return;const changed=state.section!==section;state.section=section;render();if(changed)window.scrollTo({top:0,behavior:'instant'})};
 window.classroomSetTeacherRole=isTeacher=>{window.classroomIsTeacher=!!isTeacher;document.body.classList.toggle('teacher-mode',!!isTeacher);const heading=$('headline'),intro=$('welcome');if(heading)heading.textContent=isTeacher?'Teacher portal':'Bonjour et bienvenue !';if(intro)intro.textContent=isTeacher?'Manage learners, lessons and results.':state.config?.welcome||'Your French learning and progress, in one place.';const navigation=$('navigation');const old=navigation?.querySelector('[data-section="teacher"]');if(isTeacher&&!old){navigation.insertAdjacentHTML('beforeend','<button class="navbtn" data-section="teacher">▣ Teacher</button>');navigation.querySelector('[data-section="teacher"]').onclick=()=>{state.section='teacher';render();window.classroomLoadStudents?.()}}else if(!isTeacher&&old){old.remove()}if(!isTeacher&&state.section==='teacher'&&state.weeks.length){state.section='home';render()}else if(isTeacher&&state.section==='teacher'&&state.weeks.length){render();window.classroomLoadStudents?.()}};
 function setClassroomTheme(mode){const dark=mode==='dark';document.documentElement.dataset.theme=dark?'dark':'light';const btn=$('theme-toggle');if(btn){btn.textContent=dark?'☀':'☾';btn.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode')}try{localStorage.setItem('frenchclassroom_theme',dark?'dark':'light')}catch{}}
@@ -1442,16 +1442,16 @@ function rdAiPrompt(d){
  const cards=(d.flashcards||[]).map((q,i)=>'Flashcard '+(i+1)+': '+(Array.isArray(q)?q[0]:q.front));
  const oral=(d.oral||[]).map((q,i)=>'E'+(i+1)+'. Speaking: '+(Array.isArray(q)?q[0]:q.prompt)+(d.speakingHints?.[i]?'\n   ENGLISH HINT: '+d.speakingHints[i]:''));
  const listening=(d.listening?.questions||[]).map((q,i)=>'Listening '+(i+1)+': '+q.prompt);
- return [...heading,'Required study path ('+d.requiredPath.reduce((n,x)=>n+x.minutes,0)+' minutes; extra written practice is optional):',...d.requiredPath.map(x=>x.activity+' ('+x.minutes+' min): '+x.selection),d.extendedPath||'','WRITTEN QUESTIONS AND REFERENCE ANSWERS — use references only to check my own attempt.',...writtenQuestions,'OTHER PRACTICE — NOT INCLUDED IN THE WRITTEN SCORE',...cards,...oral,d.listening?.englishStory?'Story translation — translate this English passage into French: '+d.listening.englishStory:'','Correct the student’s French story for meaning, grammar and naturalness if submitted. Give separate feedback, not marks toward the daily written total.',...listening,d.listening?.retell?'Retelling: '+d.listening.retell:'',d.roleplay?.scenario?'Role-play: '+d.roleplay.scenario:'',d.writing||'','GRADING RULES',...rules,'The full written workbook has '+written+' one-point questions (sections A–D). Award 0, 0.5 or 1 per item. First establish which numbered questions I attempted or intended to submit. If I completed only the required selection, mark only those submitted questions, not the optional exercises I skipped; report the score out of that selected maximum. If I explicitly submit the full workbook, score all '+written+' items and give zero for unanswered items. Never pretend omitted optional questions were attempted.','Only for the full workbook report TOTAL WRITTEN SCORE: X / '+written+' and remind me to enter that exact score in the daily website score box. For a selected set report SELECTED PRACTICE SCORE: X / N; do not enter that as a full-workbook score. Do not inflate or rescale marks.','For listening feedback, ask for the transcript only after I have attempted the questions; the prompt intentionally does not include it. Oral, retelling, flashcards and role-play are for separate practice and feedback, not the daily written total. AI can make mistakes; correct uncertain items carefully.'].filter(Boolean).join('\n\n');
+ return [...heading,'Required study path ('+d.requiredPath.reduce((n,x)=>n+x.minutes,0)+' minutes'+(d.requiredPath[0]?.variableDuration?' plus full video':'')+'; extra written practice is optional):',...d.requiredPath.map(x=>x.activity+' ('+(x.variableDuration?'full video':x.minutes+' min')+'): '+x.selection),d.extendedPath||'','WRITTEN QUESTIONS AND REFERENCE ANSWERS — use references only to check my own attempt.',...writtenQuestions,'OTHER PRACTICE — NOT INCLUDED IN THE WRITTEN SCORE',...cards,...oral,d.listening?.englishStory?'Story translation — translate this English passage into French: '+d.listening.englishStory:'','Correct the student’s French story for meaning, grammar and naturalness if submitted. Give separate feedback, not marks toward the daily written total.',...listening,d.listening?.retell?'Retelling: '+d.listening.retell:'',d.roleplay?.scenario?'Role-play: '+d.roleplay.scenario:'',d.writing||'','GRADING RULES',...rules,'The full written workbook has '+written+' one-point questions (sections A–D). Award 0, 0.5 or 1 per item. First establish which numbered questions I attempted or intended to submit. If I completed only the required selection, mark only those submitted questions, not the optional exercises I skipped; report the score out of that selected maximum. If I explicitly submit the full workbook, score all '+written+' items and give zero for unanswered items. Never pretend omitted optional questions were attempted.','Only for the full workbook report TOTAL WRITTEN SCORE: X / '+written+' and remind me to enter that exact score in the daily website score box. For a selected set report SELECTED PRACTICE SCORE: X / N; do not enter that as a full-workbook score. Do not inflate or rescale marks.','For listening feedback, ask for the transcript only after I have attempted the questions; the prompt intentionally does not include it. Oral, retelling, flashcards and role-play are for separate practice and feedback, not the daily written total. AI can make mistakes; correct uncertain items carefully.'].filter(Boolean).join('\n\n');
 }
 const legacyNotebookPrompt=aiPrompt;
 aiPrompt=function(){return redesigned(day())?rdAiPrompt(day()):legacyNotebookPrompt()};
 function rdAiBox(d){
  const test=rdAssessment(d);
- return '<section class="ai-homework" id="rd-ai-homework" aria-label="AI notebook correction"><div class="wp-ai-header"><div><div class="eyebrow">AFTER YOUR NOTEBOOK WORK</div><h2>📸 Check your notebook with AI</h2></div></div><p>Write your numbered answers in your notebook first. Copy the questions and instructions, open ChatGPT, upload all your photos, and type <strong>ALL PHOTOS UPLOADED</strong>.</p><p class="small muted">'+(test?'AI checks the written subtotal only; listening and speaking require separate assessment.':'Follow the required '+d.requiredPath.reduce((n,x)=>n+x.minutes,0)+'-minute path. Extra questions are optional; the daily score box is for the full written workbook only.')+'</p><div class="row"><button class="btn primary" type="button" data-ai-copy="1">📋 Copy instructions &amp; questions</button><a class="btn" target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/">↗ Open ChatGPT</a></div><p class="small" id="ai-copy-status" role="status" aria-live="polite"></p><details><summary>Manual copy of questions and grading instructions</summary><textarea class="field" rows="6" id="ai-prompt-manual" readonly aria-label="Questions and AI correction instructions">'+esc(aiPrompt())+'</textarea><button class="btn" type="button" data-ai-select="1">Select instructions</button></details><p class="small muted">Avoid personal information in photos. AI correction is feedback, not an official grade.</p></section>';
+ return '<section class="ai-homework" id="rd-ai-homework" aria-label="AI notebook correction"><div class="wp-ai-header"><div><div class="eyebrow">AFTER YOUR NOTEBOOK WORK</div><h2>📸 Check your notebook with AI</h2></div></div><p>Write your numbered answers in your notebook first. Copy the questions and instructions, open ChatGPT, upload all your photos, and type <strong>ALL PHOTOS UPLOADED</strong>.</p><p class="small muted">'+(test?'AI checks the written subtotal only; listening and speaking require separate assessment.':'Follow the required '+d.requiredPath.reduce((n,x)=>n+x.minutes,0)+'-minute path'+(d.requiredPath[0]?.variableDuration?' plus the video':'')+'. Extra questions are optional; the daily score box is for the full written workbook only.')+'</p><div class="row"><button class="btn primary" type="button" data-ai-copy="1">📋 Copy instructions &amp; questions</button><a class="btn" target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/">↗ Open ChatGPT</a></div><p class="small" id="ai-copy-status" role="status" aria-live="polite"></p><details><summary>Manual copy of questions and grading instructions</summary><textarea class="field" rows="6" id="ai-prompt-manual" readonly aria-label="Questions and AI correction instructions">'+esc(aiPrompt())+'</textarea><button class="btn" type="button" data-ai-select="1">Select instructions</button></details><p class="small muted">Avoid personal information in photos. AI correction is feedback, not an official grade.</p></section>';
 }
 
-function rdPath(d){return '<section class="practice" aria-label="Required study path"><h3>'+d.requiredPath.reduce((n,x)=>n+x.minutes,0)+'-minute required study path</h3><p class="small muted">Follow this selection. Other exercises are optional. Speak before typing or checking.</p><div class="wp-questions">'+d.requiredPath.map(x=>'<div class="q"><strong>'+esc(x.activity)+' · '+esc(x.minutes)+' min</strong><p>'+esc(x.selection)+'</p></div>').join('')+'</div>'+(d.extendedPath?'<details style="margin-top:10px"><summary><strong>Extended practice — up to '+(d.requiredPath.reduce((n,x)=>n+x.minutes,0)+30)+' minutes</strong></summary><p>'+esc(d.extendedPath)+'</p></details>':'')+'</section>'}
+function rdPath(d){return '<section class="practice" aria-label="Required study path"><h3>'+d.requiredPath.reduce((n,x)=>n+x.minutes,0)+'-minute required study path</h3><p class="small muted">Follow this selection. Other exercises are optional. Speak before typing or checking.</p><div class="wp-questions">'+d.requiredPath.map(x=>'<div class="q"><strong>'+esc(x.activity)+' · '+(x.variableDuration?'Full video':esc(x.minutes)+' min')+'</strong><p>'+esc(x.selection)+'</p></div>').join('')+'</div>'+(d.extendedPath?'<details style="margin-top:10px"><summary><strong>Extended practice — up to '+(d.requiredPath.reduce((n,x)=>n+x.minutes,0)+30)+' minutes</strong></summary><p>'+esc(d.extendedPath)+'</p></details>':'')+'</section>'}
 function rdLanguage(d){const adj=d.adjectives||[],c=d.connector;return (adj.length?'<section class="practice daily-learning-card daily-adjectives"><h3>Les adjectifs du jour</h3>'+adj.map(a=>'<div class="q"><strong>'+esc(a.masculine)+' / '+esc(a.feminine)+'</strong> — '+esc(a.meaning)+'<p>Plural: '+esc(a.masculinePlural)+' / '+esc(a.femininePlural)+'</p><p lang="fr">'+esc(a.example)+'</p></div>').join('')+'</section>':'')+(c?'<section class="practice daily-learning-card daily-connector"><h3>Le connecteur du jour — '+esc(c.fr)+'</h3><p><strong>'+esc(c.en)+'</strong> · '+esc(c.usage)+'</p><p>'+esc(c.structure)+'</p>'+c.examples.map(x=>'<p lang="fr">'+esc(x)+'</p>').join('')+'</section>':'')}
 function rdNotes(d){if(!Array.isArray(d.noteSections))return teacherNotes(d.explanation,d,true);return '<div class="daily-notes-grid">'+d.noteSections.map(s=>'<section class="daily-learning-card '+(/mistake|avoid/i.test(s.title)?'daily-mistakes':/example|useful|pattern/i.test(s.title)?'daily-examples':'daily-grammar')+'"><h4>'+esc(s.title)+'</h4><ul>'+s.items.map(dailyNoteItem).join('')+'</ul></section>').join('')+'</div>'}
 function rdListening(d){const l=d.listening;if(!l)return '';return '<section class="practice story-section daily-listening" id="daily-story" aria-label="Story translation and listening"><div class="daily-listen-hero"><div class="daily-kicker">'+appIcon('listening')+' HISTOIRE DU JOUR</div><h3>'+esc(l.title)+'</h3><p>Translation · Listening · Retelling</p></div>'+(l.englishStory?'<section class="daily-learning-card"><div class="daily-card-heading"><h4>1. English story</h4><button type="button" class="btn daily-quiet" data-rd-english aria-controls="rd-english" aria-expanded="true">Hide English</button></div><div id="rd-english" lang="en" class="daily-story-text">'+esc(l.englishStory)+'</div><p class="small muted">Translate the assigned sentences in your notebook. Hide English for independent listening.</p></section>':'')+'<section class="daily-learning-card daily-listen-player"><div class="daily-card-heading"><h4>2. Listen in French</h4><span id="story-audio-status" role="status">Ready to listen</span></div><div class="daily-listen-main"><button type="button" class="btn daily-teal" data-story-play="1" data-rd-play>▶ Play</button><button type="button" class="btn" data-story-pause="1">Pause</button><button type="button" class="btn" data-rd-stop>Stop</button></div><label class="story-progress-label" for="story-progress">Sentence position <span id="story-audio-count">1 / 1</span></label><input id="story-progress" class="story-progress" type="range" min="1" max="1" value="1" step="1" aria-label="Choose story sentence"><div class="daily-listen-actions"><button type="button" class="btn" data-story-back="1" aria-label="Previous sentence">'+dailyIcon('left')+'</button><button type="button" class="btn" data-story-repeat="1">Repeat</button><button type="button" class="btn" data-story-slow="1" aria-pressed="'+storyAudio.slow+'">'+(storyAudio.slow?'Normal speed':'Slow French')+'</button><button type="button" class="btn" data-story-next="1" aria-label="Next sentence">'+dailyIcon('right')+'</button></div></section><section class="daily-learning-card"><h4>3. Listening questions</h4><p class="small muted">Listen and answer in your notebook before checking.</p><ol class="daily-listen-questions">'+l.questions.map((q,i)=>'<li><div class="daily-listen-question"><span lang="fr">'+esc(q.prompt)+'</span><button type="button" class="btn" data-rd-check="'+i+'" aria-controls="rd-feedback-'+i+'" aria-expanded="false" disabled>Show answer</button></div><div id="rd-feedback-'+i+'" class="answer hidden" aria-live="polite"></div></li>').join('')+'</ol><label class="wp-spoken-check daily-attempt"><input type="checkbox" data-rd-first> <span>I attempted the translation in my notebook or answered the listening questions before checking.</span></label></section><section class="daily-learning-card"><div class="daily-card-heading"><h4>4. French transcript</h4>'+dailyIcon('lock')+'</div><p class="small muted">Available after your first attempt.</p><button class="btn primary daily-teal" type="button" data-rd-transcript aria-controls="rd-transcript" aria-expanded="false" disabled>Show full story in French</button><div id="rd-transcript" class="daily-story-text hidden" lang="fr"></div></section><section class="daily-learning-card daily-retell"><div class="daily-card-heading"><h4>5. Retell the story</h4>'+appIcon('speaking')+'</div><p>'+esc(l.retell)+'</p></section></section>'}
@@ -1497,18 +1497,14 @@ function dailyVideoForDay(d){
  return group?.videos?.find(v=>youtubeId(v.url))||null;
 }
 function warmupTitle(v){return String(v?.title||'Easy French').replace(/\s*\|\s*Super Easy French\s+\d+\s*$/i,'').trim()}
-function warmupPoster(v,external=false){
+function warmupPoster(v){
  if(!v)return '';
  const id=youtubeId(v.url),name=esc(warmupTitle(v)),image='<img src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg" alt="" loading="lazy"><span class="warmup-play" aria-hidden="true">▶</span>';
- return external?'<a class="warmup-poster" href="'+esc(youtubeUrl(v.url))+'" target="_blank" rel="noopener noreferrer" aria-label="Watch '+name+' on YouTube">'+image+'</a>':'<button class="warmup-poster" type="button" data-warmup-video aria-label="Play '+name+'">'+image+'</button>';
+ return '<button class="warmup-poster" type="button" data-warmup-video aria-label="Play '+name+'">'+image+'</button>';
 }
-function dailyVideoWarmup(d){
- const v=dailyVideoForDay(d);if(!v)return '';
- const assessment=rdAssessment(d),completed=getForWeek(week(),state.day,'listeningWarmupComplete')||getForWeek(week(),state.day,'completed')==='yes';
- return '<section class="practice daily-learning-card daily-video-warmup warmup-clean" aria-label="Easy French video warm-up"><div class="warmup-meta"><span>Easy French</span><span>A1</span><span>'+ (assessment?'Optional':completed?'Completed':'5 min')+'</span></div><h3 class="warmup-title">'+esc(warmupTitle(v))+'</h3><div class="warmup-player">'+warmupPoster(v,true)+'</div><p class="warmup-instruction">'+(assessment?'Watch up to 5 minutes before the assessment.':completed?'Watch again anytime.':'Watch on YouTube.')+'</p></section>';
-}
+function dailyVideoWarmup(d){return dailyVideoForDay(d)?warmupGateMarkup(d):''}
 // Required listening warm-up. YouTube and the classroom audio are alternative routes.
-const warmupRun={token:0,player:null,timer:null,audio:null,utterance:null,session:null,seconds:0,last:null,saved:0};
+const warmupRun={token:0,player:null,timer:null,audio:null,utterance:null,session:null,seconds:0,last:null,saved:0,videoId:'',ranges:[],duration:0};
 let warmupYoutubePromise=null;
 function warmupRequired(d){
  return !!(d&&displayDayNumber(week(),state.day)>=25&&!rdAssessment(d)&&(d.requiredPath?.[0]?.activity==='Easy French video'||dailyVideoForDay(d)));
@@ -1519,30 +1515,74 @@ function warmupLocked(d){
 function warmupUid(){try{return localStorage.getItem('classroom_active_uid')||'guest'}catch{return 'guest'}}
 function warmupSession(){return {w:week(),di:state.day,uid:warmupUid(),key:journeyKey()}}
 function warmupCurrent(s){return !!(s&&state.weeks.length&&s.uid===warmupUid()&&s.key===journeyKey()&&['lessons','practice'].includes(state.section))}
+// Store unique watched timeline ranges per assigned video. Old time-only records are not
+// treated as evidence of particular segments; previously unlocked lessons stay unlocked.
+function warmupMergeRanges(ranges,start,end){
+ if(!Number.isFinite(start)||!Number.isFinite(end)||start<0||end<=start)return ranges;
+ const sorted=[...ranges,[start,end]].sort((a,b)=>a[0]-b[0]),merged=[];
+ for(const pair of sorted){if(!Array.isArray(pair)||!Number.isFinite(pair[0])||!Number.isFinite(pair[1])||pair[0]<0||pair[1]<=pair[0])continue;
+  const last=merged.at(-1);if(last&&pair[0]<=last[1]+.001)last[1]=Math.max(last[1],pair[1]);else merged.push([...pair]);
+ }
+ return merged;
+}
+function warmupWatched(ranges,duration){return ranges.reduce((sum,[a,b])=>sum+Math.max(0,Math.min(b,duration||Infinity)-a),0)}
+function warmupReadVideo(s,id){
+ let record={};try{record=JSON.parse(getForWeek(s.w,s.di,'listeningVideoCoverage')||'{}')}catch{}
+ const duration=record?.id===id&&Number.isFinite(record.duration)&&record.duration>0?record.duration:0;
+ let ranges=[];if(record?.id===id&&Array.isArray(record.ranges)){for(const p of record.ranges){if(Array.isArray(p)&&p.length===2)ranges=warmupMergeRanges(ranges,p[0],p[1])}}
+ return {duration,ranges,seconds:warmupWatched(ranges,duration)};
+}
 function warmupPersist(){
  const s=warmupRun.session;
- if(s&&s.uid===warmupUid()&&warmupRun.seconds>warmupRun.saved){setForWeek(s.w,s.di,'listeningWarmupSeconds',String(Math.floor(warmupRun.seconds)));warmupRun.saved=Math.floor(warmupRun.seconds)}
+ if(s&&s.uid===warmupUid()&&warmupRun.videoId&&warmupRun.duration>0){
+  setForWeek(s.w,s.di,'listeningVideoCoverage',JSON.stringify({id:warmupRun.videoId,duration:warmupRun.duration,ranges:warmupRun.ranges}));
+  warmupRun.saved=warmupRun.seconds;
+ }
 }
 function warmupStop(){
  warmupPersist();warmupRun.token++;clearInterval(warmupRun.timer);warmupRun.timer=null;
  const player=warmupRun.player;warmupRun.player=null;try{player?.destroy()}catch{}
  const audio=warmupRun.audio;warmupRun.audio=null;if(audio){audio.onended=audio.onerror=null;audio.pause()}
  if(warmupRun.utterance){warmupRun.utterance.onend=warmupRun.utterance.onerror=null;warmupRun.utterance=null;window.speechSynthesis?.cancel()}
- warmupRun.session=null;warmupRun.last=null;
+ warmupRun.session=null;warmupRun.last=null;warmupRun.videoId='';warmupRun.ranges=[];warmupRun.duration=0;warmupRun.seconds=0;warmupRun.saved=0;
 }
 function warmupComplete(s,route){
  if(!warmupCurrent(s)||!warmupLocked(day()))return;
  warmupPersist();setForWeek(s.w,s.di,'listeningWarmupComplete',route);
  const data=journeyRead();data.done=Array.from(new Set([...(data.done||[]),'listen']));journeyWrite(data);
+ if(route==='video'){
+  // Hydrate the previously locked sections without replacing or moving the active iframe.
+  journeyUI.stage='listen';journeySaveStage();
+  const root=document.querySelector('.journey-root.app-day-screen'),template=document.createElement('template');
+  template.innerHTML=journeyPage();
+  const fresh=template.content.querySelector('.journey-root.app-day-screen');
+  if(!root||!fresh){warmupStatus('Lesson unlocked. Reopen the lesson if needed.');return}
+  for(const button of root.querySelectorAll('[data-journey-open]')){
+   const id=button.dataset.journeyOpen,replacement=fresh.querySelector('[data-journey-open="'+id+'"]');
+   if(!replacement)continue;
+   if(id==='listen'){
+    button.className=replacement.className;button.removeAttribute('disabled');button.removeAttribute('aria-disabled');button.innerHTML=replacement.innerHTML;
+    const body=root.querySelector('#journey-body-listen'),footer=fresh.querySelector('#journey-body-listen .journey-section-footer');
+    if(footer&&!body.querySelector('.journey-section-footer'))body.append(footer);
+   }else button.closest('.journey-item').replaceWith(replacement.closest('.journey-item'));
+  }
+  const next=fresh.querySelector('[data-journey-continue]');if(next)root.querySelector('[data-journey-continue]')?.replaceWith(next);
+  const notice=fresh.querySelector('#warmup-unlocked');if(notice&&!root.querySelector('#warmup-unlocked'))root.querySelector('.journey-title')?.before(notice);
+  const alt=root.querySelector('.warmup-audio-card');if(alt)alt.hidden=true;
+  const instruction=root.querySelector('.warmup-instruction');if(instruction)instruction.textContent='Unlocked. Keep watching or continue to revision.';
+  const label=root.querySelector('#warmup-progress-label');if(label)label.textContent='Watched · unlocked';
+  bind();journeyRefreshProgress(journeyGetStages(day()));warmupStatus('70% reached · lesson unlocked.');
+  return;
+ }
  warmupStop();journeyUI.stage='recall';journeySaveStage();render();journeyOpen('recall',true);
- const notice=document.getElementById('warmup-unlocked');if(notice)notice.focus({preventScroll:true});
 }
 function warmupStatus(message){const node=document.getElementById('warmup-status');if(node)node.textContent=message}
 function warmupClock(n){return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')}
-function warmupShowProgress(target){
- const goal=Math.max(1,target||300),value=Math.min(goal,warmupRun.seconds),bar=document.getElementById('warmup-progress');
- if(bar){bar.max=goal;bar.value=value}
- const label=document.getElementById('warmup-time');if(label)label.textContent=warmupClock(value)+' / '+warmupClock(goal);
+function warmupShowProgress(duration){
+ const goal=Number.isFinite(duration)&&duration>0?duration:0,value=goal?Math.min(goal,warmupRun.seconds):0,percent=goal?Math.floor(value/goal*100):0;
+ const bar=document.getElementById('warmup-progress');if(bar){bar.max=100;bar.value=percent}
+ const label=document.getElementById('warmup-time');if(label)label.textContent=goal?percent+'% · '+warmupClock(value)+' / '+warmupClock(goal):'0%';
+ const tag=document.getElementById('warmup-duration');if(tag&&goal)tag.textContent=warmupClock(goal);
 }
 // Count actual playback, not jumps in the playhead or time spent paused.
 function warmupPlaybackCredit(previous,current,wall,rate){
@@ -1564,37 +1604,37 @@ function warmupLoadYouTube(){
  return warmupYoutubePromise;
 }
 function warmupVideoTick(player,ended=false){
- if(!warmupCurrent(warmupRun.session)||!warmupLocked(day()))return;
+ if(!warmupCurrent(warmupRun.session)||!warmupRun.videoId)return;
  if(document.visibilityState!=='visible'){warmupRun.last=null;return}
  try{
-  const time=player.getCurrentTime(),now=performance.now(),duration=player.getDuration(),target=Number.isFinite(duration)&&duration>0?Math.min(300,duration):300;
-  const playing=player.getPlayerState()===1;
-  const prior=warmupRun.last;
-  if(prior&&(playing||ended)){warmupRun.seconds+=warmupPlaybackCredit(prior.time,time,(now-prior.now)/1000,player.getPlaybackRate())}
-  warmupRun.last=playing?{time,now}:null;
-  warmupShowProgress(target);
-  if(warmupRun.seconds-warmupRun.saved>=5)warmupPersist();
-  if(duration>0&&(warmupRun.seconds>=target||(ended&&target<300&&warmupRun.seconds>=target-1.5))){
-   warmupComplete(warmupRun.session,'video');return;
+  const time=player.getCurrentTime(),now=performance.now(),duration=player.getDuration(),playing=player.getPlayerState()===1,prior=warmupRun.last;
+  if(Number.isFinite(duration)&&duration>0)warmupRun.duration=duration;
+  if(prior&&(playing||ended)&&warmupPlaybackCredit(prior.time,time,(now-prior.now)/1000,player.getPlaybackRate())>0){
+   warmupRun.ranges=warmupMergeRanges(warmupRun.ranges,Math.max(0,prior.time),Math.min(time,warmupRun.duration||time));
   }
-  if(ended){warmupPersist();warmupStatus('Replay to finish your listening time.')}
+  warmupRun.seconds=warmupWatched(warmupRun.ranges,warmupRun.duration);
+  warmupRun.last=playing?{time,now}:null;
+  warmupShowProgress(warmupRun.duration);
+  if(warmupRun.seconds-warmupRun.saved>=5)warmupPersist();
+  if(warmupRun.duration>0&&warmupRun.seconds>=warmupRun.duration*.70&&warmupLocked(day()))warmupComplete(warmupRun.session,'video');
+  if(ended){warmupPersist();warmupStatus(warmupLocked(day())?'Watch the remaining portions to unlock.':'Video finished. Replay or continue when ready.')}
  }catch{}
 }
 async function warmupStartVideo(){
- const v=dailyVideoForDay(day());if(!v||!warmupLocked(day()))return;
+ const v=dailyVideoForDay(day());if(!v)return;
  warmupStop();const token=warmupRun.token,s=warmupSession();warmupRun.session=s;
- warmupRun.seconds=Math.max(0,Math.min(300,Number(getForWeek(s.w,s.di,'listeningWarmupSeconds'))||0));warmupRun.saved=warmupRun.seconds;
+ const id=youtubeId(v.url),saved=warmupReadVideo(s,id);Object.assign(warmupRun,saved,{videoId:id,saved:saved.seconds});
  const area=document.getElementById('warmup-video-area');if(!area)return;
- area.innerHTML='<div id="warmup-youtube-player"></div>';warmupStatus('Loading video…');warmupShowProgress(300);
+ area.innerHTML='<div id="warmup-youtube-player"></div>';warmupStatus('Loading video…');warmupShowProgress(warmupRun.duration);
  try{
   await warmupLoadYouTube();
   if(token!==warmupRun.token||!warmupCurrent(s)||!document.getElementById('warmup-youtube-player'))return;
   warmupRun.player=new window.YT.Player('warmup-youtube-player',{
-   width:'100%',height:'100%',videoId:youtubeId(v.url),host:'https://www.youtube-nocookie.com',
+   width:'100%',height:'100%',videoId:id,host:'https://www.youtube-nocookie.com',
    playerVars:{playsinline:1,autoplay:1,rel:0,origin:location.origin},
    events:{
-    onReady:e=>{if(token!==warmupRun.token)return;warmupStatus('Press play if needed.');warmupRun.timer=setInterval(()=>warmupVideoTick(e.target),250)},
-    onStateChange:e=>{if(token!==warmupRun.token)return;if(e.data===0)warmupVideoTick(e.target,true);else if(e.data===1){warmupRun.last=null;warmupVideoTick(e.target);warmupStatus('Listening…')}else{warmupRun.last=null;warmupPersist();warmupStatus('Paused · progress saved.')}},
+    onReady:e=>{if(token!==warmupRun.token)return;warmupStatus('Press play if needed.');warmupVideoTick(e.target);warmupRun.timer=setInterval(()=>warmupVideoTick(e.target),250)},
+    onStateChange:e=>{if(token!==warmupRun.token)return;if(e.data===0)warmupVideoTick(e.target,true);else if(e.data===1){warmupRun.last=null;warmupVideoTick(e.target);warmupStatus(warmupLocked(day())?'Listening…':'Unlocked · keep watching if you like.')}else{warmupRun.last=null;warmupPersist();warmupStatus('Paused · progress saved.')}},
     onError:()=>{if(token===warmupRun.token){warmupStop();warmupStatus('Video unavailable. Try again or use audio.');warmupRestorePoster(true)}}
    }
   });
@@ -1635,21 +1675,20 @@ function warmupStartAudio(){
 }
 function warmupRestorePoster(openAudio=false){const area=document.getElementById('warmup-video-area');if(area)area.innerHTML=warmupPoster(dailyVideoForDay(day()));if(openAudio){const alt=document.querySelector('.warmup-audio-card');if(alt)alt.open=true}}
 function warmupBind(root){
- if(!warmupLocked(day()))return;
- root.querySelector('.warmup-gate')?.addEventListener('click',e=>{if(e.target.closest('[data-warmup-video]'))warmupStartVideo()});
- root.querySelector('[data-warmup-audio]')?.addEventListener('click',warmupStartAudio);
- root.querySelector('[data-warmup-pause]')?.addEventListener('click',()=>{warmupStop();warmupRestorePoster();warmupStatus('Paused · progress saved.')});
- const seconds=Math.max(0,Math.min(300,Number(getForWeek(week(),state.day,'listeningWarmupSeconds'))||0));
- warmupRun.seconds=seconds;warmupRun.saved=seconds;warmupShowProgress(300);
+ const gate=root.querySelector('.warmup-gate');if(!gate||gate.dataset.bound==='1')return;gate.dataset.bound='1';
+ gate.addEventListener('click',e=>{if(e.target.closest('[data-warmup-video]'))warmupStartVideo()});
+ gate.querySelector('[data-warmup-audio]')?.addEventListener('click',warmupStartAudio);
+ gate.querySelector('[data-warmup-pause]')?.addEventListener('click',()=>{warmupStop();warmupRestorePoster();warmupStatus('Paused · progress saved.')});
+ const v=dailyVideoForDay(day());if(v){const saved=warmupReadVideo(warmupSession(),youtubeId(v.url));Object.assign(warmupRun,saved,{saved:saved.seconds});warmupShowProgress(saved.duration)}
 }
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&warmupRun.session){if(warmupRun.player){try{warmupRun.player.pauseVideo()}catch{}warmupRun.last=null;warmupPersist()}else{warmupStop();warmupStatus('Audio paused. Resume when you return.')}}});
 window.addEventListener('pagehide',warmupStop);
 function warmupGateMarkup(d){
- const v=dailyVideoForDay(d);
- return '<section class="practice daily-learning-card warmup-gate warmup-clean" aria-label="Required listening warm-up"><div class="warmup-meta"><span>Easy French</span><span>A1</span><span>5 min</span></div>'+
- (v?'<h3 class="warmup-title">'+esc(warmupTitle(v))+'</h3><div id="warmup-video-area" class="warmup-player">'+warmupPoster(v)+'</div><div class="warmup-progress-area"><div class="warmup-progress-row"><span>Listening progress</span><span id="warmup-time">0:00 / 5:00</span></div><progress id="warmup-progress" max="300" value="0" aria-label="Video listening progress"></progress></div>':'')+
- '<p class="warmup-instruction">Listen to unlock today’s lesson.</p><p id="warmup-status" role="status" aria-live="polite"></p>'+
- '<details class="warmup-audio-card" '+(!v?'open':'')+'><summary>Prefer audio or video not loading?</summary><p>Listen to the review sentences instead.</p><div class="warmup-audio-controls"><button type="button" class="btn" data-warmup-audio>Listen to audio</button><button type="button" class="btn" data-warmup-pause>Pause</button></div></details></section>';
+ const v=dailyVideoForDay(d),assessment=rdAssessment(d),locked=warmupLocked(d);
+ return '<section class="practice daily-learning-card warmup-gate warmup-clean" aria-label="Listening warm-up"><div class="warmup-meta"><span>Easy French</span><span>A1</span><span id="warmup-duration">'+(assessment?'Optional':'Full video')+'</span></div>'+
+ (v?'<h3 class="warmup-title">'+esc(warmupTitle(v))+'</h3><div id="warmup-video-area" class="warmup-player">'+warmupPoster(v)+'</div><div class="warmup-progress-area"><div class="warmup-progress-row"><span id="warmup-progress-label">'+(assessment?'Watched':locked?'Watched · 70% to unlock':'Watched · unlocked')+'</span><span id="warmup-time">0%</span></div><progress id="warmup-progress" max="100" value="0" aria-label="Video watched percentage"></progress></div>':'')+
+ '<p class="warmup-instruction">'+(assessment?'Optional warm-up before the assessment.':locked?'Watch the full video. Unlocks at 70%.':'Lesson unlocked. Watch or replay anytime.')+'</p><p id="warmup-status" role="status" aria-live="polite"></p>'+
+ (locked?'<details class="warmup-audio-card" '+(!v?'open':'')+'><summary>Prefer audio or video not loading?</summary><p>Listen to the review sentences instead.</p><div class="warmup-audio-controls"><button type="button" class="btn" data-warmup-audio>Listen to audio</button><button type="button" class="btn" data-warmup-pause>Pause</button></div></details>':'')+'</section>';
 }
 
 function journeyStages(d){
@@ -1731,8 +1770,7 @@ function journeyContents(d,id){
  if(id==='speak')return dailySpeaking()+(rd?rdRole(d):'');
  if(id==='story')return rd?rdListening(d):storyView();
  if(id==='listen'){
-  if(warmupLocked(d))return warmupGateMarkup(d);
-  if(warmupRequired(d))return dailyVideoWarmup(d)||'<p>Listening warm-up completed.</p>';
+  if(warmupRequired(d))return warmupGateMarkup(d);
   return (rd?rdListening(d):storyView())+dailyListeningShortcut();
  }
  if(id==='finish')return '<p class="small muted" role="status" data-cloud-status>'+esc(window.classroomCloud?.status?.()||'Progress saved on this device')+'</p>'+dailyProgressChecklist()+(rd?rdAiBox(d):aiHomeworkBox())+scoreBox();
@@ -1750,10 +1788,10 @@ function journeyPage(){
  if(locked)journeyUI.stage='listen';
  if(!stages.some(s=>s.id===journeyUI.stage))journeyUI.stage='';
  const done=journeyDone(stages),count=stages.filter(s=>s.id!=='finish').length;
- const duration=redesigned(d)?d.requiredPath.reduce((n,x)=>n+x.minutes,0):null;
- return panel('<section class="app-day-screen journey-root" aria-label="Daily learning journey"><div class="journey-hero"><div class="journey-kicker"><span>'+esc(week().title)+' · DAY '+displayDayNumber(week(),state.day)+'</span><span>'+(duration?duration+' min':'Original lesson')+(assessment?' · '+d.assessment.totalMarks+' marks':'')+'</span></div><h2>'+esc(d.title)+'</h2><p>'+esc(assessment?'Closed notes · Teacher-administered assessment':d.focus||'Practise your French today.')+'</p><div class="journey-progress-label"><span>Daily progress</span><span id="journey-progress-text">'+done.length+' of '+count+' activities marked done</span></div><div class="journey-progress" role="progressbar" aria-label="Daily activities marked done" aria-valuemin="0" aria-valuemax="'+count+'" aria-valuenow="'+done.length+'"><span style="width:'+(count?Math.round(done.length/count*100):0)+'%"></span></div></div>'+(assessment?dailyVideoWarmup(d)+'<div class="hint">'+esc(d.assessment.rules)+'</div>':'')+(!locked&&warmupRequired(d)&&getForWeek(week(),state.day,'listeningWarmupComplete')?'<p id="warmup-unlocked" tabindex="-1" class="hint warmup-unlock-notice" role="status">✓ Listening complete — all lesson sections are unlocked.</p>':'')+'<h3 class="journey-title">'+(duration?duration+'-minute required study path':'Today’s learning journey')+'</h3><div class="journey-list">'+stages.map((s,i)=>{
+ const duration=redesigned(d)?d.requiredPath.reduce((n,x)=>n+x.minutes,0):null,variableVideo=warmupRequired(d)&&d.requiredPath[0]?.variableDuration===true;
+ return panel('<section class="app-day-screen journey-root" aria-label="Daily learning journey"><div class="journey-hero"><div class="journey-kicker"><span>'+esc(week().title)+' · DAY '+displayDayNumber(week(),state.day)+'</span><span>'+(duration?duration+' min'+(variableVideo?' + video':''):'Original lesson')+(assessment?' · '+d.assessment.totalMarks+' marks':'')+'</span></div><h2>'+esc(d.title)+'</h2><p>'+esc(assessment?'Closed notes · Teacher-administered assessment':d.focus||'Practise your French today.')+'</p><div class="journey-progress-label"><span>Daily progress</span><span id="journey-progress-text">'+done.length+' of '+count+' activities marked done</span></div><div class="journey-progress" role="progressbar" aria-label="Daily activities marked done" aria-valuemin="0" aria-valuemax="'+count+'" aria-valuenow="'+done.length+'"><span style="width:'+(count?Math.round(done.length/count*100):0)+'%"></span></div></div>'+(assessment?dailyVideoWarmup(d)+'<div class="hint">'+esc(d.assessment.rules)+'</div>':'')+(!locked&&warmupRequired(d)&&getForWeek(week(),state.day,'listeningWarmupComplete')?'<p id="warmup-unlocked" tabindex="-1" class="hint warmup-unlock-notice" role="status">✓ Listening requirement met — all lesson sections are unlocked.</p>':'')+'<h3 class="journey-title">'+(duration?(variableVideo?duration+' minutes + full video':duration+'-minute required study path'):'Today’s learning journey')+'</h3><div class="journey-list">'+stages.map((s,i)=>{
  const blocked=locked&&s.id!=='listen',open=!blocked&&s.id===journeyUI.stage,completed=done.includes(s.id)||(s.id==='finish'&&getForWeek(week(),state.day,'completed')==='yes');
- return '<div class="journey-item"><button type="button" class="journey-step'+(completed?' is-done':'')+(blocked?' warmup-locked':'')+'" '+(blocked?'disabled aria-disabled="true"':'')+' data-journey-open="'+s.id+'" aria-expanded="'+open+'" aria-controls="journey-body-'+s.id+'" style="--step-color:'+s.color+'"><span class="journey-step-icon">'+appIcon(blocked?'lock':completed?'check':s.icon)+'</span><span class="journey-step-copy"><strong>'+esc(s.label)+'</strong><small>'+esc(blocked?'Locked':s.desc)+'</small></span><span class="journey-step-time">'+(s.minutes?s.minutes+' min':'')+'</span>'+appIcon('chevron')+'</button><div class="journey-body" id="journey-body-'+s.id+'" data-journey-body="'+s.id+'" '+(open?'':'hidden')+'>'+(blocked?'':(s.selection&&!(s.id==='listen'&&warmupRequired(d))?'<div class="journey-current"><strong>Required activity · '+s.minutes+' min</strong><p>'+esc(s.selection)+'</p>'+(!assessment&&['recall','practice','speak','listen','story'].includes(s.id)?'<p>All related exercises are below. Only the assigned selection is required.</p>':'')+'</div>':'')+(assessment?s.content:journeyContents(d,s.id))+(locked?'':'<div class="journey-section-footer">'+(i>0?'<button type="button" class="btn" data-journey-prev="'+stages[i-1].id+'">← Previous section</button>':'')+'<button type="button" class="btn primary" data-journey-next="'+(stages[i+1]?.id||'overview')+'" data-journey-complete="'+s.id+'">'+(stages[i+1]?'Next section →':'Back to lesson ↑')+'</button></div>'))+'</div></div>'
+ return '<div class="journey-item"><button type="button" class="journey-step'+(completed?' is-done':'')+(blocked?' warmup-locked':'')+'" '+(blocked?'disabled aria-disabled="true"':'')+' data-journey-open="'+s.id+'" aria-expanded="'+open+'" aria-controls="journey-body-'+s.id+'" style="--step-color:'+s.color+'"><span class="journey-step-icon">'+appIcon(blocked?'lock':completed?'check':s.icon)+'</span><span class="journey-step-copy"><strong>'+esc(s.label)+'</strong><small>'+esc(blocked?'Locked':s.desc)+'</small></span><span class="journey-step-time">'+(s.id==='listen'&&variableVideo?'Full video':s.minutes?s.minutes+' min':'')+'</span>'+appIcon('chevron')+'</button><div class="journey-body" id="journey-body-'+s.id+'" data-journey-body="'+s.id+'" '+(open?'':'hidden')+'>'+(blocked?'':(s.selection&&!(s.id==='listen'&&warmupRequired(d))?'<div class="journey-current"><strong>Required activity · '+s.minutes+' min</strong><p>'+esc(s.selection)+'</p>'+(!assessment&&['recall','practice','speak','listen','story'].includes(s.id)?'<p>All related exercises are below. Only the assigned selection is required.</p>':'')+'</div>':'')+(assessment?s.content:journeyContents(d,s.id))+(locked?'':'<div class="journey-section-footer">'+(i>0?'<button type="button" class="btn" data-journey-prev="'+stages[i-1].id+'">← Previous section</button>':'')+'<button type="button" class="btn primary" data-journey-next="'+(stages[i+1]?.id||'overview')+'" data-journey-complete="'+s.id+'">'+(stages[i+1]?'Next section →':'Back to lesson ↑')+'</button></div>'))+'</div></div>'
  }).join('')+'</div><button type="button" class="btn primary journey-start" data-journey-continue '+(locked?'disabled hidden':'')+'>Continue learning →</button></section>');
 }
 lessonView=journeyPage;
@@ -1762,7 +1800,8 @@ function journeyOpen(id,scroll=true){
  if(warmupLocked(day())&&id!=='listen')return false;
  if(recorderState.recorder?.state==='recording'){alert('Stop the current recording before changing sections.');return false}
  const root=document.querySelector('.journey-root.app-day-screen');if(!root)return false;
- if(['listen','story'].includes(journeyUI.stage)&&id!==journeyUI.stage){stopFrenchAudio();if(storyAudio.playing||storyAudio.paused)storyAudioStop()}
+ if(rdAssessment(day())&&warmupRun.player){try{warmupRun.player.pauseVideo()}catch{}warmupRun.last=null;warmupPersist()}
+ if(['listen','story'].includes(journeyUI.stage)&&id!==journeyUI.stage){if(journeyUI.stage==='listen'&&warmupRun.player){try{warmupRun.player.pauseVideo()}catch{}warmupRun.last=null;warmupPersist()}stopFrenchAudio();if(storyAudio.playing||storyAudio.paused)storyAudioStop()}
  if(id==='recall')dailyRecallPin(day());journeyUI.stage=id==='overview'?'':id;journeySaveStage();
  root.querySelectorAll('[data-journey-body]').forEach(n=>{const wasHidden=n.hidden;n.hidden=n.dataset.journeyBody!==journeyUI.stage;n.classList.remove('motion-opening');if(wasHidden&&!n.hidden)motionAnimate(n,'motion-opening')});
  root.querySelectorAll('[data-journey-open]').forEach(n=>n.setAttribute('aria-expanded',String(n.dataset.journeyOpen===journeyUI.stage)));

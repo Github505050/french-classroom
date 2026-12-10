@@ -458,9 +458,10 @@
       },
       "requiredPath": [
         {
-          "minutes": 5,
+          "minutes": 0,
           "activity": "Easy French video",
-          "selection": "Complete the listening warm-up before opening the lesson: listen to up to five minutes of Easy French, or play the complete classroom review audio. No notes or quiz."
+          "selection": "Watch the full Easy French video inside the classroom. The lesson unlocks once 70% of distinct video content has played; you may keep watching or replay. Alternatively, complete the classroom review audio.",
+          "variableDuration": true
         },
         {
           "minutes": 4,
@@ -488,7 +489,7 @@
           "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
-      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 65 minutes; unfinished extra practice is optional.",
+      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Allow up to 60 minutes for study, plus the video; unfinished extra practice is optional.",
       "writing": null,
       "scoreRevision": "expanded",
       "previousWrittenMax": 30
@@ -978,9 +979,10 @@
       },
       "requiredPath": [
         {
-          "minutes": 5,
+          "minutes": 0,
           "activity": "Easy French video",
-          "selection": "Complete the listening warm-up before opening the lesson: listen to up to five minutes of Easy French, or play the complete classroom review audio. No notes or quiz."
+          "selection": "Watch the full Easy French video inside the classroom. The lesson unlocks once 70% of distinct video content has played; you may keep watching or replay. Alternatively, complete the classroom review audio.",
+          "variableDuration": true
         },
         {
           "minutes": 4,
@@ -1008,7 +1010,7 @@
           "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
-      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 65 minutes; unfinished extra practice is optional.",
+      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Allow up to 60 minutes for study, plus the video; unfinished extra practice is optional.",
       "writing": null,
       "scoreRevision": "expanded",
       "previousWrittenMax": 28
@@ -1498,9 +1500,10 @@
       },
       "requiredPath": [
         {
-          "minutes": 5,
+          "minutes": 0,
           "activity": "Easy French video",
-          "selection": "Complete the listening warm-up before opening the lesson: listen to up to five minutes of Easy French, or play the complete classroom review audio. No notes or quiz."
+          "selection": "Watch the full Easy French video inside the classroom. The lesson unlocks once 70% of distinct video content has played; you may keep watching or replay. Alternatively, complete the classroom review audio.",
+          "variableDuration": true
         },
         {
           "minutes": 4,
@@ -1528,7 +1531,7 @@
           "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
-      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 65 minutes; unfinished extra practice is optional.",
+      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Allow up to 60 minutes for study, plus the video; unfinished extra practice is optional.",
       "writing": "Write C2 and C4 in your notebook after saying them; this replaces part of the notebook block.",
       "scoreRevision": "expanded",
       "previousWrittenMax": 29
@@ -2020,9 +2023,10 @@
       },
       "requiredPath": [
         {
-          "minutes": 5,
+          "minutes": 0,
           "activity": "Easy French video",
-          "selection": "Complete the listening warm-up before opening the lesson: listen to up to five minutes of Easy French, or play the complete classroom review audio. No notes or quiz."
+          "selection": "Watch the full Easy French video inside the classroom. The lesson unlocks once 70% of distinct video content has played; you may keep watching or replay. Alternatively, complete the classroom review audio.",
+          "variableDuration": true
         },
         {
           "minutes": 4,
@@ -2050,7 +2054,7 @@
           "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
-      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 65 minutes; unfinished extra practice is optional.",
+      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Allow up to 60 minutes for study, plus the video; unfinished extra practice is optional.",
       "writing": null,
       "scoreRevision": "expanded",
       "previousWrittenMax": 30
@@ -2542,9 +2546,10 @@
       },
       "requiredPath": [
         {
-          "minutes": 5,
+          "minutes": 0,
           "activity": "Easy French video",
-          "selection": "Complete the listening warm-up before opening the lesson: listen to up to five minutes of Easy French, or play the complete classroom review audio. No notes or quiz."
+          "selection": "Watch the full Easy French video inside the classroom. The lesson unlocks once 70% of distinct video content has played; you may keep watching or replay. Alternatively, complete the classroom review audio.",
+          "variableDuration": true
         },
         {
           "minutes": 4,
@@ -2572,7 +2577,7 @@
           "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
-      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 65 minutes; unfinished extra practice is optional.",
+      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Allow up to 60 minutes for study, plus the video; unfinished extra practice is optional.",
       "writing": "Write C2 and C6 in the notebook after speaking; replace part of the notebook block.",
       "scoreRevision": "expanded",
       "previousWrittenMax": 29
@@ -3068,9 +3073,10 @@
       },
       "requiredPath": [
         {
-          "minutes": 5,
+          "minutes": 0,
           "activity": "Easy French video",
-          "selection": "Complete the listening warm-up before opening the lesson: listen to up to five minutes of Easy French, or play the complete classroom review audio. No notes or quiz."
+          "selection": "Watch the full Easy French video inside the classroom. The lesson unlocks once 70% of distinct video content has played; you may keep watching or replay. Alternatively, complete the classroom review audio.",
+          "variableDuration": true
         },
         {
           "minutes": 4,
@@ -3098,7 +3104,7 @@
           "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
         }
       ],
-      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Stop after 65 minutes; unfinished extra practice is optional.",
+      "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Allow up to 60 minutes for study, plus the video; unfinished extra practice is optional.",
       "writing": null,
       "scoreRevision": "expanded",
       "previousWrittenMax": 32
