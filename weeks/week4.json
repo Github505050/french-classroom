@@ -2292,76 +2292,115 @@
       ],
       "changes": [
         {
-          "prompt": "Make negative: Je mets le livre sur la table.",
-          "answer": "Je ne mets pas le livre sur la table.",
+          "prompt": "Where do you put the keys?",
+          "answer": "Où est-ce que tu mets les clés ?",
           "accept": [
-            "Je ne mets pas le livre sur la table."
+            "Où est-ce que tu mets les clés ?",
+            "Tu mets les clés où ?",
+            "Où mets-tu les clés ?"
           ],
-          "explanation": "Negation surrounds mets.",
-          "assessment": "closed"
+          "explanation": "Où asks about a place.",
+          "assessment": "closed",
+          "skill": "where"
         },
         {
-          "prompt": "Ask WHERE with est-ce que: Tu mets le cahier dans le sac.",
-          "answer": "Où est-ce que tu mets le cahier ?",
+          "prompt": "Which letter are you writing?",
+          "answer": "Quelle lettre est-ce que tu écris ?",
           "accept": [
-            "Où est-ce que tu mets le cahier ?"
+            "Quelle lettre est-ce que tu écris ?",
+            "Tu écris quelle lettre ?",
+            "Quelle lettre écris-tu ?"
           ],
-          "explanation": "Replace the location.",
-          "assessment": "closed"
+          "explanation": "Quel, quelle, quels or quelles agrees with the noun.",
+          "assessment": "closed",
+          "skill": "which"
         },
         {
-          "prompt": "Change to nous: J’écris un message.",
-          "answer": "Nous écrivons un message.",
+          "prompt": "How many books do you read every week?",
+          "answer": "Combien de livres est-ce que tu lis chaque semaine ?",
           "accept": [
-            "Nous écrivons un message."
+            "Combien de livres est-ce que tu lis chaque semaine ?",
+            "Tu lis combien de livres chaque semaine ?",
+            "Combien de livres lis-tu chaque semaine ?"
           ],
-          "explanation": "Nous écrivons.",
-          "assessment": "closed"
+          "explanation": "Combien de is followed by a noun without an article.",
+          "assessment": "closed",
+          "skill": "how many"
         },
         {
-          "prompt": "Fill with ou or où: Tu écris une lettre ___ un message ?",
-          "answer": "ou",
+          "prompt": "Who do you call in the evening?",
+          "answer": "Qui est-ce que tu appelles le soir ?",
           "accept": [
-            "ou"
+            "Qui est-ce que tu appelles le soir ?",
+            "Tu appelles qui le soir ?",
+            "Qui appelles-tu le soir ?"
           ],
-          "explanation": "Choice, not location.",
-          "assessment": "closed"
+          "explanation": "Qui asks about the person receiving the action.",
+          "assessment": "closed",
+          "skill": "who object"
         },
         {
-          "prompt": "Make negative with ne…jamais: Elle écrit la lettre le soir.",
-          "answer": "Elle n’écrit jamais la lettre le soir.",
+          "prompt": "How much do you pay for the book?",
+          "answer": "Combien est-ce que tu paies pour le livre ?",
           "accept": [
-            "Elle n’écrit jamais la lettre le soir."
+            "Combien est-ce que tu paies pour le livre ?",
+            "Tu paies combien pour le livre ?",
+            "Combien paies-tu pour le livre ?",
+            "Combien est-ce que tu payes pour le livre ?"
           ],
-          "explanation": "Ne becomes n’ before écrit; keep the definite article la.",
-          "assessment": "closed"
+          "explanation": "Combien asks about an amount or price.",
+          "assessment": "closed",
+          "skill": "how much"
         },
         {
-          "prompt": "Ask WHAT using qu’est-ce que: Tu écris un message.",
-          "answer": "Qu’est-ce que tu écris ?",
+          "prompt": "I do not write letters at work.",
+          "answer": "Je n’écris pas de lettres au travail.",
           "accept": [
-            "Qu’est-ce que tu écris ?"
+            "Je n’écris pas de lettres au travail."
           ],
-          "explanation": "Ask about the object.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         },
         {
-          "prompt": "Correct: Nous metons le livre sur la table.",
-          "answer": "Nous mettons le livre sur la table.",
+          "prompt": "She never puts her phone on the table.",
+          "answer": "Elle ne met jamais son téléphone sur la table.",
           "accept": [
-            "Nous mettons le livre sur la table."
+            "Elle ne met jamais son téléphone sur la table."
           ],
-          "explanation": "Double t in mettons.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
         },
         {
-          "prompt": "Complete with ou or où: ___ est-ce que tu écris ?",
-          "answer": "Où",
+          "prompt": "We do not understand the question.",
+          "answer": "Nous ne comprenons pas la question.",
           "accept": [
-            "Où"
+            "Nous ne comprenons pas la question."
           ],
-          "explanation": "Où asks where.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
+        },
+        {
+          "prompt": "They (men) never read the newspaper in the morning.",
+          "answer": "Ils ne lisent jamais le journal le matin.",
+          "accept": [
+            "Ils ne lisent jamais le journal le matin."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
+        },
+        {
+          "prompt": "You (informal) do not have a pen.",
+          "answer": "Tu n’as pas de stylo.",
+          "accept": [
+            "Tu n’as pas de stylo."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         }
       ],
       "oral": [
@@ -2490,24 +2529,24 @@
           "selection": "Flashcards 1, 2, 4, 5; one extra weak item."
         },
         {
-          "minutes": 7,
+          "minutes": 6,
           "activity": "New learning",
           "selection": "Read the verb patterns, vocabulary, adjectives and connector; say one example per verb. Full tables are reference."
         },
         {
-          "minutes": 5,
+          "minutes": 10,
           "activity": "Sentence practice",
-          "selection": "Drill 1, sentence 1 and 3, transformations 1 and 2. Say first; write only on the designated writing days."
+          "selection": "Say all D1–D10 in French first, then write and check. Complete B1 and C1 if time permits (optional)."
         },
         {
-          "minutes": 9,
+          "minutes": 6,
           "activity": "Speaking",
-          "selection": "Oral tasks 1, 3, 4 and 5; combine task 4 with role-play. One follow-up, then one correction and retry."
+          "selection": "Choose two speaking prompts and one short follow-up or role-play; correct and retry one error."
         },
         {
-          "minutes": 5,
+          "minutes": 4,
           "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook, reveal after your attempt, listen and retell. Complete the rest in extended practice."
+          "selection": "Listen to the short classroom audio or a short excerpt, answer one question before revealing the transcript, and retell one idea. Continue extra practice if desired."
         }
       ],
       "lessonType": "regular",
@@ -2555,8 +2594,84 @@
         "Choose paper or a notebook and give a reason."
       ],
       "extendedPath": "30 extra minutes if available: 12 min finish written exercises; 7 min remaining speaking tasks; 7 min complete story translation and compare; 4 min AI corrections and retry. Work at your pace.",
-      "scoreRevision": "expanded",
-      "previousWrittenMax": 18
+      "scoreRevision": "independent_qn_v1",
+      "previousWrittenMax": 18,
+      "archivedChanges": [
+        {
+          "prompt": "Make negative: Je mets le livre sur la table.",
+          "answer": "Je ne mets pas le livre sur la table.",
+          "accept": [
+            "Je ne mets pas le livre sur la table."
+          ],
+          "explanation": "Negation surrounds mets.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask WHERE with est-ce que: Tu mets le cahier dans le sac.",
+          "answer": "Où est-ce que tu mets le cahier ?",
+          "accept": [
+            "Où est-ce que tu mets le cahier ?"
+          ],
+          "explanation": "Replace the location.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to nous: J’écris un message.",
+          "answer": "Nous écrivons un message.",
+          "accept": [
+            "Nous écrivons un message."
+          ],
+          "explanation": "Nous écrivons.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Fill with ou or où: Tu écris une lettre ___ un message ?",
+          "answer": "ou",
+          "accept": [
+            "ou"
+          ],
+          "explanation": "Choice, not location.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Elle écrit la lettre le soir.",
+          "answer": "Elle n’écrit jamais la lettre le soir.",
+          "accept": [
+            "Elle n’écrit jamais la lettre le soir."
+          ],
+          "explanation": "Ne becomes n’ before écrit; keep the definite article la.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask WHAT using qu’est-ce que: Tu écris un message.",
+          "answer": "Qu’est-ce que tu écris ?",
+          "accept": [
+            "Qu’est-ce que tu écris ?"
+          ],
+          "explanation": "Ask about the object.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Nous metons le livre sur la table.",
+          "answer": "Nous mettons le livre sur la table.",
+          "accept": [
+            "Nous mettons le livre sur la table."
+          ],
+          "explanation": "Double t in mettons.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete with ou or où: ___ est-ce que tu écris ?",
+          "answer": "Où",
+          "accept": [
+            "Où"
+          ],
+          "explanation": "Où asks where.",
+          "assessment": "closed"
+        }
+      ],
+      "previousExpandedWrittenMax": 26,
+      "changesRevision": "independent_qn_v1"
     },
     {
       "day": 27,
@@ -2812,76 +2927,113 @@
       ],
       "changes": [
         {
-          "prompt": "Make negative: Je fais les courses.",
-          "answer": "Je ne fais pas les courses.",
+          "prompt": "What time do you get up?",
+          "answer": "À quelle heure est-ce que tu te lèves ?",
           "accept": [
-            "Je ne fais pas les courses."
+            "À quelle heure est-ce que tu te lèves ?",
+            "Tu te lèves à quelle heure ?",
+            "À quelle heure te lèves-tu ?"
           ],
-          "explanation": "Keep les.",
-          "assessment": "closed"
+          "explanation": "À quelle heure asks for a specific time.",
+          "assessment": "closed",
+          "skill": "what time"
         },
         {
-          "prompt": "Ask WHAT with qu’est-ce que: Tu fais le ménage.",
-          "answer": "Qu’est-ce que tu fais ?",
+          "prompt": "How do you learn French?",
+          "answer": "Comment est-ce que tu apprends le français ?",
           "accept": [
-            "Qu’est-ce que tu fais ?"
+            "Comment est-ce que tu apprends le français ?",
+            "Tu apprends le français comment ?",
+            "Comment apprends-tu le français ?"
           ],
-          "explanation": "Ask for activity.",
-          "assessment": "closed"
+          "explanation": "Comment asks about the method.",
+          "assessment": "closed",
+          "skill": "how"
         },
         {
-          "prompt": "Change to vous: Tu fais les devoirs.",
-          "answer": "Vous faites les devoirs.",
+          "prompt": "Who do you study with?",
+          "answer": "Avec qui est-ce que tu étudies ?",
           "accept": [
-            "Vous faites les devoirs."
+            "Avec qui est-ce que tu étudies ?",
+            "Tu étudies avec qui ?",
+            "Avec qui étudies-tu ?"
           ],
-          "explanation": "Vous faites.",
-          "assessment": "closed"
+          "explanation": "Avec qui asks about the person accompanying you.",
+          "assessment": "closed",
+          "skill": "with whom"
         },
         {
-          "prompt": "Connect using donc: Je suis fatigué. Je dors.",
-          "answer": "Je suis fatigué, donc je dors.",
+          "prompt": "Who does the housework at home?",
+          "answer": "Qui fait le ménage à la maison ?",
           "accept": [
-            "Je suis fatigué, donc je dors."
+            "Qui fait le ménage à la maison ?"
           ],
-          "explanation": "Cause then consequence.",
-          "assessment": "closed"
+          "explanation": "Qui is the subject; use qui followed by the verb.",
+          "assessment": "closed",
+          "skill": "who subject"
         },
         {
-          "prompt": "Make negative with ne…jamais: Il fait les courses le soir.",
-          "answer": "Il ne fait jamais les courses le soir.",
+          "prompt": "Why do you take a break?",
+          "answer": "Pourquoi est-ce que tu fais une pause ?",
           "accept": [
-            "Il ne fait jamais les courses le soir."
+            "Pourquoi est-ce que tu fais une pause ?",
+            "Pourquoi tu fais une pause ?",
+            "Pourquoi fais-tu une pause ?"
           ],
-          "explanation": "Ne…jamais surrounds fait.",
-          "assessment": "closed"
+          "explanation": "Pourquoi asks for a reason.",
+          "assessment": "closed",
+          "skill": "why"
         },
         {
-          "prompt": "Ask WHEN with est-ce que: Tu fais les devoirs le soir.",
-          "answer": "Quand est-ce que tu fais les devoirs ?",
+          "prompt": "He does not do his homework in the evening.",
+          "answer": "Il ne fait pas ses devoirs le soir.",
           "accept": [
-            "Quand est-ce que tu fais les devoirs ?"
+            "Il ne fait pas ses devoirs le soir."
           ],
-          "explanation": "Quand replaces time.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         },
         {
-          "prompt": "Correct: Vous faisez du sport.",
-          "answer": "Vous faites du sport.",
+          "prompt": "I never get up late.",
+          "answer": "Je ne me lève jamais tard.",
           "accept": [
-            "Vous faites du sport."
+            "Je ne me lève jamais tard."
           ],
-          "explanation": "Vous faites is irregular; du sport is a fixed phrase.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
         },
         {
-          "prompt": "Complete with donc or parce que (give a reason): Je fais une pause ___ je suis fatigué.",
-          "answer": "parce que",
+          "prompt": "We do not like the book.",
+          "answer": "Nous n’aimons pas le livre.",
           "accept": [
-            "parce que"
+            "Nous n’aimons pas le livre."
           ],
-          "explanation": "The second clause gives the reason.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
+        },
+        {
+          "prompt": "You (formal or plural) never work on Sundays.",
+          "answer": "Vous ne travaillez jamais le dimanche.",
+          "accept": [
+            "Vous ne travaillez jamais le dimanche.",
+            "Vous ne travaillez jamais les dimanches."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
+        },
+        {
+          "prompt": "She is not tired.",
+          "answer": "Elle n’est pas fatiguée.",
+          "accept": [
+            "Elle n’est pas fatiguée."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         }
       ],
       "oral": [
@@ -3010,24 +3162,24 @@
           "selection": "Flashcards 1, 2, 4, 5; one extra weak item."
         },
         {
-          "minutes": 7,
+          "minutes": 6,
           "activity": "New learning",
           "selection": "Read the verb patterns, vocabulary, adjectives and connector; say one example per verb. Full tables are reference."
         },
         {
-          "minutes": 5,
+          "minutes": 10,
           "activity": "Sentence practice",
-          "selection": "Drill 1, sentence 1 and 3, transformations 1 and 2. Say first; write only on the designated writing days."
+          "selection": "Say all D1–D10 in French first, then write and check. Complete B1 and C1 if time permits (optional)."
         },
         {
-          "minutes": 9,
+          "minutes": 6,
           "activity": "Speaking",
-          "selection": "Oral tasks 1, 3, 4 and 5; combine task 4 with role-play. One follow-up, then one correction and retry."
+          "selection": "Choose two speaking prompts and one short follow-up or role-play; correct and retry one error."
         },
         {
-          "minutes": 5,
+          "minutes": 4,
           "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook, reveal after your attempt, listen and retell. Complete the rest in extended practice."
+          "selection": "Listen to the short classroom audio or a short excerpt, answer one question before revealing the transcript, and retell one idea. Continue extra practice if desired."
         }
       ],
       "lessonType": "regular",
@@ -3077,8 +3229,84 @@
         "Describe what you do to rest; a short practical answer is enough."
       ],
       "extendedPath": "30 extra minutes if available: 12 min finish written exercises; 7 min remaining speaking tasks; 7 min complete story translation and compare; 4 min AI corrections and retry. Work at your pace.",
-      "scoreRevision": "expanded",
-      "previousWrittenMax": 18
+      "scoreRevision": "independent_qn_v1",
+      "previousWrittenMax": 18,
+      "archivedChanges": [
+        {
+          "prompt": "Make negative: Je fais les courses.",
+          "answer": "Je ne fais pas les courses.",
+          "accept": [
+            "Je ne fais pas les courses."
+          ],
+          "explanation": "Keep les.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask WHAT with qu’est-ce que: Tu fais le ménage.",
+          "answer": "Qu’est-ce que tu fais ?",
+          "accept": [
+            "Qu’est-ce que tu fais ?"
+          ],
+          "explanation": "Ask for activity.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to vous: Tu fais les devoirs.",
+          "answer": "Vous faites les devoirs.",
+          "accept": [
+            "Vous faites les devoirs."
+          ],
+          "explanation": "Vous faites.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Connect using donc: Je suis fatigué. Je dors.",
+          "answer": "Je suis fatigué, donc je dors.",
+          "accept": [
+            "Je suis fatigué, donc je dors."
+          ],
+          "explanation": "Cause then consequence.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Il fait les courses le soir.",
+          "answer": "Il ne fait jamais les courses le soir.",
+          "accept": [
+            "Il ne fait jamais les courses le soir."
+          ],
+          "explanation": "Ne…jamais surrounds fait.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask WHEN with est-ce que: Tu fais les devoirs le soir.",
+          "answer": "Quand est-ce que tu fais les devoirs ?",
+          "accept": [
+            "Quand est-ce que tu fais les devoirs ?"
+          ],
+          "explanation": "Quand replaces time.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Vous faisez du sport.",
+          "answer": "Vous faites du sport.",
+          "accept": [
+            "Vous faites du sport."
+          ],
+          "explanation": "Vous faites is irregular; du sport is a fixed phrase.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete with donc or parce que (give a reason): Je fais une pause ___ je suis fatigué.",
+          "answer": "parce que",
+          "accept": [
+            "parce que"
+          ],
+          "explanation": "The second clause gives the reason.",
+          "assessment": "closed"
+        }
+      ],
+      "previousExpandedWrittenMax": 26,
+      "changesRevision": "independent_qn_v1"
     },
     {
       "day": 28,

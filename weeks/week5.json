@@ -289,76 +289,112 @@
       ],
       "changes": [
         {
-          "prompt": "Correct: Je vais à le parc.",
-          "answer": "Je vais au parc.",
+          "prompt": "Where do you go after work?",
+          "answer": "Où est-ce que tu vas après le travail ?",
           "accept": [
-            "Je vais au parc."
+            "Où est-ce que tu vas après le travail ?",
+            "Tu vas où après le travail ?",
+            "Où vas-tu après le travail ?"
           ],
-          "explanation": "Contract à + le.",
-          "assessment": "closed"
+          "explanation": "Où asks about a place.",
+          "assessment": "closed",
+          "skill": "where"
         },
         {
-          "prompt": "Correct: Le cahier de le professeur.",
-          "answer": "Le cahier du professeur.",
+          "prompt": "When do you leave the house?",
+          "answer": "Quand est-ce que tu pars de la maison ?",
           "accept": [
-            "Le cahier du professeur."
+            "Quand est-ce que tu pars de la maison ?",
+            "Tu pars de la maison quand ?",
+            "Quand pars-tu de la maison ?"
           ],
-          "explanation": "Contract de + le.",
-          "assessment": "closed"
+          "explanation": "Quand asks about time.",
+          "assessment": "closed",
+          "skill": "when"
         },
         {
-          "prompt": "Ask WHERE with est-ce que: Tu vas à la gare.",
-          "answer": "Où est-ce que tu vas ?",
+          "prompt": "Who works at the school?",
+          "answer": "Qui travaille à l’école ?",
           "accept": [
-            "Où est-ce que tu vas ?"
+            "Qui travaille à l’école ?"
           ],
-          "explanation": "Remove the destination.",
-          "assessment": "closed"
+          "explanation": "Qui is the subject; use qui followed by the verb.",
+          "assessment": "closed",
+          "skill": "who subject"
         },
         {
-          "prompt": "Make negative with ne…pas: Je parle au professeur.",
-          "answer": "Je ne parle pas au professeur.",
+          "prompt": "How many books do you have in your bag?",
+          "answer": "Combien de livres est-ce que tu as dans ton sac ?",
           "accept": [
-            "Je ne parle pas au professeur."
+            "Combien de livres est-ce que tu as dans ton sac ?",
+            "Tu as combien de livres dans ton sac ?",
+            "Combien de livres as-tu dans ton sac ?"
           ],
-          "explanation": "Keep au.",
-          "assessment": "closed"
+          "explanation": "Combien de is followed by a noun without an article.",
+          "assessment": "closed",
+          "skill": "how many"
         },
         {
-          "prompt": "Change to nous: Je pars du parc.",
-          "answer": "Nous partons du parc.",
+          "prompt": "Where do you leave from in the morning?",
+          "answer": "D’où est-ce que tu pars le matin ?",
           "accept": [
-            "Nous partons du parc."
+            "D’où est-ce que tu pars le matin ?",
+            "Tu pars d’où le matin ?",
+            "D’où pars-tu le matin ?"
           ],
-          "explanation": "Partir: nous partons.",
-          "assessment": "closed"
+          "explanation": "D’où asks about the starting point or origin.",
+          "assessment": "closed",
+          "skill": "origin"
         },
         {
-          "prompt": "Complete with au or du (to): Elle parle ___ professeur.",
-          "answer": "au",
+          "prompt": "I do not go to the park today.",
+          "answer": "Je ne vais pas au parc aujourd’hui.",
           "accept": [
-            "au"
+            "Je ne vais pas au parc aujourd’hui."
           ],
-          "explanation": "Parler à = speak to.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         },
         {
-          "prompt": "Complete with au or du (about): Elle parle ___ professeur.",
-          "answer": "du",
+          "prompt": "She never talks about work at home.",
+          "answer": "Elle ne parle jamais du travail à la maison.",
           "accept": [
-            "du"
+            "Elle ne parle jamais du travail à la maison."
           ],
-          "explanation": "Parler de = talk about.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
         },
         {
-          "prompt": "Make negative with ne…jamais: Il va au supermarché le soir.",
-          "answer": "Il ne va jamais au supermarché le soir.",
+          "prompt": "We do not take the metro in the morning.",
+          "answer": "Nous ne prenons pas le métro le matin.",
           "accept": [
-            "Il ne va jamais au supermarché le soir."
+            "Nous ne prenons pas le métro le matin."
           ],
-          "explanation": "Negation around va.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
+        },
+        {
+          "prompt": "He never studies at the library.",
+          "answer": "Il n’étudie jamais à la bibliothèque.",
+          "accept": [
+            "Il n’étudie jamais à la bibliothèque."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
+        },
+        {
+          "prompt": "You (formal or plural) do not have the teacher’s book.",
+          "answer": "Vous n’avez pas le livre du professeur.",
+          "accept": [
+            "Vous n’avez pas le livre du professeur."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         }
       ],
       "oral": [
@@ -464,35 +500,111 @@
           "variableDuration": true
         },
         {
-          "minutes": 4,
+          "minutes": 3,
           "activity": "Recall",
           "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
         },
         {
-          "minutes": 11,
+          "minutes": 10,
           "activity": "Grammar",
           "selection": "Read the core grammar notes and say one example per contraction family; optional country examples are reference only."
         },
         {
-          "minutes": 5,
+          "minutes": 10,
           "activity": "Notebook practice",
-          "selection": "B1, C1, D1 and D3. Say first, then write short answers."
+          "selection": "Say all D1–D10 in French first, then write and check. Complete B1 and C1 if time permits (optional)."
         },
         {
-          "minutes": 5,
+          "minutes": 4,
           "activity": "Speaking",
-          "selection": "E1, E3 and E4; combine E4 with the role-play. Retry one error."
+          "selection": "Choose two speaking prompts and one short follow-up or role-play; correct and retry one error."
         },
         {
-          "minutes": 5,
+          "minutes": 3,
           "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
+          "selection": "Listen to the short classroom audio or a short excerpt, answer one question before revealing the transcript, and retell one idea. Continue extra practice if desired."
         }
       ],
       "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Allow up to 60 minutes for study, plus the video; unfinished extra practice is optional.",
       "writing": null,
-      "scoreRevision": "expanded",
-      "previousWrittenMax": 30
+      "scoreRevision": "independent_qn_v1",
+      "previousWrittenMax": 30,
+      "archivedChanges": [
+        {
+          "prompt": "Correct: Je vais à le parc.",
+          "answer": "Je vais au parc.",
+          "accept": [
+            "Je vais au parc."
+          ],
+          "explanation": "Contract à + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Le cahier de le professeur.",
+          "answer": "Le cahier du professeur.",
+          "accept": [
+            "Le cahier du professeur."
+          ],
+          "explanation": "Contract de + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask WHERE with est-ce que: Tu vas à la gare.",
+          "answer": "Où est-ce que tu vas ?",
+          "accept": [
+            "Où est-ce que tu vas ?"
+          ],
+          "explanation": "Remove the destination.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…pas: Je parle au professeur.",
+          "answer": "Je ne parle pas au professeur.",
+          "accept": [
+            "Je ne parle pas au professeur."
+          ],
+          "explanation": "Keep au.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to nous: Je pars du parc.",
+          "answer": "Nous partons du parc.",
+          "accept": [
+            "Nous partons du parc."
+          ],
+          "explanation": "Partir: nous partons.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete with au or du (to): Elle parle ___ professeur.",
+          "answer": "au",
+          "accept": [
+            "au"
+          ],
+          "explanation": "Parler à = speak to.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete with au or du (about): Elle parle ___ professeur.",
+          "answer": "du",
+          "accept": [
+            "du"
+          ],
+          "explanation": "Parler de = talk about.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Il va au supermarché le soir.",
+          "answer": "Il ne va jamais au supermarché le soir.",
+          "accept": [
+            "Il ne va jamais au supermarché le soir."
+          ],
+          "explanation": "Negation around va.",
+          "assessment": "closed"
+        }
+      ],
+      "previousExpandedWrittenMax": 26,
+      "changesRevision": "independent_qn_v1"
     },
     {
       "day": 30,
@@ -811,76 +923,116 @@
       ],
       "changes": [
         {
-          "prompt": "Make negative: Je peux travailler le soir.",
-          "answer": "Je ne peux pas travailler le soir.",
+          "prompt": "Can you (formal or plural) help your colleague?",
+          "answer": "Est-ce que vous pouvez aider votre collègue ?",
           "accept": [
-            "Je ne peux pas travailler le soir."
+            "Est-ce que vous pouvez aider votre collègue ?",
+            "Vous pouvez aider votre collègue ?",
+            "Pouvez-vous aider votre collègue ?"
           ],
-          "explanation": "Negate the conjugated verb.",
-          "assessment": "closed"
+          "explanation": "Est-ce que or rising intonation forms a yes/no question.",
+          "assessment": "closed",
+          "skill": "yes/no"
         },
         {
-          "prompt": "Ask a yes/no question with est-ce que: Vous voulez un billet.",
-          "answer": "Est-ce que vous voulez un billet ?",
+          "prompt": "What do you want to buy?",
+          "answer": "Qu’est-ce que tu veux acheter ?",
           "accept": [
-            "Est-ce que vous voulez un billet ?"
+            "Qu’est-ce que tu veux acheter ?",
+            "Tu veux acheter quoi ?",
+            "Que veux-tu acheter ?"
           ],
-          "explanation": "Normal subject–verb order.",
-          "assessment": "closed"
+          "explanation": "Qu’est-ce que asks about the object of the verb.",
+          "assessment": "closed",
+          "skill": "what"
         },
         {
-          "prompt": "Correct: Nous parlons à le professeur.",
-          "answer": "Nous parlons au professeur.",
+          "prompt": "Why do you want to learn French?",
+          "answer": "Pourquoi est-ce que tu veux apprendre le français ?",
           "accept": [
-            "Nous parlons au professeur."
+            "Pourquoi est-ce que tu veux apprendre le français ?",
+            "Pourquoi tu veux apprendre le français ?",
+            "Pourquoi veux-tu apprendre le français ?"
           ],
-          "explanation": "à + le.",
-          "assessment": "closed"
+          "explanation": "Pourquoi asks for a reason.",
+          "assessment": "closed",
+          "skill": "why"
         },
         {
-          "prompt": "Change to ils: Je peux partir.",
-          "answer": "Ils peuvent partir.",
+          "prompt": "Which language do you want to learn?",
+          "answer": "Quelle langue est-ce que tu veux apprendre ?",
           "accept": [
-            "Ils peuvent partir."
+            "Quelle langue est-ce que tu veux apprendre ?",
+            "Tu veux apprendre quelle langue ?",
+            "Quelle langue veux-tu apprendre ?"
           ],
-          "explanation": "Ils peuvent + infinitive.",
-          "assessment": "closed"
+          "explanation": "Quel, quelle, quels or quelles agrees with the noun.",
+          "assessment": "closed",
+          "skill": "which"
         },
         {
-          "prompt": "Correct: Elle veux apprendre.",
-          "answer": "Elle veut apprendre.",
+          "prompt": "How much do you pay for the meal?",
+          "answer": "Combien est-ce que tu paies pour le repas ?",
           "accept": [
-            "Elle veut apprendre."
+            "Combien est-ce que tu paies pour le repas ?",
+            "Tu paies combien pour le repas ?",
+            "Combien paies-tu pour le repas ?",
+            "Combien est-ce que tu payes pour le repas ?"
           ],
-          "explanation": "Elle veut.",
-          "assessment": "closed"
+          "explanation": "Combien asks about an amount or price.",
+          "assessment": "closed",
+          "skill": "how much"
         },
         {
-          "prompt": "Make negative with ne…jamais: Il veut sortir le soir.",
-          "answer": "Il ne veut jamais sortir le soir.",
+          "prompt": "I cannot work tonight.",
+          "answer": "Je ne peux pas travailler ce soir.",
           "accept": [
-            "Il ne veut jamais sortir le soir."
+            "Je ne peux pas travailler ce soir."
           ],
-          "explanation": "Jamais surrounds veut.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         },
         {
-          "prompt": "Complete: Le billet ___ client. (de + le)",
-          "answer": "du",
+          "prompt": "They (women) never want to leave early.",
+          "answer": "Elles ne veulent jamais partir tôt.",
           "accept": [
-            "du"
+            "Elles ne veulent jamais partir tôt."
           ],
-          "explanation": "de + le.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
         },
         {
-          "prompt": "Ask WHAT using qu’est-ce que: Tu veux apprendre le français.",
-          "answer": "Qu’est-ce que tu veux apprendre ?",
+          "prompt": "He does not want to watch television.",
+          "answer": "Il ne veut pas regarder la télévision.",
           "accept": [
-            "Qu’est-ce que tu veux apprendre ?"
+            "Il ne veut pas regarder la télévision."
           ],
-          "explanation": "Ask what the person wants to learn.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
+        },
+        {
+          "prompt": "We never buy clothes on Sundays.",
+          "answer": "Nous n’achetons jamais de vêtements le dimanche.",
+          "accept": [
+            "Nous n’achetons jamais de vêtements le dimanche.",
+            "Nous n’achetons jamais de vêtements les dimanches."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
+        },
+        {
+          "prompt": "You (informal) do not want to eat now.",
+          "answer": "Tu ne veux pas manger maintenant.",
+          "accept": [
+            "Tu ne veux pas manger maintenant."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         }
       ],
       "oral": [
@@ -990,30 +1142,106 @@
           "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
         },
         {
-          "minutes": 7,
+          "minutes": 6,
           "activity": "New learning",
           "selection": "Read verb patterns, vocabulary, adjectives and connector; say one example per verb."
         },
         {
-          "minutes": 5,
+          "minutes": 10,
           "activity": "Notebook practice",
-          "selection": "B1, C1, D1 and D3. Say first, then write short answers."
+          "selection": "Say all D1–D10 in French first, then write and check. Complete B1 and C1 if time permits (optional)."
         },
         {
-          "minutes": 9,
+          "minutes": 6,
           "activity": "Speaking",
-          "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
+          "selection": "Choose two speaking prompts and one short follow-up or role-play; correct and retry one error."
         },
         {
-          "minutes": 5,
+          "minutes": 4,
           "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
+          "selection": "Listen to the short classroom audio or a short excerpt, answer one question before revealing the transcript, and retell one idea. Continue extra practice if desired."
         }
       ],
       "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Allow up to 60 minutes for study, plus the video; unfinished extra practice is optional.",
       "writing": null,
-      "scoreRevision": "expanded",
-      "previousWrittenMax": 28
+      "scoreRevision": "independent_qn_v1",
+      "previousWrittenMax": 28,
+      "archivedChanges": [
+        {
+          "prompt": "Make negative: Je peux travailler le soir.",
+          "answer": "Je ne peux pas travailler le soir.",
+          "accept": [
+            "Je ne peux pas travailler le soir."
+          ],
+          "explanation": "Negate the conjugated verb.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask a yes/no question with est-ce que: Vous voulez un billet.",
+          "answer": "Est-ce que vous voulez un billet ?",
+          "accept": [
+            "Est-ce que vous voulez un billet ?"
+          ],
+          "explanation": "Normal subject–verb order.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Nous parlons à le professeur.",
+          "answer": "Nous parlons au professeur.",
+          "accept": [
+            "Nous parlons au professeur."
+          ],
+          "explanation": "à + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to ils: Je peux partir.",
+          "answer": "Ils peuvent partir.",
+          "accept": [
+            "Ils peuvent partir."
+          ],
+          "explanation": "Ils peuvent + infinitive.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Elle veux apprendre.",
+          "answer": "Elle veut apprendre.",
+          "accept": [
+            "Elle veut apprendre."
+          ],
+          "explanation": "Elle veut.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Il veut sortir le soir.",
+          "answer": "Il ne veut jamais sortir le soir.",
+          "accept": [
+            "Il ne veut jamais sortir le soir."
+          ],
+          "explanation": "Jamais surrounds veut.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete: Le billet ___ client. (de + le)",
+          "answer": "du",
+          "accept": [
+            "du"
+          ],
+          "explanation": "de + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask WHAT using qu’est-ce que: Tu veux apprendre le français.",
+          "answer": "Qu’est-ce que tu veux apprendre ?",
+          "accept": [
+            "Qu’est-ce que tu veux apprendre ?"
+          ],
+          "explanation": "Ask what the person wants to learn.",
+          "assessment": "closed"
+        }
+      ],
+      "previousExpandedWrittenMax": 26,
+      "changesRevision": "independent_qn_v1"
     },
     {
       "day": 31,
@@ -1332,76 +1560,116 @@
       ],
       "changes": [
         {
-          "prompt": "Make negative: Je dois partir.",
-          "answer": "Je ne dois pas partir.",
+          "prompt": "What time do you have to leave?",
+          "answer": "À quelle heure est-ce que tu dois partir ?",
           "accept": [
-            "Je ne dois pas partir."
+            "À quelle heure est-ce que tu dois partir ?",
+            "Tu dois partir à quelle heure ?",
+            "À quelle heure dois-tu partir ?"
           ],
-          "explanation": "Negate dois.",
-          "assessment": "closed"
+          "explanation": "À quelle heure asks for a specific time.",
+          "assessment": "closed",
+          "skill": "what time"
         },
         {
-          "prompt": "Ask WHAT with qu’est-ce que: Tu attends le bus.",
-          "answer": "Qu’est-ce que tu attends ?",
+          "prompt": "How do you go to work?",
+          "answer": "Comment est-ce que tu vas au travail ?",
           "accept": [
-            "Qu’est-ce que tu attends ?"
+            "Comment est-ce que tu vas au travail ?",
+            "Tu vas au travail comment ?",
+            "Comment vas-tu au travail ?"
           ],
-          "explanation": "Ask for the object.",
-          "assessment": "closed"
+          "explanation": "Comment asks about the method.",
+          "assessment": "closed",
+          "skill": "how"
         },
         {
-          "prompt": "Correct: Je dois aller à le travail.",
-          "answer": "Je dois aller au travail.",
+          "prompt": "Who do you go to the park with?",
+          "answer": "Avec qui est-ce que tu vas au parc ?",
           "accept": [
-            "Je dois aller au travail."
+            "Avec qui est-ce que tu vas au parc ?",
+            "Tu vas au parc avec qui ?",
+            "Avec qui vas-tu au parc ?"
           ],
-          "explanation": "à + le = au.",
-          "assessment": "closed"
+          "explanation": "Avec qui asks about the person accompanying you.",
+          "assessment": "closed",
+          "skill": "with whom"
         },
         {
-          "prompt": "Change to vous: Nous attendons le bus.",
-          "answer": "Vous attendez le bus.",
+          "prompt": "Who are you waiting for?",
+          "answer": "Qui est-ce que tu attends ?",
           "accept": [
-            "Vous attendez le bus."
+            "Qui est-ce que tu attends ?",
+            "Tu attends qui ?",
+            "Qui attends-tu ?"
           ],
-          "explanation": "Vous attendez.",
-          "assessment": "closed"
+          "explanation": "Qui asks about the person receiving the action.",
+          "assessment": "closed",
+          "skill": "who object"
         },
         {
-          "prompt": "Correct: Elle doit travaille.",
-          "answer": "Elle doit travailler.",
+          "prompt": "When do you finish your homework?",
+          "answer": "Quand est-ce que tu finis tes devoirs ?",
           "accept": [
-            "Elle doit travailler."
+            "Quand est-ce que tu finis tes devoirs ?",
+            "Tu finis tes devoirs quand ?",
+            "Quand finis-tu tes devoirs ?"
           ],
-          "explanation": "Devoir + infinitive.",
-          "assessment": "closed"
+          "explanation": "Quand asks about time.",
+          "assessment": "closed",
+          "skill": "when"
         },
         {
-          "prompt": "Make negative with ne…jamais: Il attend le bus le soir.",
-          "answer": "Il n’attend jamais le bus le soir.",
+          "prompt": "She is not waiting for the bus.",
+          "answer": "Elle n’attend pas le bus.",
           "accept": [
-            "Il n’attend jamais le bus le soir."
+            "Elle n’attend pas le bus.",
+            "Elle n’attend pas l’autobus."
           ],
-          "explanation": "n’ before vowel.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         },
         {
-          "prompt": "Complete: Le rendez-vous ___ professeur. (de + le)",
-          "answer": "du",
+          "prompt": "I never arrive late.",
+          "answer": "Je n’arrive jamais en retard.",
           "accept": [
-            "du"
+            "Je n’arrive jamais en retard."
           ],
-          "explanation": "de + le.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
         },
         {
-          "prompt": "Join using puis: J’attends le bus. Je vais à l’école.",
-          "answer": "J’attends le bus, puis je vais à l’école.",
+          "prompt": "We cannot leave now.",
+          "answer": "Nous ne pouvons pas partir maintenant.",
           "accept": [
-            "J’attends le bus, puis je vais à l’école."
+            "Nous ne pouvons pas partir maintenant."
           ],
-          "explanation": "Puis links successive actions.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
+        },
+        {
+          "prompt": "They (men) never get up early on Sundays.",
+          "answer": "Ils ne se lèvent jamais tôt le dimanche.",
+          "accept": [
+            "Ils ne se lèvent jamais tôt le dimanche.",
+            "Ils ne se lèvent jamais tôt les dimanches."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
+        },
+        {
+          "prompt": "You (formal or plural) do not have an appointment today.",
+          "answer": "Vous n’avez pas de rendez-vous aujourd’hui.",
+          "accept": [
+            "Vous n’avez pas de rendez-vous aujourd’hui."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         }
       ],
       "oral": [
@@ -1511,30 +1779,106 @@
           "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
         },
         {
-          "minutes": 7,
+          "minutes": 6,
           "activity": "New learning",
           "selection": "Read verb patterns, vocabulary, adjectives and connector; say one example per verb."
         },
         {
-          "minutes": 5,
+          "minutes": 10,
           "activity": "Notebook practice",
-          "selection": "B1, C1, D1 and D3. Say first, then write short answers."
+          "selection": "Say all D1–D10 in French first, then write and check. Complete B1 and C1 if time permits (optional)."
         },
         {
-          "minutes": 9,
+          "minutes": 6,
           "activity": "Speaking",
-          "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
+          "selection": "Choose two speaking prompts and one short follow-up or role-play; correct and retry one error."
         },
         {
-          "minutes": 5,
+          "minutes": 4,
           "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
+          "selection": "Listen to the short classroom audio or a short excerpt, answer one question before revealing the transcript, and retell one idea. Continue extra practice if desired."
         }
       ],
       "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Allow up to 60 minutes for study, plus the video; unfinished extra practice is optional.",
       "writing": "Write C2 and C4 in your notebook after saying them; this replaces part of the notebook block.",
-      "scoreRevision": "expanded",
-      "previousWrittenMax": 29
+      "scoreRevision": "independent_qn_v1",
+      "previousWrittenMax": 29,
+      "archivedChanges": [
+        {
+          "prompt": "Make negative: Je dois partir.",
+          "answer": "Je ne dois pas partir.",
+          "accept": [
+            "Je ne dois pas partir."
+          ],
+          "explanation": "Negate dois.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask WHAT with qu’est-ce que: Tu attends le bus.",
+          "answer": "Qu’est-ce que tu attends ?",
+          "accept": [
+            "Qu’est-ce que tu attends ?"
+          ],
+          "explanation": "Ask for the object.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Je dois aller à le travail.",
+          "answer": "Je dois aller au travail.",
+          "accept": [
+            "Je dois aller au travail."
+          ],
+          "explanation": "à + le = au.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to vous: Nous attendons le bus.",
+          "answer": "Vous attendez le bus.",
+          "accept": [
+            "Vous attendez le bus."
+          ],
+          "explanation": "Vous attendez.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Elle doit travaille.",
+          "answer": "Elle doit travailler.",
+          "accept": [
+            "Elle doit travailler."
+          ],
+          "explanation": "Devoir + infinitive.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Il attend le bus le soir.",
+          "answer": "Il n’attend jamais le bus le soir.",
+          "accept": [
+            "Il n’attend jamais le bus le soir."
+          ],
+          "explanation": "n’ before vowel.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete: Le rendez-vous ___ professeur. (de + le)",
+          "answer": "du",
+          "accept": [
+            "du"
+          ],
+          "explanation": "de + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Join using puis: J’attends le bus. Je vais à l’école.",
+          "answer": "J’attends le bus, puis je vais à l’école.",
+          "accept": [
+            "J’attends le bus, puis je vais à l’école."
+          ],
+          "explanation": "Puis links successive actions.",
+          "assessment": "closed"
+        }
+      ],
+      "previousExpandedWrittenMax": 26,
+      "changesRevision": "independent_qn_v1"
     },
     {
       "day": 32,
@@ -1854,76 +2198,113 @@
       ],
       "changes": [
         {
-          "prompt": "Make negative: Je connais le quartier.",
-          "answer": "Je ne connais pas le quartier.",
+          "prompt": "Where do you (formal or plural) live?",
+          "answer": "Où est-ce que vous habitez ?",
           "accept": [
-            "Je ne connais pas le quartier."
+            "Où est-ce que vous habitez ?",
+            "Vous habitez où ?",
+            "Où habitez-vous ?"
           ],
-          "explanation": "Negate connais.",
-          "assessment": "closed"
+          "explanation": "Où asks about a place.",
+          "assessment": "closed",
+          "skill": "where"
         },
         {
-          "prompt": "Ask a yes/no question with est-ce que: Tu sais lire.",
-          "answer": "Est-ce que tu sais lire ?",
+          "prompt": "Who knows the address?",
+          "answer": "Qui connaît l’adresse ?",
           "accept": [
-            "Est-ce que tu sais lire ?"
+            "Qui connaît l’adresse ?"
           ],
-          "explanation": "Subject–verb order.",
-          "assessment": "closed"
+          "explanation": "Qui is the subject; use qui followed by the verb.",
+          "assessment": "closed",
+          "skill": "who subject"
         },
         {
-          "prompt": "Correct: Je parle à le voisin.",
-          "answer": "Je parle au voisin.",
+          "prompt": "What are you looking for?",
+          "answer": "Qu’est-ce que tu cherches ?",
           "accept": [
-            "Je parle au voisin."
+            "Qu’est-ce que tu cherches ?",
+            "Tu cherches quoi ?",
+            "Que cherches-tu ?"
           ],
-          "explanation": "à + le.",
-          "assessment": "closed"
+          "explanation": "Qu’est-ce que asks about the object of the verb.",
+          "assessment": "closed",
+          "skill": "what"
         },
         {
-          "prompt": "Change to nous: Je sais lire.",
-          "answer": "Nous savons lire.",
+          "prompt": "Which languages do you speak?",
+          "answer": "Quelles langues est-ce que tu parles ?",
           "accept": [
-            "Nous savons lire."
+            "Quelles langues est-ce que tu parles ?",
+            "Tu parles quelles langues ?",
+            "Quelles langues parles-tu ?"
           ],
-          "explanation": "Nous savons.",
-          "assessment": "closed"
+          "explanation": "Quel, quelle, quels or quelles agrees with the noun.",
+          "assessment": "closed",
+          "skill": "which"
         },
         {
-          "prompt": "Correct: Je connais parler français.",
-          "answer": "Je sais parler français.",
+          "prompt": "Do you (formal or plural) know the neighbourhood?",
+          "answer": "Est-ce que vous connaissez le quartier ?",
           "accept": [
-            "Je sais parler français."
+            "Est-ce que vous connaissez le quartier ?",
+            "Vous connaissez le quartier ?",
+            "Connaissez-vous le quartier ?"
           ],
-          "explanation": "Skill: savoir + infinitive.",
-          "assessment": "closed"
+          "explanation": "Est-ce que or rising intonation forms a yes/no question.",
+          "assessment": "closed",
+          "skill": "yes/no"
         },
         {
-          "prompt": "Make negative with ne…jamais: Elle parle au voisin.",
-          "answer": "Elle ne parle jamais au voisin.",
+          "prompt": "I do not know the phone number.",
+          "answer": "Je ne connais pas le numéro de téléphone.",
           "accept": [
-            "Elle ne parle jamais au voisin."
+            "Je ne connais pas le numéro de téléphone."
           ],
-          "explanation": "Negation around parle.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         },
         {
-          "prompt": "Complete: L’adresse ___ voisine. (de + la)",
-          "answer": "de la",
+          "prompt": "My neighbour (female) never takes the metro.",
+          "answer": "Ma voisine ne prend jamais le métro.",
           "accept": [
-            "de la"
+            "Ma voisine ne prend jamais le métro."
           ],
-          "explanation": "No contraction with la.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
         },
         {
-          "prompt": "Correct: Vous connaisez Montréal.",
-          "answer": "Vous connaissez Montréal.",
+          "prompt": "He does not know how to read French.",
+          "answer": "Il ne sait pas lire en français.",
           "accept": [
-            "Vous connaissez Montréal."
+            "Il ne sait pas lire en français.",
+            "Il ne sait pas lire le français."
           ],
-          "explanation": "Vous connaissez.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
+        },
+        {
+          "prompt": "We never talk about money at work.",
+          "answer": "Nous ne parlons jamais d’argent au travail.",
+          "accept": [
+            "Nous ne parlons jamais d’argent au travail."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
+        },
+        {
+          "prompt": "They (men) do not understand the explanation.",
+          "answer": "Ils ne comprennent pas l’explication.",
+          "accept": [
+            "Ils ne comprennent pas l’explication."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         }
       ],
       "oral": [
@@ -2034,30 +2415,106 @@
           "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
         },
         {
-          "minutes": 7,
+          "minutes": 6,
           "activity": "New learning",
           "selection": "Read verb patterns, vocabulary, adjectives and connector; say one example per verb."
         },
         {
-          "minutes": 5,
+          "minutes": 10,
           "activity": "Notebook practice",
-          "selection": "B1, C1, D1 and D3. Say first, then write short answers."
+          "selection": "Say all D1–D10 in French first, then write and check. Complete B1 and C1 if time permits (optional)."
         },
         {
-          "minutes": 9,
+          "minutes": 6,
           "activity": "Speaking",
-          "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
+          "selection": "Choose two speaking prompts and one short follow-up or role-play; correct and retry one error."
         },
         {
-          "minutes": 5,
+          "minutes": 4,
           "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
+          "selection": "Listen to the short classroom audio or a short excerpt, answer one question before revealing the transcript, and retell one idea. Continue extra practice if desired."
         }
       ],
       "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Allow up to 60 minutes for study, plus the video; unfinished extra practice is optional.",
       "writing": null,
-      "scoreRevision": "expanded",
-      "previousWrittenMax": 30
+      "scoreRevision": "independent_qn_v1",
+      "previousWrittenMax": 30,
+      "archivedChanges": [
+        {
+          "prompt": "Make negative: Je connais le quartier.",
+          "answer": "Je ne connais pas le quartier.",
+          "accept": [
+            "Je ne connais pas le quartier."
+          ],
+          "explanation": "Negate connais.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask a yes/no question with est-ce que: Tu sais lire.",
+          "answer": "Est-ce que tu sais lire ?",
+          "accept": [
+            "Est-ce que tu sais lire ?"
+          ],
+          "explanation": "Subject–verb order.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Je parle à le voisin.",
+          "answer": "Je parle au voisin.",
+          "accept": [
+            "Je parle au voisin."
+          ],
+          "explanation": "à + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to nous: Je sais lire.",
+          "answer": "Nous savons lire.",
+          "accept": [
+            "Nous savons lire."
+          ],
+          "explanation": "Nous savons.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Je connais parler français.",
+          "answer": "Je sais parler français.",
+          "accept": [
+            "Je sais parler français."
+          ],
+          "explanation": "Skill: savoir + infinitive.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Elle parle au voisin.",
+          "answer": "Elle ne parle jamais au voisin.",
+          "accept": [
+            "Elle ne parle jamais au voisin."
+          ],
+          "explanation": "Negation around parle.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete: L’adresse ___ voisine. (de + la)",
+          "answer": "de la",
+          "accept": [
+            "de la"
+          ],
+          "explanation": "No contraction with la.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Vous connaisez Montréal.",
+          "answer": "Vous connaissez Montréal.",
+          "accept": [
+            "Vous connaissez Montréal."
+          ],
+          "explanation": "Vous connaissez.",
+          "assessment": "closed"
+        }
+      ],
+      "previousExpandedWrittenMax": 26,
+      "changesRevision": "independent_qn_v1"
     },
     {
       "day": 33,
@@ -2377,76 +2834,116 @@
       ],
       "changes": [
         {
-          "prompt": "Make negative: Je bois le jus.",
-          "answer": "Je ne bois pas le jus.",
+          "prompt": "Why do you drink the juice in the morning?",
+          "answer": "Pourquoi est-ce que tu bois le jus le matin ?",
           "accept": [
-            "Je ne bois pas le jus."
+            "Pourquoi est-ce que tu bois le jus le matin ?",
+            "Pourquoi tu bois le jus le matin ?",
+            "Pourquoi bois-tu le jus le matin ?"
           ],
-          "explanation": "Keep definite le.",
-          "assessment": "closed"
+          "explanation": "Pourquoi asks for a reason.",
+          "assessment": "closed",
+          "skill": "why"
         },
         {
-          "prompt": "Ask WHO with est-ce que: Tu vois le professeur.",
-          "answer": "Qui est-ce que tu vois ?",
+          "prompt": "How many cups do you buy?",
+          "answer": "Combien de tasses est-ce que tu achètes ?",
           "accept": [
-            "Qui est-ce que tu vois ?"
+            "Combien de tasses est-ce que tu achètes ?",
+            "Tu achètes combien de tasses ?",
+            "Combien de tasses achètes-tu ?"
           ],
-          "explanation": "Ask for the person.",
-          "assessment": "closed"
+          "explanation": "Combien de is followed by a noun without an article.",
+          "assessment": "closed",
+          "skill": "how many"
         },
         {
-          "prompt": "Correct: Je vois mon ami à le parc.",
-          "answer": "Je vois mon ami au parc.",
+          "prompt": "How much do you pay for the glasses?",
+          "answer": "Combien est-ce que tu paies pour les lunettes ?",
           "accept": [
-            "Je vois mon ami au parc."
+            "Combien est-ce que tu paies pour les lunettes ?",
+            "Tu paies combien pour les lunettes ?",
+            "Combien paies-tu pour les lunettes ?",
+            "Combien est-ce que tu payes pour les lunettes ?"
           ],
-          "explanation": "à + le.",
-          "assessment": "closed"
+          "explanation": "Combien asks about an amount or price.",
+          "assessment": "closed",
+          "skill": "how much"
         },
         {
-          "prompt": "Change to nous: Je bois le jus.",
-          "answer": "Nous buvons le jus.",
+          "prompt": "How do you pay for the ticket?",
+          "answer": "Comment est-ce que tu paies le billet ?",
           "accept": [
-            "Nous buvons le jus."
+            "Comment est-ce que tu paies le billet ?",
+            "Tu paies le billet comment ?",
+            "Comment paies-tu le billet ?",
+            "Comment est-ce que tu payes le billet ?"
           ],
-          "explanation": "Nous buvons.",
-          "assessment": "closed"
+          "explanation": "Comment asks about the method.",
+          "assessment": "closed",
+          "skill": "how"
         },
         {
-          "prompt": "Correct: Vous voiez le professeur.",
-          "answer": "Vous voyez le professeur.",
+          "prompt": "Who do you see at the park?",
+          "answer": "Qui est-ce que tu vois au parc ?",
           "accept": [
-            "Vous voyez le professeur."
+            "Qui est-ce que tu vois au parc ?",
+            "Tu vois qui au parc ?",
+            "Qui vois-tu au parc ?"
           ],
-          "explanation": "Vous voyez.",
-          "assessment": "closed"
+          "explanation": "Qui asks about the person receiving the action.",
+          "assessment": "closed",
+          "skill": "who object"
         },
         {
-          "prompt": "Make negative with ne…jamais: Il boit le jus le soir.",
-          "answer": "Il ne boit jamais le jus le soir.",
+          "prompt": "I do not see the glasses on the table.",
+          "answer": "Je ne vois pas les lunettes sur la table.",
           "accept": [
-            "Il ne boit jamais le jus le soir."
+            "Je ne vois pas les lunettes sur la table."
           ],
-          "explanation": "Negate boit.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         },
         {
-          "prompt": "Complete: Les lunettes ___ professeur. (de + le)",
-          "answer": "du",
+          "prompt": "She never drinks coffee in the evening.",
+          "answer": "Elle ne boit jamais de café le soir.",
           "accept": [
-            "du"
+            "Elle ne boit jamais de café le soir."
           ],
-          "explanation": "de + le.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
         },
         {
-          "prompt": "Join using alors: Je suis libre. Je vais au parc.",
-          "answer": "Je suis libre, alors je vais au parc.",
+          "prompt": "We do not know the price.",
+          "answer": "Nous ne connaissons pas le prix.",
           "accept": [
-            "Je suis libre, alors je vais au parc."
+            "Nous ne connaissons pas le prix."
           ],
-          "explanation": "Result or decision.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
+        },
+        {
+          "prompt": "He never watches television at work.",
+          "answer": "Il ne regarde jamais la télévision au travail.",
+          "accept": [
+            "Il ne regarde jamais la télévision au travail."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
+        },
+        {
+          "prompt": "You (formal or plural) do not buy the shoes.",
+          "answer": "Vous n’achetez pas les chaussures.",
+          "accept": [
+            "Vous n’achetez pas les chaussures."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         }
       ],
       "oral": [
@@ -2557,30 +3054,106 @@
           "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
         },
         {
-          "minutes": 7,
+          "minutes": 6,
           "activity": "New learning",
           "selection": "Read verb patterns, vocabulary, adjectives and connector; say one example per verb."
         },
         {
-          "minutes": 5,
+          "minutes": 10,
           "activity": "Notebook practice",
-          "selection": "B1, C1, D1 and D3. Say first, then write short answers."
+          "selection": "Say all D1–D10 in French first, then write and check. Complete B1 and C1 if time permits (optional)."
         },
         {
-          "minutes": 9,
+          "minutes": 6,
           "activity": "Speaking",
-          "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
+          "selection": "Choose two speaking prompts and one short follow-up or role-play; correct and retry one error."
         },
         {
-          "minutes": 5,
+          "minutes": 4,
           "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
+          "selection": "Listen to the short classroom audio or a short excerpt, answer one question before revealing the transcript, and retell one idea. Continue extra practice if desired."
         }
       ],
       "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Allow up to 60 minutes for study, plus the video; unfinished extra practice is optional.",
       "writing": "Write C2 and C6 in the notebook after speaking; replace part of the notebook block.",
-      "scoreRevision": "expanded",
-      "previousWrittenMax": 29
+      "scoreRevision": "independent_qn_v1",
+      "previousWrittenMax": 29,
+      "archivedChanges": [
+        {
+          "prompt": "Make negative: Je bois le jus.",
+          "answer": "Je ne bois pas le jus.",
+          "accept": [
+            "Je ne bois pas le jus."
+          ],
+          "explanation": "Keep definite le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask WHO with est-ce que: Tu vois le professeur.",
+          "answer": "Qui est-ce que tu vois ?",
+          "accept": [
+            "Qui est-ce que tu vois ?"
+          ],
+          "explanation": "Ask for the person.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Je vois mon ami à le parc.",
+          "answer": "Je vois mon ami au parc.",
+          "accept": [
+            "Je vois mon ami au parc."
+          ],
+          "explanation": "à + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to nous: Je bois le jus.",
+          "answer": "Nous buvons le jus.",
+          "accept": [
+            "Nous buvons le jus."
+          ],
+          "explanation": "Nous buvons.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Vous voiez le professeur.",
+          "answer": "Vous voyez le professeur.",
+          "accept": [
+            "Vous voyez le professeur."
+          ],
+          "explanation": "Vous voyez.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Il boit le jus le soir.",
+          "answer": "Il ne boit jamais le jus le soir.",
+          "accept": [
+            "Il ne boit jamais le jus le soir."
+          ],
+          "explanation": "Negate boit.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete: Les lunettes ___ professeur. (de + le)",
+          "answer": "du",
+          "accept": [
+            "du"
+          ],
+          "explanation": "de + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Join using alors: Je suis libre. Je vais au parc.",
+          "answer": "Je suis libre, alors je vais au parc.",
+          "accept": [
+            "Je suis libre, alors je vais au parc."
+          ],
+          "explanation": "Result or decision.",
+          "assessment": "closed"
+        }
+      ],
+      "previousExpandedWrittenMax": 26,
+      "changesRevision": "independent_qn_v1"
     },
     {
       "day": 34,
@@ -2901,78 +3474,116 @@
       ],
       "changes": [
         {
-          "prompt": "Make negative: Je reçois le colis.",
-          "answer": "Je ne reçois pas le colis.",
+          "prompt": "Who do you come with?",
+          "answer": "Avec qui est-ce que tu viens ?",
           "accept": [
-            "Je ne reçois pas le colis."
+            "Avec qui est-ce que tu viens ?",
+            "Tu viens avec qui ?",
+            "Avec qui viens-tu ?"
           ],
-          "explanation": "Negate reçois.",
-          "assessment": "closed"
+          "explanation": "Avec qui asks about the person accompanying you.",
+          "assessment": "closed",
+          "skill": "with whom"
         },
         {
-          "prompt": "Ask WHERE FROM with est-ce que: Tu viens de Montréal.",
-          "answer": "D’où est-ce que tu viens ?",
+          "prompt": "What time do you come to the office?",
+          "answer": "À quelle heure est-ce que tu viens au bureau ?",
           "accept": [
-            "D’où est-ce que tu viens ?"
+            "À quelle heure est-ce que tu viens au bureau ?",
+            "Tu viens au bureau à quelle heure ?",
+            "À quelle heure viens-tu au bureau ?"
           ],
-          "explanation": "D’où asks about origin.",
-          "assessment": "closed"
+          "explanation": "À quelle heure asks for a specific time.",
+          "assessment": "closed",
+          "skill": "what time"
         },
         {
-          "prompt": "Correct: Nous venons de le supermarché.",
-          "answer": "Nous venons du supermarché.",
+          "prompt": "Where do you (formal or plural) come from?",
+          "answer": "D’où est-ce que vous venez ?",
           "accept": [
-            "Nous venons du supermarché."
+            "D’où est-ce que vous venez ?",
+            "Vous venez d’où ?",
+            "D’où venez-vous ?"
           ],
-          "explanation": "de + le.",
-          "assessment": "closed"
+          "explanation": "D’où asks about the starting point or origin.",
+          "assessment": "closed",
+          "skill": "origin"
         },
         {
-          "prompt": "Change to ils: Je viens du parc.",
-          "answer": "Ils viennent du parc.",
+          "prompt": "Which messages do you read in the morning?",
+          "answer": "Quels messages est-ce que tu lis le matin ?",
           "accept": [
-            "Ils viennent du parc."
+            "Quels messages est-ce que tu lis le matin ?",
+            "Tu lis quels messages le matin ?",
+            "Quels messages lis-tu le matin ?"
           ],
-          "explanation": "Ils viennent.",
-          "assessment": "closed"
+          "explanation": "Quel, quelle, quels or quelles agrees with the noun.",
+          "assessment": "closed",
+          "skill": "which"
         },
         {
-          "prompt": "Correct: Elle recoit un colis.",
-          "answer": "Elle reçoit un colis.",
+          "prompt": "Do you (formal or plural) receive packages at work?",
+          "answer": "Est-ce que vous recevez des colis au travail ?",
           "accept": [
-            "Elle reçoit un colis."
+            "Est-ce que vous recevez des colis au travail ?",
+            "Vous recevez des colis au travail ?",
+            "Recevez-vous des colis au travail ?"
           ],
-          "explanation": "Use ç before o.",
-          "assessment": "closed"
+          "explanation": "Est-ce que or rising intonation forms a yes/no question.",
+          "assessment": "closed",
+          "skill": "yes/no"
         },
         {
-          "prompt": "Make negative with ne…jamais: Il reçoit le colis le soir.",
-          "answer": "Il ne reçoit jamais le colis le soir.",
+          "prompt": "I do not receive letters at home.",
+          "answer": "Je ne reçois pas de lettres à la maison.",
           "accept": [
-            "Il ne reçoit jamais le colis le soir."
+            "Je ne reçois pas de lettres à la maison."
           ],
-          "explanation": "Negate reçoit.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         },
         {
-          "prompt": "Complete: Le cadeau ___ ami. (de + l’)",
-          "answer": "de l’",
+          "prompt": "They (women) never come to the office on Sundays.",
+          "answer": "Elles ne viennent jamais au bureau le dimanche.",
           "accept": [
-            "de l’",
-            "de l'"
+            "Elles ne viennent jamais au bureau le dimanche.",
+            "Elles ne viennent jamais au bureau les dimanches."
           ],
-          "explanation": "de l’ before ami.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
         },
         {
-          "prompt": "Complete with enfin: D’abord, je lis. Ensuite, j’écris. ___, je réponds.",
-          "answer": "Enfin",
+          "prompt": "He does not want to open the package.",
+          "answer": "Il ne veut pas ouvrir le colis.",
           "accept": [
-            "Enfin",
-            "Enfin,"
+            "Il ne veut pas ouvrir le colis."
           ],
-          "explanation": "Last step.",
-          "assessment": "closed"
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
+        },
+        {
+          "prompt": "We never write emails in the evening.",
+          "answer": "Nous n’écrivons jamais de courriels le soir.",
+          "accept": [
+            "Nous n’écrivons jamais de courriels le soir.",
+            "Nous n’écrivons jamais d’e-mails le soir."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+          "assessment": "closed",
+          "skill": "jamais"
+        },
+        {
+          "prompt": "You (informal) do not see your friends today.",
+          "answer": "Tu ne vois pas tes amis aujourd’hui.",
+          "accept": [
+            "Tu ne vois pas tes amis aujourd’hui."
+          ],
+          "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+          "assessment": "closed",
+          "skill": "pas"
         }
       ],
       "oral": [
@@ -3084,30 +3695,108 @@
           "selection": "Flashcards 1–2; A1, A3 and A5 aloud. Repeat one weak item if time permits."
         },
         {
-          "minutes": 7,
+          "minutes": 6,
           "activity": "New learning",
           "selection": "Read verb patterns, vocabulary, adjectives and connector; say one example per verb."
         },
         {
-          "minutes": 5,
+          "minutes": 10,
           "activity": "Notebook practice",
-          "selection": "B1, C1, D1 and D3. Say first, then write short answers."
+          "selection": "Say all D1–D10 in French first, then write and check. Complete B1 and C1 if time permits (optional)."
         },
         {
-          "minutes": 9,
+          "minutes": 6,
           "activity": "Speaking",
-          "selection": "E1, E3, E4 and E5; combine E4 with role-play. Retry one error."
+          "selection": "Choose two speaking prompts and one short follow-up or role-play; correct and retry one error."
         },
         {
-          "minutes": 5,
+          "minutes": 4,
           "activity": "Story / listening",
-          "selection": "Translate 1–2 sentences in your notebook; for independent listening hide English, listen and answer before revealing French. Retell one idea."
+          "selection": "Listen to the short classroom audio or a short excerpt, answer one question before revealing the transcript, and retell one idea. Continue extra practice if desired."
         }
       ],
       "extendedPath": "Optional up to 30 additional minutes: 12 min written exercises, 7 min remaining oral tasks, 7 min full story translation, 4 min AI feedback and retry. Allow up to 60 minutes for study, plus the video; unfinished extra practice is optional.",
       "writing": null,
-      "scoreRevision": "expanded",
-      "previousWrittenMax": 32
+      "scoreRevision": "independent_qn_v1",
+      "previousWrittenMax": 32,
+      "archivedChanges": [
+        {
+          "prompt": "Make negative: Je reçois le colis.",
+          "answer": "Je ne reçois pas le colis.",
+          "accept": [
+            "Je ne reçois pas le colis."
+          ],
+          "explanation": "Negate reçois.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Ask WHERE FROM with est-ce que: Tu viens de Montréal.",
+          "answer": "D’où est-ce que tu viens ?",
+          "accept": [
+            "D’où est-ce que tu viens ?"
+          ],
+          "explanation": "D’où asks about origin.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Nous venons de le supermarché.",
+          "answer": "Nous venons du supermarché.",
+          "accept": [
+            "Nous venons du supermarché."
+          ],
+          "explanation": "de + le.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Change to ils: Je viens du parc.",
+          "answer": "Ils viennent du parc.",
+          "accept": [
+            "Ils viennent du parc."
+          ],
+          "explanation": "Ils viennent.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Correct: Elle recoit un colis.",
+          "answer": "Elle reçoit un colis.",
+          "accept": [
+            "Elle reçoit un colis."
+          ],
+          "explanation": "Use ç before o.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Make negative with ne…jamais: Il reçoit le colis le soir.",
+          "answer": "Il ne reçoit jamais le colis le soir.",
+          "accept": [
+            "Il ne reçoit jamais le colis le soir."
+          ],
+          "explanation": "Negate reçoit.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete: Le cadeau ___ ami. (de + l’)",
+          "answer": "de l’",
+          "accept": [
+            "de l’",
+            "de l'"
+          ],
+          "explanation": "de l’ before ami.",
+          "assessment": "closed"
+        },
+        {
+          "prompt": "Complete with enfin: D’abord, je lis. Ensuite, j’écris. ___, je réponds.",
+          "answer": "Enfin",
+          "accept": [
+            "Enfin",
+            "Enfin,"
+          ],
+          "explanation": "Last step.",
+          "assessment": "closed"
+        }
+      ],
+      "previousExpandedWrittenMax": 26,
+      "changesRevision": "independent_qn_v1"
     },
     {
       "day": 35,

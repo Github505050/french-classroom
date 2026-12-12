@@ -39,12 +39,12 @@
       var lessons=[];
       (w.days||[]).forEach(function(d,i){
         var prefix='frenchportal_v2_'+w.id+'_day'+(i+1)+'_', old='frenchportal_v1_'+w.id+'_day'+(i+1)+'_';
-        var done=values[prefix+'completed']==='yes', maximum=scoreMax(d), score=num(values[prefix+(d.scoreRevision==='expanded'?'score_expanded':'score')]); if(d.scoreRevision==='expanded'&&score===null&&d.previousWrittenMax){score=num(values[prefix+'score']);if(score!==null)maximum=d.previousWrittenMax;}
+        var done=values[prefix+'completed']==='yes', maximum=scoreMax(d), score=num(values[prefix+(d.scoreRevision?'score_'+d.scoreRevision:'score')]); if(score===null&&d.previousExpandedWrittenMax){score=num(values[prefix+'score_expanded']);if(score!==null)maximum=d.previousExpandedWrittenMax;} if(d.scoreRevision&&score===null&&d.previousWrittenMax){score=num(values[prefix+'score']);if(score!==null)maximum=d.previousWrittenMax;}
         if(d.lessonType==='assessment'||score!==null&&(maximum<=0||score>maximum))score=null;
         var redesigned=!!(d.lessonType&&Array.isArray(d.requiredPath)); if(redesigned)old+='redesign_'; var answers=0, oral=0, fields=[];
         ['recall','drills','sentences','changes','exit'].forEach(function(kind){
           (d[kind]||[]).forEach(function(q,j){
-            var answer=values[old+kind+'_'+j];
+            var answer=values[old+(kind==='changes'&&d.changesRevision?kind+'_'+d.changesRevision:kind)+'_'+j];
             if(typeof answer==='string' && answer.trim()){
               answers++;
               var prompt=Array.isArray(q)?q[0]:q.prompt;
@@ -52,6 +52,7 @@
             }
           });
         });
+        (d.archivedChanges||[]).forEach(function(q,j){var a=values[old+'changes_'+j];if(typeof a==='string'&&a.trim())fields.push({label:'Archived D'+(j+1),prompt:Array.isArray(q)?q[0]:q.prompt,answer:a});});
         (d.oral||[]).forEach(function(_,j){if(values[old+'oral_'+j]==='1')oral++});
         if(redesigned){(d.listening?.questions||[]).forEach(function(q,j){var v=values[old+'listening_'+j];if(typeof v==='string'&&v.trim())fields.push({label:'Listening '+(j+1),prompt:q.prompt,answer:v})});['retell','roleplay','storytranslation'].forEach(function(k){var v=values[old+k+'_0'];if(typeof v==='string'&&v.trim())fields.push({label:k,prompt:'Optional notes',answer:v})})}
         lessons.push({day:Number.isInteger(d.day)?d.day:i+1,title:d.title||'Lesson '+(i+1),ready:d.status==='ready',done:done,completedAt:typeof values[prefix+'completedAt']==='string'?values[prefix+'completedAt']:'',
