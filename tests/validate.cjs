@@ -122,7 +122,7 @@ test('redesigned Week 4 lesson schema and question-only assessment',()=>{
  for(const d of w.days){assert.equal(d.requiredPath.reduce((n,x)=>n+x.minutes,0),30);assert.equal(d.exit.length,0);}
  for(const d of w.days.slice(1,6)){
   assert.equal(d.flashcards.length,5);assert.equal(d.recall.length,6);assert.equal(d.drills.length,6);
-  assert.equal(d.sentences.length,6);assert.equal(d.changes.length,8);assert.equal(d.oral.length,7);assert.equal(d.listening.questions.length,2);
+  assert.equal(d.sentences.length,6);assert.equal(d.changes.length,d.day>=26?10:8);assert.equal(d.oral.length,7);assert.equal(d.listening.questions.length,2);
   assert.ok(d.adjectives.length&&d.connector.fr&&d.roleplay.scenario);
  }
  const a=w.days[6].assessment;
@@ -137,7 +137,7 @@ test('redesigned Week 4 lesson schema and question-only assessment',()=>{
  assert.match(html,/Show full story in French/);assert.match(html,/Saved for teacher review/);
 });
 
-test('expanded learning days keep concise notes, story and speaking hints',()=>{const w=JSON.parse(read('weeks/week4.json'));for(const d of w.days.slice(0,6)){assert.equal(d.drills.length,6);assert.equal(d.sentences.length,6);assert.equal(d.changes.length,8);assert.equal(d.oral.length,7);assert.equal(d.speakingHints.length,7);assert.ok(d.listening.englishStory&&d.listening.transcript&&d.noteSections.length);assert.ok(d.previousWrittenMax>0);assert.equal(d.scoreRevision,'expanded')}});
+test('expanded learning days keep concise notes, story and speaking hints',()=>{const w=JSON.parse(read('weeks/week4.json'));for(const d of w.days.slice(0,6)){assert.equal(d.drills.length,6);assert.equal(d.sentences.length,6);assert.equal(d.changes.length,d.day>=26?10:8);assert.equal(d.oral.length,7);assert.equal(d.speakingHints.length,7);assert.ok(d.listening.englishStory&&d.listening.transcript&&d.noteSections.length);assert.ok(d.previousWrittenMax>0);assert.equal(d.scoreRevision,d.day>=26?'independent_qn_v1':'expanded')}});
 
 test('redesigned story uses notebook only and gates reference answers',()=>{const story=html.split('\n').find(x=>x.startsWith('function rdListening(d){'));assert.ok(story);assert.doesNotMatch(story,/<textarea|data-response=/);assert.match(story,/answer in your notebook/);assert.match(story,/data-rd-transcript[^>]*disabled/);assert.match(story,/data-rd-check[^>]*disabled/);assert.match(story,/data-rd-play/);});
 
@@ -147,7 +147,7 @@ test('Week 5 approved lesson schema, cumulative review and assessment registrati
  assert.deepEqual(w.days.map(d=>d.lessonType),['grammar','regular','regular','regular','regular','regular','assessment']);
  assert.deepEqual(w.days.flatMap(d=>d.verbs.map(v=>v.fr)),['pouvoir','vouloir','devoir','attendre','savoir','connaître','voir','boire','venir','recevoir']);
  for(const d of w.days){assert.equal(d.requiredPath.reduce((n,x)=>n+x.minutes,0),30);assert.equal(d.exit.length,0);assert.deepEqual(d.spacedReview.dueDays,[1,3,7,14,30].map(i=>d.day-i).filter(n=>n>=1));}
- for(const d of w.days.slice(0,6)){assert.deepEqual([d.recall.length,d.drills.length,d.sentences.length,d.changes.length,d.oral.length,d.speakingHints.length,d.flashcards.length],[6,6,6,8,7,7,5]);assert.ok(d.noteSections.length&&d.listening.englishStory&&d.listening.transcript&&d.listening.questions.length===2&&d.previousWrittenMax>0);assert.equal(d.scoreRevision,'expanded');}
+ for(const d of w.days.slice(0,6)){assert.deepEqual([d.recall.length,d.drills.length,d.sentences.length,d.changes.length,d.oral.length,d.speakingHints.length,d.flashcards.length],[6,6,6,10,7,7,5]);assert.ok(d.noteSections.length&&d.listening.englishStory&&d.listening.transcript&&d.listening.questions.length===2&&d.previousWrittenMax>0);assert.equal(d.scoreRevision,'independent_qn_v1');}
  assert.equal(a.sections.reduce((n,s)=>n+s.marks,0),50);assert.equal(a.sections.reduce((n,s)=>n+s.minutes,0),30);
  for(const s of a.sections)assert.equal(s.items.reduce((n,q)=>n+q.marks,0),s.marks);
  const t=JSON.parse(read('tests.json')).tests.find(x=>x.id===a.testId);assert.equal(t.totalQuestions,20);assert.equal(t.maxMarks,50);assert.deepEqual(t.sections.map(s=>s.questions.map(q=>[q.prompt,q.marks])),a.sections.map(s=>s.items.map(q=>[q.prompt,q.marks])));
@@ -231,4 +231,32 @@ test('unique video coverage cannot be inflated by repeating a watched segment',(
  assert.match(html,/warmupRun\.seconds>=warmupRun\.duration\*\.70/);
  assert.match(html,/if\(route==='video'\)/);
  for(const week of [4,5])for(const d of JSON.parse(read('weeks/week'+week+'.json')).days.filter(d=>d.day>=25&&d.lessonType!=='assessment')){assert.equal(d.requiredPath[0].variableDuration,true);assert.equal(d.requiredPath[0].minutes,0)}
+});
+
+
+test('independent English question and negative practice from Day 26',()=>{
+ const days=[4,5].flatMap(w=>JSON.parse(read('weeks/week'+w+'.json')).days);
+ const changed=days.filter(d=>d.changesRevision);
+ assert.deepEqual(changed.map(d=>d.day),[26,27,29,30,31,32,33,34]);
+ const prompts=new Set(),types={};
+ for(const d of changed){
+  assert.equal(d.changes.length,10);
+  assert.equal(d.archivedChanges.length,8);
+  assert.equal(d.previousExpandedWrittenMax,26);
+  assert.equal(d.scoreRevision,'independent_qn_v1');
+  assert.ok(d.requiredPath.some(s=>s.selection.includes('D1–D10')));
+  d.changes.forEach((q,i)=>{
+   assert.ok(!prompts.has(q.prompt));prompts.add(q.prompt);
+   assert.doesNotMatch(q.prompt,/est-ce que|ne…pas|qu’est-ce que|Make negative|Ask WHICH/i);
+   assert.ok(q.accept.includes(q.answer)&&q.explanation);
+   assert.equal(q.prompt.endsWith('?'),i<5);
+   assert.equal(q.answer.endsWith('?'),i<5);
+   if(i>=5)assert.ok(['pas','jamais'].includes(q.skill));
+   if(d.day>=29)types[q.skill]=(types[q.skill]||0)+1;
+  });
+ }
+ assert.equal(prompts.size,80);
+ for(const type of ['where','when','how','why','what','who subject','who object','with whom','how many','how much','which','what time','yes/no','origin'])assert.ok(types[type]>=2,type);
+ assert.equal(types.pas,18);assert.equal(types.jamais,12);
+ assert.match(html,/function answerStorageKey/);assert.match(teacher,/Archived D/);
 });

@@ -2539,14 +2539,14 @@
           "selection": "Say all D1–D10 in French first, then write and check. Complete B1 and C1 if time permits (optional)."
         },
         {
-          "minutes": 6,
+          "minutes": 5,
           "activity": "Speaking",
           "selection": "Choose two speaking prompts and one short follow-up or role-play; correct and retry one error."
         },
         {
-          "minutes": 4,
+          "minutes": 5,
           "activity": "Story / listening",
-          "selection": "Listen to the short classroom audio or a short excerpt, answer one question before revealing the transcript, and retell one idea. Continue extra practice if desired."
+          "selection": "Translate 1–2 sentences in your notebook, reveal after your attempt, listen and retell. Complete the rest in extended practice."
         }
       ],
       "lessonType": "regular",
@@ -3172,14 +3172,14 @@
           "selection": "Say all D1–D10 in French first, then write and check. Complete B1 and C1 if time permits (optional)."
         },
         {
-          "minutes": 6,
+          "minutes": 5,
           "activity": "Speaking",
           "selection": "Choose two speaking prompts and one short follow-up or role-play; correct and retry one error."
         },
         {
-          "minutes": 4,
+          "minutes": 5,
           "activity": "Story / listening",
-          "selection": "Listen to the short classroom audio or a short excerpt, answer one question before revealing the transcript, and retell one idea. Continue extra practice if desired."
+          "selection": "Translate 1–2 sentences in your notebook, reveal after your attempt, listen and retell. Complete the rest in extended practice."
         }
       ],
       "lessonType": "regular",

@@ -479,7 +479,7 @@ const checkRedesign=async(browser,device)=>{
  assert.equal(await page.locator('[data-answer]').count(),0);
  assert.doesNotMatch(await page.locator('#main').innerText(),/Nous mettons le cahier sur la table\./);
  assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week4_day2_sentences_0')),'legacy response');
- await page.evaluate(()=>{localStorage.setItem('frenchportal_v1_week5_day2_sentences_0','legacy week5');localStorage.setItem('frenchportal_v2_week5_day2_score','14')});
+ await page.evaluate(()=>{localStorage.setItem('frenchportal_v1_week5_day2_sentences_0','legacy week5');localStorage.setItem('frenchportal_v2_week5_day2_score','14');localStorage.setItem('frenchportal_v1_week5_day2_redesign_changes_0','old D answer')});
  await openDay(4,0);
  await checkWarmupAudio();
  await page.locator('[data-journey-open="learn"]').click();
@@ -489,10 +489,18 @@ const checkRedesign=async(browser,device)=>{
  await checkWarmupAudio();
  assert.match(await page.locator('#main').innerText(),/Pouvoir et vouloir/);
  await page.locator('[data-journey-open="finish"]').click();
- assert.match(await page.locator('#ai-prompt-manual').inputValue(),/TOTAL WRITTEN SCORE: X \/ 26/);
+ assert.match(await page.locator('#ai-prompt-manual').inputValue(),/TOTAL WRITTEN SCORE: X \/ 28/);
  assert.match(await page.locator('#main').innerText(),/Previous workbook score: 14 \/ 28/);
  await page.locator('[data-journey-open="practice"]').click();
  assert.equal(await page.locator('#response_sentences_0').inputValue(),'');
+ assert.equal(await page.locator('#stage-changes .wp-question:visible').count(),10);
+ assert.equal(await page.locator('#response_changes_0').inputValue(),'');
+ assert.match(await page.locator('#stage-changes').innerText(),/Independent questions and negatives/);
+ await page.locator('#response_changes_0').fill('Pouvez-vous aider votre collègue ?');
+ await page.locator('[data-validate="changes:0"]').click();
+ assert.match(await page.locator('#validation_changes_0').innerText(),/Correct/);
+ assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_redesign_changes_0')),'old D answer');
+ assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_redesign_changes_independent_qn_v1_0')),'Pouvez-vous aider votre collègue ?');
  await page.locator('#response_sentences_0').fill('Nous pouvons parler au professeur.');
  await page.locator('[data-validate="sentences:0"]').click();
  assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_sentences_0')),'legacy week5');
