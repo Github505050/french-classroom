@@ -340,7 +340,7 @@
         {
           "minutes": 4,
           "activity": "Guided writing (C)",
-          "selection": "Write C1–C5 in your notebook. For C4–C5, use the given ideas and one or two short sentences. Stop at the time cap and carry unfinished items to optional practice."
+          "selection": "Attempt C1–C5: translate the first three and use the given details in the last two. Write short sentences; carry any unfinished items to optional practice."
         },
         {
           "minutes": 3,
@@ -436,7 +436,7 @@
         ],
         "retell": "Retell two or three ideas in French without reading. Then shadow one sentence.",
         "mode": "teacher_read_or_TTS_hidden_transcript",
-        "instructions": "Listen without the English or French text. Answer both questions; reveal and read the French story. For translation, hide French and translate the assigned English sentences into French in your notebook before comparing.",
+        "instructions": "Listen without either text. Answer both questions before revealing the French. Read the French story; then hide it, show English and translate the assigned sentences. Translate the remaining sentences optionally. Accept natural alternatives.",
         "glossary": [
           "une chanson — a song",
           "d’habitude — usually"
@@ -978,8 +978,8 @@
           "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
         },
         {
-          "prompt": "Imagine a busy day. Write two sentences using tired or busy and finir.",
-          "answer": "Aujourd’hui, je suis très occupé. J’ai fini mon travail à six heures.",
+          "prompt": "Imagine a busy workday. Write two sentences using finir, fatigué(e) or occupé(e), and a time. Say when you finished and how you feel now.",
+          "answer": "J’ai fini mon travail à six heures. Maintenant, je suis fatigué.",
           "accept": [],
           "assessment": "teacher",
           "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
@@ -1134,7 +1134,7 @@
         {
           "minutes": 5,
           "activity": "Guided writing (C)",
-          "selection": "Write C1–C5 in your notebook. For C4–C5, use the given ideas and one or two short sentences. Stop at the time cap and carry unfinished items to optional practice."
+          "selection": "Attempt C1–C5: translate the first three and use the given details in the last two. Write short sentences; carry any unfinished items to optional practice."
         },
         {
           "minutes": 4,
@@ -1209,7 +1209,7 @@
         ],
         "retell": "Retell two or three ideas in French without reading. Then shadow one sentence.",
         "mode": "teacher_read_or_TTS_hidden_transcript",
-        "instructions": "Listen without the English or French text. Answer both questions; reveal and read the French story. For translation, hide French and translate the assigned English sentences into French in your notebook before comparing.",
+        "instructions": "Listen without either text. Answer both questions before revealing the French. Read the French story; then hide it, show English and translate the assigned sentences. Translate the remaining sentences optionally. Accept natural alternatives.",
         "glossary": [
           "toute la matinée — all morning",
           "un collègue — a colleague"
@@ -1820,7 +1820,7 @@
         {
           "minutes": 5,
           "activity": "Guided writing (C)",
-          "selection": "Write C1–C5 in your notebook. For C4–C5, use the given ideas and one or two short sentences. Stop at the time cap and carry unfinished items to optional practice."
+          "selection": "Attempt C1–C5: translate the first three and use the given details in the last two. Write short sentences; carry any unfinished items to optional practice."
         },
         {
           "minutes": 4,
@@ -1895,7 +1895,7 @@
         ],
         "retell": "Retell two or three ideas in French without reading. Then shadow one sentence.",
         "mode": "teacher_read_or_TTS_hidden_transcript",
-        "instructions": "Listen without the English or French text. Answer both questions; reveal and read the French story. For translation, hide French and translate the assigned English sentences into French in your notebook before comparing.",
+        "instructions": "Listen without either text. Answer both questions before revealing the French. Read the French story; then hide it, show English and translate the assigned sentences. Translate the remaining sentences optionally. Accept natural alternatives.",
         "glossary": [
           "avoir mal au dos — to have a backache",
           "après — after"
@@ -2512,7 +2512,7 @@
         {
           "minutes": 5,
           "activity": "Guided writing (C)",
-          "selection": "Write C1–C5 in your notebook. For C4–C5, use the given ideas and one or two short sentences. Stop at the time cap and carry unfinished items to optional practice."
+          "selection": "Attempt C1–C5: translate the first three and use the given details in the last two. Write short sentences; carry any unfinished items to optional practice."
         },
         {
           "minutes": 4,
@@ -2587,7 +2587,7 @@
         ],
         "retell": "Retell two or three ideas in French without reading. Then shadow one sentence.",
         "mode": "teacher_read_or_TTS_hidden_transcript",
-        "instructions": "Listen without the English or French text. Answer both questions; reveal and read the French story. For translation, hide French and translate the assigned English sentences into French in your notebook before comparing.",
+        "instructions": "Listen without either text. Answer both questions before revealing the French. Read the French story; then hide it, show English and translate the assigned sentences. Translate the remaining sentences optionally. Accept natural alternatives.",
         "glossary": [
           "huit heures trente — half past eight",
           "le trajet — journey"
@@ -3218,7 +3218,7 @@
         {
           "minutes": 5,
           "activity": "Guided writing (C)",
-          "selection": "Write C1–C5 in your notebook. For C4–C5, use the given ideas and one or two short sentences. Stop at the time cap and carry unfinished items to optional practice."
+          "selection": "Attempt C1–C5: translate the first three and use the given details in the last two. Write short sentences; carry any unfinished items to optional practice."
         },
         {
           "minutes": 4,
@@ -3293,7 +3293,7 @@
         ],
         "retell": "Retell two or three ideas in French without reading. Then shadow one sentence.",
         "mode": "teacher_read_or_TTS_hidden_transcript",
-        "instructions": "Listen without the English or French text. Answer both questions; reveal and read the French story. For translation, hide French and translate the assigned English sentences into French in your notebook before comparing.",
+        "instructions": "Listen without either text. Answer both questions before revealing the French. Read the French story; then hide it, show English and translate the assigned sentences. Translate the remaining sentences optionally. Accept natural alternatives.",
         "glossary": [
           "la pharmacie — pharmacy",
           "au sujet de / pour — about / for"
@@ -3931,7 +3931,7 @@
         {
           "minutes": 5,
           "activity": "Guided writing (C)",
-          "selection": "Write C1–C5 in your notebook. For C4–C5, use the given ideas and one or two short sentences. Stop at the time cap and carry unfinished items to optional practice."
+          "selection": "Attempt C1–C5: translate the first three and use the given details in the last two. Write short sentences; carry any unfinished items to optional practice."
         },
         {
           "minutes": 4,
@@ -4006,7 +4006,7 @@
         ],
         "retell": "Retell two or three ideas in French without reading. Then shadow one sentence.",
         "mode": "teacher_read_or_TTS_hidden_transcript",
-        "instructions": "Listen without the English or French text. Answer both questions; reveal and read the French story. For translation, hide French and translate the assigned English sentences into French in your notebook before comparing.",
+        "instructions": "Listen without either text. Answer both questions before revealing the French. Read the French story; then hide it, show English and translate the assigned sentences. Translate the remaining sentences optionally. Accept natural alternatives.",
         "glossary": [
           "ensemble — together",
           "passer du temps — spend time"
