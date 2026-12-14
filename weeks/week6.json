@@ -177,40 +177,45 @@
       ],
       "sentences": [
         {
-          "prompt": "Create an original sentence about today’s situation.",
-          "answer": "D’abord, j’ai travaillé.",
+          "prompt": "Translate: Yesterday, I worked at home.",
+          "answer": "Hier, j’ai travaillé à la maison.",
           "accept": [
-            "D’abord, j’ai travaillé."
+            "Hier, j’ai travaillé à la maison."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Expand your previous sentence with a time, place or reason; use a connector if natural.",
-          "answer": "D’abord, j’ai travaillé.",
+          "prompt": "Translate: She finished her work at noon.",
+          "answer": "Elle a fini son travail à midi.",
           "accept": [
-            "D’abord, j’ai travaillé."
+            "Elle a fini son travail à midi."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Say a different true sentence using today’s connector.",
-          "answer": "D’abord, j’ai travaillé.",
+          "prompt": "Translate: We did not eat at the restaurant.",
+          "answer": "Nous n’avons pas mangé au restaurant.",
           "accept": [
-            "D’abord, j’ai travaillé."
+            "Nous n’avons pas mangé au restaurant."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Describe a usual action and a completed event.",
-          "answer": "Je travaille le matin. Hier, j’ai travaillé le soir.",
-          "accept": [
-            "Je travaille le matin. Hier, j’ai travaillé le soir."
-          ],
+          "prompt": "Write two sentences about your usual morning and yesterday morning. Include a time; use travailler or étudier.",
+          "answer": "Je travaille le matin. Hier, j’ai étudié à huit heures.",
+          "accept": [],
           "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
+        },
+        {
+          "prompt": "Write about two completed activities at home; use regarder (a film) and écouter (a song), and connect them with d’abord and ensuite.",
+          "answer": "D’abord, j’ai regardé un film. Ensuite, j’ai écouté une chanson.",
+          "accept": [],
+          "assessment": "teacher",
+          "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
         }
       ],
       "changes": [
@@ -267,12 +272,24 @@
       ],
       "oral": [
         [
-          "Qu’est-ce que tu as fait hier ?",
-          "J’ai travaillé."
+          "Où est-ce que tu habites ?",
+          "J’habite à Montréal."
         ],
         [
-          "Est-ce que tu travailles aujourd’hui ?",
-          "Oui, je travaille aujourd’hui."
+          "Qu’est-ce que tu fais le matin d’habitude ?",
+          "Je travaille le matin."
+        ],
+        [
+          "Qu’est-ce que tu as mangé hier ?",
+          "J’ai mangé un sandwich."
+        ],
+        [
+          "À quelle heure est-ce que tu as fini ton travail ou tes études hier ?",
+          "J’ai fini à cinq heures."
+        ],
+        [
+          "Qu’est-ce que tu as fait hier soir ? Donne deux activités.",
+          "J’ai regardé un film et j’ai écouté une chanson."
         ]
       ],
       "exit": [],
@@ -306,29 +323,39 @@
       },
       "requiredPath": [
         {
-          "minutes": 4,
-          "activity": "Active recall",
-          "selection": "A1–A3 aloud. Retrieve the previous error without notes."
+          "minutes": 3,
+          "activity": "Recall",
+          "selection": "A1–A2 aloud and one due item or actual previous error."
         },
         {
-          "minutes": 11,
-          "activity": "Grammar and expressions",
-          "selection": "Study the core explanation, sentence formula and comparison table. Say one example, then try a quick check. Review the two useful expressions; expanded reference tables are optional."
+          "minutes": 9,
+          "activity": "Grammar and vocabulary",
+          "selection": "Study the core rules, one example and the quick understanding check. Reference tables optional."
+        },
+        {
+          "minutes": 2,
+          "activity": "Mixed grammar (B)",
+          "selection": "Say B1 and B3; check the auxiliary/infinitive."
+        },
+        {
+          "minutes": 4,
+          "activity": "Guided writing (C)",
+          "selection": "Write C1–C5 in your notebook. For C4–C5, use the given ideas and one or two short sentences. Stop at the time cap and carry unfinished items to optional practice."
+        },
+        {
+          "minutes": 3,
+          "activity": "Questions and negatives (D)",
+          "selection": "Translate D1–D3 and D4–D5 aloud without hints. Other negatives are optional. Move on if stuck."
         },
         {
           "minutes": 5,
-          "activity": "Mixed grammar",
-          "selection": "B1–B3 orally, then today's flex challenge. Choose one D question and one negative if time."
-        },
-        {
-          "minutes": 6,
-          "activity": "Speaking and pronunciation",
-          "selection": "Three rapid questions, one conversation follow-up and a changed-detail retry. Listen and repeat one pronunciation example."
+          "activity": "Speaking (E)",
+          "selection": "Answer E1–E5 aloud in French. Give a full sentence and add a reason or detail when possible. Reveal models only after answering. Correct one error and retry if time allows."
         },
         {
           "minutes": 4,
-          "activity": "Writing and correction",
-          "selection": "Use the French-led writing prompt; check and rewrite one sentence. If correction is delayed, retrieve it next day."
+          "activity": "Listen, read and translate",
+          "selection": "Listen and answer both questions. Read after attempting. Translate the first English sentence without the French text; the rest is optional."
         }
       ],
       "noteSections": [
@@ -377,35 +404,43 @@
       ],
       "speakingHints": [
         "",
+        "",
+        "",
+        "",
         ""
       ],
       "writing": "Write one usual action and two completed actions.",
       "listening": {
-        "title": "comprendre et raconter",
-        "transcript": "Nina travaille au restaurant. Hier, elle a travaillé le matin. Elle a fini son travail à midi.",
+        "title": "Une journée différente",
+        "englishStory": "Nina usually works at a restaurant. Yesterday, she worked at home. In the morning, she studied French and listened to a song. At noon, she finished her work. Then she ate with her friend. In the evening, she did not watch television.",
+        "transcript": "Nina travaille d’habitude dans un restaurant. Hier, elle a travaillé à la maison. Le matin, elle a étudié le français et elle a écouté une chanson. À midi, elle a fini son travail. Ensuite, elle a mangé avec son amie. Le soir, elle n’a pas regardé la télévision.",
         "questions": [
           {
-            "prompt": "Où est-ce que Nina travaille ?",
-            "answer": "Au restaurant.",
+            "prompt": "Où est-ce que Nina a travaillé hier ?",
+            "answer": "À la maison.",
             "accept": [
-              "Au restaurant."
+              "À la maison."
             ],
-            "assessment": "teacher",
-            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+            "assessment": "closed",
+            "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
           },
           {
-            "prompt": "À quelle heure est-ce qu’elle a fini ?",
+            "prompt": "À quelle heure est-ce qu’elle a fini son travail ?",
             "answer": "À midi.",
             "accept": [
               "À midi."
             ],
-            "assessment": "teacher",
-            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+            "assessment": "closed",
+            "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
           }
         ],
-        "retell": "Retell one or two ideas without reading, then shadow one sentence.",
+        "retell": "Retell two or three ideas in French without reading. Then shadow one sentence.",
         "mode": "teacher_read_or_TTS_hidden_transcript",
-        "instructions": "Listen first, answer, replay, then reveal."
+        "instructions": "Listen without the English or French text. Answer both questions; reveal and read the French story. For translation, hide French and translate the assigned English sentences into French in your notebook before comparing.",
+        "glossary": [
+          "une chanson — a song",
+          "d’habitude — usually"
+        ]
       },
       "roleplay": {
         "scenario": "Tell a friend about yesterday and today; ask one question.",
@@ -413,9 +448,9 @@
         "instructions": "Speak French without a prepared script; ask, listen, react.",
         "assessment": "teacher"
       },
-      "extendedPath": "Optional: finish other numbered exercises, extend writing, repeat the conversation with different details, or listen to a short authentic French clip and identify one familiar expression. Stop after 30 extra minutes.",
+      "extendedPath": "Optional: finish unfinished A–D questions, translate the full story, repeat the speaking questions with different details, or review pronunciation. Maximum 30 additional minutes.",
       "changesRevision": "cumulative_qn_v2",
-      "scoreRevision": "cumulative_qn_v2",
+      "scoreRevision": "guided_v3",
       "communicationCoach": {
         "chunks": [
           {
@@ -440,19 +475,19 @@
             "J’ai parlé."
           ]
         },
-        "rapid": [
+        "flex": "Your usual workday; yesterday's workday; a negative about yesterday; ask a friend about yesterday.",
+        "transfer": "Change the place and say the corrected sentence aloud.",
+        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
+        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
+        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
+        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script.",
+        "archivedRapid": [
           "Tu travailles où ?",
           "Qu’est-ce que tu as fait hier ?",
           "Tu as fini ton travail ?"
         ],
-        "flex": "Your usual workday; yesterday's workday; a negative about yesterday; ask a friend about yesterday.",
-        "writingPrompt": "Aujourd’hui, décris ta journée habituelle et ce que tu as fait hier. Write three short sentences.",
-        "transfer": "Change the place and say the corrected sentence aloud.",
-        "reading": null,
-        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
-        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
-        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
-        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+        "archivedWritingPrompt": "Aujourd’hui, décris ta journée habituelle et ce que tu as fait hier. Write three short sentences.",
+        "archivedReading": null
       },
       "teachingNotes": {
         "goal": "Talk about a completed event: what you did, where you went and when.",
@@ -534,6 +569,19 @@
               "faire → fait; prendre → pris; voir → vu; comprendre → compris; avoir → eu; être → été; lire → lu; écrire → écrit; recevoir → reçu; boire → bu; dire → dit; mettre → mis; apprendre → appris.",
               "These patterns do not cover every -ir or -re verb. Learn each irregular participle with a useful sentence.",
               "Reflexive past forms and agreement with a preceding direct object will be taught later."
+            ]
+          },
+          {
+            "title": "Story vocabulary (optional reference)",
+            "items": [
+              "une chanson — a song",
+              "d’habitude — usually"
+            ]
+          },
+          {
+            "title": "Useful past verbs in today's story",
+            "items": [
+              "étudier → étudié; écouter → écouté; manger → mangé; regarder → regardé. All take avoir in these examples."
             ]
           }
         ],
@@ -625,7 +673,90 @@
           }
         ],
         "takeaway": "Choose the auxiliary first. Then add the past participle. Put pas around the auxiliary, not around the whole verb."
-      }
+      },
+      "archivedSentences": [
+        {
+          "prompt": "Create an original sentence about today’s situation.",
+          "answer": "D’abord, j’ai travaillé.",
+          "accept": [
+            "D’abord, j’ai travaillé."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Expand your previous sentence with a time, place or reason; use a connector if natural.",
+          "answer": "D’abord, j’ai travaillé.",
+          "accept": [
+            "D’abord, j’ai travaillé."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Say a different true sentence using today’s connector.",
+          "answer": "D’abord, j’ai travaillé.",
+          "accept": [
+            "D’abord, j’ai travaillé."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Describe a usual action and a completed event.",
+          "answer": "Je travaille le matin. Hier, j’ai travaillé le soir.",
+          "accept": [
+            "Je travaille le matin. Hier, j’ai travaillé le soir."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        }
+      ],
+      "archivedOral": [
+        [
+          "Qu’est-ce que tu as fait hier ?",
+          "J’ai travaillé."
+        ],
+        [
+          "Est-ce que tu travailles aujourd’hui ?",
+          "Oui, je travaille aujourd’hui."
+        ]
+      ],
+      "archivedListening": {
+        "title": "comprendre et raconter",
+        "transcript": "Nina travaille au restaurant. Hier, elle a travaillé le matin. Elle a fini son travail à midi.",
+        "questions": [
+          {
+            "prompt": "Où est-ce que Nina travaille ?",
+            "answer": "Au restaurant.",
+            "accept": [
+              "Au restaurant."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          },
+          {
+            "prompt": "À quelle heure est-ce qu’elle a fini ?",
+            "answer": "À midi.",
+            "accept": [
+              "À midi."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          }
+        ],
+        "retell": "Retell one or two ideas without reading, then shadow one sentence.",
+        "mode": "teacher_read_or_TTS_hidden_transcript",
+        "instructions": "Listen first, answer, replay, then reveal."
+      },
+      "previousPracticeScore": {
+        "revision": "cumulative_qn_v2",
+        "max": 19
+      },
+      "sentencesRevision": "guided_v3",
+      "oralRevision": "daily_v3",
+      "listeningRevision": "story_v3",
+      "practiceFormat": "guided_story_v3"
     },
     {
       "day": 37,
@@ -813,40 +944,45 @@
       ],
       "sentences": [
         {
-          "prompt": "Create an original sentence about today’s situation.",
-          "answer": "J’ai travaillé. Ensuite, j’ai fait une pause.",
+          "prompt": "Translate: My sister worked all morning. Then she took a break.",
+          "answer": "Ma sœur a travaillé toute la matinée. Ensuite, elle a fait une pause.",
           "accept": [
-            "J’ai travaillé. Ensuite, j’ai fait une pause."
+            "Ma sœur a travaillé toute la matinée. Ensuite, elle a fait une pause."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Expand your previous sentence with a time, place or reason; use a connector if natural.",
-          "answer": "J’ai travaillé. Ensuite, j’ai fait une pause.",
+          "prompt": "Translate: I finished my homework at eight o’clock yesterday.",
+          "answer": "J’ai fini mes devoirs à huit heures hier.",
           "accept": [
-            "J’ai travaillé. Ensuite, j’ai fait une pause."
+            "J’ai fini mes devoirs à huit heures hier."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Say a different true sentence using today’s connector.",
-          "answer": "J’ai travaillé. Ensuite, j’ai fait une pause.",
+          "prompt": "Translate: We do not have an appointment today.",
+          "answer": "Nous n’avons pas de rendez-vous aujourd’hui.",
           "accept": [
-            "J’ai travaillé. Ensuite, j’ai fait une pause."
+            "Nous n’avons pas de rendez-vous aujourd’hui."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Describe a usual action and a completed event.",
-          "answer": "Je travaille le matin. Hier, j’ai travaillé le soir.",
-          "accept": [
-            "Je travaille le matin. Hier, j’ai travaillé le soir."
-          ],
+          "prompt": "Write two sentences: where you usually work or study, and where you worked or studied yesterday. Include a time.",
+          "answer": "J’étudie à l’école le matin. Hier, j’ai étudié à la maison.",
+          "accept": [],
           "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
+        },
+        {
+          "prompt": "Imagine a busy day. Write two sentences using tired or busy and finir.",
+          "answer": "Aujourd’hui, je suis très occupé. J’ai fini mon travail à six heures.",
+          "accept": [],
+          "assessment": "teacher",
+          "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
         }
       ],
       "changes": [
@@ -913,12 +1049,24 @@
       ],
       "oral": [
         [
+          "À quelle heure est-ce que tu travailles ou étudies le matin ?",
+          "J’étudie à huit heures."
+        ],
+        [
+          "Où est-ce que tu travailles ou étudies ?",
+          "J’étudie à la maison."
+        ],
+        [
+          "Qu’est-ce que tu as fait hier matin ?",
+          "J’ai travaillé au restaurant."
+        ],
+        [
           "À quelle heure est-ce que tu as fini hier ?",
           "J’ai fini à cinq heures."
         ],
         [
-          "Où est-ce que tu as travaillé ?",
-          "J’ai travaillé au restaurant."
+          "Est-ce que tu es fatigué aujourd’hui ? Pourquoi ?",
+          "Oui, je suis fatigué parce que j’ai beaucoup travaillé hier."
         ]
       ],
       "exit": [],
@@ -969,34 +1117,39 @@
       },
       "requiredPath": [
         {
-          "minutes": 4,
-          "activity": "Active recall",
-          "selection": "A1–A2 aloud, one due item and one previous error. If no error is recorded, correct one sentence from yesterday."
+          "minutes": 3,
+          "activity": "Recall",
+          "selection": "A1–A2 aloud and one due item or actual previous error."
         },
         {
           "minutes": 4,
-          "activity": "New learning and useful expressions",
-          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
+          "activity": "Grammar and vocabulary",
+          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+        },
+        {
+          "minutes": 2,
+          "activity": "Mixed grammar (B)",
+          "selection": "Say B1 and B4 aloud; change the subject or time of one sentence."
+        },
+        {
+          "minutes": 5,
+          "activity": "Guided writing (C)",
+          "selection": "Write C1–C5 in your notebook. For C4–C5, use the given ideas and one or two short sentences. Stop at the time cap and carry unfinished items to optional practice."
         },
         {
           "minutes": 4,
-          "activity": "Mixed grammar and sentence expansion",
-          "selection": "Say B1 and B4; then complete the flex challenge orally (short responses). Expand one answer with time, place or reason."
-        },
-        {
-          "minutes": 8,
-          "activity": "Rapid retrieval and conversation",
-          "selection": "2 min: three rapid questions. 3 min: D1–D4 questions and D5–D6 negatives aloud; move on if stuck. 3 min: E1 or E2, one unexpected follow-up, one correction and changed-detail retry. Use today's repair expression when needed."
-        },
-        {
-          "minutes": 4,
-          "activity": "Independent writing and correction",
-          "selection": "Write for 3 min using the French-led prompt. Check and rewrite one sentence from memory for 1 min; if teacher feedback is later, retrieve it tomorrow."
+          "activity": "Questions and negatives (D)",
+          "selection": "Translate D1–D4 and D5–D6 aloud without hints. Other negatives are optional. Move on if stuck."
         },
         {
           "minutes": 6,
-          "activity": "Listening, pronunciation and reading",
-          "selection": "3 min: listen once without text, answer one question, replay. 1 min: pronunciation/shadowing. 2 min: read the short notice and answer before revealing."
+          "activity": "Speaking (E)",
+          "selection": "Answer E1–E5 aloud in French. Give a full sentence and add a reason or detail when possible. Reveal models only after answering. Correct one error and retry if time allows."
+        },
+        {
+          "minutes": 6,
+          "activity": "Listen, read and translate",
+          "selection": "Listen with text hidden and answer both questions. Read the French after attempting. Hide French, translate the first two English sentences into French, then compare. The rest of the story and retelling are optional."
         }
       ],
       "noteSections": [
@@ -1024,35 +1177,43 @@
       ],
       "speakingHints": [
         "",
+        "",
+        "",
+        "",
         ""
       ],
       "writing": "Write 3–4 sentences about yesterday; include time and a negative.",
       "listening": {
-        "title": "une journée passée",
-        "transcript": "Hier, Sami a travaillé au restaurant. Il a fait une pause à midi. Il a fini son travail à cinq heures.",
+        "title": "Une journée bien remplie",
+        "englishStory": "Yesterday, Sami worked at the restaurant from nine o’clock to five o’clock. At noon, he took a break with a colleague. Then he finished his work. In the evening, he studied French at home. He did not watch a film. Today, he has an appointment and he is very busy.",
+        "transcript": "Hier, Sami a travaillé au restaurant de neuf heures à dix-sept heures. À midi, il a fait une pause avec un collègue. Ensuite, il a fini son travail. Le soir, il a étudié le français à la maison. Il n’a pas regardé de film. Aujourd’hui, il a un rendez-vous et il est très occupé.",
         "questions": [
           {
-            "prompt": "Où est-ce que Sami a travaillé ?",
-            "answer": "Au restaurant.",
-            "accept": [
-              "Au restaurant."
-            ],
-            "assessment": "teacher",
-            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
-          },
-          {
-            "prompt": "Quand est-ce qu’il a fait une pause ?",
+            "prompt": "À quelle heure est-ce que Sami a fait une pause ?",
             "answer": "À midi.",
             "accept": [
               "À midi."
             ],
-            "assessment": "teacher",
-            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+            "assessment": "closed",
+            "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
+          },
+          {
+            "prompt": "Qu’est-ce que Sami a aujourd’hui ?",
+            "answer": "Un rendez-vous.",
+            "accept": [
+              "Un rendez-vous."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
           }
         ],
-        "retell": "Retell one or two ideas without reading, then shadow one sentence.",
+        "retell": "Retell two or three ideas in French without reading. Then shadow one sentence.",
         "mode": "teacher_read_or_TTS_hidden_transcript",
-        "instructions": "Listen first, answer, replay, then reveal."
+        "instructions": "Listen without the English or French text. Answer both questions; reveal and read the French story. For translation, hide French and translate the assigned English sentences into French in your notebook before comparing.",
+        "glossary": [
+          "toute la matinée — all morning",
+          "un collègue — a colleague"
+        ]
       },
       "roleplay": {
         "scenario": "Tell a colleague what you did yesterday; ask when they finished.",
@@ -1060,9 +1221,9 @@
         "instructions": "Speak French without a prepared script; ask, listen, react.",
         "assessment": "teacher"
       },
-      "extendedPath": "Optional: finish other numbered exercises, extend writing, repeat the conversation with different details, or listen to a short authentic French clip and identify one familiar expression. Stop after 30 extra minutes.",
+      "extendedPath": "Optional: finish unfinished A–D questions, translate the full story, repeat the speaking questions with different details, or review pronunciation. Maximum 30 additional minutes.",
       "changesRevision": "cumulative_qn_v2",
-      "scoreRevision": "cumulative_qn_v2",
+      "scoreRevision": "guided_v3",
       "communicationCoach": {
         "chunks": [
           {
@@ -1087,23 +1248,23 @@
             "J’ai travaillé hier."
           ]
         },
-        "rapid": [
+        "flex": "Work: a usual action; a completed action yesterday; a negative; a question to a colleague.",
+        "transfer": "Rewrite one corrected sentence with nous instead of je.",
+        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
+        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
+        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
+        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script.",
+        "archivedRapid": [
           "Tu travailles le matin ?",
           "À quelle heure as-tu fini hier ?",
           "Tu as travaillé où ?"
         ],
-        "flex": "Work: a usual action; a completed action yesterday; a negative; a question to a colleague.",
-        "writingPrompt": "Qu’est-ce que tu as fait hier ? Write three or four connected sentences with a time and a negative.",
-        "transfer": "Rewrite one corrected sentence with nous instead of je.",
-        "reading": {
+        "archivedWritingPrompt": "Qu’est-ce que tu as fait hier ? Write three or four connected sentences with a time and a negative.",
+        "archivedReading": {
           "passage": "Bonjour, ton rendez-vous est demain à dix heures. La clinique est près de la gare.",
           "question": "À quelle heure est le rendez-vous ?",
           "answer": "À dix heures."
-        },
-        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
-        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
-        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
-        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+        }
       },
       "teachingNotes": {
         "goal": "Explain a finished workday with time, place and a negative.",
@@ -1138,6 +1299,13 @@
               "J’ai travaillé. → J’ai travaillé hier matin. → J’ai travaillé hier matin au restaurant.",
               "Useful time markers: hier (yesterday), hier soir (last night), la semaine dernière (last week).",
               "The regular patterns are -er → -é, finir-type -ir → -i, attendre-type -re → -u. Irregular verbs have their own forms."
+            ]
+          },
+          {
+            "title": "Story vocabulary (optional reference)",
+            "items": [
+              "toute la matinée — all morning",
+              "un collègue — a colleague"
             ]
           }
         ],
@@ -1191,7 +1359,90 @@
           }
         ],
         "takeaway": "Avoir changes with the subject; travaillé and fini stay the same in these examples."
-      }
+      },
+      "archivedSentences": [
+        {
+          "prompt": "Create an original sentence about today’s situation.",
+          "answer": "J’ai travaillé. Ensuite, j’ai fait une pause.",
+          "accept": [
+            "J’ai travaillé. Ensuite, j’ai fait une pause."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Expand your previous sentence with a time, place or reason; use a connector if natural.",
+          "answer": "J’ai travaillé. Ensuite, j’ai fait une pause.",
+          "accept": [
+            "J’ai travaillé. Ensuite, j’ai fait une pause."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Say a different true sentence using today’s connector.",
+          "answer": "J’ai travaillé. Ensuite, j’ai fait une pause.",
+          "accept": [
+            "J’ai travaillé. Ensuite, j’ai fait une pause."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Describe a usual action and a completed event.",
+          "answer": "Je travaille le matin. Hier, j’ai travaillé le soir.",
+          "accept": [
+            "Je travaille le matin. Hier, j’ai travaillé le soir."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        }
+      ],
+      "archivedOral": [
+        [
+          "À quelle heure est-ce que tu as fini hier ?",
+          "J’ai fini à cinq heures."
+        ],
+        [
+          "Où est-ce que tu as travaillé ?",
+          "J’ai travaillé au restaurant."
+        ]
+      ],
+      "archivedListening": {
+        "title": "une journée passée",
+        "transcript": "Hier, Sami a travaillé au restaurant. Il a fait une pause à midi. Il a fini son travail à cinq heures.",
+        "questions": [
+          {
+            "prompt": "Où est-ce que Sami a travaillé ?",
+            "answer": "Au restaurant.",
+            "accept": [
+              "Au restaurant."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          },
+          {
+            "prompt": "Quand est-ce qu’il a fait une pause ?",
+            "answer": "À midi.",
+            "accept": [
+              "À midi."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          }
+        ],
+        "retell": "Retell one or two ideas without reading, then shadow one sentence.",
+        "mode": "teacher_read_or_TTS_hidden_transcript",
+        "instructions": "Listen first, answer, replay, then reveal."
+      },
+      "previousPracticeScore": {
+        "revision": "cumulative_qn_v2",
+        "max": 20
+      },
+      "sentencesRevision": "guided_v3",
+      "oralRevision": "daily_v3",
+      "listeningRevision": "story_v3",
+      "practiceFormat": "guided_story_v3"
     },
     {
       "day": 38,
@@ -1379,40 +1630,45 @@
       ],
       "sentences": [
         {
-          "prompt": "Create an original sentence about today’s situation.",
-          "answer": "J’ai pris le métro, puis j’ai travaillé.",
+          "prompt": "Translate: I took the metro this morning and then I did my homework.",
+          "answer": "J’ai pris le métro ce matin, puis j’ai fait mes devoirs.",
           "accept": [
-            "J’ai pris le métro, puis j’ai travaillé."
+            "J’ai pris le métro ce matin, puis j’ai fait mes devoirs."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Expand your previous sentence with a time, place or reason; use a connector if natural.",
-          "answer": "J’ai pris le métro, puis j’ai travaillé.",
+          "prompt": "Translate: She has a headache and she wants a medicine.",
+          "answer": "Elle a mal à la tête et elle veut un médicament.",
           "accept": [
-            "J’ai pris le métro, puis j’ai travaillé."
+            "Elle a mal à la tête et elle veut un médicament."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Say a different true sentence using today’s connector.",
-          "answer": "J’ai pris le métro, puis j’ai travaillé.",
+          "prompt": "Translate: He has never taken the train.",
+          "answer": "Il n’a jamais pris le train.",
           "accept": [
-            "J’ai pris le métro, puis j’ai travaillé."
+            "Il n’a jamais pris le train."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Describe a usual action and a completed event.",
-          "answer": "Je travaille le matin. Hier, j’ai travaillé le soir.",
-          "accept": [
-            "Je travaille le matin. Hier, j’ai travaillé le soir."
-          ],
+          "prompt": "Imagine you have a health problem. Write two sentences using avoir mal and prendre; say where it hurts and what you took today.",
+          "answer": "J’ai mal au dos. Ce matin, j’ai pris un médicament.",
+          "accept": [],
           "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
+        },
+        {
+          "prompt": "Write two sentences about transport: what you usually take and what you took yesterday.",
+          "answer": "Je prends le bus d’habitude. Hier, j’ai pris le métro.",
+          "accept": [],
+          "assessment": "teacher",
+          "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
         }
       ],
       "changes": [
@@ -1479,12 +1735,24 @@
       ],
       "oral": [
         [
+          "Comment est-ce que tu vas au travail ou à l’école ?",
+          "Je prends le métro."
+        ],
+        [
           "Qu’est-ce que tu as fait ce matin ?",
           "J’ai fait mes devoirs."
         ],
         [
-          "Est-ce que tu as pris un médicament ?",
-          "Non, je n’ai pas pris de médicament."
+          "Est-ce que tu prends souvent le bus ?",
+          "Non, je ne prends jamais le bus."
+        ],
+        [
+          "Qu’est-ce que tu fais quand tu as mal à la tête ?",
+          "Je prends un médicament."
+        ],
+        [
+          "Qu’est-ce que tu as fait hier après le travail ou les études ?",
+          "J’ai fait une pause, puis j’ai regardé un film."
         ]
       ],
       "exit": [],
@@ -1535,34 +1803,39 @@
       },
       "requiredPath": [
         {
-          "minutes": 4,
-          "activity": "Active recall",
-          "selection": "A1–A2 aloud, one due item and one previous error. If no error is recorded, correct one sentence from yesterday."
+          "minutes": 3,
+          "activity": "Recall",
+          "selection": "A1–A2 aloud and one due item or actual previous error."
         },
         {
           "minutes": 4,
-          "activity": "New learning and useful expressions",
-          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
+          "activity": "Grammar and vocabulary",
+          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+        },
+        {
+          "minutes": 2,
+          "activity": "Mixed grammar (B)",
+          "selection": "Say B1 and B4 aloud; change the subject or time of one sentence."
+        },
+        {
+          "minutes": 5,
+          "activity": "Guided writing (C)",
+          "selection": "Write C1–C5 in your notebook. For C4–C5, use the given ideas and one or two short sentences. Stop at the time cap and carry unfinished items to optional practice."
         },
         {
           "minutes": 4,
-          "activity": "Mixed grammar and sentence expansion",
-          "selection": "Say B1 and B4; then complete the flex challenge orally (short responses). Expand one answer with time, place or reason."
-        },
-        {
-          "minutes": 8,
-          "activity": "Rapid retrieval and conversation",
-          "selection": "2 min: three rapid questions. 3 min: D1–D4 questions and D5–D6 negatives aloud; move on if stuck. 3 min: E1 or E2, one unexpected follow-up, one correction and changed-detail retry. Use today's repair expression when needed."
-        },
-        {
-          "minutes": 4,
-          "activity": "Independent writing and correction",
-          "selection": "Write for 3 min using the French-led prompt. Check and rewrite one sentence from memory for 1 min; if teacher feedback is later, retrieve it tomorrow."
+          "activity": "Questions and negatives (D)",
+          "selection": "Translate D1–D4 and D5–D6 aloud without hints. Other negatives are optional. Move on if stuck."
         },
         {
           "minutes": 6,
-          "activity": "Listening, pronunciation",
-          "selection": "4 min: listen without text, answer, replay and retell one idea. 2 min: listen to the pronunciation examples and shadow one sentence."
+          "activity": "Speaking (E)",
+          "selection": "Answer E1–E5 aloud in French. Give a full sentence and add a reason or detail when possible. Reveal models only after answering. Correct one error and retry if time allows."
+        },
+        {
+          "minutes": 6,
+          "activity": "Listen, read and translate",
+          "selection": "Listen with text hidden and answer both questions. Read the French after attempting. Hide French, translate the first two English sentences into French, then compare. The rest of the story and retelling are optional."
         }
       ],
       "noteSections": [
@@ -1590,12 +1863,16 @@
       ],
       "speakingHints": [
         "",
+        "",
+        "",
+        "",
         ""
       ],
       "writing": "Write 3–4 sentences about a morning when you felt unwell (invent details if desired).",
       "listening": {
-        "title": "expliquer ses activités",
-        "transcript": "Lina a mal au dos. Ce matin, elle a pris un médicament. Elle a appelé la clinique.",
+        "title": "Un rendez-vous à la clinique",
+        "englishStory": "Lina has a backache. This morning, she took some medication and called the clinic. Then she took the bus. She spoke to the doctor at ten o’clock. After the appointment, she bought a book. Today, she does not want to work because she is tired.",
+        "transcript": "Lina a mal au dos. Ce matin, elle a pris un médicament et elle a appelé la clinique. Puis, elle a pris le bus. Elle a parlé au médecin à dix heures. Après le rendez-vous, elle a acheté un livre. Aujourd’hui, elle ne veut pas travailler parce qu’elle est fatiguée.",
         "questions": [
           {
             "prompt": "Où est-ce que Lina a mal ?",
@@ -1603,22 +1880,26 @@
             "accept": [
               "Au dos."
             ],
-            "assessment": "teacher",
-            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+            "assessment": "closed",
+            "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
           },
           {
-            "prompt": "Qui est-ce qu’elle a appelé ?",
-            "answer": "La clinique.",
+            "prompt": "À quelle heure est-ce qu’elle a parlé au médecin ?",
+            "answer": "À dix heures.",
             "accept": [
-              "La clinique."
+              "À dix heures."
             ],
-            "assessment": "teacher",
-            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+            "assessment": "closed",
+            "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
           }
         ],
-        "retell": "Retell one or two ideas without reading, then shadow one sentence.",
+        "retell": "Retell two or three ideas in French without reading. Then shadow one sentence.",
         "mode": "teacher_read_or_TTS_hidden_transcript",
-        "instructions": "Listen first, answer, replay, then reveal."
+        "instructions": "Listen without the English or French text. Answer both questions; reveal and read the French story. For translation, hide French and translate the assigned English sentences into French in your notebook before comparing.",
+        "glossary": [
+          "avoir mal au dos — to have a backache",
+          "après — after"
+        ]
       },
       "roleplay": {
         "scenario": "Explain a simple health problem to a clinic receptionist.",
@@ -1626,9 +1907,9 @@
         "instructions": "Speak French without a prepared script; ask, listen, react.",
         "assessment": "teacher"
       },
-      "extendedPath": "Optional: finish other numbered exercises, extend writing, repeat the conversation with different details, or listen to a short authentic French clip and identify one familiar expression. Stop after 30 extra minutes.",
+      "extendedPath": "Optional: finish unfinished A–D questions, translate the full story, repeat the speaking questions with different details, or review pronunciation. Maximum 30 additional minutes.",
       "changesRevision": "cumulative_qn_v2",
-      "scoreRevision": "cumulative_qn_v2",
+      "scoreRevision": "guided_v3",
       "communicationCoach": {
         "chunks": [
           {
@@ -1653,19 +1934,19 @@
             "Tu as pris le bus ?"
           ]
         },
-        "rapid": [
+        "flex": "Travel: say how you usually travel; what you took yesterday; what you never take; ask someone how they travel.",
+        "transfer": "Change the body part or the time, then repeat your corrected sentence.",
+        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
+        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
+        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
+        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script.",
+        "archivedRapid": [
           "Comment ça va ?",
           "Qu’est-ce que tu as pris ce matin ?",
           "Tu as fait tes devoirs ?"
         ],
-        "flex": "Travel: say how you usually travel; what you took yesterday; what you never take; ask someone how they travel.",
-        "writingPrompt": "Tu as mal à la tête ou au dos. Explain the problem and what you did this morning in three or four sentences.",
-        "transfer": "Change the body part or the time, then repeat your corrected sentence.",
-        "reading": null,
-        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
-        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
-        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
-        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+        "archivedWritingPrompt": "Tu as mal à la tête ou au dos. Explain the problem and what you did this morning in three or four sentences.",
+        "archivedReading": null
       },
       "teachingNotes": {
         "goal": "Explain what you did and what you took; discuss a health problem.",
@@ -1700,6 +1981,13 @@
               "comprendre → compris; avoir → eu; être → été. J’ai eu mal à la tête. — I had a headache.",
               "For unspecified amounts: du café, de la soupe, de l’eau. In an ordinary negative: Je ne bois jamais de café.",
               "Avoir mal à + body part: à la tête, au dos (à + le = au), aux jambes (à + les = aux)."
+            ]
+          },
+          {
+            "title": "Story vocabulary (optional reference)",
+            "items": [
+              "avoir mal au dos — to have a backache",
+              "après — after"
             ]
           }
         ],
@@ -1753,7 +2041,90 @@
           }
         ],
         "takeaway": "Retrieve fait and pris as complete chunks: j’ai fait, j’ai pris."
-      }
+      },
+      "archivedSentences": [
+        {
+          "prompt": "Create an original sentence about today’s situation.",
+          "answer": "J’ai pris le métro, puis j’ai travaillé.",
+          "accept": [
+            "J’ai pris le métro, puis j’ai travaillé."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Expand your previous sentence with a time, place or reason; use a connector if natural.",
+          "answer": "J’ai pris le métro, puis j’ai travaillé.",
+          "accept": [
+            "J’ai pris le métro, puis j’ai travaillé."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Say a different true sentence using today’s connector.",
+          "answer": "J’ai pris le métro, puis j’ai travaillé.",
+          "accept": [
+            "J’ai pris le métro, puis j’ai travaillé."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Describe a usual action and a completed event.",
+          "answer": "Je travaille le matin. Hier, j’ai travaillé le soir.",
+          "accept": [
+            "Je travaille le matin. Hier, j’ai travaillé le soir."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        }
+      ],
+      "archivedOral": [
+        [
+          "Qu’est-ce que tu as fait ce matin ?",
+          "J’ai fait mes devoirs."
+        ],
+        [
+          "Est-ce que tu as pris un médicament ?",
+          "Non, je n’ai pas pris de médicament."
+        ]
+      ],
+      "archivedListening": {
+        "title": "expliquer ses activités",
+        "transcript": "Lina a mal au dos. Ce matin, elle a pris un médicament. Elle a appelé la clinique.",
+        "questions": [
+          {
+            "prompt": "Où est-ce que Lina a mal ?",
+            "answer": "Au dos.",
+            "accept": [
+              "Au dos."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          },
+          {
+            "prompt": "Qui est-ce qu’elle a appelé ?",
+            "answer": "La clinique.",
+            "accept": [
+              "La clinique."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          }
+        ],
+        "retell": "Retell one or two ideas without reading, then shadow one sentence.",
+        "mode": "teacher_read_or_TTS_hidden_transcript",
+        "instructions": "Listen first, answer, replay, then reveal."
+      },
+      "previousPracticeScore": {
+        "revision": "cumulative_qn_v2",
+        "max": 20
+      },
+      "sentencesRevision": "guided_v3",
+      "oralRevision": "daily_v3",
+      "listeningRevision": "story_v3",
+      "practiceFormat": "guided_story_v3"
     },
     {
       "day": 39,
@@ -1941,40 +2312,45 @@
       ],
       "sentences": [
         {
-          "prompt": "Create an original sentence about today’s situation.",
-          "answer": "Je suis allé au parc. Après, j’ai travaillé.",
+          "prompt": "Translate: Yesterday, my sister went to the station and arrived at nine o’clock.",
+          "answer": "Hier, ma sœur est allée à la gare et elle est arrivée à neuf heures.",
           "accept": [
-            "Je suis allé au parc. Après, j’ai travaillé."
+            "Hier, ma sœur est allée à la gare et elle est arrivée à neuf heures."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Expand your previous sentence with a time, place or reason; use a connector if natural.",
-          "answer": "Je suis allé au parc. Après, j’ai travaillé.",
+          "prompt": "Translate: We took the train because the journey is fast.",
+          "answer": "Nous avons pris le train parce que le trajet est rapide.",
           "accept": [
-            "Je suis allé au parc. Après, j’ai travaillé."
+            "Nous avons pris le train parce que le trajet est rapide."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Say a different true sentence using today’s connector.",
-          "answer": "Je suis allé au parc. Après, j’ai travaillé.",
+          "prompt": "Translate: I no longer work in this restaurant.",
+          "answer": "Je ne travaille plus dans ce restaurant.",
           "accept": [
-            "Je suis allé au parc. Après, j’ai travaillé."
+            "Je ne travaille plus dans ce restaurant."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Describe a usual action and a completed event.",
-          "answer": "Je travaille le matin. Hier, j’ai travaillé le soir.",
-          "accept": [
-            "Je travaille le matin. Hier, j’ai travaillé le soir."
-          ],
+          "prompt": "Describe a trip by a female friend in two sentences. Use aller, arriver, a place and a time.",
+          "answer": "Mon amie est allée au parc. Elle est arrivée à dix heures.",
+          "accept": [],
           "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
+        },
+        {
+          "prompt": "Compare your usual transport with yesterday's trip. Use prendre and aller.",
+          "answer": "Je prends le bus d’habitude. Hier, je suis allé au travail en métro.",
+          "accept": [],
+          "assessment": "teacher",
+          "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
         }
       ],
       "changes": [
@@ -2051,12 +2427,24 @@
       ],
       "oral": [
         [
+          "Où est-ce que tu vas d’habitude le week-end ?",
+          "Je vais au parc."
+        ],
+        [
+          "Comment est-ce que tu vas au travail ?",
+          "Je prends le bus."
+        ],
+        [
           "Où est-ce que tu es allé hier ?",
-          "Je suis allé au parc."
+          "Je suis allé à la gare."
         ],
         [
           "À quelle heure est-ce que tu es arrivé ?",
-          "Je suis arrivé à huit heures."
+          "Je suis arrivé à neuf heures."
+        ],
+        [
+          "Est-ce que tu prends le train maintenant ? Pourquoi ?",
+          "Non, je ne prends plus le train parce que le bus est pratique."
         ]
       ],
       "exit": [],
@@ -2107,34 +2495,39 @@
       },
       "requiredPath": [
         {
-          "minutes": 4,
-          "activity": "Active recall",
-          "selection": "A1–A2 aloud, one due item and one previous error. If no error is recorded, correct one sentence from yesterday."
+          "minutes": 3,
+          "activity": "Recall",
+          "selection": "A1–A2 aloud and one due item or actual previous error."
         },
         {
           "minutes": 4,
-          "activity": "New learning and useful expressions",
-          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
+          "activity": "Grammar and vocabulary",
+          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+        },
+        {
+          "minutes": 2,
+          "activity": "Mixed grammar (B)",
+          "selection": "Say B1 and B4 aloud; change the subject or time of one sentence."
+        },
+        {
+          "minutes": 5,
+          "activity": "Guided writing (C)",
+          "selection": "Write C1–C5 in your notebook. For C4–C5, use the given ideas and one or two short sentences. Stop at the time cap and carry unfinished items to optional practice."
         },
         {
           "minutes": 4,
-          "activity": "Mixed grammar and sentence expansion",
-          "selection": "Say B1 and B4; then complete the flex challenge orally (short responses). Expand one answer with time, place or reason."
-        },
-        {
-          "minutes": 8,
-          "activity": "Rapid retrieval and conversation",
-          "selection": "2 min: three rapid questions. 3 min: D1–D4 questions and D5–D6 negatives aloud; move on if stuck. 3 min: E1 or E2, one unexpected follow-up, one correction and changed-detail retry. Use today's repair expression when needed."
-        },
-        {
-          "minutes": 4,
-          "activity": "Independent writing and correction",
-          "selection": "Write for 3 min using the French-led prompt. Check and rewrite one sentence from memory for 1 min; if teacher feedback is later, retrieve it tomorrow."
+          "activity": "Questions and negatives (D)",
+          "selection": "Translate D1–D4 and D5–D6 aloud without hints. Other negatives are optional. Move on if stuck."
         },
         {
           "minutes": 6,
-          "activity": "Listening, pronunciation and reading",
-          "selection": "3 min: listen once without text, answer one question, replay. 1 min: pronunciation/shadowing. 2 min: read the short notice and answer before revealing."
+          "activity": "Speaking (E)",
+          "selection": "Answer E1–E5 aloud in French. Give a full sentence and add a reason or detail when possible. Reveal models only after answering. Correct one error and retry if time allows."
+        },
+        {
+          "minutes": 6,
+          "activity": "Listen, read and translate",
+          "selection": "Listen with text hidden and answer both questions. Read the French after attempting. Hide French, translate the first two English sentences into French, then compare. The rest of the story and retelling are optional."
         }
       ],
       "noteSections": [
@@ -2162,35 +2555,43 @@
       ],
       "speakingHints": [
         "",
+        "",
+        "",
+        "",
         ""
       ],
       "writing": "Write four sentences about a trip; add a present negative.",
       "listening": {
-        "title": "raconter un déplacement",
-        "transcript": "Hier, Anna est allée à la gare. Elle est arrivée à neuf heures. Après, elle a pris le train.",
+        "title": "Le trajet d’Anna",
+        "englishStory": "Yesterday, Anna went to the station with her sister. They arrived at eight thirty. They took the train and listened to music. After the journey, Anna ate at a restaurant. Today, she no longer takes the bus because the train is fast.",
+        "transcript": "Hier, Anna est allée à la gare avec sa sœur. Elles sont arrivées à huit heures trente. Elles ont pris le train et elles ont écouté de la musique. Après le trajet, Anna a mangé au restaurant. Aujourd’hui, elle ne prend plus le bus parce que le train est rapide.",
         "questions": [
           {
-            "prompt": "Où est-ce qu’Anna est allée ?",
-            "answer": "À la gare.",
+            "prompt": "Avec qui est-ce qu’Anna est allée à la gare ?",
+            "answer": "Avec sa sœur.",
             "accept": [
-              "À la gare."
+              "Avec sa sœur."
             ],
-            "assessment": "teacher",
-            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+            "assessment": "closed",
+            "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
           },
           {
-            "prompt": "À quelle heure est-ce qu’elle est arrivée ?",
-            "answer": "À neuf heures.",
+            "prompt": "Pourquoi est-ce qu’elle ne prend plus le bus ?",
+            "answer": "Parce que le train est rapide.",
             "accept": [
-              "À neuf heures."
+              "Parce que le train est rapide."
             ],
-            "assessment": "teacher",
-            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+            "assessment": "closed",
+            "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
           }
         ],
-        "retell": "Retell one or two ideas without reading, then shadow one sentence.",
+        "retell": "Retell two or three ideas in French without reading. Then shadow one sentence.",
         "mode": "teacher_read_or_TTS_hidden_transcript",
-        "instructions": "Listen first, answer, replay, then reveal."
+        "instructions": "Listen without the English or French text. Answer both questions; reveal and read the French story. For translation, hide French and translate the assigned English sentences into French in your notebook before comparing.",
+        "glossary": [
+          "huit heures trente — half past eight",
+          "le trajet — journey"
+        ]
       },
       "roleplay": {
         "scenario": "Describe an outing; ask where and when a friend arrived.",
@@ -2198,9 +2599,9 @@
         "instructions": "Speak French without a prepared script; ask, listen, react.",
         "assessment": "teacher"
       },
-      "extendedPath": "Optional: finish other numbered exercises, extend writing, repeat the conversation with different details, or listen to a short authentic French clip and identify one familiar expression. Stop after 30 extra minutes.",
+      "extendedPath": "Optional: finish unfinished A–D questions, translate the full story, repeat the speaking questions with different details, or review pronunciation. Maximum 30 additional minutes.",
       "changesRevision": "cumulative_qn_v2",
-      "scoreRevision": "cumulative_qn_v2",
+      "scoreRevision": "guided_v3",
       "communicationCoach": {
         "chunks": [
           {
@@ -2225,23 +2626,23 @@
             "Elles sont arrivées."
           ]
         },
-        "rapid": [
+        "flex": "A trip: a usual destination; where you went yesterday; where you no longer go; ask about arrival time.",
+        "transfer": "Rewrite an être sentence for elle or elles; check agreement.",
+        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
+        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
+        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
+        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script.",
+        "archivedRapid": [
           "Tu vas où aujourd’hui ?",
           "Où es-tu allé hier ?",
           "À quelle heure es-tu arrivé ?"
         ],
-        "flex": "A trip: a usual destination; where you went yesterday; where you no longer go; ask about arrival time.",
-        "writingPrompt": "Raconte une sortie. Write four sentences including a past event and something you no longer do.",
-        "transfer": "Rewrite an être sentence for elle or elles; check agreement.",
-        "reading": {
+        "archivedWritingPrompt": "Raconte une sortie. Write four sentences including a past event and something you no longer do.",
+        "archivedReading": {
           "passage": "Le train part à neuf heures. Anna arrive à la gare à huit heures trente. Elle est en avance.",
           "question": "À quelle heure part le train ?",
           "answer": "À neuf heures."
-        },
-        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
-        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
-        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
-        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+        }
       },
       "teachingNotes": {
         "goal": "Say where you went, when you arrived and what you no longer do.",
@@ -2276,6 +2677,13 @@
               "à + le = au; à + les = aux. Je vais au parc / à la gare / à l’école / aux toilettes.",
               "Not all verbs describing movement take être: J’ai marché, j’ai voyagé. Learn auxiliary choice by verb and use.",
               "Je suis arrivé(e) → nous sommes arrivé(e)s; vous can refer to one or several people, so agreement depends on who vous refers to."
+            ]
+          },
+          {
+            "title": "Story vocabulary (optional reference)",
+            "items": [
+              "huit heures trente — half past eight",
+              "le trajet — journey"
             ]
           }
         ],
@@ -2329,7 +2737,90 @@
           }
         ],
         "takeaway": "Aller and arriver use être here. Check the subject’s gender and number before writing the participle."
-      }
+      },
+      "archivedSentences": [
+        {
+          "prompt": "Create an original sentence about today’s situation.",
+          "answer": "Je suis allé au parc. Après, j’ai travaillé.",
+          "accept": [
+            "Je suis allé au parc. Après, j’ai travaillé."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Expand your previous sentence with a time, place or reason; use a connector if natural.",
+          "answer": "Je suis allé au parc. Après, j’ai travaillé.",
+          "accept": [
+            "Je suis allé au parc. Après, j’ai travaillé."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Say a different true sentence using today’s connector.",
+          "answer": "Je suis allé au parc. Après, j’ai travaillé.",
+          "accept": [
+            "Je suis allé au parc. Après, j’ai travaillé."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Describe a usual action and a completed event.",
+          "answer": "Je travaille le matin. Hier, j’ai travaillé le soir.",
+          "accept": [
+            "Je travaille le matin. Hier, j’ai travaillé le soir."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        }
+      ],
+      "archivedOral": [
+        [
+          "Où est-ce que tu es allé hier ?",
+          "Je suis allé au parc."
+        ],
+        [
+          "À quelle heure est-ce que tu es arrivé ?",
+          "Je suis arrivé à huit heures."
+        ]
+      ],
+      "archivedListening": {
+        "title": "raconter un déplacement",
+        "transcript": "Hier, Anna est allée à la gare. Elle est arrivée à neuf heures. Après, elle a pris le train.",
+        "questions": [
+          {
+            "prompt": "Où est-ce qu’Anna est allée ?",
+            "answer": "À la gare.",
+            "accept": [
+              "À la gare."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          },
+          {
+            "prompt": "À quelle heure est-ce qu’elle est arrivée ?",
+            "answer": "À neuf heures.",
+            "accept": [
+              "À neuf heures."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          }
+        ],
+        "retell": "Retell one or two ideas without reading, then shadow one sentence.",
+        "mode": "teacher_read_or_TTS_hidden_transcript",
+        "instructions": "Listen first, answer, replay, then reveal."
+      },
+      "previousPracticeScore": {
+        "revision": "cumulative_qn_v2",
+        "max": 21
+      },
+      "sentencesRevision": "guided_v3",
+      "oralRevision": "daily_v3",
+      "listeningRevision": "story_v3",
+      "practiceFormat": "guided_story_v3"
     },
     {
       "day": 40,
@@ -2517,40 +3008,45 @@
       ],
       "sentences": [
         {
-          "prompt": "Create an original sentence about today’s situation.",
-          "answer": "J’ai appelé parce que j’ai mal au dos.",
+          "prompt": "Translate: I called the doctor yesterday because I have a backache.",
+          "answer": "J’ai appelé le médecin hier parce que j’ai mal au dos.",
           "accept": [
-            "J’ai appelé parce que j’ai mal au dos."
+            "J’ai appelé le médecin hier parce que j’ai mal au dos."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Expand your previous sentence with a time, place or reason; use a connector if natural.",
-          "answer": "J’ai appelé parce que j’ai mal au dos.",
+          "prompt": "Translate: She saw her friend at the station.",
+          "answer": "Elle a vu son amie à la gare.",
           "accept": [
-            "J’ai appelé parce que j’ai mal au dos."
+            "Elle a vu son amie à la gare."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Say a different true sentence using today’s connector.",
-          "answer": "J’ai appelé parce que j’ai mal au dos.",
+          "prompt": "Translate: We did not understand anything at school yesterday.",
+          "answer": "Nous n’avons rien compris à l’école hier.",
           "accept": [
-            "J’ai appelé parce que j’ai mal au dos."
+            "Nous n’avons rien compris à l’école hier."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Describe a usual action and a completed event.",
-          "answer": "Je travaille le matin. Hier, j’ai travaillé le soir.",
-          "accept": [
-            "Je travaille le matin. Hier, j’ai travaillé le soir."
-          ],
+          "prompt": "Write a short message about a call: who you called, when and why. Use appeler and parce que.",
+          "answer": "J’ai appelé mon ami hier soir parce que j’ai un problème.",
+          "accept": [],
           "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
+        },
+        {
+          "prompt": "Write two sentences about a visit: where you went and what you saw or did not see. Use aller and voir.",
+          "answer": "Je suis allé au parc. Je n’ai rien vu.",
+          "accept": [],
+          "assessment": "teacher",
+          "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
         }
       ],
       "changes": [
@@ -2637,12 +3133,24 @@
       ],
       "oral": [
         [
+          "Qui est-ce que tu appelles d’habitude le soir ?",
+          "J’appelle ma famille."
+        ],
+        [
           "Qui est-ce que tu as appelé hier ?",
           "J’ai appelé mon ami."
         ],
         [
-          "Pourquoi est-ce que tu as appelé la clinique ?",
-          "Parce que j’ai mal au dos."
+          "Pourquoi est-ce que tu as appelé cette personne ?",
+          "J’ai appelé mon ami parce que j’ai besoin d’aide."
+        ],
+        [
+          "Qu’est-ce que tu as vu hier dans ton quartier ?",
+          "J’ai vu un ami et un nouveau restaurant."
+        ],
+        [
+          "Qu’est-ce que tu dis si tu ne comprends pas une question ?",
+          "Je dis : « Vous pouvez répéter ? »"
         ]
       ],
       "exit": [],
@@ -2693,34 +3201,39 @@
       },
       "requiredPath": [
         {
-          "minutes": 4,
-          "activity": "Active recall",
-          "selection": "A1–A2 aloud, one due item and one previous error. If no error is recorded, correct one sentence from yesterday."
+          "minutes": 3,
+          "activity": "Recall",
+          "selection": "A1–A2 aloud and one due item or actual previous error."
         },
         {
           "minutes": 4,
-          "activity": "New learning and useful expressions",
-          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
+          "activity": "Grammar and vocabulary",
+          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+        },
+        {
+          "minutes": 2,
+          "activity": "Mixed grammar (B)",
+          "selection": "Say B1 and B4 aloud; change the subject or time of one sentence."
+        },
+        {
+          "minutes": 5,
+          "activity": "Guided writing (C)",
+          "selection": "Write C1–C5 in your notebook. For C4–C5, use the given ideas and one or two short sentences. Stop at the time cap and carry unfinished items to optional practice."
         },
         {
           "minutes": 4,
-          "activity": "Mixed grammar and sentence expansion",
-          "selection": "Say B1 and B4; then complete the flex challenge orally (short responses). Expand one answer with time, place or reason."
-        },
-        {
-          "minutes": 8,
-          "activity": "Rapid retrieval and conversation",
-          "selection": "2 min: three rapid questions. 3 min: D1–D4 questions and D5–D6 negatives aloud; move on if stuck. 3 min: E1 or E2, one unexpected follow-up, one correction and changed-detail retry. Use today's repair expression when needed."
-        },
-        {
-          "minutes": 4,
-          "activity": "Independent writing and correction",
-          "selection": "Write for 3 min using the French-led prompt. Check and rewrite one sentence from memory for 1 min; if teacher feedback is later, retrieve it tomorrow."
+          "activity": "Questions and negatives (D)",
+          "selection": "Translate D1–D4 and D5–D6 aloud without hints. Other negatives are optional. Move on if stuck."
         },
         {
           "minutes": 6,
-          "activity": "Listening, pronunciation",
-          "selection": "4 min: listen without text, answer, replay and retell one idea. 2 min: listen to the pronunciation examples and shadow one sentence."
+          "activity": "Speaking (E)",
+          "selection": "Answer E1–E5 aloud in French. Give a full sentence and add a reason or detail when possible. Reveal models only after answering. Correct one error and retry if time allows."
+        },
+        {
+          "minutes": 6,
+          "activity": "Listen, read and translate",
+          "selection": "Listen with text hidden and answer both questions. Read the French after attempting. Hide French, translate the first two English sentences into French, then compare. The rest of the story and retelling are optional."
         }
       ],
       "noteSections": [
@@ -2748,35 +3261,43 @@
       ],
       "speakingHints": [
         "",
+        "",
+        "",
+        "",
         ""
       ],
       "writing": "Write a brief message explaining why you called someone yesterday.",
       "listening": {
-        "title": "expliquer un contact",
-        "transcript": "Éric a appelé son médecin parce qu’il a mal à la tête. Le médecin est disponible demain. Éric n’a rien acheté à la pharmacie.",
+        "title": "Un appel important",
+        "englishStory": "Éric has a headache. Yesterday, he called the clinic for an appointment. The doctor is available today. This morning, Éric went to the clinic and saw the doctor. After the appointment, he bought a medication. At noon, he called his friend. He did not buy anything at the supermarket.",
+        "transcript": "Éric a mal à la tête. Hier, il a appelé la clinique pour un rendez-vous. Le médecin est disponible aujourd’hui. Ce matin, Éric est allé à la clinique et il a vu le médecin. Après le rendez-vous, il a acheté un médicament. À midi, il a appelé son ami. Il n’a rien acheté au supermarché.",
         "questions": [
           {
-            "prompt": "Pourquoi est-ce qu’Éric a appelé ?",
-            "answer": "Parce qu’il a mal à la tête.",
+            "prompt": "Pourquoi est-ce qu’Éric a appelé la clinique ?",
+            "answer": "Pour un rendez-vous.",
             "accept": [
-              "Parce qu’il a mal à la tête."
+              "Pour un rendez-vous."
             ],
-            "assessment": "teacher",
-            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+            "assessment": "closed",
+            "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
           },
           {
-            "prompt": "Quand est-ce que le médecin est disponible ?",
-            "answer": "Demain.",
+            "prompt": "Qu’est-ce qu’il a acheté après le rendez-vous ?",
+            "answer": "Un médicament.",
             "accept": [
-              "Demain."
+              "Un médicament."
             ],
-            "assessment": "teacher",
-            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+            "assessment": "closed",
+            "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
           }
         ],
-        "retell": "Retell one or two ideas without reading, then shadow one sentence.",
+        "retell": "Retell two or three ideas in French without reading. Then shadow one sentence.",
         "mode": "teacher_read_or_TTS_hidden_transcript",
-        "instructions": "Listen first, answer, replay, then reveal."
+        "instructions": "Listen without the English or French text. Answer both questions; reveal and read the French story. For translation, hide French and translate the assigned English sentences into French in your notebook before comparing.",
+        "glossary": [
+          "la pharmacie — pharmacy",
+          "au sujet de / pour — about / for"
+        ]
       },
       "roleplay": {
         "scenario": "Call a clinic; explain why and ask if the doctor is available.",
@@ -2784,9 +3305,9 @@
         "instructions": "Speak French without a prepared script; ask, listen, react.",
         "assessment": "teacher"
       },
-      "extendedPath": "Optional: finish other numbered exercises, extend writing, repeat the conversation with different details, or listen to a short authentic French clip and identify one familiar expression. Stop after 30 extra minutes.",
+      "extendedPath": "Optional: finish unfinished A–D questions, translate the full story, repeat the speaking questions with different details, or review pronunciation. Maximum 30 additional minutes.",
       "changesRevision": "cumulative_qn_v2",
-      "scoreRevision": "cumulative_qn_v2",
+      "scoreRevision": "guided_v3",
       "communicationCoach": {
         "chunks": [
           {
@@ -2812,19 +3333,19 @@
             "J’ai bien compris."
           ]
         },
-        "rapid": [
+        "flex": "A phone call: who you usually call; who you called yesterday; what you understood or did not understand; ask why.",
+        "transfer": "Use the corrected negative with a different verb.",
+        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
+        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
+        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
+        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script.",
+        "archivedRapid": [
           "Qui appelles-tu d’habitude ?",
           "Qui as-tu appelé hier ?",
           "Pourquoi as-tu appelé ?"
         ],
-        "flex": "A phone call: who you usually call; who you called yesterday; what you understood or did not understand; ask why.",
-        "writingPrompt": "Écris un message à un ami. Explain why you called someone yesterday and give one detail.",
-        "transfer": "Use the corrected negative with a different verb.",
-        "reading": null,
-        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
-        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
-        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
-        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+        "archivedWritingPrompt": "Écris un message à un ami. Explain why you called someone yesterday and give one detail.",
+        "archivedReading": null
       },
       "teachingNotes": {
         "goal": "Explain who you called or saw and say that you saw or understood nothing.",
@@ -2859,6 +3380,13 @@
               "J’ai appelé le médecin parce que j’ai mal au dos. — I called the doctor because my back hurts.",
               "Nous voyons / nous appelons in the present; nous avons vu / nous avons appelé in the past.",
               "Quel/quelle agrees with the following noun: Quel médecin ? Quelle clinique ? Use present question examples for now; preceding-object agreement in the passé composé comes later."
+            ]
+          },
+          {
+            "title": "Story vocabulary (optional reference)",
+            "items": [
+              "la pharmacie — pharmacy",
+              "au sujet de / pour — about / for"
             ]
           }
         ],
@@ -2912,7 +3440,90 @@
           }
         ],
         "takeaway": "Say the event with avoir + vu/appelé; give a reason using parce que."
-      }
+      },
+      "archivedSentences": [
+        {
+          "prompt": "Create an original sentence about today’s situation.",
+          "answer": "J’ai appelé parce que j’ai mal au dos.",
+          "accept": [
+            "J’ai appelé parce que j’ai mal au dos."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Expand your previous sentence with a time, place or reason; use a connector if natural.",
+          "answer": "J’ai appelé parce que j’ai mal au dos.",
+          "accept": [
+            "J’ai appelé parce que j’ai mal au dos."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Say a different true sentence using today’s connector.",
+          "answer": "J’ai appelé parce que j’ai mal au dos.",
+          "accept": [
+            "J’ai appelé parce que j’ai mal au dos."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Describe a usual action and a completed event.",
+          "answer": "Je travaille le matin. Hier, j’ai travaillé le soir.",
+          "accept": [
+            "Je travaille le matin. Hier, j’ai travaillé le soir."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        }
+      ],
+      "archivedOral": [
+        [
+          "Qui est-ce que tu as appelé hier ?",
+          "J’ai appelé mon ami."
+        ],
+        [
+          "Pourquoi est-ce que tu as appelé la clinique ?",
+          "Parce que j’ai mal au dos."
+        ]
+      ],
+      "archivedListening": {
+        "title": "expliquer un contact",
+        "transcript": "Éric a appelé son médecin parce qu’il a mal à la tête. Le médecin est disponible demain. Éric n’a rien acheté à la pharmacie.",
+        "questions": [
+          {
+            "prompt": "Pourquoi est-ce qu’Éric a appelé ?",
+            "answer": "Parce qu’il a mal à la tête.",
+            "accept": [
+              "Parce qu’il a mal à la tête."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          },
+          {
+            "prompt": "Quand est-ce que le médecin est disponible ?",
+            "answer": "Demain.",
+            "accept": [
+              "Demain."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          }
+        ],
+        "retell": "Retell one or two ideas without reading, then shadow one sentence.",
+        "mode": "teacher_read_or_TTS_hidden_transcript",
+        "instructions": "Listen first, answer, replay, then reveal."
+      },
+      "previousPracticeScore": {
+        "revision": "cumulative_qn_v2",
+        "max": 22
+      },
+      "sentencesRevision": "guided_v3",
+      "oralRevision": "daily_v3",
+      "listeningRevision": "story_v3",
+      "practiceFormat": "guided_story_v3"
     },
     {
       "day": 41,
@@ -3100,40 +3711,45 @@
       ],
       "sentences": [
         {
-          "prompt": "Create an original sentence about today’s situation.",
-          "answer": "Enfin, nous sommes partis.",
+          "prompt": "Translate: My friends came to my house on Saturday. Finally, they left at ten o’clock.",
+          "answer": "Mes amis sont venus chez moi samedi. Enfin, ils sont partis à dix heures.",
           "accept": [
-            "Enfin, nous sommes partis."
+            "Mes amis sont venus chez moi samedi. Enfin, ils sont partis à dix heures."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Expand your previous sentence with a time, place or reason; use a connector if natural.",
-          "answer": "Enfin, nous sommes partis.",
+          "prompt": "Translate: She went to the park, but she did not see anyone.",
+          "answer": "Elle est allée au parc, mais elle n’a vu personne.",
           "accept": [
-            "Enfin, nous sommes partis."
+            "Elle est allée au parc, mais elle n’a vu personne."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Say a different true sentence using today’s connector.",
-          "answer": "Enfin, nous sommes partis.",
+          "prompt": "Translate: I no longer drink coffee, and I never take the train.",
+          "answer": "Je ne bois plus de café et je ne prends jamais le train.",
           "accept": [
-            "Enfin, nous sommes partis."
+            "Je ne bois plus de café et je ne prends jamais le train."
           ],
-          "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "assessment": "closed",
+          "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
         },
         {
-          "prompt": "Describe a usual action and a completed event.",
-          "answer": "Je travaille le matin. Hier, j’ai travaillé le soir.",
-          "accept": [
-            "Je travaille le matin. Hier, j’ai travaillé le soir."
-          ],
+          "prompt": "Tell a short weekend story in two sentences: who came, what you did together and when they left. Use venir, regarder and partir.",
+          "answer": "Mon ami est venu chez moi samedi et nous avons regardé un film. Il est parti à neuf heures.",
+          "accept": [],
           "assessment": "teacher",
-          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
+        },
+        {
+          "prompt": "Write two sentences about a usual weekend and last weekend; use an adjective and a negative.",
+          "answer": "Je suis content le samedi. Samedi dernier, je n’ai vu personne.",
+          "accept": [],
+          "assessment": "teacher",
+          "explanation": "Accept any accurate response covering the requested details. This is one possible answer."
         }
       ],
       "changes": [
@@ -3230,12 +3846,24 @@
       ],
       "oral": [
         [
-          "Qui est venu chez toi ?",
+          "Qu’est-ce que tu fais d’habitude le week-end ?",
+          "Je regarde des films."
+        ],
+        [
+          "Qui est venu chez toi le week-end dernier ?",
           "Mon ami est venu chez moi."
         ],
         [
-          "Pourquoi est-ce que tu es parti ?",
-          "Je suis parti parce que j’ai eu mal à la tête."
+          "Qu’est-ce que vous avez fait ensemble ?",
+          "Nous avons mangé au restaurant."
+        ],
+        [
+          "À quelle heure est-ce que tes amis sont partis ?",
+          "Ils sont partis à dix heures."
+        ],
+        [
+          "Est-ce que tu es content de ton dernier week-end ? Pourquoi ?",
+          "Oui, je suis content parce que j’ai vu mes amis."
         ]
       ],
       "exit": [],
@@ -3286,34 +3914,39 @@
       },
       "requiredPath": [
         {
-          "minutes": 4,
-          "activity": "Active recall",
-          "selection": "A1–A2 aloud, one due item and one previous error. If no error is recorded, correct one sentence from yesterday."
+          "minutes": 3,
+          "activity": "Recall",
+          "selection": "A1–A2 aloud and one due item or actual previous error."
         },
         {
           "minutes": 4,
-          "activity": "New learning and useful expressions",
-          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
+          "activity": "Grammar and vocabulary",
+          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+        },
+        {
+          "minutes": 2,
+          "activity": "Mixed grammar (B)",
+          "selection": "Say B1 and B4 aloud; change the subject or time of one sentence."
+        },
+        {
+          "minutes": 5,
+          "activity": "Guided writing (C)",
+          "selection": "Write C1–C5 in your notebook. For C4–C5, use the given ideas and one or two short sentences. Stop at the time cap and carry unfinished items to optional practice."
         },
         {
           "minutes": 4,
-          "activity": "Mixed grammar and sentence expansion",
-          "selection": "Say B1 and B4; then complete the flex challenge orally (short responses). Expand one answer with time, place or reason."
-        },
-        {
-          "minutes": 8,
-          "activity": "Rapid retrieval and conversation",
-          "selection": "2 min: three rapid questions. 3 min: D1–D4 questions and D5–D6 negatives aloud; move on if stuck. 3 min: E1 or E2, one unexpected follow-up, one correction and changed-detail retry. Use today's repair expression when needed."
-        },
-        {
-          "minutes": 4,
-          "activity": "Independent writing and correction",
-          "selection": "Write for 3 min using the French-led prompt. Check and rewrite one sentence from memory for 1 min; if teacher feedback is later, retrieve it tomorrow."
+          "activity": "Questions and negatives (D)",
+          "selection": "Translate D1–D4 and D5–D6 aloud without hints. Other negatives are optional. Move on if stuck."
         },
         {
           "minutes": 6,
-          "activity": "Listening, pronunciation and reading",
-          "selection": "3 min: listen once without text, answer one question, replay. 1 min: pronunciation/shadowing. 2 min: read the short notice and answer before revealing."
+          "activity": "Speaking (E)",
+          "selection": "Answer E1–E5 aloud in French. Give a full sentence and add a reason or detail when possible. Reveal models only after answering. Correct one error and retry if time allows."
+        },
+        {
+          "minutes": 6,
+          "activity": "Listen, read and translate",
+          "selection": "Listen with text hidden and answer both questions. Read the French after attempting. Hide French, translate the first two English sentences into French, then compare. The rest of the story and retelling are optional."
         }
       ],
       "noteSections": [
@@ -3341,21 +3974,25 @@
       ],
       "speakingHints": [
         "",
+        "",
+        "",
+        "",
         ""
       ],
       "writing": "Write 4–5 connected sentences about a weekend; optional 25–40 words.",
       "listening": {
-        "title": "raconter le week-end",
-        "transcript": "Samedi, mes amis sont venus chez moi. Nous avons regardé un film. Enfin, ils sont partis à dix heures.",
+        "title": "Un samedi entre amis",
+        "englishStory": "On Saturday, my friends came to my house at six o’clock. First, we ate together. Then we watched a film and spoke French. One friend did not understand anything. Finally, my friends left at ten o’clock. Today, I am happy because I spent time with my friends.",
+        "transcript": "Samedi, mes amis sont venus chez moi à six heures. D’abord, nous avons mangé ensemble. Ensuite, nous avons regardé un film et nous avons parlé français. Un ami n’a rien compris. Enfin, mes amis sont partis à dix heures. Aujourd’hui, je suis content parce que j’ai passé du temps avec mes amis.",
         "questions": [
           {
-            "prompt": "Quand est-ce que les amis sont venus ?",
-            "answer": "Samedi.",
+            "prompt": "Qu’est-ce que les amis ont fait après le repas ?",
+            "answer": "Ils ont regardé un film et parlé français.",
             "accept": [
-              "Samedi."
+              "Ils ont regardé un film et parlé français."
             ],
-            "assessment": "teacher",
-            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+            "assessment": "closed",
+            "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
           },
           {
             "prompt": "À quelle heure est-ce qu’ils sont partis ?",
@@ -3363,13 +4000,17 @@
             "accept": [
               "À dix heures."
             ],
-            "assessment": "teacher",
-            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+            "assessment": "closed",
+            "explanation": "Accept equivalent natural French; check meaning, verb form, articles and agreement."
           }
         ],
-        "retell": "Retell one or two ideas without reading, then shadow one sentence.",
+        "retell": "Retell two or three ideas in French without reading. Then shadow one sentence.",
         "mode": "teacher_read_or_TTS_hidden_transcript",
-        "instructions": "Listen first, answer, replay, then reveal."
+        "instructions": "Listen without the English or French text. Answer both questions; reveal and read the French story. For translation, hide French and translate the assigned English sentences into French in your notebook before comparing.",
+        "glossary": [
+          "ensemble — together",
+          "passer du temps — spend time"
+        ]
       },
       "roleplay": {
         "scenario": "Tell a friend about your weekend; ask two questions and react.",
@@ -3377,9 +4018,9 @@
         "instructions": "Speak French without a prepared script; ask, listen, react.",
         "assessment": "teacher"
       },
-      "extendedPath": "Optional: finish other numbered exercises, extend writing, repeat the conversation with different details, or listen to a short authentic French clip and identify one familiar expression. Stop after 30 extra minutes.",
+      "extendedPath": "Optional: finish unfinished A–D questions, translate the full story, repeat the speaking questions with different details, or review pronunciation. Maximum 30 additional minutes.",
       "changesRevision": "cumulative_qn_v2",
-      "scoreRevision": "cumulative_qn_v2",
+      "scoreRevision": "guided_v3",
       "communicationCoach": {
         "chunks": [
           {
@@ -3404,23 +4045,23 @@
             "Mes amis sont venus."
           ]
         },
-        "rapid": [
+        "flex": "A weekend: a usual activity; two past events; a negative using nobody; ask a friend a follow-up.",
+        "transfer": "Retell the corrected story with a different day and person.",
+        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
+        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
+        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
+        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script.",
+        "archivedRapid": [
           "Tu fais quoi le week-end ?",
           "Qui est venu chez toi ?",
           "À quelle heure sont-ils partis ?"
         ],
-        "flex": "A weekend: a usual activity; two past events; a negative using nobody; ask a friend a follow-up.",
-        "writingPrompt": "Raconte ton dernier week-end. Write four or five short sentences with a connector.",
-        "transfer": "Retell the corrected story with a different day and person.",
-        "reading": {
+        "archivedWritingPrompt": "Raconte ton dernier week-end. Write four or five short sentences with a connector.",
+        "archivedReading": {
           "passage": "Samedi, le café est ouvert de neuf heures à dix-sept heures. Dimanche, il est fermé.",
           "question": "Quel jour le café est-il fermé ?",
           "answer": "Dimanche."
-        },
-        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
-        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
-        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
-        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+        }
       },
       "teachingNotes": {
         "goal": "Tell a short weekend story and use all five basic negatives.",
@@ -3454,6 +4095,19 @@
             "items": [
               "D’abord (first), ensuite (then), enfin (finally). D’abord, mes amis sont venus. Ensuite, nous avons mangé. Enfin, ils sont partis.",
               "Ordinary negative article: Je n’ai pas de livre. Definite article stays: Je n’aime pas le café."
+            ]
+          },
+          {
+            "title": "Story vocabulary (optional reference)",
+            "items": [
+              "ensemble — together",
+              "passer du temps — spend time"
+            ]
+          },
+          {
+            "title": "Useful fixed expression",
+            "items": [
+              "Passer du temps avec des amis — spend time with friends. J’ai passé du temps avec mes amis — I spent time with my friends. Here passer takes avoir."
             ]
           }
         ],
@@ -3542,7 +4196,90 @@
           }
         ],
         "takeaway": "Place pas, jamais, plus and rien before the participle in these examples; personne after it."
-      }
+      },
+      "archivedSentences": [
+        {
+          "prompt": "Create an original sentence about today’s situation.",
+          "answer": "Enfin, nous sommes partis.",
+          "accept": [
+            "Enfin, nous sommes partis."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Expand your previous sentence with a time, place or reason; use a connector if natural.",
+          "answer": "Enfin, nous sommes partis.",
+          "accept": [
+            "Enfin, nous sommes partis."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Say a different true sentence using today’s connector.",
+          "answer": "Enfin, nous sommes partis.",
+          "accept": [
+            "Enfin, nous sommes partis."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        },
+        {
+          "prompt": "Describe a usual action and a completed event.",
+          "answer": "Je travaille le matin. Hier, j’ai travaillé le soir.",
+          "accept": [
+            "Je travaille le matin. Hier, j’ai travaillé le soir."
+          ],
+          "assessment": "teacher",
+          "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+        }
+      ],
+      "archivedOral": [
+        [
+          "Qui est venu chez toi ?",
+          "Mon ami est venu chez moi."
+        ],
+        [
+          "Pourquoi est-ce que tu es parti ?",
+          "Je suis parti parce que j’ai eu mal à la tête."
+        ]
+      ],
+      "archivedListening": {
+        "title": "raconter le week-end",
+        "transcript": "Samedi, mes amis sont venus chez moi. Nous avons regardé un film. Enfin, ils sont partis à dix heures.",
+        "questions": [
+          {
+            "prompt": "Quand est-ce que les amis sont venus ?",
+            "answer": "Samedi.",
+            "accept": [
+              "Samedi."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          },
+          {
+            "prompt": "À quelle heure est-ce qu’ils sont partis ?",
+            "answer": "À dix heures.",
+            "accept": [
+              "À dix heures."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate."
+          }
+        ],
+        "retell": "Retell one or two ideas without reading, then shadow one sentence.",
+        "mode": "teacher_read_or_TTS_hidden_transcript",
+        "instructions": "Listen first, answer, replay, then reveal."
+      },
+      "previousPracticeScore": {
+        "revision": "cumulative_qn_v2",
+        "max": 23
+      },
+      "sentencesRevision": "guided_v3",
+      "oralRevision": "daily_v3",
+      "listeningRevision": "story_v3",
+      "practiceFormat": "guided_story_v3"
     },
     {
       "day": 42,

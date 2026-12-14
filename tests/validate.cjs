@@ -263,8 +263,8 @@ test('independent English question and negative practice from Day 26',()=>{
 
 
 test('communication coaching stays within the time cap and preserves assessment structure',()=>{
- for(const week of [6,7]){const w=JSON.parse(read('weeks/week'+week+'.json'));assert.equal(w.days.length,7);for(const d of w.days){assert.equal(d.requiredPath.reduce((a,p)=>a+p.minutes,0),30);assert.equal(d.exit.length,0);if(d.lessonType==='assessment'){assert.ok(d.communicationReview.anchor);assert.equal(d.assessment.totalMarks,50);continue;}const c=d.communicationCoach;assert.equal(c.rapid.length,3);assert.equal(c.chunks.length,2);assert.ok(c.repair.fr&&c.pronunciation.examples.length&&c.writingPrompt&&c.transfer&&c.flex);}
- assert.equal(w.days.filter(d=>d.communicationCoach?.reading).length,3);}
+ for(const week of [6,7]){const w=JSON.parse(read('weeks/week'+week+'.json'));assert.equal(w.days.length,7);for(const d of w.days){assert.equal(d.requiredPath.reduce((a,p)=>a+p.minutes,0),30);assert.equal(d.exit.length,0);if(d.lessonType==='assessment'){assert.ok(d.communicationReview.anchor);assert.equal(d.assessment.totalMarks,50);continue;}const c=d.communicationCoach;assert.equal(c.chunks.length,2);assert.ok(c.repair.fr&&c.pronunciation.examples.length&&c.transfer&&c.flex);assert.equal(d.oral.length,5);assert.equal(d.sentences.length,5);assert.ok(d.listening.englishStory&&d.listening.transcript);}
+ assert.equal(w.days.filter(d=>d.practiceFormat==='guided_story_v3').length,6);}
  assert.match(html,/function coachPreviousError/);assert.match(html,/function coachSpeak/);assert.match(html,/function coachWriting/);assert.match(teacher,/coacherror/);
 });
 
@@ -272,4 +272,10 @@ test('communication coaching stays within the time cap and preserves assessment 
 test('Weeks 6–7 provide layered beginner-friendly grammar explanations',()=>{
  for(const week of [6,7]){const w=JSON.parse(read('weeks/week'+week+'.json'));for(const d of w.days.filter(d=>d.lessonType!=='assessment')){const n=d.teachingNotes;assert.ok(n.goal&&n.takeaway);assert.ok(n.core.length>=3);assert.ok(n.core.some(s=>/mistake/i.test(s.title)));assert.ok(n.reference.length&&n.referenceTables.length&&n.checks.length);for(const t of [...n.tables,...n.referenceTables]){assert.ok(t.headers.length);assert.ok(t.rows.every(r=>r.length===t.headers.length));}for(const c of n.checks)assert.ok(c.prompt&&c.answer&&c.why);assert.equal(d.requiredPath.reduce((a,p)=>a+p.minutes,0),30);}}
  assert.match(html,/function teachingNotes\(d\)/);assert.match(html,/Reveal after answering aloud/);assert.match(html,/Extra explanation and reference tables/);
+});
+
+
+test('guided practice keeps five writing and five speaking questions, richer stories and previous score keys',()=>{
+ for(const week of [6,7]){const w=JSON.parse(read('weeks/week'+week+'.json'));for(const d of w.days.filter(d=>d.lessonType!=='assessment')){assert.equal(d.sentences.length,5);assert.equal(d.oral.length,5);assert.ok(d.sentences.slice(0,3).every(q=>q.prompt.startsWith('Translate: ')));assert.ok(d.sentences.slice(3).every(q=>q.assessment==='teacher'));assert.ok(d.oral.every(q=>q.length===2&&q[0]&&q[1]));assert.ok(d.listening.englishStory&&d.listening.transcript.split(/\\s+/).length>=45);assert.equal(d.listening.questions.length,2);assert.equal(d.previousPracticeScore.max,d.recall.length+d.drills.length+d.archivedSentences.length+d.changes.length);assert.ok(d.sentencesRevision&&d.oralRevision&&d.listeningRevision);assert.equal(d.requiredPath.reduce((a,p)=>a+p.minutes,0),30);}}
+ assert.match(html,/C\. Guided writing/);assert.match(html,/if\(d.practiceFormat\)return ''/);assert.match(teacher,/previousPracticeScore/);assert.match(teacher,/archivedSentences/);
 });
