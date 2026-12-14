@@ -12,7 +12,7 @@
       "title": "Le futur proche — plans et repères temporels",
       "focus": "Tell a partner about yesterday, today and tomorrow.",
       "yesterday": "Spaced review due: 42, 40, 36, 29, 13. Review actual skills or errors from assessment dates.",
-      "explanation": "Futur proche: present aller + infinitive. Je vais, tu vas, il/elle/on va, nous allons, vous allez, ils/elles vont + infinitive. Never conjugate the second verb.\n\nNegative: Je ne vais pas partir. Je ne vais jamais travailler ici (I am never going to work here). Question: Quand est-ce que tu vas partir ?\n\nContrast Je travaille aujourd’hui, J’ai travaillé hier, Je vais travailler demain. Useful time markers demain, bientôt, la semaine prochaine.\n\nPreview time expressions: depuis ongoing, pendant duration, pour intended stay, en completion time, dans future point, il y a ago, ça fait… que elapsed time. Explicit teaching and assessment follow Days 45–48.",
+      "explanation": "Speak about plans and distinguish yesterday, today and tomorrow.\n\n1. What is futur proche?\nUse it to express an intention or expected future event. It is often translated as 'going to'. Je vais étudier demain. — I am going to study tomorrow.\n\n2. Build the sentence\nSubject + aller in the present + infinitive (unchanged dictionary form of a verb). Je + vais + travailler = Je vais travailler.\nAller carries the subject ending; the second verb stays in the infinitive. Nous allons travailler. — We are going to work.\n\n3. Select the tense by meaning\nHier, j’ai travaillé. — Yesterday I worked. Aujourd’hui, je travaille. — Today I work/am working. Demain, je vais travailler. — Tomorrow I am going to work.\n\n4. Questions and negatives\nEst-ce que tu vas travailler demain ? — Are you going to work tomorrow? Quand est-ce que tu vas partir ? — When are you going to leave?\nJe ne vais pas partir. — I am not going to leave. Je ne vais jamais travailler ici. — I am never going to work here. Negate aller in these examples.\n\nCommon mistakes — understand why\n✗ Je vais travaille. → Je vais travailler.\nAfter aller, use the infinitive.\n✗ Je ne vais travailler pas. → Je ne vais pas travailler.\nPas follows vais.\n✗ Nous vais partir. → Nous allons partir.\nAller must agree with the subject.\n\nConjugate aller, never the second verb in this construction. Choose the time frame before building the sentence.",
       "verbs": [
         {
           "fr": "aller",
@@ -332,7 +332,7 @@
         {
           "minutes": 11,
           "activity": "Grammar and expressions",
-          "selection": "Read core notes and two useful chunks; say one original example. Reference details optional."
+          "selection": "Study the core explanation, sentence formula and comparison table. Say one example, then try a quick check. Review the two useful expressions; expanded reference tables are optional."
         },
         {
           "minutes": 5,
@@ -352,35 +352,40 @@
       ],
       "noteSections": [
         {
-          "title": "1. Core rules",
+          "title": "1. What is futur proche?",
           "items": [
-            "Futur proche: present aller + infinitive. Je vais, tu vas, il/elle/on va, nous allons, vous allez, ils/elles vont + infinitive. Never conjugate the second verb."
+            "Use it to express an intention or expected future event. It is often translated as 'going to'. Je vais étudier demain. — I am going to study tomorrow."
           ]
         },
         {
-          "title": "2. Usage and contrast",
+          "title": "2. Build the sentence",
           "items": [
-            "Negative: Je ne vais pas partir. Je ne vais jamais travailler ici (I am never going to work here). Question: Quand est-ce que tu vas partir ?"
+            "Subject + aller in the present + infinitive (unchanged dictionary form of a verb). Je + vais + travailler = Je vais travailler.",
+            "Aller carries the subject ending; the second verb stays in the infinitive. Nous allons travailler. — We are going to work."
           ]
         },
         {
-          "title": "3. Examples and recall",
+          "title": "3. Select the tense by meaning",
           "items": [
-            "Contrast Je travaille aujourd’hui, J’ai travaillé hier, Je vais travailler demain. Useful time markers demain, bientôt, la semaine prochaine."
+            "Hier, j’ai travaillé. — Yesterday I worked. Aujourd’hui, je travaille. — Today I work/am working. Demain, je vais travailler. — Tomorrow I am going to work."
           ]
         },
         {
-          "title": "4. Examples and recall",
+          "title": "4. Questions and negatives",
           "items": [
-            "Preview time expressions: depuis ongoing, pendant duration, pour intended stay, en completion time, dans future point, il y a ago, ça fait… que elapsed time. Explicit teaching and assessment follow Days 45–48."
+            "Est-ce que tu vas travailler demain ? — Are you going to work tomorrow? Quand est-ce que tu vas partir ? — When are you going to leave?",
+            "Je ne vais pas partir. — I am not going to leave. Je ne vais jamais travailler ici. — I am never going to work here. Negate aller in these examples."
           ]
         },
         {
-          "title": "Common mistakes",
+          "title": "Common mistakes — understand why",
           "items": [
-            "✗ Je vais travaille → Je vais travailler.",
-            "✗ Je ne vais travailler pas → Je ne vais pas travailler.",
-            "✗ Je suis allé travailler demain → Je vais travailler demain (future intention)."
+            "✗ Je vais travaille. → Je vais travailler.",
+            "After aller, use the infinitive.",
+            "✗ Je ne vais travailler pas. → Je ne vais pas travailler.",
+            "Pas follows vais.",
+            "✗ Nous vais partir. → Nous allons partir.",
+            "Aller must agree with the subject."
           ]
         }
       ],
@@ -462,6 +467,152 @@
         "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
         "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
         "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      },
+      "teachingNotes": {
+        "goal": "Speak about plans and distinguish yesterday, today and tomorrow.",
+        "core": [
+          {
+            "title": "1. What is futur proche?",
+            "items": [
+              "Use it to express an intention or expected future event. It is often translated as 'going to'. Je vais étudier demain. — I am going to study tomorrow."
+            ]
+          },
+          {
+            "title": "2. Build the sentence",
+            "items": [
+              "Subject + aller in the present + infinitive (unchanged dictionary form of a verb). Je + vais + travailler = Je vais travailler.",
+              "Aller carries the subject ending; the second verb stays in the infinitive. Nous allons travailler. — We are going to work."
+            ]
+          },
+          {
+            "title": "3. Select the tense by meaning",
+            "items": [
+              "Hier, j’ai travaillé. — Yesterday I worked. Aujourd’hui, je travaille. — Today I work/am working. Demain, je vais travailler. — Tomorrow I am going to work."
+            ]
+          },
+          {
+            "title": "4. Questions and negatives",
+            "items": [
+              "Est-ce que tu vas travailler demain ? — Are you going to work tomorrow? Quand est-ce que tu vas partir ? — When are you going to leave?",
+              "Je ne vais pas partir. — I am not going to leave. Je ne vais jamais travailler ici. — I am never going to work here. Negate aller in these examples."
+            ]
+          },
+          {
+            "title": "Common mistakes — understand why",
+            "items": [
+              "✗ Je vais travaille. → Je vais travailler.",
+              "After aller, use the infinitive.",
+              "✗ Je ne vais travailler pas. → Je ne vais pas travailler.",
+              "Pas follows vais.",
+              "✗ Nous vais partir. → Nous allons partir.",
+              "Aller must agree with the subject."
+            ]
+          }
+        ],
+        "tables": [
+          {
+            "title": "Aller + infinitive — futur proche",
+            "headers": [
+              "Subject",
+              "French",
+              "English"
+            ],
+            "rows": [
+              [
+                "je",
+                "je vais travailler",
+                "I am going to work"
+              ],
+              [
+                "tu",
+                "tu vas travailler",
+                "you are going to work"
+              ],
+              [
+                "il/elle/on",
+                "il/elle/on va travailler",
+                "he/she/one is going to work"
+              ],
+              [
+                "nous",
+                "nous allons travailler",
+                "we are going to work"
+              ],
+              [
+                "vous",
+                "vous allez travailler",
+                "you are going to work"
+              ],
+              [
+                "ils/elles",
+                "ils/elles vont travailler",
+                "they are going to work"
+              ]
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "title": "Reference — useful future markers",
+            "items": [
+              "demain (tomorrow), demain matin (tomorrow morning), bientôt (soon), la semaine prochaine (next week).",
+              "Futur proche is not limited to the next few minutes; it can express a plan further away. Futur simple will be taught later.",
+              "Je vais au travail = I go to work (aller + destination). Je vais travailler = I am going to work (aller + infinitive)."
+            ]
+          }
+        ],
+        "referenceTables": [
+          {
+            "title": "Time expressions — preview only (Days 45–48)",
+            "headers": [
+              "Meaning",
+              "Expression"
+            ],
+            "rows": [
+              [
+                "Ongoing since/for",
+                "depuis"
+              ],
+              [
+                "Duration of activity",
+                "pendant"
+              ],
+              [
+                "Intended stay",
+                "pour"
+              ],
+              [
+                "Time needed to finish",
+                "en"
+              ],
+              [
+                "Time until an event",
+                "dans"
+              ],
+              [
+                "Time ago",
+                "il y a"
+              ],
+              [
+                "Ongoing elapsed time",
+                "ça fait… que"
+              ]
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "prompt": "Say: We are going to study tomorrow.",
+            "answer": "Nous allons étudier demain.",
+            "why": "Allons + infinitive étudier."
+          },
+          {
+            "prompt": "Say: She is not going to leave.",
+            "answer": "Elle ne va pas partir.",
+            "why": "Negate va."
+          }
+        ],
+        "takeaway": "Conjugate aller, never the second verb in this construction. Choose the time frame before building the sentence."
       }
     },
     {
@@ -472,7 +623,7 @@
       "title": "Vouloir et pouvoir — organiser une sortie",
       "focus": "Arrange an outing; ask about time, place and availability.",
       "yesterday": "Spaced review due: 43, 41, 37, 30, 14. Review actual skills or errors from assessment dates.",
-      "explanation": "Vouloir/pouvoir + infinitive: je veux venir, nous pouvons partir. Je veux, vous voulez; je peux, vous pouvez. Past participles voulu, pu.\n\nPresent availability, past completed event, near future plan. Polite request: Est-ce que vous pouvez… s’il vous plaît ?\n\nMix questions and five negatives using forms learned in Week 6.",
+      "explanation": "Express wishes, possibilities, availability and arrange an outing.\n\n1. Want vs can\nVouloir expresses a wish: Je veux sortir. — I want to go out. Pouvoir expresses ability or possibility: Je peux venir. — I can come.\nBoth take an infinitive: Nous voulons partir. Nous pouvons partir.\n\n2. Compare a wish and a plan\nJe veux aller au cinéma. — I want to go to the cinema. Je vais aller au cinéma. — I am going to the cinema.\nEst-ce que vous pouvez venir ? — Can you come? Add s’il vous plaît for a polite request.\n\nCommon mistake\n✗ Je peux viens demain. → Je peux venir demain.\nThe first verb changes; the second stays in the infinitive.\n\nVouloir = want, pouvoir = can, aller + infinitive = going to.",
       "verbs": [
         {
           "fr": "vouloir",
@@ -861,7 +1012,7 @@
         {
           "minutes": 4,
           "activity": "New learning and useful expressions",
-          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
+          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
         },
         {
           "minutes": 4,
@@ -886,21 +1037,24 @@
       ],
       "noteSections": [
         {
-          "title": "1. Core rules",
+          "title": "1. Want vs can",
           "items": [
-            "Vouloir/pouvoir + infinitive: je veux venir, nous pouvons partir. Je veux, vous voulez; je peux, vous pouvez. Past participles voulu, pu."
+            "Vouloir expresses a wish: Je veux sortir. — I want to go out. Pouvoir expresses ability or possibility: Je peux venir. — I can come.",
+            "Both take an infinitive: Nous voulons partir. Nous pouvons partir."
           ]
         },
         {
-          "title": "2. Usage and contrast",
+          "title": "2. Compare a wish and a plan",
           "items": [
-            "Present availability, past completed event, near future plan. Polite request: Est-ce que vous pouvez… s’il vous plaît ?"
+            "Je veux aller au cinéma. — I want to go to the cinema. Je vais aller au cinéma. — I am going to the cinema.",
+            "Est-ce que vous pouvez venir ? — Can you come? Add s’il vous plaît for a polite request."
           ]
         },
         {
-          "title": "3. Examples and recall",
+          "title": "Common mistake",
           "items": [
-            "Mix questions and five negatives using forms learned in Week 6."
+            "✗ Je peux viens demain. → Je peux venir demain.",
+            "The first verb changes; the second stays in the infinitive."
           ]
         }
       ],
@@ -986,6 +1140,78 @@
         "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
         "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
         "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      },
+      "teachingNotes": {
+        "goal": "Express wishes, possibilities, availability and arrange an outing.",
+        "core": [
+          {
+            "title": "1. Want vs can",
+            "items": [
+              "Vouloir expresses a wish: Je veux sortir. — I want to go out. Pouvoir expresses ability or possibility: Je peux venir. — I can come.",
+              "Both take an infinitive: Nous voulons partir. Nous pouvons partir."
+            ]
+          },
+          {
+            "title": "2. Compare a wish and a plan",
+            "items": [
+              "Je veux aller au cinéma. — I want to go to the cinema. Je vais aller au cinéma. — I am going to the cinema.",
+              "Est-ce que vous pouvez venir ? — Can you come? Add s’il vous plaît for a polite request."
+            ]
+          },
+          {
+            "title": "Common mistake",
+            "items": [
+              "✗ Je peux viens demain. → Je peux venir demain.",
+              "The first verb changes; the second stays in the infinitive."
+            ]
+          }
+        ],
+        "tables": [],
+        "reference": [
+          {
+            "title": "Reference — recall past and present",
+            "items": [
+              "Je veux / nous voulons / vous voulez; je peux / nous pouvons / vous pouvez.",
+              "Past participles: voulu, pu. J’ai voulu sortir. — I wanted to go out. J’ai pu venir. — I was able to come.",
+              "Je ne veux plus sortir. — I no longer want to go out. Nous ne pouvons pas venir. — We cannot come."
+            ]
+          }
+        ],
+        "referenceTables": [
+          {
+            "title": "Compare time and intention",
+            "headers": [
+              "Meaning",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Wish now",
+                "Je veux sortir."
+              ],
+              [
+                "Ability now",
+                "Je peux sortir."
+              ],
+              [
+                "Past ability",
+                "J’ai pu sortir."
+              ],
+              [
+                "Future plan",
+                "Je vais sortir."
+              ]
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "prompt": "Say: Can you (formal) come tomorrow?",
+            "answer": "Est-ce que vous pouvez venir demain ?",
+            "why": "Use pouvez + infinitive venir."
+          }
+        ],
+        "takeaway": "Vouloir = want, pouvoir = can, aller + infinitive = going to."
       }
     },
     {
@@ -996,7 +1222,7 @@
       "title": "Habiter et travailler — depuis",
       "focus": "Meet a neighbor; discuss housing and work.",
       "yesterday": "Spaced review due: 44, 42, 38, 31, 15. Review actual skills or errors from assessment dates.",
-      "explanation": "Depuis + duration or starting point for an ongoing situation: J’habite ici depuis deux ans; Je travaille ici depuis lundi. Present if still true.\n\nQuestions: Depuis quand ? Depuis combien de temps ? A finished event needs a different time expression.\n\nMix past and future; recall nous habitons, nous travaillons.",
+      "explanation": "Explain how long a situation has continued and ask about its starting point.\n\n1. Depuis — still true now\nUse depuis for a situation that started in the past and continues now. French uses the present in this pattern.\nJ’habite ici depuis deux ans. — I have lived here for two years (I still live here).\n\n2. Two ways to express the time\nDepuis + starting point: Je travaille ici depuis lundi. — I have worked here since Monday.\nDepuis + duration: Je travaille ici depuis trois mois. — I have worked here for three months.\nDepuis quand ? — Since when? Depuis combien de temps ? — For how long?\n\nCommon mistake\n✗ J’ai habité ici depuis deux ans. (intended: I still live here) → J’habite ici depuis deux ans.\nFor the ongoing affirmative situation in this lesson, use the present.\n\nStill true now? Use the present + depuis.",
       "verbs": [
         {
           "fr": "habiter",
@@ -1395,7 +1621,7 @@
         {
           "minutes": 4,
           "activity": "New learning and useful expressions",
-          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
+          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
         },
         {
           "minutes": 4,
@@ -1420,21 +1646,25 @@
       ],
       "noteSections": [
         {
-          "title": "1. Core rules",
+          "title": "1. Depuis — still true now",
           "items": [
-            "Depuis + duration or starting point for an ongoing situation: J’habite ici depuis deux ans; Je travaille ici depuis lundi. Present if still true."
+            "Use depuis for a situation that started in the past and continues now. French uses the present in this pattern.",
+            "J’habite ici depuis deux ans. — I have lived here for two years (I still live here)."
           ]
         },
         {
-          "title": "2. Usage and contrast",
+          "title": "2. Two ways to express the time",
           "items": [
-            "Questions: Depuis quand ? Depuis combien de temps ? A finished event needs a different time expression."
+            "Depuis + starting point: Je travaille ici depuis lundi. — I have worked here since Monday.",
+            "Depuis + duration: Je travaille ici depuis trois mois. — I have worked here for three months.",
+            "Depuis quand ? — Since when? Depuis combien de temps ? — For how long?"
           ]
         },
         {
-          "title": "3. Examples and recall",
+          "title": "Common mistake",
           "items": [
-            "Mix past and future; recall nous habitons, nous travaillons."
+            "✗ J’ai habité ici depuis deux ans. (intended: I still live here) → J’habite ici depuis deux ans.",
+            "For the ongoing affirmative situation in this lesson, use the present."
           ]
         }
       ],
@@ -1516,6 +1746,75 @@
         "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
         "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
         "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      },
+      "teachingNotes": {
+        "goal": "Explain how long a situation has continued and ask about its starting point.",
+        "core": [
+          {
+            "title": "1. Depuis — still true now",
+            "items": [
+              "Use depuis for a situation that started in the past and continues now. French uses the present in this pattern.",
+              "J’habite ici depuis deux ans. — I have lived here for two years (I still live here)."
+            ]
+          },
+          {
+            "title": "2. Two ways to express the time",
+            "items": [
+              "Depuis + starting point: Je travaille ici depuis lundi. — I have worked here since Monday.",
+              "Depuis + duration: Je travaille ici depuis trois mois. — I have worked here for three months.",
+              "Depuis quand ? — Since when? Depuis combien de temps ? — For how long?"
+            ]
+          },
+          {
+            "title": "Common mistake",
+            "items": [
+              "✗ J’ai habité ici depuis deux ans. (intended: I still live here) → J’habite ici depuis deux ans.",
+              "For the ongoing affirmative situation in this lesson, use the present."
+            ]
+          }
+        ],
+        "tables": [],
+        "reference": [
+          {
+            "title": "Reference — make a time decision",
+            "items": [
+              "If you still do it today, use present + depuis. If the event is finished, use a past construction: J’ai travaillé hier. Day 46 teaches finished duration with pendant.",
+              "Ask a neighbor: Depuis combien de temps est-ce que tu habites ici ?",
+              "The English present perfect does not automatically become passé composé in French."
+            ]
+          }
+        ],
+        "referenceTables": [
+          {
+            "title": "Since vs for",
+            "headers": [
+              "Question",
+              "Answer"
+            ],
+            "rows": [
+              [
+                "Depuis quand ?",
+                "Depuis septembre."
+              ],
+              [
+                "Depuis combien de temps ?",
+                "Depuis deux ans."
+              ],
+              [
+                "Where?",
+                "Dans un quartier calme."
+              ]
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "prompt": "Say: She has worked here since Monday (still true).",
+            "answer": "Elle travaille ici depuis lundi.",
+            "why": "Present + depuis + starting point."
+          }
+        ],
+        "takeaway": "Still true now? Use the present + depuis."
       }
     },
     {
@@ -1526,7 +1825,7 @@
       "title": "Étudier et apprendre — pendant et pour",
       "focus": "Ask about a course, its schedule and duration.",
       "yesterday": "Spaced review due: 45, 43, 39, 32, 16. Review actual skills or errors from assessment dates.",
-      "explanation": "Pendant = duration or during a period in past, present or future: J’ai étudié pendant deux heures; Je vais travailler pendant deux heures.\n\nPour = intended duration in certain contexts: Je pars pour trois jours. Pendant also works in many future contexts. Do not translate every English for as pour.\n\nDepuis ongoing, pendant bounded duration, pour intended stay. Present nous étudions, nous apprenons; past appris.",
+      "explanation": "Distinguish ongoing duration, completed duration and planned stays.\n\n1. Pendant — for how long an activity lasts\nJ’ai étudié pendant deux heures. — I studied for two hours (completed). Je vais étudier pendant deux heures. — I am going to study for two hours.\nPendant can be used with past, present or future activity.\n\n2. Pour — intended duration in certain contexts\nJe pars pour trois jours. — I am leaving for three days. This gives an intended length of stay.\nCompare J’étudie depuis septembre. — I have studied since September (still true).\n\nCommon mistake\n✗ J’ai étudié depuis deux heures. (intended: a finished two-hour session) → J’ai étudié pendant deux heures.\nChoose pendant for the completed duration, not depuis.\n\nDecide whether the activity is continuing, has a bounded duration, or is an intended stay.",
       "verbs": [
         {
           "fr": "étudier",
@@ -1925,7 +2224,7 @@
         {
           "minutes": 4,
           "activity": "New learning and useful expressions",
-          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
+          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
         },
         {
           "minutes": 4,
@@ -1950,21 +2249,24 @@
       ],
       "noteSections": [
         {
-          "title": "1. Core rules",
+          "title": "1. Pendant — for how long an activity lasts",
           "items": [
-            "Pendant = duration or during a period in past, present or future: J’ai étudié pendant deux heures; Je vais travailler pendant deux heures."
+            "J’ai étudié pendant deux heures. — I studied for two hours (completed). Je vais étudier pendant deux heures. — I am going to study for two hours.",
+            "Pendant can be used with past, present or future activity."
           ]
         },
         {
-          "title": "2. Usage and contrast",
+          "title": "2. Pour — intended duration in certain contexts",
           "items": [
-            "Pour = intended duration in certain contexts: Je pars pour trois jours. Pendant also works in many future contexts. Do not translate every English for as pour."
+            "Je pars pour trois jours. — I am leaving for three days. This gives an intended length of stay.",
+            "Compare J’étudie depuis septembre. — I have studied since September (still true)."
           ]
         },
         {
-          "title": "3. Examples and recall",
+          "title": "Common mistake",
           "items": [
-            "Depuis ongoing, pendant bounded duration, pour intended stay. Present nous étudions, nous apprenons; past appris."
+            "✗ J’ai étudié depuis deux heures. (intended: a finished two-hour session) → J’ai étudié pendant deux heures.",
+            "Choose pendant for the completed duration, not depuis."
           ]
         }
       ],
@@ -2050,6 +2352,78 @@
         "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
         "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
         "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      },
+      "teachingNotes": {
+        "goal": "Distinguish ongoing duration, completed duration and planned stays.",
+        "core": [
+          {
+            "title": "1. Pendant — for how long an activity lasts",
+            "items": [
+              "J’ai étudié pendant deux heures. — I studied for two hours (completed). Je vais étudier pendant deux heures. — I am going to study for two hours.",
+              "Pendant can be used with past, present or future activity."
+            ]
+          },
+          {
+            "title": "2. Pour — intended duration in certain contexts",
+            "items": [
+              "Je pars pour trois jours. — I am leaving for three days. This gives an intended length of stay.",
+              "Compare J’étudie depuis septembre. — I have studied since September (still true)."
+            ]
+          },
+          {
+            "title": "Common mistake",
+            "items": [
+              "✗ J’ai étudié depuis deux heures. (intended: a finished two-hour session) → J’ai étudié pendant deux heures.",
+              "Choose pendant for the completed duration, not depuis."
+            ]
+          }
+        ],
+        "tables": [],
+        "reference": [
+          {
+            "title": "Reference — three different meanings",
+            "items": [
+              "Depuis tells how long an ongoing situation has continued; pendant tells how long an activity lasts; pour may specify an intended stay or period.",
+              "Pour is not the automatic translation of every English 'for'. Je vais travailler pendant deux heures is natural.",
+              "Apprendre → appris: J’ai appris un mot. — I learned a word."
+            ]
+          }
+        ],
+        "referenceTables": [
+          {
+            "title": "Compare one activity across time",
+            "headers": [
+              "Meaning",
+              "French"
+            ],
+            "rows": [
+              [
+                "Still studying",
+                "J’étudie depuis deux heures."
+              ],
+              [
+                "Finished study session",
+                "J’ai étudié pendant deux heures."
+              ],
+              [
+                "Future study session",
+                "Je vais étudier pendant deux heures."
+              ],
+              [
+                "Planned stay",
+                "Je pars pour trois jours."
+              ]
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "prompt": "Say: I studied for two hours yesterday.",
+            "answer": "J’ai étudié pendant deux heures hier.",
+            "why": "The duration is completed."
+          }
+        ],
+        "takeaway": "Decide whether the activity is continuing, has a bounded duration, or is an intended stay."
       }
     },
     {
@@ -2060,7 +2434,7 @@
       "title": "Devoir et finir — en ou dans",
       "focus": "Arrange a pickup; distinguish how long it takes and when it happens.",
       "yesterday": "Spaced review due: 46, 44, 40, 33, 17. Review actual skills or errors from assessment dates.",
-      "explanation": "En + duration = time needed for completion: Je peux finir ce travail en une heure. Dans + duration = future point: Je vais partir dans une heure.\n\nDevoir + infinitive; j’ai dû, nous devons. Useful chunks: en retard, en avance, à temps.\n\nSelect time expression by meaning; mix depuis, pendant, past, present and future.",
+      "explanation": "Distinguish the time needed to finish and the waiting time until an event.\n\n1. En — how long it takes to complete\nJe peux finir ce travail en une heure. — I can finish this work in one hour (one hour to complete it).\n\n2. Dans — how long until the event\nJe vais partir dans une heure. — I am going to leave in one hour (one hour from now).\nDevoir + infinitive: Je dois partir. — I have to leave. J’ai dû travailler. — I had to work.\n\nCommon mistake\n✗ Je vais partir en une heure. (intended: one hour from now) → Je vais partir dans une heure.\nUse dans for the future starting point.\n\nEn = completion time; dans = time until a future event, in the uses taught today.",
       "verbs": [
         {
           "fr": "devoir",
@@ -2449,7 +2823,7 @@
         {
           "minutes": 4,
           "activity": "New learning and useful expressions",
-          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
+          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
         },
         {
           "minutes": 4,
@@ -2474,21 +2848,23 @@
       ],
       "noteSections": [
         {
-          "title": "1. Core rules",
+          "title": "1. En — how long it takes to complete",
           "items": [
-            "En + duration = time needed for completion: Je peux finir ce travail en une heure. Dans + duration = future point: Je vais partir dans une heure."
+            "Je peux finir ce travail en une heure. — I can finish this work in one hour (one hour to complete it)."
           ]
         },
         {
-          "title": "2. Usage and contrast",
+          "title": "2. Dans — how long until the event",
           "items": [
-            "Devoir + infinitive; j’ai dû, nous devons. Useful chunks: en retard, en avance, à temps."
+            "Je vais partir dans une heure. — I am going to leave in one hour (one hour from now).",
+            "Devoir + infinitive: Je dois partir. — I have to leave. J’ai dû travailler. — I had to work."
           ]
         },
         {
-          "title": "3. Examples and recall",
+          "title": "Common mistake",
           "items": [
-            "Select time expression by meaning; mix depuis, pendant, past, present and future."
+            "✗ Je vais partir en une heure. (intended: one hour from now) → Je vais partir dans une heure.",
+            "Use dans for the future starting point."
           ]
         }
       ],
@@ -2570,6 +2946,77 @@
         "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
         "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
         "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      },
+      "teachingNotes": {
+        "goal": "Distinguish the time needed to finish and the waiting time until an event.",
+        "core": [
+          {
+            "title": "1. En — how long it takes to complete",
+            "items": [
+              "Je peux finir ce travail en une heure. — I can finish this work in one hour (one hour to complete it)."
+            ]
+          },
+          {
+            "title": "2. Dans — how long until the event",
+            "items": [
+              "Je vais partir dans une heure. — I am going to leave in one hour (one hour from now).",
+              "Devoir + infinitive: Je dois partir. — I have to leave. J’ai dû travailler. — I had to work."
+            ]
+          },
+          {
+            "title": "Common mistake",
+            "items": [
+              "✗ Je vais partir en une heure. (intended: one hour from now) → Je vais partir dans une heure.",
+              "Use dans for the future starting point."
+            ]
+          }
+        ],
+        "tables": [],
+        "reference": [
+          {
+            "title": "Reference — imagine a clock",
+            "items": [
+              "If it is 10:00 and I will leave at 11:00: Je pars dans une heure. If the work itself takes sixty minutes to finish: Je finis le travail en une heure.",
+              "Useful chunks: être en retard (be late), être en avance (be early), arriver à temps (arrive in time/on time).",
+              "Dû has a circumflex in the masculine singular past participle of devoir in these examples."
+            ]
+          }
+        ],
+        "referenceTables": [
+          {
+            "title": "The same hour, three meanings",
+            "headers": [
+              "Expression",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "en une heure",
+                "time needed to complete"
+              ],
+              [
+                "dans une heure",
+                "one hour from now"
+              ],
+              [
+                "pendant une heure",
+                "duration of an activity"
+              ],
+              [
+                "depuis une heure",
+                "ongoing for one hour"
+              ]
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "prompt": "Say: I am going to leave in twenty minutes (from now).",
+            "answer": "Je vais partir dans vingt minutes.",
+            "why": "Dans gives the time until departure."
+          }
+        ],
+        "takeaway": "En = completion time; dans = time until a future event, in the uses taught today."
       }
     },
     {
@@ -2580,7 +3027,7 @@
       "title": "Recevoir et écrire — il y a et ça fait",
       "focus": "Call a colleague about a message and arrange a meeting.",
       "yesterday": "Spaced review due: 47, 45, 41, 34, 18. Review actual skills or errors from assessment dates.",
-      "explanation": "Il y a + duration = ago: J’ai reçu un courriel il y a deux jours. Distinguish Il y a un problème (there is a problem).\n\nÇa fait + duration + que + present for ongoing situations: Ça fait deux ans que j’habite ici. Compare depuis. Both are correct in appropriate contexts.\n\nRecevoir → reçu; écrire → écrit. Present nous recevons, nous écrivons. Review all seven time expressions and three tenses.",
+      "explanation": "Explain when a past event happened and how long an ongoing situation has lasted.\n\n1. Il y a — time ago\nJ’ai reçu un courriel il y a deux jours. — I received an email two days ago.\nIl y a un problème means 'there is a problem'; il y a + duration can locate a past event.\n\n2. Ça fait… que — ongoing time\nÇa fait deux ans que j’habite ici. — I have lived here for two years. The situation is still true, so habite is present.\nJ’habite ici depuis deux ans has the same meaning in this context.\n\nCommon mistake\n✗ Ça fait deux ans j’habite ici. → Ça fait deux ans que j’habite ici.\nKeep que in this construction.\n\nIl y a = ago; ça fait… que = elapsed time for an ongoing situation in today's pattern.",
       "verbs": [
         {
           "fr": "recevoir",
@@ -2988,7 +3435,7 @@
         {
           "minutes": 4,
           "activity": "New learning and useful expressions",
-          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
+          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
         },
         {
           "minutes": 4,
@@ -3013,21 +3460,24 @@
       ],
       "noteSections": [
         {
-          "title": "1. Core rules",
+          "title": "1. Il y a — time ago",
           "items": [
-            "Il y a + duration = ago: J’ai reçu un courriel il y a deux jours. Distinguish Il y a un problème (there is a problem)."
+            "J’ai reçu un courriel il y a deux jours. — I received an email two days ago.",
+            "Il y a un problème means 'there is a problem'; il y a + duration can locate a past event."
           ]
         },
         {
-          "title": "2. Usage and contrast",
+          "title": "2. Ça fait… que — ongoing time",
           "items": [
-            "Ça fait + duration + que + present for ongoing situations: Ça fait deux ans que j’habite ici. Compare depuis. Both are correct in appropriate contexts."
+            "Ça fait deux ans que j’habite ici. — I have lived here for two years. The situation is still true, so habite is present.",
+            "J’habite ici depuis deux ans has the same meaning in this context."
           ]
         },
         {
-          "title": "3. Examples and recall",
+          "title": "Common mistake",
           "items": [
-            "Recevoir → reçu; écrire → écrit. Present nous recevons, nous écrivons. Review all seven time expressions and three tenses."
+            "✗ Ça fait deux ans j’habite ici. → Ça fait deux ans que j’habite ici.",
+            "Keep que in this construction."
           ]
         }
       ],
@@ -3113,6 +3563,137 @@
         "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
         "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
         "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      },
+      "teachingNotes": {
+        "goal": "Explain when a past event happened and how long an ongoing situation has lasted.",
+        "core": [
+          {
+            "title": "1. Il y a — time ago",
+            "items": [
+              "J’ai reçu un courriel il y a deux jours. — I received an email two days ago.",
+              "Il y a un problème means 'there is a problem'; il y a + duration can locate a past event."
+            ]
+          },
+          {
+            "title": "2. Ça fait… que — ongoing time",
+            "items": [
+              "Ça fait deux ans que j’habite ici. — I have lived here for two years. The situation is still true, so habite is present.",
+              "J’habite ici depuis deux ans has the same meaning in this context."
+            ]
+          },
+          {
+            "title": "Common mistake",
+            "items": [
+              "✗ Ça fait deux ans j’habite ici. → Ça fait deux ans que j’habite ici.",
+              "Keep que in this construction."
+            ]
+          }
+        ],
+        "tables": [],
+        "reference": [
+          {
+            "title": "Reference — today’s verbs",
+            "items": [
+              "Recevoir → reçu; écrire → écrit. J’ai reçu un message. J’ai écrit un courriel.",
+              "Use il y a to locate the past event, not to express how long an ongoing activity has continued in the affirmative patterns taught here."
+            ]
+          }
+        ],
+        "referenceTables": [
+          {
+            "title": "Final comparison — all seven time expressions",
+            "headers": [
+              "Expression",
+              "Example",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "depuis",
+                "J’habite ici depuis deux ans.",
+                "still living here"
+              ],
+              [
+                "pendant",
+                "J’ai étudié pendant deux heures.",
+                "duration of study"
+              ],
+              [
+                "pour",
+                "Je pars pour trois jours.",
+                "intended stay"
+              ],
+              [
+                "en",
+                "Je finis en une heure.",
+                "time needed to finish"
+              ],
+              [
+                "dans",
+                "Je pars dans une heure.",
+                "one hour from now"
+              ],
+              [
+                "il y a",
+                "J’ai écrit il y a deux jours.",
+                "two days ago"
+              ],
+              [
+                "ça fait… que",
+                "Ça fait deux ans que j’habite ici.",
+                "still living here"
+              ]
+            ]
+          },
+          {
+            "title": "Past forms",
+            "headers": [
+              "Subject",
+              "Recevoir",
+              "Écrire"
+            ],
+            "rows": [
+              [
+                "je",
+                "j’ai reçu",
+                "j’ai écrit"
+              ],
+              [
+                "tu",
+                "tu as reçu",
+                "tu as écrit"
+              ],
+              [
+                "il/elle/on",
+                "a reçu",
+                "a écrit"
+              ],
+              [
+                "nous",
+                "avons reçu",
+                "avons écrit"
+              ],
+              [
+                "vous",
+                "avez reçu",
+                "avez écrit"
+              ],
+              [
+                "ils/elles",
+                "ont reçu",
+                "ont écrit"
+              ]
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "prompt": "Say: I have studied here for two years (still true), using ça fait.",
+            "answer": "Ça fait deux ans que j’étudie ici.",
+            "why": "Use que + present for the ongoing situation."
+          }
+        ],
+        "takeaway": "Il y a = ago; ça fait… que = elapsed time for an ongoing situation in today's pattern."
       }
     },
     {

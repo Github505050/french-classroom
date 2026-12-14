@@ -267,3 +267,9 @@ test('communication coaching stays within the time cap and preserves assessment 
  assert.equal(w.days.filter(d=>d.communicationCoach?.reading).length,3);}
  assert.match(html,/function coachPreviousError/);assert.match(html,/function coachSpeak/);assert.match(html,/function coachWriting/);assert.match(teacher,/coacherror/);
 });
+
+
+test('Weeks 6–7 provide layered beginner-friendly grammar explanations',()=>{
+ for(const week of [6,7]){const w=JSON.parse(read('weeks/week'+week+'.json'));for(const d of w.days.filter(d=>d.lessonType!=='assessment')){const n=d.teachingNotes;assert.ok(n.goal&&n.takeaway);assert.ok(n.core.length>=3);assert.ok(n.core.some(s=>/mistake/i.test(s.title)));assert.ok(n.reference.length&&n.referenceTables.length&&n.checks.length);for(const t of [...n.tables,...n.referenceTables]){assert.ok(t.headers.length);assert.ok(t.rows.every(r=>r.length===t.headers.length));}for(const c of n.checks)assert.ok(c.prompt&&c.answer&&c.why);assert.equal(d.requiredPath.reduce((a,p)=>a+p.minutes,0),30);}}
+ assert.match(html,/function teachingNotes\(d\)/);assert.match(html,/Reveal after answering aloud/);assert.match(html,/Extra explanation and reference tables/);
+});

@@ -12,7 +12,7 @@
       "title": "Le passé composé — comprendre et raconter",
       "focus": "Tell a friend about yesterday and today; ask one question.",
       "yesterday": "Spaced review due: 35, 33, 29, 22, 6. Review actual skills or errors from assessment dates.",
-      "explanation": "Before progressing: retrieve five familiar present-tense sentences without notes. If this is difficult, repair the present before using new tenses.\n\nFormation: subject + present avoir/être + past participle. Most verbs take avoir: j’ai, tu as, il a, nous avons, vous avez, ils ont. Regular patterns parler → parlé, finir → fini, attendre → attendu; not all -ir/-re verbs follow these patterns.\n\nSelected intransitive verbs aller, arriver, venir, partir take être: je suis, tu es, il est, nous sommes, vous êtes, ils sont. Agree with subject: elle est arrivée, elles sont parties. With avoir and following object, no agreement: elle a fini son travail. Advanced agreement and reflexive past forms later.\n\nIrregular reference: fait, pris, vu, lu, eu, été, compris, dit, mis, écrit, bu, reçu, appris. Learn progressively; do not memorize today.\n\nQuestion: Est-ce que tu as travaillé ? Negative: Je n’ai pas travaillé. Je n’ai jamais travaillé ici. Compare Je travaille le lundi (habit) and J’ai travaillé lundi (event).",
+      "explanation": "Talk about a completed event: what you did, where you went and when.\n\n1. What is the passé composé?\nUse it to tell someone what happened or what you did. It is made of two verb parts.\nJe travaille le lundi. — I work on Mondays (habit).\nJ’ai travaillé lundi. — I worked on Monday (completed event).\n\n2. Build it in three steps\nSubject + auxiliary in the present + past participle.\nAn auxiliary is a helping verb (avoir or être). A past participle is the form that expresses the past action: travaillé, fini, pris.\nChoose the subject → choose the helping verb → add the participle. Example: nous + avons + fini = Nous avons fini.\n\n3. Which helping verb?\nMost verbs use avoir: J’ai mangé. — I ate.\nLearn four common être verbs as a group: aller, arriver, venir, partir. Elle est arrivée. — She arrived.\nWith these être verbs, the participle agrees with the subject: elle est arrivée, ils sont arrivés, elles sont arrivées. With avoir and a following object: Elle a fini son travail (fini stays unchanged).\n\n4. Questions and negatives\nQuestion: Est-ce que + subject + auxiliary + participle ? Est-ce que tu as travaillé ? — Did you work?\nNegative: subject + ne/n’ + auxiliary + pas + participle. Je n’ai pas travaillé. — I did not work.\n\nCommon mistakes — understand why\n✗ Je suis travaillé. → J’ai travaillé.\nTravailler takes avoir, not être.\n✗ Elle est allé. → Elle est allée.\nAdd -e with a feminine singular subject in this être construction.\n✗ Je n’ai travaillé pas. → Je n’ai pas travaillé.\nPlace pas immediately after the helping verb.\n\nChoose the auxiliary first. Then add the past participle. Put pas around the auxiliary, not around the whole verb.",
       "verbs": [
         {
           "fr": "avoir",
@@ -313,7 +313,7 @@
         {
           "minutes": 11,
           "activity": "Grammar and expressions",
-          "selection": "Read core notes and two useful chunks; say one original example. Reference details optional."
+          "selection": "Study the core explanation, sentence formula and comparison table. Say one example, then try a quick check. Review the two useful expressions; expanded reference tables are optional."
         },
         {
           "minutes": 5,
@@ -333,41 +333,45 @@
       ],
       "noteSections": [
         {
-          "title": "1. Core rules",
+          "title": "1. What is the passé composé?",
           "items": [
-            "Before progressing: retrieve five familiar present-tense sentences without notes. If this is difficult, repair the present before using new tenses."
+            "Use it to tell someone what happened or what you did. It is made of two verb parts.",
+            "Je travaille le lundi. — I work on Mondays (habit).",
+            "J’ai travaillé lundi. — I worked on Monday (completed event)."
           ]
         },
         {
-          "title": "2. Usage and contrast",
+          "title": "2. Build it in three steps",
           "items": [
-            "Formation: subject + present avoir/être + past participle. Most verbs take avoir: j’ai, tu as, il a, nous avons, vous avez, ils ont. Regular patterns parler → parlé, finir → fini, attendre → attendu; not all -ir/-re verbs follow these patterns."
+            "Subject + auxiliary in the present + past participle.",
+            "An auxiliary is a helping verb (avoir or être). A past participle is the form that expresses the past action: travaillé, fini, pris.",
+            "Choose the subject → choose the helping verb → add the participle. Example: nous + avons + fini = Nous avons fini."
           ]
         },
         {
-          "title": "3. Examples and recall",
+          "title": "3. Which helping verb?",
           "items": [
-            "Selected intransitive verbs aller, arriver, venir, partir take être: je suis, tu es, il est, nous sommes, vous êtes, ils sont. Agree with subject: elle est arrivée, elles sont parties. With avoir and following object, no agreement: elle a fini son travail. Advanced agreement and reflexive past forms later."
+            "Most verbs use avoir: J’ai mangé. — I ate.",
+            "Learn four common être verbs as a group: aller, arriver, venir, partir. Elle est arrivée. — She arrived.",
+            "With these être verbs, the participle agrees with the subject: elle est arrivée, ils sont arrivés, elles sont arrivées. With avoir and a following object: Elle a fini son travail (fini stays unchanged)."
           ]
         },
         {
-          "title": "4. Examples and recall",
+          "title": "4. Questions and negatives",
           "items": [
-            "Irregular reference: fait, pris, vu, lu, eu, été, compris, dit, mis, écrit, bu, reçu, appris. Learn progressively; do not memorize today."
+            "Question: Est-ce que + subject + auxiliary + participle ? Est-ce que tu as travaillé ? — Did you work?",
+            "Negative: subject + ne/n’ + auxiliary + pas + participle. Je n’ai pas travaillé. — I did not work."
           ]
         },
         {
-          "title": "5. Examples and recall",
+          "title": "Common mistakes — understand why",
           "items": [
-            "Question: Est-ce que tu as travaillé ? Negative: Je n’ai pas travaillé. Je n’ai jamais travaillé ici. Compare Je travaille le lundi (habit) and J’ai travaillé lundi (event)."
-          ]
-        },
-        {
-          "title": "Common mistakes",
-          "items": [
-            "✗ Je suis travaillé → J’ai travaillé.",
-            "✗ Elle est allé → Elle est allée.",
-            "✗ Je n’ai travaillé pas → Je n’ai pas travaillé."
+            "✗ Je suis travaillé. → J’ai travaillé.",
+            "Travailler takes avoir, not être.",
+            "✗ Elle est allé. → Elle est allée.",
+            "Add -e with a feminine singular subject in this être construction.",
+            "✗ Je n’ai travaillé pas. → Je n’ai pas travaillé.",
+            "Place pas immediately after the helping verb."
           ]
         }
       ],
@@ -449,6 +453,178 @@
         "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
         "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
         "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      },
+      "teachingNotes": {
+        "goal": "Talk about a completed event: what you did, where you went and when.",
+        "core": [
+          {
+            "title": "1. What is the passé composé?",
+            "items": [
+              "Use it to tell someone what happened or what you did. It is made of two verb parts.",
+              "Je travaille le lundi. — I work on Mondays (habit).",
+              "J’ai travaillé lundi. — I worked on Monday (completed event)."
+            ]
+          },
+          {
+            "title": "2. Build it in three steps",
+            "items": [
+              "Subject + auxiliary in the present + past participle.",
+              "An auxiliary is a helping verb (avoir or être). A past participle is the form that expresses the past action: travaillé, fini, pris.",
+              "Choose the subject → choose the helping verb → add the participle. Example: nous + avons + fini = Nous avons fini."
+            ]
+          },
+          {
+            "title": "3. Which helping verb?",
+            "items": [
+              "Most verbs use avoir: J’ai mangé. — I ate.",
+              "Learn four common être verbs as a group: aller, arriver, venir, partir. Elle est arrivée. — She arrived.",
+              "With these être verbs, the participle agrees with the subject: elle est arrivée, ils sont arrivés, elles sont arrivées. With avoir and a following object: Elle a fini son travail (fini stays unchanged)."
+            ]
+          },
+          {
+            "title": "4. Questions and negatives",
+            "items": [
+              "Question: Est-ce que + subject + auxiliary + participle ? Est-ce que tu as travaillé ? — Did you work?",
+              "Negative: subject + ne/n’ + auxiliary + pas + participle. Je n’ai pas travaillé. — I did not work."
+            ]
+          },
+          {
+            "title": "Common mistakes — understand why",
+            "items": [
+              "✗ Je suis travaillé. → J’ai travaillé.",
+              "Travailler takes avoir, not être.",
+              "✗ Elle est allé. → Elle est allée.",
+              "Add -e with a feminine singular subject in this être construction.",
+              "✗ Je n’ai travaillé pas. → Je n’ai pas travaillé.",
+              "Place pas immediately after the helping verb."
+            ]
+          }
+        ],
+        "tables": [
+          {
+            "title": "Regular participle patterns",
+            "headers": [
+              "Infinitive",
+              "Participle",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "parler",
+                "parlé",
+                "spoken"
+              ],
+              [
+                "finir",
+                "fini",
+                "finished"
+              ],
+              [
+                "attendre",
+                "attendu",
+                "waited"
+              ]
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "title": "Reference — irregular participles (learn gradually)",
+            "items": [
+              "faire → fait; prendre → pris; voir → vu; comprendre → compris; avoir → eu; être → été; lire → lu; écrire → écrit; recevoir → reçu; boire → bu; dire → dit; mettre → mis; apprendre → appris.",
+              "These patterns do not cover every -ir or -re verb. Learn each irregular participle with a useful sentence.",
+              "Reflexive past forms and agreement with a preceding direct object will be taught later."
+            ]
+          }
+        ],
+        "referenceTables": [
+          {
+            "title": "Avoir — travailler in the passé composé",
+            "headers": [
+              "Subject",
+              "French",
+              "English"
+            ],
+            "rows": [
+              [
+                "je",
+                "j’ai travaillé",
+                "I worked"
+              ],
+              [
+                "tu",
+                "tu as travaillé",
+                "you worked"
+              ],
+              [
+                "il/elle/on",
+                "il/elle/on a travaillé",
+                "he/she/one worked"
+              ],
+              [
+                "nous",
+                "nous avons travaillé",
+                "we worked"
+              ],
+              [
+                "vous",
+                "vous avez travaillé",
+                "you worked"
+              ],
+              [
+                "ils/elles",
+                "ils/elles ont travaillé",
+                "they worked"
+              ]
+            ]
+          },
+          {
+            "title": "Être — arriver in the passé composé",
+            "headers": [
+              "Subject",
+              "French"
+            ],
+            "rows": [
+              [
+                "je",
+                "je suis arrivé(e)"
+              ],
+              [
+                "tu",
+                "tu es arrivé(e)"
+              ],
+              [
+                "il/elle",
+                "il est arrivé / elle est arrivée"
+              ],
+              [
+                "nous",
+                "nous sommes arrivé(e)s"
+              ],
+              [
+                "vous",
+                "vous êtes arrivé(e)(s)"
+              ],
+              [
+                "ils/elles",
+                "ils sont arrivés / elles sont arrivées"
+              ]
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "prompt": "Say: We finished our work yesterday.",
+            "answer": "Nous avons fini notre travail hier.",
+            "why": "Use avoir + fini."
+          },
+          {
+            "prompt": "Which is correct for a woman: elle est arrivé or elle est arrivée?",
+            "answer": "Elle est arrivée.",
+            "why": "The participle agrees with the subject with this être verb."
+          }
+        ],
+        "takeaway": "Choose the auxiliary first. Then add the past participle. Put pas around the auxiliary, not around the whole verb."
       }
     },
     {
@@ -459,7 +635,7 @@
       "title": "Travailler et finir — une journée passée",
       "focus": "Tell a colleague what you did yesterday; ask when they finished.",
       "yesterday": "Spaced review due: 36, 34, 30, 23, 7. Review actual skills or errors from assessment dates.",
-      "explanation": "Regular -ER → -é, finir-type -IR → -i, attendre-type -RE → -u. Use avoir in these examples. Yesterday: hier, hier soir, la semaine dernière.\n\nNegation surrounds auxiliary: Je n’ai pas fini. A negative indefinite object normally uses de/d’: Je n’ai pas acheté de livre.\n\nExpand with time/place: J’ai travaillé → J’ai travaillé hier matin au restaurant. Present recall: nous travaillons, nous finissons.",
+      "explanation": "Explain a finished workday with time, place and a negative.\n\n1. Regular verbs in the past\nKeep the helping verb avoir; change only the participle: travailler → travaillé; finir → fini; attendre → attendu.\nJe finis à midi. — I finish at noon. J’ai fini à midi. — I finished at noon.\n\n2. Make a negative\nJe n’ai pas fini. — I did not finish. Use n’ before ai.\nJe n’ai pas acheté de livre. — I did not buy a book. In this ordinary negative, un becomes de.\n\nCommon mistake\n✗ Nous avons finir. → Nous avons fini.\nAfter avoir in the passé composé, use the participle fini, not the infinitive finir.\n\nAvoir changes with the subject; travaillé and fini stay the same in these examples.",
       "verbs": [
         {
           "fr": "travailler",
@@ -800,7 +976,7 @@
         {
           "minutes": 4,
           "activity": "New learning and useful expressions",
-          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
+          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
         },
         {
           "minutes": 4,
@@ -825,21 +1001,24 @@
       ],
       "noteSections": [
         {
-          "title": "1. Core rules",
+          "title": "1. Regular verbs in the past",
           "items": [
-            "Regular -ER → -é, finir-type -IR → -i, attendre-type -RE → -u. Use avoir in these examples. Yesterday: hier, hier soir, la semaine dernière."
+            "Keep the helping verb avoir; change only the participle: travailler → travaillé; finir → fini; attendre → attendu.",
+            "Je finis à midi. — I finish at noon. J’ai fini à midi. — I finished at noon."
           ]
         },
         {
-          "title": "2. Usage and contrast",
+          "title": "2. Make a negative",
           "items": [
-            "Negation surrounds auxiliary: Je n’ai pas fini. A negative indefinite object normally uses de/d’: Je n’ai pas acheté de livre."
+            "Je n’ai pas fini. — I did not finish. Use n’ before ai.",
+            "Je n’ai pas acheté de livre. — I did not buy a book. In this ordinary negative, un becomes de."
           ]
         },
         {
-          "title": "3. Examples and recall",
+          "title": "Common mistake",
           "items": [
-            "Expand with time/place: J’ai travaillé → J’ai travaillé hier matin au restaurant. Present recall: nous travaillons, nous finissons."
+            "✗ Nous avons finir. → Nous avons fini.",
+            "After avoir in the passé composé, use the participle fini, not the infinitive finir."
           ]
         }
       ],
@@ -925,6 +1104,93 @@
         "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
         "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
         "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      },
+      "teachingNotes": {
+        "goal": "Explain a finished workday with time, place and a negative.",
+        "core": [
+          {
+            "title": "1. Regular verbs in the past",
+            "items": [
+              "Keep the helping verb avoir; change only the participle: travailler → travaillé; finir → fini; attendre → attendu.",
+              "Je finis à midi. — I finish at noon. J’ai fini à midi. — I finished at noon."
+            ]
+          },
+          {
+            "title": "2. Make a negative",
+            "items": [
+              "Je n’ai pas fini. — I did not finish. Use n’ before ai.",
+              "Je n’ai pas acheté de livre. — I did not buy a book. In this ordinary negative, un becomes de."
+            ]
+          },
+          {
+            "title": "Common mistake",
+            "items": [
+              "✗ Nous avons finir. → Nous avons fini.",
+              "After avoir in the passé composé, use the participle fini, not the infinitive finir."
+            ]
+          }
+        ],
+        "tables": [],
+        "reference": [
+          {
+            "title": "Reference — expand an idea",
+            "items": [
+              "J’ai travaillé. → J’ai travaillé hier matin. → J’ai travaillé hier matin au restaurant.",
+              "Useful time markers: hier (yesterday), hier soir (last night), la semaine dernière (last week).",
+              "The regular patterns are -er → -é, finir-type -ir → -i, attendre-type -re → -u. Irregular verbs have their own forms."
+            ]
+          }
+        ],
+        "referenceTables": [
+          {
+            "title": "Past forms — today’s two verbs",
+            "headers": [
+              "Subject",
+              "Travailler",
+              "Finir"
+            ],
+            "rows": [
+              [
+                "je",
+                "j’ai travaillé",
+                "j’ai fini"
+              ],
+              [
+                "tu",
+                "tu as travaillé",
+                "tu as fini"
+              ],
+              [
+                "il/elle/on",
+                "a travaillé",
+                "a fini"
+              ],
+              [
+                "nous",
+                "avons travaillé",
+                "avons fini"
+              ],
+              [
+                "vous",
+                "avez travaillé",
+                "avez fini"
+              ],
+              [
+                "ils/elles",
+                "ont travaillé",
+                "ont fini"
+              ]
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "prompt": "Say: She did not finish yesterday.",
+            "answer": "Elle n’a pas fini hier.",
+            "why": "Ne…pas surrounds a."
+          }
+        ],
+        "takeaway": "Avoir changes with the subject; travaillé and fini stay the same in these examples."
       }
     },
     {
@@ -935,7 +1201,7 @@
       "title": "Faire et prendre — expliquer ses activités",
       "focus": "Explain a simple health problem to a clinic receptionist.",
       "yesterday": "Spaced review due: 37, 35, 31, 24, 8. Review actual skills or errors from assessment dates.",
-      "explanation": "Faire → fait; prendre → pris; comprendre → compris. Avoir → eu; être → été. Recall nous faisons, nous prenons.\n\nNe…jamais: Je ne prends jamais le bus; Je n’ai jamais pris le train. Unspecified amounts: du café, de la soupe, de l’eau; ordinary negation: Je ne bois jamais de café.\n\nHealth chunks: avoir mal à la tête, avoir mal au dos, prendre un médicament.",
+      "explanation": "Explain what you did and what you took; discuss a health problem.\n\n1. Two irregular participles\nFaire → fait; prendre → pris. Do not try to apply the regular endings.\nJ’ai fait mes devoirs. — I did my homework. J’ai pris le bus. — I took the bus.\n\n2. Say never and talk about health\nJe ne prends jamais le bus. — I never take the bus. Je n’ai jamais pris le train. — I have never taken the train.\nJ’ai mal au dos. — My back hurts. J’ai pris un médicament. — I took some medication.\n\nCommon mistake\n✗ J’ai prend le bus. → J’ai pris le bus.\nPris is the past participle; prends/prend are present forms.\n\nRetrieve fait and pris as complete chunks: j’ai fait, j’ai pris.",
       "verbs": [
         {
           "fr": "faire",
@@ -1276,7 +1542,7 @@
         {
           "minutes": 4,
           "activity": "New learning and useful expressions",
-          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
+          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
         },
         {
           "minutes": 4,
@@ -1301,21 +1567,24 @@
       ],
       "noteSections": [
         {
-          "title": "1. Core rules",
+          "title": "1. Two irregular participles",
           "items": [
-            "Faire → fait; prendre → pris; comprendre → compris. Avoir → eu; être → été. Recall nous faisons, nous prenons."
+            "Faire → fait; prendre → pris. Do not try to apply the regular endings.",
+            "J’ai fait mes devoirs. — I did my homework. J’ai pris le bus. — I took the bus."
           ]
         },
         {
-          "title": "2. Usage and contrast",
+          "title": "2. Say never and talk about health",
           "items": [
-            "Ne…jamais: Je ne prends jamais le bus; Je n’ai jamais pris le train. Unspecified amounts: du café, de la soupe, de l’eau; ordinary negation: Je ne bois jamais de café."
+            "Je ne prends jamais le bus. — I never take the bus. Je n’ai jamais pris le train. — I have never taken the train.",
+            "J’ai mal au dos. — My back hurts. J’ai pris un médicament. — I took some medication."
           ]
         },
         {
-          "title": "3. Examples and recall",
+          "title": "Common mistake",
           "items": [
-            "Health chunks: avoir mal à la tête, avoir mal au dos, prendre un médicament."
+            "✗ J’ai prend le bus. → J’ai pris le bus.",
+            "Pris is the past participle; prends/prend are present forms."
           ]
         }
       ],
@@ -1397,6 +1666,93 @@
         "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
         "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
         "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      },
+      "teachingNotes": {
+        "goal": "Explain what you did and what you took; discuss a health problem.",
+        "core": [
+          {
+            "title": "1. Two irregular participles",
+            "items": [
+              "Faire → fait; prendre → pris. Do not try to apply the regular endings.",
+              "J’ai fait mes devoirs. — I did my homework. J’ai pris le bus. — I took the bus."
+            ]
+          },
+          {
+            "title": "2. Say never and talk about health",
+            "items": [
+              "Je ne prends jamais le bus. — I never take the bus. Je n’ai jamais pris le train. — I have never taken the train.",
+              "J’ai mal au dos. — My back hurts. J’ai pris un médicament. — I took some medication."
+            ]
+          },
+          {
+            "title": "Common mistake",
+            "items": [
+              "✗ J’ai prend le bus. → J’ai pris le bus.",
+              "Pris is the past participle; prends/prend are present forms."
+            ]
+          }
+        ],
+        "tables": [],
+        "reference": [
+          {
+            "title": "Reference — useful irregular forms and articles",
+            "items": [
+              "comprendre → compris; avoir → eu; être → été. J’ai eu mal à la tête. — I had a headache.",
+              "For unspecified amounts: du café, de la soupe, de l’eau. In an ordinary negative: Je ne bois jamais de café.",
+              "Avoir mal à + body part: à la tête, au dos (à + le = au), aux jambes (à + les = aux)."
+            ]
+          }
+        ],
+        "referenceTables": [
+          {
+            "title": "Past forms",
+            "headers": [
+              "Subject",
+              "Faire",
+              "Prendre"
+            ],
+            "rows": [
+              [
+                "je",
+                "j’ai fait",
+                "j’ai pris"
+              ],
+              [
+                "tu",
+                "tu as fait",
+                "tu as pris"
+              ],
+              [
+                "il/elle/on",
+                "a fait",
+                "a pris"
+              ],
+              [
+                "nous",
+                "avons fait",
+                "avons pris"
+              ],
+              [
+                "vous",
+                "avez fait",
+                "avez pris"
+              ],
+              [
+                "ils/elles",
+                "ont fait",
+                "ont pris"
+              ]
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "prompt": "Say: We have never taken the train.",
+            "answer": "Nous n’avons jamais pris le train.",
+            "why": "Jamais follows the auxiliary avons."
+          }
+        ],
+        "takeaway": "Retrieve fait and pris as complete chunks: j’ai fait, j’ai pris."
       }
     },
     {
@@ -1407,7 +1763,7 @@
       "title": "Aller et arriver — raconter un déplacement",
       "focus": "Describe an outing; ask where and when a friend arrived.",
       "yesterday": "Spaced review due: 38, 36, 32, 25, 9. Review actual skills or errors from assessment dates.",
-      "explanation": "Aller → allé, arriver → arrivé with être. Elle est allée; elles sont arrivées. Je suis arrivé (man), arrivée (woman). Nous sommes arrivés (mixed group), arrivées (all women). Not all movement verbs take être.\n\nNe…plus means no longer: Je ne travaille plus ici. Use present for an ongoing cessation. Compound: Je n’ai plus travaillé ici après juin (no further work after June).\n\nRecall à/au/à la/aux and de/du/de la/des; nous allons, nous arrivons.",
+      "explanation": "Say where you went, when you arrived and what you no longer do.\n\n1. Use être for these two verbs\nAller → allé; arriver → arrivé. Je suis allé au parc. — I went to the park (male speaker).\nElle est arrivée à neuf heures. — She arrived at nine. With a female subject add -e; with plural add -s (or -es for feminine plural).\n\n2. No longer — ne…plus\nJe travaille ici. — I work here. Je ne travaille plus ici. — I no longer work here.\nKeep plus after the present verb. In a compound form: Je n’ai plus travaillé ici après juin. — I did not work here anymore after June.\n\nCommon mistakes\n✗ J’ai allé au parc. → Je suis allé au parc.\n✗ Elles sont arrivé. → Elles sont arrivées.\n\nAller and arriver use être here. Check the subject’s gender and number before writing the participle.",
       "verbs": [
         {
           "fr": "aller",
@@ -1758,7 +2114,7 @@
         {
           "minutes": 4,
           "activity": "New learning and useful expressions",
-          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
+          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
         },
         {
           "minutes": 4,
@@ -1783,21 +2139,24 @@
       ],
       "noteSections": [
         {
-          "title": "1. Core rules",
+          "title": "1. Use être for these two verbs",
           "items": [
-            "Aller → allé, arriver → arrivé with être. Elle est allée; elles sont arrivées. Je suis arrivé (man), arrivée (woman). Nous sommes arrivés (mixed group), arrivées (all women). Not all movement verbs take être."
+            "Aller → allé; arriver → arrivé. Je suis allé au parc. — I went to the park (male speaker).",
+            "Elle est arrivée à neuf heures. — She arrived at nine. With a female subject add -e; with plural add -s (or -es for feminine plural)."
           ]
         },
         {
-          "title": "2. Usage and contrast",
+          "title": "2. No longer — ne…plus",
           "items": [
-            "Ne…plus means no longer: Je ne travaille plus ici. Use present for an ongoing cessation. Compound: Je n’ai plus travaillé ici après juin (no further work after June)."
+            "Je travaille ici. — I work here. Je ne travaille plus ici. — I no longer work here.",
+            "Keep plus after the present verb. In a compound form: Je n’ai plus travaillé ici après juin. — I did not work here anymore after June."
           ]
         },
         {
-          "title": "3. Examples and recall",
+          "title": "Common mistakes",
           "items": [
-            "Recall à/au/à la/aux and de/du/de la/des; nous allons, nous arrivons."
+            "✗ J’ai allé au parc. → Je suis allé au parc.",
+            "✗ Elles sont arrivé. → Elles sont arrivées."
           ]
         }
       ],
@@ -1883,6 +2242,93 @@
         "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
         "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
         "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      },
+      "teachingNotes": {
+        "goal": "Say where you went, when you arrived and what you no longer do.",
+        "core": [
+          {
+            "title": "1. Use être for these two verbs",
+            "items": [
+              "Aller → allé; arriver → arrivé. Je suis allé au parc. — I went to the park (male speaker).",
+              "Elle est arrivée à neuf heures. — She arrived at nine. With a female subject add -e; with plural add -s (or -es for feminine plural)."
+            ]
+          },
+          {
+            "title": "2. No longer — ne…plus",
+            "items": [
+              "Je travaille ici. — I work here. Je ne travaille plus ici. — I no longer work here.",
+              "Keep plus after the present verb. In a compound form: Je n’ai plus travaillé ici après juin. — I did not work here anymore after June."
+            ]
+          },
+          {
+            "title": "Common mistakes",
+            "items": [
+              "✗ J’ai allé au parc. → Je suis allé au parc.",
+              "✗ Elles sont arrivé. → Elles sont arrivées."
+            ]
+          }
+        ],
+        "tables": [],
+        "reference": [
+          {
+            "title": "Reference — destinations and agreement",
+            "items": [
+              "à + le = au; à + les = aux. Je vais au parc / à la gare / à l’école / aux toilettes.",
+              "Not all verbs describing movement take être: J’ai marché, j’ai voyagé. Learn auxiliary choice by verb and use.",
+              "Je suis arrivé(e) → nous sommes arrivé(e)s; vous can refer to one or several people, so agreement depends on who vous refers to."
+            ]
+          }
+        ],
+        "referenceTables": [
+          {
+            "title": "Past forms (gender/number as appropriate)",
+            "headers": [
+              "Subject",
+              "Aller",
+              "Arriver"
+            ],
+            "rows": [
+              [
+                "je",
+                "je suis allé(e)",
+                "je suis arrivé(e)"
+              ],
+              [
+                "tu",
+                "tu es allé(e)",
+                "tu es arrivé(e)"
+              ],
+              [
+                "il/elle",
+                "il est allé / elle est allée",
+                "il est arrivé / elle est arrivée"
+              ],
+              [
+                "nous",
+                "sommes allé(e)s",
+                "sommes arrivé(e)s"
+              ],
+              [
+                "vous",
+                "êtes allé(e)(s)",
+                "êtes arrivé(e)(s)"
+              ],
+              [
+                "ils/elles",
+                "sont allés / allées",
+                "sont arrivés / arrivées"
+              ]
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "prompt": "Say: They (women) went to the station.",
+            "answer": "Elles sont allées à la gare.",
+            "why": "Use être and feminine plural -ées."
+          }
+        ],
+        "takeaway": "Aller and arriver use être here. Check the subject’s gender and number before writing the participle."
       }
     },
     {
@@ -1893,7 +2339,7 @@
       "title": "Voir et appeler — expliquer un contact",
       "focus": "Call a clinic; explain why and ask if the doctor is available.",
       "yesterday": "Spaced review due: 39, 37, 33, 26, 10. Review actual skills or errors from assessment dates.",
-      "explanation": "Voir → vu; appeler → appelé. Appeler quelqu’un has no à. Qui est-ce que tu as appelé ? Use familiar question order. Present: nous voyons, nous appelons.\n\nNe…rien as object: Je ne vois rien; Je n’ai rien vu. In this compound construction rien precedes the participle.\n\nReview adjectives and auxiliary choice. Say the event, then give a reason.",
+      "explanation": "Explain who you called or saw and say that you saw or understood nothing.\n\n1. Voir and appeler\nVoir → vu; appeler → appelé. J’ai vu mon ami. — I saw my friend. J’ai appelé le médecin. — I called the doctor.\nAppeler quelqu’un takes the person directly, without à. Qui est-ce que tu as appelé ? — Who did you call?\n\n2. Nothing — ne…rien\nJe ne vois rien. — I see nothing. Je n’ai rien vu. — I saw nothing.\nWith these compound forms, rien goes after the auxiliary and before the participle.\n\nCommon mistakes\n✗ J’ai appelé au médecin. → J’ai appelé le médecin.\n✗ Je n’ai vu rien. → Je n’ai rien vu.\n\nSay the event with avoir + vu/appelé; give a reason using parce que.",
       "verbs": [
         {
           "fr": "voir",
@@ -2254,7 +2700,7 @@
         {
           "minutes": 4,
           "activity": "New learning and useful expressions",
-          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
+          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
         },
         {
           "minutes": 4,
@@ -2279,21 +2725,24 @@
       ],
       "noteSections": [
         {
-          "title": "1. Core rules",
+          "title": "1. Voir and appeler",
           "items": [
-            "Voir → vu; appeler → appelé. Appeler quelqu’un has no à. Qui est-ce que tu as appelé ? Use familiar question order. Present: nous voyons, nous appelons."
+            "Voir → vu; appeler → appelé. J’ai vu mon ami. — I saw my friend. J’ai appelé le médecin. — I called the doctor.",
+            "Appeler quelqu’un takes the person directly, without à. Qui est-ce que tu as appelé ? — Who did you call?"
           ]
         },
         {
-          "title": "2. Usage and contrast",
+          "title": "2. Nothing — ne…rien",
           "items": [
-            "Ne…rien as object: Je ne vois rien; Je n’ai rien vu. In this compound construction rien precedes the participle."
+            "Je ne vois rien. — I see nothing. Je n’ai rien vu. — I saw nothing.",
+            "With these compound forms, rien goes after the auxiliary and before the participle."
           ]
         },
         {
-          "title": "3. Examples and recall",
+          "title": "Common mistakes",
           "items": [
-            "Review adjectives and auxiliary choice. Say the event, then give a reason."
+            "✗ J’ai appelé au médecin. → J’ai appelé le médecin.",
+            "✗ Je n’ai vu rien. → Je n’ai rien vu."
           ]
         }
       ],
@@ -2376,6 +2825,93 @@
         "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
         "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
         "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      },
+      "teachingNotes": {
+        "goal": "Explain who you called or saw and say that you saw or understood nothing.",
+        "core": [
+          {
+            "title": "1. Voir and appeler",
+            "items": [
+              "Voir → vu; appeler → appelé. J’ai vu mon ami. — I saw my friend. J’ai appelé le médecin. — I called the doctor.",
+              "Appeler quelqu’un takes the person directly, without à. Qui est-ce que tu as appelé ? — Who did you call?"
+            ]
+          },
+          {
+            "title": "2. Nothing — ne…rien",
+            "items": [
+              "Je ne vois rien. — I see nothing. Je n’ai rien vu. — I saw nothing.",
+              "With these compound forms, rien goes after the auxiliary and before the participle."
+            ]
+          },
+          {
+            "title": "Common mistakes",
+            "items": [
+              "✗ J’ai appelé au médecin. → J’ai appelé le médecin.",
+              "✗ Je n’ai vu rien. → Je n’ai rien vu."
+            ]
+          }
+        ],
+        "tables": [],
+        "reference": [
+          {
+            "title": "Reference — explain a reason",
+            "items": [
+              "J’ai appelé le médecin parce que j’ai mal au dos. — I called the doctor because my back hurts.",
+              "Nous voyons / nous appelons in the present; nous avons vu / nous avons appelé in the past.",
+              "Quel/quelle agrees with the following noun: Quel médecin ? Quelle clinique ? Use present question examples for now; preceding-object agreement in the passé composé comes later."
+            ]
+          }
+        ],
+        "referenceTables": [
+          {
+            "title": "Past forms",
+            "headers": [
+              "Subject",
+              "Voir",
+              "Appeler"
+            ],
+            "rows": [
+              [
+                "je",
+                "j’ai vu",
+                "j’ai appelé"
+              ],
+              [
+                "tu",
+                "tu as vu",
+                "tu as appelé"
+              ],
+              [
+                "il/elle/on",
+                "a vu",
+                "a appelé"
+              ],
+              [
+                "nous",
+                "avons vu",
+                "avons appelé"
+              ],
+              [
+                "vous",
+                "avez vu",
+                "avez appelé"
+              ],
+              [
+                "ils/elles",
+                "ont vu",
+                "ont appelé"
+              ]
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "prompt": "Say: We understood nothing.",
+            "answer": "Nous n’avons rien compris.",
+            "why": "Rien before compris."
+          }
+        ],
+        "takeaway": "Say the event with avoir + vu/appelé; give a reason using parce que."
       }
     },
     {
@@ -2386,7 +2922,7 @@
       "title": "Venir et partir — raconter le week-end",
       "focus": "Tell a friend about your weekend; ask two questions and react.",
       "yesterday": "Spaced review due: 40, 38, 34, 27, 11. Review actual skills or errors from assessment dates.",
-      "explanation": "Venir → venu, partir → parti with être: ils sont venus; elle est partie. Present nous venons, nous partons.\n\nNe…personne: Je ne connais personne; Je n’ai vu personne. As object, personne follows participle, unlike rien. Pas/jamais/plus/rien precede the participle in examples taught.\n\nOrdinary negative article: Je n’ai pas de livre; definite article stays in Je n’aime pas le café. Mix all five negatives; d’abord, ensuite, enfin order events.",
+      "explanation": "Tell a short weekend story and use all five basic negatives.\n\n1. Venir and partir in the past\nVenir → venu; partir → parti. Ils sont venus samedi. — They came on Saturday. Elle est partie à midi. — She left at noon.\nThese intransitive uses take être. Agree with the subject as on Day 39.\n\n2. Nobody — ne…personne\nJe ne connais personne. — I know nobody. Je n’ai vu personne. — I saw nobody.\nUnlike rien, personne follows the participle in these direct-object constructions: Je n’ai rien vu / Je n’ai vu personne.\n\nCommon mistakes\n✗ Ils ont venus. → Ils sont venus.\n✗ Je n’ai personne vu. → Je n’ai vu personne.\n\nPlace pas, jamais, plus and rien before the participle in these examples; personne after it.",
       "verbs": [
         {
           "fr": "venir",
@@ -2757,7 +3293,7 @@
         {
           "minutes": 4,
           "activity": "New learning and useful expressions",
-          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
+          "selection": "Read the core rule and one example; try the quick check aloud. Recall the verbs and say one useful expression. Other examples, conjugation reference and extra notes are optional if time runs out."
         },
         {
           "minutes": 4,
@@ -2782,21 +3318,24 @@
       ],
       "noteSections": [
         {
-          "title": "1. Core rules",
+          "title": "1. Venir and partir in the past",
           "items": [
-            "Venir → venu, partir → parti with être: ils sont venus; elle est partie. Present nous venons, nous partons."
+            "Venir → venu; partir → parti. Ils sont venus samedi. — They came on Saturday. Elle est partie à midi. — She left at noon.",
+            "These intransitive uses take être. Agree with the subject as on Day 39."
           ]
         },
         {
-          "title": "2. Usage and contrast",
+          "title": "2. Nobody — ne…personne",
           "items": [
-            "Ne…personne: Je ne connais personne; Je n’ai vu personne. As object, personne follows participle, unlike rien. Pas/jamais/plus/rien precede the participle in examples taught."
+            "Je ne connais personne. — I know nobody. Je n’ai vu personne. — I saw nobody.",
+            "Unlike rien, personne follows the participle in these direct-object constructions: Je n’ai rien vu / Je n’ai vu personne."
           ]
         },
         {
-          "title": "3. Examples and recall",
+          "title": "Common mistakes",
           "items": [
-            "Ordinary negative article: Je n’ai pas de livre; definite article stays in Je n’aime pas le café. Mix all five negatives; d’abord, ensuite, enfin order events."
+            "✗ Ils ont venus. → Ils sont venus.",
+            "✗ Je n’ai personne vu. → Je n’ai vu personne."
           ]
         }
       ],
@@ -2882,6 +3421,127 @@
         "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
         "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
         "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      },
+      "teachingNotes": {
+        "goal": "Tell a short weekend story and use all five basic negatives.",
+        "core": [
+          {
+            "title": "1. Venir and partir in the past",
+            "items": [
+              "Venir → venu; partir → parti. Ils sont venus samedi. — They came on Saturday. Elle est partie à midi. — She left at noon.",
+              "These intransitive uses take être. Agree with the subject as on Day 39."
+            ]
+          },
+          {
+            "title": "2. Nobody — ne…personne",
+            "items": [
+              "Je ne connais personne. — I know nobody. Je n’ai vu personne. — I saw nobody.",
+              "Unlike rien, personne follows the participle in these direct-object constructions: Je n’ai rien vu / Je n’ai vu personne."
+            ]
+          },
+          {
+            "title": "Common mistakes",
+            "items": [
+              "✗ Ils ont venus. → Ils sont venus.",
+              "✗ Je n’ai personne vu. → Je n’ai vu personne."
+            ]
+          }
+        ],
+        "tables": [],
+        "reference": [
+          {
+            "title": "Reference — organize a story",
+            "items": [
+              "D’abord (first), ensuite (then), enfin (finally). D’abord, mes amis sont venus. Ensuite, nous avons mangé. Enfin, ils sont partis.",
+              "Ordinary negative article: Je n’ai pas de livre. Definite article stays: Je n’aime pas le café."
+            ]
+          }
+        ],
+        "referenceTables": [
+          {
+            "title": "All five negatives — compare placement",
+            "headers": [
+              "Meaning",
+              "Present",
+              "Passé composé"
+            ],
+            "rows": [
+              [
+                "not",
+                "Je ne travaille pas.",
+                "Je n’ai pas travaillé."
+              ],
+              [
+                "never",
+                "Je ne travaille jamais.",
+                "Je n’ai jamais travaillé."
+              ],
+              [
+                "no longer",
+                "Je ne travaille plus ici.",
+                "Je n’ai plus travaillé ici après juin."
+              ],
+              [
+                "nothing",
+                "Je ne vois rien.",
+                "Je n’ai rien vu."
+              ],
+              [
+                "nobody",
+                "Je ne vois personne.",
+                "Je n’ai vu personne."
+              ]
+            ]
+          },
+          {
+            "title": "Past forms (gender/number as appropriate)",
+            "headers": [
+              "Subject",
+              "Venir",
+              "Partir"
+            ],
+            "rows": [
+              [
+                "je",
+                "je suis venu(e)",
+                "je suis parti(e)"
+              ],
+              [
+                "tu",
+                "tu es venu(e)",
+                "tu es parti(e)"
+              ],
+              [
+                "il/elle",
+                "il est venu / elle est venue",
+                "il est parti / elle est partie"
+              ],
+              [
+                "nous",
+                "sommes venu(e)s",
+                "sommes parti(e)s"
+              ],
+              [
+                "vous",
+                "êtes venu(e)(s)",
+                "êtes parti(e)(s)"
+              ],
+              [
+                "ils/elles",
+                "sont venus / venues",
+                "sont partis / parties"
+              ]
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "prompt": "Say: She didn't see anybody.",
+            "answer": "Elle n’a vu personne.",
+            "why": "Personne follows vu."
+          }
+        ],
+        "takeaway": "Place pas, jamais, plus and rien before the participle in these examples; personne after it."
       }
     },
     {
