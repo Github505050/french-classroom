@@ -23,7 +23,20 @@
           "en": "to do/make"
         }
       ],
-      "vocab": [],
+      "vocab": [
+        [
+          "le billet",
+          "ticket"
+        ],
+        [
+          "la sortie",
+          "exit / outing"
+        ],
+        [
+          "le retard",
+          "delay / lateness"
+        ]
+      ],
       "conjugations": [
         {
           "name": "aller",
@@ -303,7 +316,24 @@
         ]
       ],
       "exit": [],
-      "adjectives": [],
+      "adjectives": [
+        {
+          "masculine": "libre",
+          "feminine": "libre",
+          "masculinePlural": "libres",
+          "femininePlural": "libres",
+          "meaning": "free / available",
+          "example": "Je suis libre le soir."
+        },
+        {
+          "masculine": "possible",
+          "feminine": "possible",
+          "masculinePlural": "possibles",
+          "femininePlural": "possibles",
+          "meaning": "possible",
+          "example": "La sortie est possible."
+        }
+      ],
       "connector": {
         "fr": "ensuite",
         "en": "then",
@@ -340,7 +370,7 @@
         {
           "minutes": 9,
           "activity": "Grammar and vocabulary",
-          "selection": "Study the core rules, one example and the quick understanding check. Reference tables optional."
+          "selection": "Review the two verbs, familiar vocabulary and adjectives, and connector first. Then study core grammar and try one quick check. Reference tables are optional."
         },
         {
           "minutes": 2,
@@ -1145,7 +1175,7 @@
         {
           "minutes": 4,
           "activity": "Grammar and vocabulary",
-          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+          "selection": "Recall the two verbs, vocabulary, adjectives and connector first. Read the core rule and try the quick check."
         },
         {
           "minutes": 2,
@@ -1880,7 +1910,7 @@
         {
           "minutes": 4,
           "activity": "Grammar and vocabulary",
-          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+          "selection": "Recall the two verbs, vocabulary, adjectives and connector first. Read the core rule and try the quick check."
         },
         {
           "minutes": 2,
@@ -2603,7 +2633,7 @@
         {
           "minutes": 4,
           "activity": "Grammar and vocabulary",
-          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+          "selection": "Recall the two verbs, vocabulary, adjectives and connector first. Read the core rule and try the quick check."
         },
         {
           "minutes": 2,
@@ -3322,7 +3352,7 @@
         {
           "minutes": 4,
           "activity": "Grammar and vocabulary",
-          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+          "selection": "Recall the two verbs, vocabulary, adjectives and connector first. Read the core rule and try the quick check."
         },
         {
           "minutes": 2,
@@ -4060,7 +4090,7 @@
         {
           "minutes": 4,
           "activity": "Grammar and vocabulary",
-          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+          "selection": "Recall the two verbs, vocabulary, adjectives and connector first. Read the core rule and try the quick check."
         },
         {
           "minutes": 2,

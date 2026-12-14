@@ -23,7 +23,20 @@
           "en": "to be"
         }
       ],
-      "vocab": [],
+      "vocab": [
+        [
+          "le rendez-vous",
+          "appointment"
+        ],
+        [
+          "la visite",
+          "visit"
+        ],
+        [
+          "le jus",
+          "juice"
+        ]
+      ],
       "conjugations": [
         {
           "name": "avoir",
@@ -293,7 +306,24 @@
         ]
       ],
       "exit": [],
-      "adjectives": [],
+      "adjectives": [
+        {
+          "masculine": "content",
+          "feminine": "contente",
+          "masculinePlural": "contents",
+          "femininePlural": "contentes",
+          "meaning": "happy / pleased",
+          "example": "Elle est contente."
+        },
+        {
+          "masculine": "ponctuel",
+          "feminine": "ponctuelle",
+          "masculinePlural": "ponctuels",
+          "femininePlural": "ponctuelles",
+          "meaning": "punctual",
+          "example": "Il est ponctuel."
+        }
+      ],
       "connector": {
         "fr": "d’abord",
         "en": "first",
@@ -330,7 +360,7 @@
         {
           "minutes": 9,
           "activity": "Grammar and vocabulary",
-          "selection": "Study the core rules, one example and the quick understanding check. Reference tables optional."
+          "selection": "Review the two verbs, familiar vocabulary and adjectives, and connector first. Then study core grammar and try one quick check. Reference tables are optional."
         },
         {
           "minutes": 2,
@@ -1124,7 +1154,7 @@
         {
           "minutes": 4,
           "activity": "Grammar and vocabulary",
-          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+          "selection": "Recall the two verbs, vocabulary, adjectives and connector first. Read the core rule and try the quick check."
         },
         {
           "minutes": 2,
@@ -1810,7 +1840,7 @@
         {
           "minutes": 4,
           "activity": "Grammar and vocabulary",
-          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+          "selection": "Recall the two verbs, vocabulary, adjectives and connector first. Read the core rule and try the quick check."
         },
         {
           "minutes": 2,
@@ -2502,7 +2532,7 @@
         {
           "minutes": 4,
           "activity": "Grammar and vocabulary",
-          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+          "selection": "Recall the two verbs, vocabulary, adjectives and connector first. Read the core rule and try the quick check."
         },
         {
           "minutes": 2,
@@ -3208,7 +3238,7 @@
         {
           "minutes": 4,
           "activity": "Grammar and vocabulary",
-          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+          "selection": "Recall the two verbs, vocabulary, adjectives and connector first. Read the core rule and try the quick check."
         },
         {
           "minutes": 2,
@@ -3921,7 +3951,7 @@
         {
           "minutes": 4,
           "activity": "Grammar and vocabulary",
-          "selection": "Read the core rule, recall both verbs, review vocabulary and one expression; try the quick check."
+          "selection": "Recall the two verbs, vocabulary, adjectives and connector first. Read the core rule and try the quick check."
         },
         {
           "minutes": 2,

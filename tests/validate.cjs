@@ -279,3 +279,10 @@ test('guided practice keeps five writing and five speaking questions, richer sto
  for(const week of [6,7]){const w=JSON.parse(read('weeks/week'+week+'.json'));for(const d of w.days.filter(d=>d.lessonType!=='assessment')){assert.equal(d.sentences.length,5);assert.equal(d.oral.length,5);assert.ok(d.sentences.slice(0,3).every(q=>q.prompt.startsWith('Translate: ')));assert.ok(d.sentences.slice(3).every(q=>q.assessment==='teacher'));assert.ok(d.oral.every(q=>q.length===2&&q[0]&&q[1]));assert.ok(d.listening.englishStory&&d.listening.transcript.split(/\s+/).length>=45);assert.equal(d.listening.questions.length,2);assert.equal(d.previousPracticeScore.max,d.recall.length+d.drills.length+d.archivedSentences.length+d.changes.length);assert.ok(d.sentencesRevision&&d.oralRevision&&d.listeningRevision);assert.equal(d.requiredPath.reduce((a,p)=>a+p.minutes,0),30);}}
  assert.match(html,/C\. Guided writing/);assert.match(html,/if\(d.practiceFormat\)return ''/);assert.match(teacher,/previousPracticeScore/);assert.match(teacher,/archivedSentences/);
 });
+
+
+test('upgraded lessons present verbs, vocabulary, adjectives and connector before grammar',()=>{
+ const line=html.split('\n').find(l=>l.trim().startsWith('if(d.teachingNotes)return \'<div class="daily-lesson-material">'));
+ assert.ok(line);assert.ok(line.indexOf('lesson-verbs')<line.indexOf('lesson-vocabulary'));assert.ok(line.indexOf('lesson-vocabulary')<line.indexOf('rdLanguage(d)'));assert.ok(line.indexOf('rdLanguage(d)')<line.indexOf('lesson-grammar'));
+ for(const n of [6,7])for(const d of JSON.parse(read('weeks/week'+n+'.json')).days.filter(d=>d.lessonType!=='assessment')){assert.equal(d.verbs.length,2);assert.ok(d.vocab.length>=3&&d.adjectives.length>=1&&d.connector.fr);assert.equal(d.requiredPath.reduce((s,p)=>s+p.minutes,0),30);}
+});
