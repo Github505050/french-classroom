@@ -326,28 +326,28 @@
       "requiredPath": [
         {
           "minutes": 4,
-          "activity": "Recall",
-          "selection": "A1–A3 aloud; correct one actual error."
+          "activity": "Active recall",
+          "selection": "A1–A3 aloud. Retrieve the previous error without notes."
         },
         {
-          "minutes": 12,
-          "activity": "Grammar",
-          "selection": "Read core notes; explain main pattern aloud. Reference details optional."
-        },
-        {
-          "minutes": 5,
-          "activity": "Application",
-          "selection": "B1–B3 and one question/negative in D; check after attempt."
+          "minutes": 11,
+          "activity": "Grammar and expressions",
+          "selection": "Read core notes and two useful chunks; say one original example. Reference details optional."
         },
         {
           "minutes": 5,
-          "activity": "Speaking",
-          "selection": "E1–E2 and short role-play; correct and retry."
+          "activity": "Mixed grammar",
+          "selection": "B1–B3 orally, then today's flex challenge. Choose one D question and one negative if time."
+        },
+        {
+          "minutes": 6,
+          "activity": "Speaking and pronunciation",
+          "selection": "Three rapid questions, one conversation follow-up and a changed-detail retry. Listen and repeat one pronunciation example."
         },
         {
           "minutes": 4,
-          "activity": "Writing",
-          "selection": "Complete independent writing prompt."
+          "activity": "Writing and correction",
+          "selection": "Use the French-led writing prompt; check and rewrite one sentence. If correction is delayed, retrieve it next day."
         }
       ],
       "noteSections": [
@@ -422,9 +422,47 @@
         "instructions": "Speak French without a prepared script; ask, listen, react.",
         "assessment": "teacher"
       },
-      "extendedPath": "Optional: remaining A–D items, longer writing and repeated conversation; maximum 30 additional minutes.",
+      "extendedPath": "Optional: finish other numbered exercises, extend writing, repeat the conversation with different details, or listen to a short authentic French clip and identify one familiar expression. Stop after 30 extra minutes.",
       "changesRevision": "cumulative_qn_v2",
-      "scoreRevision": "cumulative_qn_v2"
+      "scoreRevision": "cumulative_qn_v2",
+      "communicationCoach": {
+        "chunks": [
+          {
+            "fr": "faire des projets",
+            "en": "make plans"
+          },
+          {
+            "fr": "être libre demain",
+            "en": "be free tomorrow"
+          }
+        ],
+        "repair": {
+          "fr": "Un instant, s’il vous plaît.",
+          "en": "One moment, please."
+        },
+        "pronunciation": {
+          "title": "Sentence rhythm",
+          "instruction": "Say the sentence in short meaning groups, without pausing after every word. Stress the final syllable of each group lightly.",
+          "examples": [
+            "Je vais travailler demain.",
+            "Hier, j’ai travaillé.",
+            "Aujourd’hui, je suis libre."
+          ]
+        },
+        "rapid": [
+          "Tu as travaillé hier ?",
+          "Tu travailles aujourd’hui ?",
+          "Qu’est-ce que tu vas faire demain ?"
+        ],
+        "flex": "One activity: yesterday, today and tomorrow; a negative future plan; ask about tomorrow.",
+        "writingPrompt": "Hier, aujourd’hui, demain : écris trois ou quatre phrases sur tes activités.",
+        "transfer": "Change tomorrow's activity; keep aller conjugated and the second verb in the infinitive.",
+        "reading": null,
+        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
+        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
+        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
+        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      }
     },
     {
       "day": 44,
@@ -818,37 +856,32 @@
         {
           "minutes": 4,
           "activity": "Active recall",
-          "selection": "A1–A3 aloud, including one actual error if available; alternate the remaining due items in other blocks."
-        },
-        {
-          "minutes": 5,
-          "activity": "Learning",
-          "selection": "Read notes, verbs, vocabulary, adjectives and connector; say one example per verb."
+          "selection": "A1–A2 aloud, one due item and one previous error. If no error is recorded, correct one sentence from yesterday."
         },
         {
           "minutes": 4,
-          "activity": "Sentence construction",
-          "selection": "B1, B4 (older grammar), C1 and C2 orally; write your expanded sentence."
+          "activity": "New learning and useful expressions",
+          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
         },
         {
           "minutes": 4,
-          "activity": "Questions and negatives",
-          "selection": "Say D1–D4 questions and D5–D6 negatives aloud without hints. Stop at 4 minutes; other items optional."
+          "activity": "Mixed grammar and sentence expansion",
+          "selection": "Say B1 and B4 plus one other tense or time-expression item; then complete the flex challenge orally (short responses). Expand one answer with time, place or reason."
+        },
+        {
+          "minutes": 8,
+          "activity": "Rapid retrieval and conversation",
+          "selection": "2 min: three rapid questions. 3 min: D1–D4 questions and D5–D6 negatives aloud; move on if stuck. 3 min: E1 or E2, one unexpected follow-up, one correction and changed-detail retry. Use today's repair expression when needed."
+        },
+        {
+          "minutes": 4,
+          "activity": "Independent writing and correction",
+          "selection": "Write for 3 min using the French-led prompt. Check and rewrite one sentence from memory for 1 min; if teacher feedback is later, retrieve it tomorrow."
         },
         {
           "minutes": 6,
-          "activity": "Speaking",
-          "selection": "One minute retrieval, three minutes E1–E2 and role-play, two minutes feedback and retry. Change one detail, no script."
-        },
-        {
-          "minutes": 4,
-          "activity": "Writing",
-          "selection": "Complete the independent writing prompt; quality over word count."
-        },
-        {
-          "minutes": 3,
-          "activity": "Listening / shadowing",
-          "selection": "Listen without transcript, answer one question, replay and shadow one sentence. Other questions optional."
+          "activity": "Listening, pronunciation and reading",
+          "selection": "3 min: listen once without text, answer one question, replay. 1 min: pronunciation/shadowing. 2 min: read the short notice and answer before revealing."
         }
       ],
       "noteSections": [
@@ -909,9 +942,51 @@
         "instructions": "Speak French without a prepared script; ask, listen, react.",
         "assessment": "teacher"
       },
-      "extendedPath": "Optional: remaining A–D items, longer writing and repeated conversation; maximum 30 additional minutes.",
+      "extendedPath": "Optional: finish other numbered exercises, extend writing, repeat the conversation with different details, or listen to a short authentic French clip and identify one familiar expression. Stop after 30 extra minutes.",
       "changesRevision": "cumulative_qn_v2",
-      "scoreRevision": "cumulative_qn_v2"
+      "scoreRevision": "cumulative_qn_v2",
+      "communicationCoach": {
+        "chunks": [
+          {
+            "fr": "faire une réservation",
+            "en": "make a reservation"
+          },
+          {
+            "fr": "avoir envie de sortir",
+            "en": "feel like going out"
+          }
+        ],
+        "repair": {
+          "fr": "Ça dépend.",
+          "en": "It depends."
+        },
+        "pronunciation": {
+          "title": "Je vais / j’ai",
+          "instruction": "Listen for the /v/ in vais; do not insert it in j’ai. Contrast meaning and sound.",
+          "examples": [
+            "je vais",
+            "j’ai",
+            "Je vais appeler. J’ai appelé."
+          ]
+        },
+        "rapid": [
+          "Tu es libre demain ?",
+          "Tu veux aller où ?",
+          "Qu’est-ce que tu as fait hier soir ?"
+        ],
+        "flex": "An outing: usual activity; last outing; next plan; a negative; ask about availability.",
+        "writingPrompt": "Invite un ami à une sortie. Include a time, a place and a reason in four short sentences.",
+        "transfer": "Rewrite one corrected invitation using a different time.",
+        "reading": {
+          "passage": "Salut ! Je vais au cinéma samedi à dix-huit heures. Tu es libre ? On peut manger après le film.",
+          "question": "À quelle heure est le cinéma ?",
+          "answer": "À dix-huit heures."
+        },
+        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
+        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
+        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
+        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      }
     },
     {
       "day": 45,
@@ -1315,37 +1390,32 @@
         {
           "minutes": 4,
           "activity": "Active recall",
-          "selection": "A1–A3 aloud, including one actual error if available; alternate the remaining due items in other blocks."
-        },
-        {
-          "minutes": 5,
-          "activity": "Learning",
-          "selection": "Read notes, verbs, vocabulary, adjectives and connector; say one example per verb."
+          "selection": "A1–A2 aloud, one due item and one previous error. If no error is recorded, correct one sentence from yesterday."
         },
         {
           "minutes": 4,
-          "activity": "Sentence construction",
-          "selection": "B1, B4 (older grammar), C1 and C2 orally; write your expanded sentence."
+          "activity": "New learning and useful expressions",
+          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
         },
         {
           "minutes": 4,
-          "activity": "Questions and negatives",
-          "selection": "Say D1–D5 questions and D6–D7 negatives aloud without hints. Stop at 4 minutes; other items optional."
+          "activity": "Mixed grammar and sentence expansion",
+          "selection": "Say B1 and B4 plus one other tense or time-expression item; then complete the flex challenge orally (short responses). Expand one answer with time, place or reason."
+        },
+        {
+          "minutes": 8,
+          "activity": "Rapid retrieval and conversation",
+          "selection": "2 min: three rapid questions. 3 min: D1–D5 questions and D6–D7 negatives aloud; move on if stuck. 3 min: E1 or E2, one unexpected follow-up, one correction and changed-detail retry. Use today's repair expression when needed."
+        },
+        {
+          "minutes": 4,
+          "activity": "Independent writing and correction",
+          "selection": "Write for 3 min using the French-led prompt. Check and rewrite one sentence from memory for 1 min; if teacher feedback is later, retrieve it tomorrow."
         },
         {
           "minutes": 6,
-          "activity": "Speaking",
-          "selection": "One minute retrieval, three minutes E1–E2 and role-play, two minutes feedback and retry. Change one detail, no script."
-        },
-        {
-          "minutes": 4,
-          "activity": "Writing",
-          "selection": "Complete the independent writing prompt; quality over word count."
-        },
-        {
-          "minutes": 3,
-          "activity": "Listening / shadowing",
-          "selection": "Listen without transcript, answer one question, replay and shadow one sentence. Other questions optional."
+          "activity": "Listening, pronunciation",
+          "selection": "4 min: listen without text, answer, replay and retell one idea. 2 min: listen to the pronunciation examples and shadow one sentence."
         }
       ],
       "noteSections": [
@@ -1406,9 +1476,47 @@
         "instructions": "Speak French without a prepared script; ask, listen, react.",
         "assessment": "teacher"
       },
-      "extendedPath": "Optional: remaining A–D items, longer writing and repeated conversation; maximum 30 additional minutes.",
+      "extendedPath": "Optional: finish other numbered exercises, extend writing, repeat the conversation with different details, or listen to a short authentic French clip and identify one familiar expression. Stop after 30 extra minutes.",
       "changesRevision": "cumulative_qn_v2",
-      "scoreRevision": "cumulative_qn_v2"
+      "scoreRevision": "cumulative_qn_v2",
+      "communicationCoach": {
+        "chunks": [
+          {
+            "fr": "payer le loyer",
+            "en": "pay the rent"
+          },
+          {
+            "fr": "habiter dans un quartier calme",
+            "en": "live in a quiet neighborhood"
+          }
+        ],
+        "repair": {
+          "fr": "C’est-à-dire ?",
+          "en": "What do you mean?"
+        },
+        "pronunciation": {
+          "title": "Nasal vowel /ɑ̃/",
+          "instruction": "In dans and pendant the vowel is nasal; do not pronounce a separate n. Contrast with the oral vowel in la.",
+          "examples": [
+            "dans",
+            "la",
+            "J’habite dans ce quartier."
+          ]
+        },
+        "rapid": [
+          "Tu habites où ?",
+          "Depuis quand habites-tu ici ?",
+          "Qu’est-ce que tu vas faire ce soir ?"
+        ],
+        "flex": "Housing: current home and duration; a completed activity at home yesterday; a plan for tomorrow; ask a neighbor how long they have lived here.",
+        "writingPrompt": "Décris ton logement et ton quartier. Say how long you have lived there and add a contrast.",
+        "transfer": "Change the starting point into a duration, keeping the present if the situation continues.",
+        "reading": null,
+        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
+        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
+        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
+        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      }
     },
     {
       "day": 46,
@@ -1812,37 +1920,32 @@
         {
           "minutes": 4,
           "activity": "Active recall",
-          "selection": "A1–A3 aloud, including one actual error if available; alternate the remaining due items in other blocks."
-        },
-        {
-          "minutes": 5,
-          "activity": "Learning",
-          "selection": "Read notes, verbs, vocabulary, adjectives and connector; say one example per verb."
+          "selection": "A1–A2 aloud, one due item and one previous error. If no error is recorded, correct one sentence from yesterday."
         },
         {
           "minutes": 4,
-          "activity": "Sentence construction",
-          "selection": "B1, B4 (older grammar), C1 and C2 orally; write your expanded sentence."
+          "activity": "New learning and useful expressions",
+          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
         },
         {
           "minutes": 4,
-          "activity": "Questions and negatives",
-          "selection": "Say D1–D5 questions and D6–D7 negatives aloud without hints. Stop at 4 minutes; other items optional."
+          "activity": "Mixed grammar and sentence expansion",
+          "selection": "Say B1 and B4 plus one other tense or time-expression item; then complete the flex challenge orally (short responses). Expand one answer with time, place or reason."
+        },
+        {
+          "minutes": 8,
+          "activity": "Rapid retrieval and conversation",
+          "selection": "2 min: three rapid questions. 3 min: D1–D5 questions and D6–D7 negatives aloud; move on if stuck. 3 min: E1 or E2, one unexpected follow-up, one correction and changed-detail retry. Use today's repair expression when needed."
+        },
+        {
+          "minutes": 4,
+          "activity": "Independent writing and correction",
+          "selection": "Write for 3 min using the French-led prompt. Check and rewrite one sentence from memory for 1 min; if teacher feedback is later, retrieve it tomorrow."
         },
         {
           "minutes": 6,
-          "activity": "Speaking",
-          "selection": "One minute retrieval, three minutes E1–E2 and role-play, two minutes feedback and retry. Change one detail, no script."
-        },
-        {
-          "minutes": 4,
-          "activity": "Writing",
-          "selection": "Complete the independent writing prompt; quality over word count."
-        },
-        {
-          "minutes": 3,
-          "activity": "Listening / shadowing",
-          "selection": "Listen without transcript, answer one question, replay and shadow one sentence. Other questions optional."
+          "activity": "Listening, pronunciation and reading",
+          "selection": "3 min: listen once without text, answer one question, replay. 1 min: pronunciation/shadowing. 2 min: read the short notice and answer before revealing."
         }
       ],
       "noteSections": [
@@ -1903,9 +2006,51 @@
         "instructions": "Speak French without a prepared script; ask, listen, react.",
         "assessment": "teacher"
       },
-      "extendedPath": "Optional: remaining A–D items, longer writing and repeated conversation; maximum 30 additional minutes.",
+      "extendedPath": "Optional: finish other numbered exercises, extend writing, repeat the conversation with different details, or listen to a short authentic French clip and identify one familiar expression. Stop after 30 extra minutes.",
       "changesRevision": "cumulative_qn_v2",
-      "scoreRevision": "cumulative_qn_v2"
+      "scoreRevision": "cumulative_qn_v2",
+      "communicationCoach": {
+        "chunks": [
+          {
+            "fr": "faire une formation",
+            "en": "take a training course"
+          },
+          {
+            "fr": "apprendre de nouveaux mots",
+            "en": "learn new words"
+          }
+        ],
+        "repair": {
+          "fr": "Par exemple…",
+          "en": "For example…"
+        },
+        "pronunciation": {
+          "title": "R in French",
+          "instruction": "Aim for a gentle French r, not a forced growl; intelligibility comes first.",
+          "examples": [
+            "restaurant",
+            "rendez-vous",
+            "Je prends le métro."
+          ]
+        },
+        "rapid": [
+          "Depuis quand apprends-tu le français ?",
+          "Combien de temps as-tu étudié hier ?",
+          "Tu vas étudier demain ?"
+        ],
+        "flex": "Study: ongoing duration; yesterday's completed duration; next study plan; ask about duration.",
+        "writingPrompt": "Parle de tes études. Include since when, how long you studied yesterday, and a future plan.",
+        "transfer": "Explain the difference between depuis and pendant using two new sentences.",
+        "reading": {
+          "passage": "Cours de français : lundi et mercredi, de dix-huit heures à dix-neuf heures. Chaque cours dure une heure.",
+          "question": "Combien de temps dure chaque cours ?",
+          "answer": "Une heure."
+        },
+        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
+        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
+        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
+        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      }
     },
     {
       "day": 47,
@@ -2299,37 +2444,32 @@
         {
           "minutes": 4,
           "activity": "Active recall",
-          "selection": "A1–A3 aloud, including one actual error if available; alternate the remaining due items in other blocks."
-        },
-        {
-          "minutes": 5,
-          "activity": "Learning",
-          "selection": "Read notes, verbs, vocabulary, adjectives and connector; say one example per verb."
+          "selection": "A1–A2 aloud, one due item and one previous error. If no error is recorded, correct one sentence from yesterday."
         },
         {
           "minutes": 4,
-          "activity": "Sentence construction",
-          "selection": "B1, B4 (older grammar), C1 and C2 orally; write your expanded sentence."
+          "activity": "New learning and useful expressions",
+          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
         },
         {
           "minutes": 4,
-          "activity": "Questions and negatives",
-          "selection": "Say D1–D4 questions and D5–D6 negatives aloud without hints. Stop at 4 minutes; other items optional."
+          "activity": "Mixed grammar and sentence expansion",
+          "selection": "Say B1 and B4 plus one other tense or time-expression item; then complete the flex challenge orally (short responses). Expand one answer with time, place or reason."
+        },
+        {
+          "minutes": 8,
+          "activity": "Rapid retrieval and conversation",
+          "selection": "2 min: three rapid questions. 3 min: D1–D4 questions and D5–D6 negatives aloud; move on if stuck. 3 min: E1 or E2, one unexpected follow-up, one correction and changed-detail retry. Use today's repair expression when needed."
+        },
+        {
+          "minutes": 4,
+          "activity": "Independent writing and correction",
+          "selection": "Write for 3 min using the French-led prompt. Check and rewrite one sentence from memory for 1 min; if teacher feedback is later, retrieve it tomorrow."
         },
         {
           "minutes": 6,
-          "activity": "Speaking",
-          "selection": "One minute retrieval, three minutes E1–E2 and role-play, two minutes feedback and retry. Change one detail, no script."
-        },
-        {
-          "minutes": 4,
-          "activity": "Writing",
-          "selection": "Complete the independent writing prompt; quality over word count."
-        },
-        {
-          "minutes": 3,
-          "activity": "Listening / shadowing",
-          "selection": "Listen without transcript, answer one question, replay and shadow one sentence. Other questions optional."
+          "activity": "Listening, pronunciation",
+          "selection": "4 min: listen without text, answer, replay and retell one idea. 2 min: listen to the pronunciation examples and shadow one sentence."
         }
       ],
       "noteSections": [
@@ -2390,9 +2530,47 @@
         "instructions": "Speak French without a prepared script; ask, listen, react.",
         "assessment": "teacher"
       },
-      "extendedPath": "Optional: remaining A–D items, longer writing and repeated conversation; maximum 30 additional minutes.",
+      "extendedPath": "Optional: finish other numbered exercises, extend writing, repeat the conversation with different details, or listen to a short authentic French clip and identify one familiar expression. Stop after 30 extra minutes.",
       "changesRevision": "cumulative_qn_v2",
-      "scoreRevision": "cumulative_qn_v2"
+      "scoreRevision": "cumulative_qn_v2",
+      "communicationCoach": {
+        "chunks": [
+          {
+            "fr": "être en retard",
+            "en": "be late"
+          },
+          {
+            "fr": "arriver à temps",
+            "en": "arrive on time"
+          }
+        ],
+        "repair": {
+          "fr": "Vous pouvez parler plus lentement ?",
+          "en": "Can you speak more slowly?"
+        },
+        "pronunciation": {
+          "title": "En / dans",
+          "instruction": "Both contain nasal /ɑ̃/ here; dans starts with /d/. Hear the whole phrase, not just the vowel.",
+          "examples": [
+            "en une heure",
+            "dans une heure",
+            "Je pars dans une heure."
+          ]
+        },
+        "rapid": [
+          "Tu dois partir quand ?",
+          "Tu peux finir en combien de temps ?",
+          "Tu as fini ton travail hier ?"
+        ],
+        "flex": "A deadline: current obligation; completed action yesterday; time needed to finish; time until leaving; ask about arrival.",
+        "writingPrompt": "Écris un message pour expliquer ton retard. Say when you will arrive and how long a task takes.",
+        "transfer": "Make two new sentences contrasting en and dans.",
+        "reading": null,
+        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
+        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
+        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
+        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      }
     },
     {
       "day": 48,
@@ -2805,37 +2983,32 @@
         {
           "minutes": 4,
           "activity": "Active recall",
-          "selection": "A1–A3 aloud, including one actual error if available; alternate the remaining due items in other blocks."
-        },
-        {
-          "minutes": 5,
-          "activity": "Learning",
-          "selection": "Read notes, verbs, vocabulary, adjectives and connector; say one example per verb."
+          "selection": "A1–A2 aloud, one due item and one previous error. If no error is recorded, correct one sentence from yesterday."
         },
         {
           "minutes": 4,
-          "activity": "Sentence construction",
-          "selection": "Say B1, B2, B4 and B5 (mixed past and time expressions); expand C1 with a reason. If time, write C2."
+          "activity": "New learning and useful expressions",
+          "selection": "Read the priority verbs, vocabulary, adjectives, connector and today's two chunks; say one example."
         },
         {
           "minutes": 4,
-          "activity": "Questions and negatives",
-          "selection": "Say D1–D5 questions and D6–D7 negatives aloud without hints. Stop at 4 minutes; other items optional."
+          "activity": "Mixed grammar and sentence expansion",
+          "selection": "Say B1 and B4 plus one other tense or time-expression item; then complete the flex challenge orally (short responses). Expand one answer with time, place or reason."
+        },
+        {
+          "minutes": 8,
+          "activity": "Rapid retrieval and conversation",
+          "selection": "2 min: three rapid questions. 3 min: D1–D5 questions and D6–D7 negatives aloud; move on if stuck. 3 min: E1 or E2, one unexpected follow-up, one correction and changed-detail retry. Use today's repair expression when needed."
+        },
+        {
+          "minutes": 4,
+          "activity": "Independent writing and correction",
+          "selection": "Write for 3 min using the French-led prompt. Check and rewrite one sentence from memory for 1 min; if teacher feedback is later, retrieve it tomorrow."
         },
         {
           "minutes": 6,
-          "activity": "Speaking",
-          "selection": "One minute retrieval, three minutes E1–E2 and role-play, two minutes feedback and retry. Change one detail, no script."
-        },
-        {
-          "minutes": 4,
-          "activity": "Writing",
-          "selection": "Complete the independent writing prompt; quality over word count."
-        },
-        {
-          "minutes": 3,
-          "activity": "Listening / shadowing",
-          "selection": "Listen without transcript, answer one question, replay and shadow one sentence. Other questions optional."
+          "activity": "Listening, pronunciation and reading",
+          "selection": "3 min: listen once without text, answer one question, replay. 1 min: pronunciation/shadowing. 2 min: read the short notice and answer before revealing."
         }
       ],
       "noteSections": [
@@ -2896,9 +3069,51 @@
         "instructions": "Speak French without a prepared script; ask, listen, react.",
         "assessment": "teacher"
       },
-      "extendedPath": "Optional: remaining A–D items, longer writing and repeated conversation; maximum 30 additional minutes.",
+      "extendedPath": "Optional: finish other numbered exercises, extend writing, repeat the conversation with different details, or listen to a short authentic French clip and identify one familiar expression. Stop after 30 extra minutes.",
       "changesRevision": "cumulative_qn_v2",
-      "scoreRevision": "cumulative_qn_v2"
+      "scoreRevision": "cumulative_qn_v2",
+      "communicationCoach": {
+        "chunks": [
+          {
+            "fr": "écrire un message",
+            "en": "write a message"
+          },
+          {
+            "fr": "recevoir un courriel",
+            "en": "receive an email"
+          }
+        ],
+        "repair": {
+          "fr": "D’accord, et après ?",
+          "en": "Okay, and then?"
+        },
+        "pronunciation": {
+          "title": "Consonant linking",
+          "instruction": "Link a pronounced final consonant to the next vowel naturally. Do not invent a consonant where none is pronounced.",
+          "examples": [
+            "avec un ami",
+            "une heure",
+            "Il y a deux jours."
+          ]
+        },
+        "rapid": [
+          "Quand as-tu reçu le message ?",
+          "Ça fait combien de temps que tu étudies le français ?",
+          "Qu’est-ce que tu vas faire demain ?"
+        ],
+        "flex": "A message: a current ongoing situation with depuis or ça fait; a past event with il y a; a future plan; ask a follow-up.",
+        "writingPrompt": "Confirme un rendez-vous par message. Mention an earlier message, the time and a future plan.",
+        "transfer": "Rewrite a depuis sentence using ça fait… que, or the reverse.",
+        "reading": {
+          "passage": "Bonjour, j’ai reçu votre courriel il y a deux jours. Le rendez-vous est demain à quinze heures. Merci !",
+          "question": "Quand est le rendez-vous ?",
+          "answer": "Demain à quinze heures."
+        },
+        "retrieval": "Teacher/partner asks the three short questions without showing the model. Student answers aloud with familiar words. Note hesitation instead of imposing a countdown. Correct only one priority mistake, then change a detail and repeat.",
+        "errorRule": "Choose one actual error from the last lesson. Try the corrected structure from memory before viewing your notes. Record original error → correction → a different example; carry it forward tomorrow if still difficult.",
+        "writingRule": "Write independently for 3 minutes. During the final minute, check one sentence for verb, article, agreement and word order; close the correction and rewrite it from memory. If feedback arrives later, rewrite at the next recall session. Do not invent feedback.",
+        "conversation": "Ask a follow-up not printed in the lesson. If you do not understand, use today's repair expression; react to the answer instead of reciting a script."
+      }
     },
     {
       "day": 49,
@@ -3101,6 +3316,12 @@
           }
         ],
         "writtenRubric": "Written subtotal 25: A=2 (1 each); B=5 (1 each, 0.5 substantially correct); C=3 (1.5 each); D=5 (2 and 3 for correct details); F=10 (task 4, grammar 3, vocabulary/coherence 2, spelling 1). E=5 live teacher only (2 and 3 correct details). G=20 live teacher only: task 1 relevance 2, retrieval 2, grammar 1, intelligibility 1; task 2 relevance 1, interaction/retrieval 2, grammar 1, vocabulary 1, intelligibility 1; task 3 relevance 1, grammar 2, vocabulary/development 3, intelligibility 2. Record hesitation and prompts separately. Accept natural equivalents and do not double-penalize."
+      },
+      "communicationReview": {
+        "instructions": "During the existing speaking and listening assessment, record observations below. No extra marks or extra required time. Compare Day 42 and Day 49 using the same familiar anchor question and one new question. Ask the anchor after the assessment only if it was not already covered. Do not infer language level from self-report.",
+        "anchor": "Qu’est-ce que tu fais d’habitude le matin ? Et hier ?",
+        "metrics": "Record median hesitation (seconds) on 3 familiar questions; number of independently relevant answers / 3; longest connected response (seconds); number of teacher prompts; first-listen correct details / 2 (record before second playback); recurring grammar errors; writing correction successfully retrieved. Teacher verifies observations separately.",
+        "decision": "If below 70% overall or below 14/20 in speaking, consolidate weak structures before the next grammar chapter. Keep the same two or three error targets until independent retrieval is reliable."
       }
     }
   ]
