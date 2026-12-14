@@ -260,3 +260,10 @@ test('independent English question and negative practice from Day 26',()=>{
  assert.equal(types.pas,18);assert.equal(types.jamais,12);
  assert.match(html,/function answerStorageKey/);assert.match(teacher,/Archived D/);
 });
+
+
+test('communication coaching stays within the time cap and preserves assessment structure',()=>{
+ for(const week of [6,7]){const w=JSON.parse(read('weeks/week'+week+'.json'));assert.equal(w.days.length,7);for(const d of w.days){assert.equal(d.requiredPath.reduce((a,p)=>a+p.minutes,0),30);assert.equal(d.exit.length,0);if(d.lessonType==='assessment'){assert.ok(d.communicationReview.anchor);assert.equal(d.assessment.totalMarks,50);continue;}const c=d.communicationCoach;assert.equal(c.rapid.length,3);assert.equal(c.chunks.length,2);assert.ok(c.repair.fr&&c.pronunciation.examples.length&&c.writingPrompt&&c.transfer&&c.flex);}
+ assert.equal(w.days.filter(d=>d.communicationCoach?.reading).length,3);}
+ assert.match(html,/function coachPreviousError/);assert.match(html,/function coachSpeak/);assert.match(html,/function coachWriting/);assert.match(teacher,/coacherror/);
+});
