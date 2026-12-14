@@ -286,3 +286,10 @@ test('upgraded lessons present verbs, vocabulary, adjectives and connector befor
  assert.ok(line);assert.ok(line.indexOf('lesson-verbs')<line.indexOf('lesson-vocabulary'));assert.ok(line.indexOf('lesson-vocabulary')<line.indexOf('rdLanguage(d)'));assert.ok(line.indexOf('rdLanguage(d)')<line.indexOf('lesson-grammar'));
  for(const n of [6,7])for(const d of JSON.parse(read('weeks/week'+n+'.json')).days.filter(d=>d.lessonType!=='assessment')){assert.equal(d.verbs.length,2);assert.ok(d.vocab.length>=3&&d.adjectives.length>=1&&d.connector.fr);assert.equal(d.requiredPath.reduce((s,p)=>s+p.minutes,0),30);}
 });
+
+
+test('daily useful expressions share the vocabulary design',()=>{
+ const line=html.split('\n').find(l=>l.startsWith('function coachLearn(d){'));
+ assert.ok(line&&line.includes('daily-vocab daily-expressions')&&line.includes('dailyVocabulary(rows)'));
+ for(const week of [6,7])for(const d of JSON.parse(read('weeks/week'+week+'.json')).days.filter(d=>d.lessonType!=='assessment')){const c=d.communicationCoach;assert.equal(c.chunks.length,2);assert.ok(c.chunks.every(x=>x.fr&&x.en));assert.ok(c.repair.fr&&c.repair.en);}
+});
