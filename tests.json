@@ -980,7 +980,7 @@
         {
           "id": "verbs",
           "title": "B. Present tense — verb retrieval",
-          "instructions": "Translate the subject and verb into French. Use the present tense. 1 mark each: 0.5 for the subject and correct verb choice; 0.5 for the correct present form, including reflexive pronouns where needed.",
+          "instructions": "Translate into French using the present tense. Write the complete expression or sentence. 1 mark each: 0.5 for the correct subject, verb choice and intended meaning; 0.5 for the correct present form, including reflexive pronouns where needed.",
           "maxMarks": 15,
           "questions": [
             {
@@ -1181,7 +1181,7 @@
             },
             {
               "id": "Q052",
-              "prompt": "She takes the metro.",
+              "prompt": "She finds the key.",
               "marks": 2
             },
             {
@@ -1224,12 +1224,12 @@
             },
             {
               "id": "Q059",
-              "prompt": "What time do you get up?",
+              "prompt": "What time do you finish your work?",
               "marks": 1
             },
             {
               "id": "Q060",
-              "prompt": "How do you learn French?",
+              "prompt": "How do you go to school?",
               "marks": 1
             },
             {
@@ -1259,12 +1259,12 @@
             },
             {
               "id": "Q066",
-              "prompt": "Who do you call in the evening?",
+              "prompt": "Who do you help at work?",
               "marks": 1
             },
             {
               "id": "Q067",
-              "prompt": "Who do you study with?",
+              "prompt": "Who do you go out with?",
               "marks": 1
             },
             {
@@ -1337,7 +1337,7 @@
             },
             {
               "id": "Q080",
-              "prompt": "I never get up late.",
+              "prompt": "We never get up at eight o’clock.",
               "marks": 1
             },
             {
@@ -1428,7 +1428,7 @@
             },
             {
               "id": "Q095",
-              "prompt": "I also read the newspaper.",
+              "prompt": "I also listen to the teacher.",
               "marks": 2
             },
             {
