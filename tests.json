@@ -868,6 +868,615 @@
       "description": "Purposeful 50-question, 70-mark assessment covering Week 2 Day 14's core skills and the student's documented Test 1 weaknesses, including a 111-word connected story."
     },
     {
+      "id": "test3-days1-28-mega-mastery",
+      "schemaVersion": "1.0",
+      "officialTest": true,
+      "title": "Test 3 — Mega French Mastery (Days 1–28)",
+      "language": "fr",
+      "instructionLanguage": "en",
+      "coverage": {
+        "days": "1–28",
+        "focus": [
+          "Present tense active recall",
+          "Vocabulary, articles and possessives",
+          "Stressed pronouns",
+          "Independent sentence construction",
+          "Questions and negation",
+          "Error diagnosis",
+          "Connectors and familiar adjectives",
+          "Connected English-to-French story",
+          "Teacher-observed spontaneous speaking"
+        ]
+      },
+      "maxMarks": 150,
+      "totalQuestions": 100,
+      "recommendedMode": "Closed-notes notebook examination: suggested 120 minutes including two live oral tasks.",
+      "studentInstructions": "100 questions, 150 marks. Use a notebook and write each question ID beside your answer. Complete Sections A–I independently in French, without notes, dictionaries, translation apps or AI. Section J is assessed live by your teacher; do not write a script. Submit clear photos of the written answers (maximum 8 pages). Accept natural correct translations; accents and agreement count. Written: 142 marks; oral: 8 marks.",
+      "description": "A standalone cumulative examination of Days 1–28: 100 questions, 150 marks, no hints, no reading or listening section, a 91-word English story to translate, and two live speaking tasks.",
+      "sections": [
+        {
+          "id": "vocabulary",
+          "title": "A. Vocabulary — active recall",
+          "instructions": "Translate into French with the definite article. Write the complete noun and article. 1 mark each: 0.5 for the noun and 0.5 for the article.",
+          "maxMarks": 15,
+          "questions": [
+            {
+              "id": "Q001",
+              "prompt": "The bedroom",
+              "marks": 1
+            },
+            {
+              "id": "Q002",
+              "prompt": "The grocery store",
+              "marks": 1
+            },
+            {
+              "id": "Q003",
+              "prompt": "The key",
+              "marks": 1
+            },
+            {
+              "id": "Q004",
+              "prompt": "The customer",
+              "marks": 1
+            },
+            {
+              "id": "Q005",
+              "prompt": "The order (at a restaurant)",
+              "marks": 1
+            },
+            {
+              "id": "Q006",
+              "prompt": "The price",
+              "marks": 1
+            },
+            {
+              "id": "Q007",
+              "prompt": "The alarm clock",
+              "marks": 1
+            },
+            {
+              "id": "Q008",
+              "prompt": "The homework (one assignment)",
+              "marks": 1
+            },
+            {
+              "id": "Q009",
+              "prompt": "The form (document)",
+              "marks": 1
+            },
+            {
+              "id": "Q010",
+              "prompt": "The train station",
+              "marks": 1
+            },
+            {
+              "id": "Q011",
+              "prompt": "The neighborhood",
+              "marks": 1
+            },
+            {
+              "id": "Q012",
+              "prompt": "The explanation",
+              "marks": 1
+            },
+            {
+              "id": "Q013",
+              "prompt": "The newspaper",
+              "marks": 1
+            },
+            {
+              "id": "Q014",
+              "prompt": "The bag",
+              "marks": 1
+            },
+            {
+              "id": "Q015",
+              "prompt": "The break (at work)",
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "id": "verbs",
+          "title": "B. Present tense — verb retrieval",
+          "instructions": "Translate the subject and verb into French. Use the present tense. 1 mark each: 0.5 for the subject and correct verb choice; 0.5 for the correct present form, including reflexive pronouns where needed.",
+          "maxMarks": 15,
+          "questions": [
+            {
+              "id": "Q016",
+              "prompt": "We speak.",
+              "marks": 1
+            },
+            {
+              "id": "Q017",
+              "prompt": "I buy.",
+              "marks": 1
+            },
+            {
+              "id": "Q018",
+              "prompt": "You pay. (one friend)",
+              "marks": 1
+            },
+            {
+              "id": "Q019",
+              "prompt": "We call.",
+              "marks": 1
+            },
+            {
+              "id": "Q020",
+              "prompt": "They react. (women)",
+              "marks": 1
+            },
+            {
+              "id": "Q021",
+              "prompt": "I act.",
+              "marks": 1
+            },
+            {
+              "id": "Q022",
+              "prompt": "He fills in (a form).",
+              "marks": 1
+            },
+            {
+              "id": "Q023",
+              "prompt": "She passes her exam.",
+              "marks": 1
+            },
+            {
+              "id": "Q024",
+              "prompt": "They finish. (men)",
+              "marks": 1
+            },
+            {
+              "id": "Q025",
+              "prompt": "I leave.",
+              "marks": 1
+            },
+            {
+              "id": "Q026",
+              "prompt": "You sleep. (formal)",
+              "marks": 1
+            },
+            {
+              "id": "Q027",
+              "prompt": "We open.",
+              "marks": 1
+            },
+            {
+              "id": "Q028",
+              "prompt": "They learn. (men)",
+              "marks": 1
+            },
+            {
+              "id": "Q029",
+              "prompt": "You say. (formal)",
+              "marks": 1
+            },
+            {
+              "id": "Q030",
+              "prompt": "We put the book on the table.",
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "id": "articles-pronouns",
+          "title": "C. Articles, possessives and pronouns",
+          "instructions": "Translate each expression into French. 1 mark each: 0.5 for the correct word choice and 0.5 for the correct form.",
+          "maxMarks": 10,
+          "questions": [
+            {
+              "id": "Q031",
+              "prompt": "An apartment",
+              "marks": 1
+            },
+            {
+              "id": "Q032",
+              "prompt": "A chair",
+              "marks": 1
+            },
+            {
+              "id": "Q033",
+              "prompt": "Some notebooks",
+              "marks": 1
+            },
+            {
+              "id": "Q034",
+              "prompt": "The windows",
+              "marks": 1
+            },
+            {
+              "id": "Q035",
+              "prompt": "My school",
+              "marks": 1
+            },
+            {
+              "id": "Q036",
+              "prompt": "Our books",
+              "marks": 1
+            },
+            {
+              "id": "Q037",
+              "prompt": "With me",
+              "marks": 1
+            },
+            {
+              "id": "Q038",
+              "prompt": "For him",
+              "marks": 1
+            },
+            {
+              "id": "Q039",
+              "prompt": "With them (women)",
+              "marks": 1
+            },
+            {
+              "id": "Q040",
+              "prompt": "For you (one friend)",
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "id": "sentences",
+          "title": "D. Independent sentence construction",
+          "instructions": "Translate each complete sentence into French. 2 marks each: 1 for the subject and verb structure; 1 for accurate meaning, vocabulary, articles and prepositions.",
+          "maxMarks": 30,
+          "questions": [
+            {
+              "id": "Q041",
+              "prompt": "I live in an apartment.",
+              "marks": 2
+            },
+            {
+              "id": "Q042",
+              "prompt": "We are looking for the key.",
+              "marks": 2
+            },
+            {
+              "id": "Q043",
+              "prompt": "She gives the book to her friend (male).",
+              "marks": 2
+            },
+            {
+              "id": "Q044",
+              "prompt": "They use the computer. (men)",
+              "marks": 2
+            },
+            {
+              "id": "Q045",
+              "prompt": "I order a pizza.",
+              "marks": 2
+            },
+            {
+              "id": "Q046",
+              "prompt": "He thinks about his work.",
+              "marks": 2
+            },
+            {
+              "id": "Q047",
+              "prompt": "You explain the answer. (one friend)",
+              "marks": 2
+            },
+            {
+              "id": "Q048",
+              "prompt": "We arrive at school.",
+              "marks": 2
+            },
+            {
+              "id": "Q049",
+              "prompt": "We eat an apple.",
+              "marks": 2
+            },
+            {
+              "id": "Q050",
+              "prompt": "They choose a book. (women)",
+              "marks": 2
+            },
+            {
+              "id": "Q051",
+              "prompt": "I go out with my friends.",
+              "marks": 2
+            },
+            {
+              "id": "Q052",
+              "prompt": "She takes the metro.",
+              "marks": 2
+            },
+            {
+              "id": "Q053",
+              "prompt": "We answer the question.",
+              "marks": 2
+            },
+            {
+              "id": "Q054",
+              "prompt": "You write a letter. (formal)",
+              "marks": 2
+            },
+            {
+              "id": "Q055",
+              "prompt": "They do the housework. (men)",
+              "marks": 2
+            }
+          ]
+        },
+        {
+          "id": "questions",
+          "title": "E. Question formation",
+          "instructions": "Translate the questions into French. Address one friend unless specified. Natural correct question structures are accepted. 1 mark each: 0.5 for question construction and 0.5 for the correct meaning and language.",
+          "maxMarks": 16,
+          "questions": [
+            {
+              "id": "Q056",
+              "prompt": "Do you work here?",
+              "marks": 1
+            },
+            {
+              "id": "Q057",
+              "prompt": "Where do you live?",
+              "marks": 1
+            },
+            {
+              "id": "Q058",
+              "prompt": "When do you leave?",
+              "marks": 1
+            },
+            {
+              "id": "Q059",
+              "prompt": "What time do you get up?",
+              "marks": 1
+            },
+            {
+              "id": "Q060",
+              "prompt": "How do you learn French?",
+              "marks": 1
+            },
+            {
+              "id": "Q061",
+              "prompt": "Why do you study French?",
+              "marks": 1
+            },
+            {
+              "id": "Q062",
+              "prompt": "How much do you pay?",
+              "marks": 1
+            },
+            {
+              "id": "Q063",
+              "prompt": "How many books do you have?",
+              "marks": 1
+            },
+            {
+              "id": "Q064",
+              "prompt": "What are you watching?",
+              "marks": 1
+            },
+            {
+              "id": "Q065",
+              "prompt": "Who works here?",
+              "marks": 1
+            },
+            {
+              "id": "Q066",
+              "prompt": "Who do you call in the evening?",
+              "marks": 1
+            },
+            {
+              "id": "Q067",
+              "prompt": "Who do you study with?",
+              "marks": 1
+            },
+            {
+              "id": "Q068",
+              "prompt": "Which book do you choose?",
+              "marks": 1
+            },
+            {
+              "id": "Q069",
+              "prompt": "Which language do you speak?",
+              "marks": 1
+            },
+            {
+              "id": "Q070",
+              "prompt": "Which books do you read?",
+              "marks": 1
+            },
+            {
+              "id": "Q071",
+              "prompt": "Which questions do you understand?",
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "id": "negation",
+          "title": "F. Negative sentences",
+          "instructions": "Translate the complete sentences into careful written French. 1 mark each: 0.5 for the negative construction and 0.5 for the remaining language, including any article change.",
+          "maxMarks": 11,
+          "questions": [
+            {
+              "id": "Q072",
+              "prompt": "I do not like cheese.",
+              "marks": 1
+            },
+            {
+              "id": "Q073",
+              "prompt": "She does not study today.",
+              "marks": 1
+            },
+            {
+              "id": "Q074",
+              "prompt": "We never watch television.",
+              "marks": 1
+            },
+            {
+              "id": "Q075",
+              "prompt": "He does not have a notebook.",
+              "marks": 1
+            },
+            {
+              "id": "Q076",
+              "prompt": "They never go out in the evening. (women)",
+              "marks": 1
+            },
+            {
+              "id": "Q077",
+              "prompt": "I do not understand the question.",
+              "marks": 1
+            },
+            {
+              "id": "Q078",
+              "prompt": "You do not eat apples. (one friend)",
+              "marks": 1
+            },
+            {
+              "id": "Q079",
+              "prompt": "We do not take the metro.",
+              "marks": 1
+            },
+            {
+              "id": "Q080",
+              "prompt": "I never get up late.",
+              "marks": 1
+            },
+            {
+              "id": "Q081",
+              "prompt": "She does not go to school today.",
+              "marks": 1
+            },
+            {
+              "id": "Q082",
+              "prompt": "They are not tired. (men)",
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "id": "repair",
+          "title": "G. Error diagnosis and correction",
+          "instructions": "Rewrite each complete sentence in correct French without changing its intended meaning. Q089–Q090 are worth 2 marks (one per independent error); the other six are worth 1 mark each.",
+          "maxMarks": 10,
+          "questions": [
+            {
+              "id": "Q083",
+              "prompt": "Je suis parle français.",
+              "marks": 1
+            },
+            {
+              "id": "Q084",
+              "prompt": "Ils finisent leur travail.",
+              "marks": 1
+            },
+            {
+              "id": "Q085",
+              "prompt": "Je ne comprends la question pas.",
+              "marks": 1
+            },
+            {
+              "id": "Q086",
+              "prompt": "Où est-ce que habites tu ?",
+              "marks": 1
+            },
+            {
+              "id": "Q087",
+              "prompt": "Nous prendons le métro.",
+              "marks": 1
+            },
+            {
+              "id": "Q088",
+              "prompt": "Vous disez bonjour.",
+              "marks": 1
+            },
+            {
+              "id": "Q089",
+              "prompt": "Nous mangons une pomme et nous achetons un bouteille.",
+              "marks": 2
+            },
+            {
+              "id": "Q090",
+              "prompt": "Elle est occupé et elle répond la question.",
+              "marks": 2
+            }
+          ]
+        },
+        {
+          "id": "connectors-adjectives",
+          "title": "H. Connectors and adjectives",
+          "instructions": "Translate the complete sentences. 2 marks each: 1 for the connector and relationship between ideas; 1 for the remaining meaning and grammatical accuracy, including adjective forms.",
+          "maxMarks": 14,
+          "questions": [
+            {
+              "id": "Q091",
+              "prompt": "I study French, but it is difficult.",
+              "marks": 2
+            },
+            {
+              "id": "Q092",
+              "prompt": "She does not work today because she is tired.",
+              "marks": 2
+            },
+            {
+              "id": "Q093",
+              "prompt": "The metro is fast, so I take the metro.",
+              "marks": 2
+            },
+            {
+              "id": "Q094",
+              "prompt": "The explanation is clear and useful.",
+              "marks": 2
+            },
+            {
+              "id": "Q095",
+              "prompt": "I also read the newspaper.",
+              "marks": 2
+            },
+            {
+              "id": "Q096",
+              "prompt": "My sister is busy, but she helps her friend (female).",
+              "marks": 2
+            },
+            {
+              "id": "Q097",
+              "prompt": "Do you write a letter or a message? (one friend)",
+              "marks": 2
+            }
+          ]
+        },
+        {
+          "id": "story",
+          "title": "I. Story translation — A busy day",
+          "instructions": "Translate the entire English story into French. Keep its meaning and paragraphs. 21 marks: verb conjugation 6; meaning and vocabulary 5; articles, gender and agreement 3; sentence structure and prepositions 3; negation and connectors 2; spelling and accents 2. Assess each error once; accept natural alternatives.",
+          "maxMarks": 21,
+          "questions": [
+            {
+              "id": "Q098",
+              "prompt": "I live in a small apartment with my brother. In the morning, I get up at seven and take the metro. I work in a pizzeria and help the customers. At noon, I eat an apple and read a book. My brother studies French, but he does not understand the lesson.\n\nIn the evening, we do the shopping together. I ask for the price and my brother pays. At home, I write a message to my friend. I am tired, but I like learning French. My brother also reads a story.",
+              "marks": 21
+            }
+          ]
+        },
+        {
+          "id": "oral",
+          "title": "J. Spontaneous speaking — teacher assessed",
+          "instructions": "Complete these two tasks orally with your teacher after the written test. No written answers or scripts; 30 seconds of preparation per task. Each task is worth 4 marks: task completion 1, grammar 1, fluency 1, intelligibility 1. The teacher records the oral marks manually.",
+          "maxMarks": 8,
+          "questions": [
+            {
+              "id": "Q099",
+              "prompt": "Speak for 60–90 seconds about your daily life: your home, work or studies, and evening activities. Include something you do not do and a reason for learning French.",
+              "marks": 4
+            },
+            {
+              "id": "Q100",
+              "prompt": "You want to join a French class. Your teacher plays the school employee. Ask at least five different questions to get information about the class. Listen and respond naturally; no prepared script.",
+              "marks": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "week4-day28-cumulative-oral",
       "schemaVersion": "1.0",
       "title": "Week 4 — Day 28 cumulative assessment",
