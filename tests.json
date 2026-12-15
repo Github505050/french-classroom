@@ -1224,7 +1224,7 @@
             },
             {
               "id": "Q059",
-              "prompt": "What time do you finish your work?",
+              "prompt": "When do you finish your work?",
               "marks": 1
             },
             {
@@ -1269,22 +1269,22 @@
             },
             {
               "id": "Q068",
-              "prompt": "Which book do you choose?",
+              "prompt": "Where do you put your bag?",
               "marks": 1
             },
             {
               "id": "Q069",
-              "prompt": "Which language do you speak?",
+              "prompt": "What do you write in your notebook?",
               "marks": 1
             },
             {
               "id": "Q070",
-              "prompt": "Which books do you read?",
+              "prompt": "Why do you take the metro?",
               "marks": 1
             },
             {
               "id": "Q071",
-              "prompt": "Which questions do you understand?",
+              "prompt": "How many apples do you buy?",
               "marks": 1
             }
           ]
