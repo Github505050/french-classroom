@@ -293,3 +293,34 @@ test('daily useful expressions share the vocabulary design',()=>{
  assert.ok(line&&line.includes('daily-vocab daily-expressions')&&line.includes('dailyVocabulary(rows)'));
  for(const week of [6,7])for(const d of JSON.parse(read('weeks/week'+week+'.json')).days.filter(d=>d.lessonType!=='assessment')){const c=d.communicationCoach;assert.equal(c.chunks.length,2);assert.ok(c.chunks.every(x=>x.fr&&x.en));assert.ok(c.repair.fr&&c.repair.en);}
 });
+test('methodology v2 uses 18 regular lessons and protects assessments',()=>{
+ const all=[1,2,3,4,5,6,7].flatMap(i=>JSON.parse(read('weeks/week'+i+'.json')).days);
+ const updated=all.filter(d=>d.exerciseV2);assert.equal(updated.length,18);
+ for(const d of all){
+  const x=d.exerciseV2;if(d.day<=28||d.lessonType==='assessment'){assert.equal(x,undefined);continue}
+  assert.ok(x);assert.equal(x.drills.length,6);assert.equal(x.sentences.length,6);
+  assert.equal(x.sentences.filter(q=>q.part==='B').length,4);
+  assert.equal(x.sentences.filter(q=>q.part==='C').length,2);
+  assert.equal(x.changes.length,10);assert.ok(x.changes.slice(0,5).every(q=>q.prompt.endsWith('?')));assert.ok(x.changes.slice(5).every(q=>!q.prompt.endsWith('?')));
+  assert.equal(x.oral.length,6);assert.equal(x.speakingHints.length,6);
+  assert.equal(x.paragraph.wordCount,x.paragraph.english.trim().split(/\s+/).length);assert.ok(x.paragraph.wordCount>=70&&x.paragraph.wordCount<=80);
+  assert.equal(!!x.writing,d.day>=36);assert.equal(x.recallPlan.length,12);assert.equal(new Set(x.recallPlan.map(i=>i.id)).size,12);assert.ok(x.recallPlan.every(i=>i.firstIntroducedDay<d.day));
+ }
+});
+test('methodology overlay retains legacy data and notebook-first stage and scores',()=>{
+ const script=html.slice(html.indexOf('function activateExerciseV2'),html.indexOf('function journeyStages(d)'));
+ const context={journeySpec:{learn:{label:'Lesson'},practice:{label:'Practise'},speak:{label:'Speak'},story:{label:'Story'},finish:{label:'Finish'},listen:{label:'Listen'}},warmupRequired:d=>d.day<36,dailyVideoForDay:()=>false,esc:s=>String(s).replaceAll('<','&lt;'),questions:(kind,items)=>kind+':'+items.length,dailySpeaking:()=>'<speaking>'};
+ vm.createContext(context);vm.runInContext(script,context);
+ for(const n of [5,6,7]){
+   const data=JSON.parse(read('weeks/week'+n+'.json'));
+   for(const raw of data.days){
+     const d=context.activateExerciseV2(raw);
+     if(!raw.exerciseV2){assert.equal(d,raw);continue}
+     assert.equal(d.scoreRevision,'methodology_v2');assert.equal(d.day,raw.day);assert.equal(d.listening,raw.listening);
+     assert.equal(d.drills.length+d.sentences.length+d.changes.length,22);assert.deepEqual(Array.from(d.recall),[]);
+     assert.deepEqual(Array.from(context.methodologyStages(d),s=>s.id),[...(d.day<36?['listen']:[]),'learn','practice','speak','story',...(d.day>=36?['writing']:[]),'finish']);
+     const story=context.methodologyContents(d,'story');assert.ok(story.includes(d.exerciseV2.paragraph.english));assert.ok(!story.includes(d.exerciseV2.paragraph.french));assert.match(story,/data-v2-paragraph-model disabled/);
+     assert.match(context.methodologyCorrection(d,[],[]),/TOTAL WRITTEN SCORE: X \/ 22/);
+   }
+ }
+});

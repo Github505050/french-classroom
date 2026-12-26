@@ -394,16 +394,16 @@ const checkRedesign=async(browser,device)=>{
   await page.locator('#warmup-unlocked').waitFor();
   assert.equal(await page.locator('[data-journey-open="learn"]').isEnabled(),true);
   assert.equal(await page.locator('[data-journey-open="speak"]').isEnabled(),true);
-  assert.equal(await page.locator('#journey-body-recall').isVisible(),true);
+  const v2=await page.evaluate(()=>!!day().exerciseV2);
+  assert.equal(await page.locator(v2?'#journey-body-learn':'#journey-body-recall').isVisible(),true);
   assert.equal(await page.locator('[data-journey-open="story"]').isEnabled(),true);
   assert.equal(await page.locator('#journey-body-listen #daily-story').count(),0);
   assert.equal(await page.locator('#journey-body-story #daily-story').count(),1);
-  assert.deepEqual(await page.locator('[data-journey-open]').evaluateAll(nodes=>nodes.map(n=>n.dataset.journeyOpen)),['listen','recall','learn','practice','speak','story','finish']);
-  assert.match(await page.locator('.journey-title').innerText(),/30 minutes \+ full video/);
+  assert.deepEqual(await page.locator('[data-journey-open]').evaluateAll(nodes=>nodes.map(n=>n.dataset.journeyOpen)),v2?['listen','learn','practice','speak','story','finish']:['listen','recall','learn','practice','speak','story','finish']);
+  assert.match(await page.locator('.journey-title').innerText(),v2?/Today’s learning journey/:/30 minutes \+ full video/);
   await page.locator('[data-journey-open="story"]').click();
-  assert.equal(await page.locator('#rd-english').isVisible(),true);
-  assert.equal(await page.locator('[data-rd-transcript]').isDisabled(),true);
-  assert.equal(await page.locator('#rd-transcript').innerText(),'');
+  if(v2){assert.equal(await page.locator('[data-v2-paragraph-model]').isDisabled(),true);assert.equal(await page.locator('[data-v2-paragraph-reference]').innerText(),'');await page.locator('[data-v2-paragraph-done]').check();await page.locator('[data-v2-paragraph-model]').click();assert.ok((await page.locator('[data-v2-paragraph-reference]').innerText()).length>100);}
+  else {assert.equal(await page.locator('#rd-english').isVisible(),true);assert.equal(await page.locator('[data-rd-transcript]').isDisabled(),true);assert.equal(await page.locator('#rd-transcript').innerText(),'');}
   assert.equal(await page.locator('[data-journey-open="story"]').evaluate(n=>n.classList.contains('is-done')),false);
 
   await page.evaluate(()=>{window.Audio=window.__nativeWarmupAudio;window.speechSynthesis.speak=window.__nativeWarmupSpeak});
@@ -489,22 +489,22 @@ const checkRedesign=async(browser,device)=>{
  await checkWarmupAudio();
  assert.match(await page.locator('#main').innerText(),/Pouvoir et vouloir/);
  await page.locator('[data-journey-open="finish"]').click();
- assert.match(await page.locator('#ai-prompt-manual').inputValue(),/TOTAL WRITTEN SCORE: X \/ 28/);
+ assert.match(await page.locator('#ai-prompt-manual').inputValue(),/TOTAL WRITTEN SCORE: X \/ 22/);
  assert.match(await page.locator('#main').innerText(),/Previous workbook score: 14 \/ 28/);
  await page.locator('[data-journey-open="practice"]').click();
  assert.equal(await page.locator('#response_sentences_0').inputValue(),'');
  assert.equal(await page.locator('#stage-changes .wp-question:visible').count(),10);
  assert.equal(await page.locator('#response_changes_0').inputValue(),'');
- assert.match(await page.locator('#stage-changes').innerText(),/Independent questions and negatives/);
- await page.locator('#response_changes_0').fill('Pouvez-vous aider votre collègue ?');
+ assert.match(await page.locator('#stage-changes').innerText(),/Questions and negatives/);
+ await page.locator('#response_changes_0').fill('Est-ce que vous pouvez aider votre collègue ?');
  await page.locator('[data-validate="changes:0"]').click();
  assert.match(await page.locator('#validation_changes_0').innerText(),/Correct/);
  assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_redesign_changes_0')),'old D answer');
- assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_redesign_changes_independent_qn_v1_0')),'Pouvez-vous aider votre collègue ?');
+ assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_redesign_changes_methodology_v2_0')),'Est-ce que vous pouvez aider votre collègue ?');
  await page.locator('#response_sentences_0').fill('Nous pouvons parler au professeur.');
  await page.locator('[data-validate="sentences:0"]').click();
  assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_sentences_0')),'legacy week5');
- assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_redesign_sentences_0')),'Nous pouvons parler au professeur.');
+ assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_redesign_sentences_methodology_v2_0')),'Nous pouvons parler au professeur.');
  assert.equal(await page.locator('#stage-drills .wp-question:visible').count(),6);
  assert.equal(await page.locator('#stage-sentences .wp-question:visible').count(),6);
  assert.equal(await page.getByRole('button',{name:'Focus mode',exact:true}).count(),0);

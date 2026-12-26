@@ -786,7 +786,446 @@
       "sentencesRevision": "guided_v3",
       "oralRevision": "daily_v3",
       "listeningRevision": "story_v3",
-      "practiceFormat": "guided_story_v3"
+      "practiceFormat": "guided_story_v3",
+      "exerciseV2": {
+        "version": "methodology_v2",
+        "theme": "yesterday's activities",
+        "drills": [
+          {
+            "prompt": "Yesterday, she worked at home.",
+            "answer": "Hier, elle a travaillé à la maison.",
+            "accept": [
+              "Hier, elle a travaillé à la maison."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "We studied French in the morning.",
+            "answer": "Nous avons étudié le français le matin.",
+            "accept": [
+              "Nous avons étudié le français le matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "I ate at the restaurant at noon.",
+            "answer": "J’ai mangé au restaurant à midi.",
+            "accept": [
+              "J’ai mangé au restaurant à midi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The appointment is today; I am punctual.",
+            "answer": "Le rendez-vous est aujourd’hui ; je suis ponctuel.",
+            "accept": [
+              "Le rendez-vous est aujourd’hui ; je suis ponctuel."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "They (women) listened to music yesterday.",
+            "answer": "Elles ont écouté de la musique hier.",
+            "accept": [
+              "Elles ont écouté de la musique hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "First, you (informal) watched a film.",
+            "answer": "D’abord, tu as regardé un film.",
+            "accept": [
+              "D’abord, tu as regardé un film."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          }
+        ],
+        "sentences": [
+          {
+            "prompt": "Tell a friend what you watched yesterday. (regarder, écouter)",
+            "answer": "J’ai regardé la télévision hier soir.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say what you ate at school yesterday. (manger, étudier)",
+            "answer": "J’ai mangé du riz à l’école.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe your usual break at work. (faire, travailler)",
+            "answer": "Je fais une pause à trois heures.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say what you studied last night. (étudier, travailler)",
+            "answer": "J’ai étudié les questions hier soir.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe yesterday morning and evening: study, a meal and listening. Write three linked sentences. (travailler, étudier, manger)",
+            "answer": "Hier, j’ai étudié à huit heures. J’ai mangé à la maison. Le soir, j’ai écouté de la musique.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          },
+          {
+            "prompt": "Compare today’s visit with yesterday’s work and your availability tonight. Write three linked sentences.",
+            "answer": "Aujourd’hui, j’ai une visite à midi. Hier, j’ai travaillé au restaurant. Je suis libre ce soir.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          }
+        ],
+        "changes": [
+          {
+            "prompt": "Do you work here?",
+            "answer": "Est-ce que tu travailles ici ?",
+            "accept": [
+              "Est-ce que tu travailles ici ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "yes/no"
+          },
+          {
+            "prompt": "Where do you live?",
+            "answer": "Où est-ce que tu habites ?",
+            "accept": [
+              "Où est-ce que tu habites ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "where"
+          },
+          {
+            "prompt": "What did you (informal) eat at noon yesterday?",
+            "answer": "Qu’est-ce que tu as mangé à midi hier ?",
+            "accept": [
+              "Qu’est-ce que tu as mangé à midi hier ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "what"
+          },
+          {
+            "prompt": "When did you (informal) study French?",
+            "answer": "Quand est-ce que tu as étudié le français ?",
+            "accept": [
+              "Quand est-ce que tu as étudié le français ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "when"
+          },
+          {
+            "prompt": "Who speaks to the students?",
+            "answer": "Qui parle aux étudiants ?",
+            "accept": [
+              "Qui parle aux étudiants ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "who subject"
+          },
+          {
+            "prompt": "I did not work yesterday.",
+            "answer": "Je n’ai pas travaillé hier.",
+            "accept": [
+              "Je n’ai pas travaillé hier."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "pas"
+          },
+          {
+            "prompt": "She never works at night.",
+            "answer": "Elle ne travaille jamais le soir.",
+            "accept": [
+              "Elle ne travaille jamais le soir."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "We did not watch the film.",
+            "answer": "Nous n’avons pas regardé le film.",
+            "accept": [
+              "Nous n’avons pas regardé le film."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "pas"
+          },
+          {
+            "prompt": "You (formal) do not have a visit today.",
+            "answer": "Vous n’avez pas de visite aujourd’hui.",
+            "accept": [
+              "Vous n’avez pas de visite aujourd’hui."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "pas"
+          },
+          {
+            "prompt": "They (women) never eat at school.",
+            "answer": "Elles ne mangent jamais à l’école.",
+            "accept": [
+              "Elles ne mangent jamais à l’école."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "jamais"
+          }
+        ],
+        "oral": [
+          [
+            "Où est-ce que tu travailles d’habitude ?",
+            "Je travaille dans une école."
+          ],
+          [
+            "Où est-ce que tu as travaillé hier ?",
+            "J’ai travaillé à la maison."
+          ],
+          [
+            "À quelle heure est-ce que tu as mangé ?",
+            "J’ai mangé à midi."
+          ],
+          [
+            "Qu’est-ce que tu as regardé le soir ?",
+            "J’ai regardé un film."
+          ],
+          [
+            "Est-ce que tu es content aujourd’hui ?",
+            "Oui, je suis content."
+          ],
+          [
+            "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
+            "Je travaille dans une école. J’ai travaillé à la maison. J’ai mangé à midi. J’ai regardé un film. Oui, je suis content."
+          ]
+        ],
+        "speakingHints": [
+          "(travailler, être)",
+          "(travailler, étudier)",
+          "(manger, avoir)",
+          "(regarder, écouter)",
+          "(être, avoir)",
+          "(travailler, être, étudier, manger, avoir, regarder)"
+        ],
+        "paragraph": {
+          "english": "Nina usually works at a restaurant. Yesterday, she worked at home. In the morning, she studied French and listened to a song. At noon, she studied at the library. Then she ate with her friend. In the evening, she did not watch television. Today, she has an appointment and she is happy. She takes the bus to work in the morning. At noon, she drinks juice and takes a break at the restaurant.",
+          "french": "Nina travaille d’habitude dans un restaurant. Hier, elle a travaillé à la maison. Le matin, elle a étudié le français et elle a écouté une chanson. À midi, elle a étudié à la bibliothèque. Ensuite, elle a mangé avec son amie. Le soir, elle n’a pas regardé la télévision. Aujourd’hui, elle a un rendez-vous et elle est contente. Elle prend le bus pour aller au travail le matin. À midi, elle boit du jus et fait une pause au restaurant.",
+          "wordCount": 73
+        },
+        "writing": {
+          "prompt": "Write a message to a friend about yesterday: where you studied, what you ate, and what you did in the evening.",
+          "words": "25–40"
+        },
+        "recallPlan": [
+          {
+            "id": "d36-D1",
+            "target": "yes/no question",
+            "firstIntroducedDay": 22,
+            "context": "yesterday's activities",
+            "skill": "yes/no",
+            "fingerprints": {
+              "prompt": "9b736198a35b9f951673",
+              "model": "e7f2af22ae03a7d85638"
+            },
+            "daysSinceIntroduction": 14,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d36-D2",
+            "target": "où",
+            "firstIntroducedDay": 22,
+            "context": "yesterday's activities",
+            "skill": "where",
+            "fingerprints": {
+              "prompt": "06bc24b8521f2fa09827",
+              "model": "84bf156c5fc5b06503fa"
+            },
+            "daysSinceIntroduction": 14,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d36-D3",
+            "target": "qu’est-ce que",
+            "firstIntroducedDay": 22,
+            "context": "yesterday's activities",
+            "skill": "what",
+            "fingerprints": {
+              "prompt": "56f962edc8fe1d2f8b38",
+              "model": "784003a13126379cbe76"
+            },
+            "daysSinceIntroduction": 14,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d36-D4",
+            "target": "quand",
+            "firstIntroducedDay": 22,
+            "context": "yesterday's activities",
+            "skill": "when",
+            "fingerprints": {
+              "prompt": "4bc1dc6b9a268b31dee7",
+              "model": "18bc51a86748f0cf6081"
+            },
+            "daysSinceIntroduction": 14,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d36-D5",
+            "target": "qui, subject",
+            "firstIntroducedDay": 22,
+            "context": "yesterday's activities",
+            "skill": "who subject",
+            "fingerprints": {
+              "prompt": "b548b060b19c37dbde50",
+              "model": "ee6f92ab7690183595b0"
+            },
+            "daysSinceIntroduction": 14,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d36-D6",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "yesterday's activities",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "17cf5a97ff9131797124",
+              "model": "6caaa577816b0dbbfff3"
+            },
+            "daysSinceIntroduction": 23,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d36-D7",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "yesterday's activities",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "9f31c9d6a77d161e61e8",
+              "model": "adcf896b74689306a78a"
+            },
+            "daysSinceIntroduction": 23,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d36-D8",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "yesterday's activities",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "426c916188328318c9dd",
+              "model": "4d75a13d7f1d97124395"
+            },
+            "daysSinceIntroduction": 23,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d36-D9",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "yesterday's activities",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "2f00a85588d22b397d87",
+              "model": "1c01895390d577925449"
+            },
+            "daysSinceIntroduction": 23,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d36-D10",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "yesterday's activities",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "ec17cbe65b076b251f92",
+              "model": "6a85d8bda74dae14df54"
+            },
+            "daysSinceIntroduction": 23,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d36-B1",
+            "target": "la maison",
+            "firstIntroducedDay": 1,
+            "context": "yesterday's activities",
+            "fingerprints": {
+              "prompt": "334b411f7861ea3a0956",
+              "model": "5175ee916fbf3d1837d7"
+            },
+            "daysSinceIntroduction": 35,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d36-B2",
+            "target": "le matin",
+            "firstIntroducedDay": 12,
+            "context": "yesterday's activities",
+            "fingerprints": {
+              "prompt": "b683083befa705b1a377",
+              "model": "cde586598449d2532962"
+            },
+            "daysSinceIntroduction": 24,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          }
+        ],
+        "previousScore": {
+          "revision": "guided_v3",
+          "max": 20
+        }
+      }
     },
     {
       "day": 37,
@@ -1472,7 +1911,446 @@
       "sentencesRevision": "guided_v3",
       "oralRevision": "daily_v3",
       "listeningRevision": "story_v3",
-      "practiceFormat": "guided_story_v3"
+      "practiceFormat": "guided_story_v3",
+      "exerciseV2": {
+        "version": "methodology_v2",
+        "theme": "a busy day",
+        "drills": [
+          {
+            "prompt": "We finished the lesson yesterday.",
+            "answer": "Nous avons fini la leçon hier.",
+            "accept": [
+              "Nous avons fini la leçon hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The students waited for the teacher.",
+            "answer": "Les étudiants ont attendu le professeur.",
+            "accept": [
+              "Les étudiants ont attendu le professeur."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "She worked until six o'clock, then she ate.",
+            "answer": "Elle a travaillé jusqu’à six heures, ensuite elle a mangé.",
+            "accept": [
+              "Elle a travaillé jusqu’à six heures, ensuite elle a mangé."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "My brother is tired today.",
+            "answer": "Mon frère est fatigué aujourd’hui.",
+            "accept": [
+              "Mon frère est fatigué aujourd’hui."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "I am busy, but I have time for an appointment.",
+            "answer": "Je suis occupé, mais j’ai le temps pour un rendez-vous.",
+            "accept": [
+              "Je suis occupé, mais j’ai le temps pour un rendez-vous."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "They (women) finished their work at noon.",
+            "answer": "Elles ont fini leur travail à midi.",
+            "accept": [
+              "Elles ont fini leur travail à midi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          }
+        ],
+        "sentences": [
+          {
+            "prompt": "Say when you finished studying yesterday. (finir, étudier)",
+            "answer": "J’ai fini à sept heures hier soir.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe who you waited for yesterday. (attendre, appeler)",
+            "answer": "J’ai attendu mon frère à l’école.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Give a reason why your friend is busy today. (travailler, être)",
+            "answer": "Il travaille au restaurant aujourd’hui.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say when you usually take a break. (faire, travailler)",
+            "answer": "Je fais une pause à deux heures.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe yesterday: where you worked, who you waited for and when you finished. Write three linked sentences. (travailler, finir, attendre)",
+            "answer": "Hier, j’ai travaillé à la maison. Ensuite, j’ai attendu mon ami. J’ai fini mon travail à six heures.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          },
+          {
+            "prompt": "Describe a relative’s study day yesterday and how they feel today. Write three linked sentences.",
+            "answer": "Ma sœur a étudié hier matin. Elle a fini ses devoirs à midi. Elle est fatiguée aujourd’hui.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          }
+        ],
+        "changes": [
+          {
+            "prompt": "Where did you work yesterday?",
+            "answer": "Où est-ce que tu as travaillé hier ?",
+            "accept": [
+              "Où est-ce que tu as travaillé hier ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "where"
+          },
+          {
+            "prompt": "When did you finish?",
+            "answer": "Quand est-ce que tu as fini ?",
+            "accept": [
+              "Quand est-ce que tu as fini ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "when"
+          },
+          {
+            "prompt": "What time did you eat?",
+            "answer": "À quelle heure est-ce que tu as mangé ?",
+            "accept": [
+              "À quelle heure est-ce que tu as mangé ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "time"
+          },
+          {
+            "prompt": "Did you study yesterday?",
+            "answer": "Est-ce que tu as étudié hier ?",
+            "accept": [
+              "Est-ce que tu as étudié hier ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "yes/no"
+          },
+          {
+            "prompt": "Why do you (informal) work in the evening?",
+            "answer": "Pourquoi est-ce que tu travailles le soir ?",
+            "accept": [
+              "Pourquoi est-ce que tu travailles le soir ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "why"
+          },
+          {
+            "prompt": "I didn't finish yesterday.",
+            "answer": "Je n’ai pas fini hier.",
+            "accept": [
+              "Je n’ai pas fini hier."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "pas"
+          },
+          {
+            "prompt": "He never works on Sundays.",
+            "answer": "Il ne travaille jamais le dimanche.",
+            "accept": [
+              "Il ne travaille jamais le dimanche."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "She did not wait for the bus.",
+            "answer": "Elle n’a pas attendu le bus.",
+            "accept": [
+              "Elle n’a pas attendu le bus."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "pas"
+          },
+          {
+            "prompt": "We do not have time for a break.",
+            "answer": "Nous n’avons pas le temps de faire une pause.",
+            "accept": [
+              "Nous n’avons pas le temps de faire une pause."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "pas"
+          },
+          {
+            "prompt": "They (men) never finish at five o'clock.",
+            "answer": "Ils ne finissent jamais à cinq heures.",
+            "accept": [
+              "Ils ne finissent jamais à cinq heures."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "jamais"
+          }
+        ],
+        "oral": [
+          [
+            "Est-ce que tu as travaillé hier matin ?",
+            "Oui, j’ai travaillé à l’école."
+          ],
+          [
+            "Est-ce que tu as étudié à midi ?",
+            "Non, j’ai étudié le soir."
+          ],
+          [
+            "Est-ce que tu as attendu un ami ?",
+            "Oui, j’ai attendu un ami à midi."
+          ],
+          [
+            "À quelle heure est-ce que tu as fini ?",
+            "J’ai fini à quatre heures."
+          ],
+          [
+            "Comment est ta journée aujourd’hui ?",
+            "Je suis fatigué, mais je suis libre."
+          ],
+          [
+            "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
+            "Oui, j’ai travaillé à l’école. Non, j’ai étudié le soir. Oui, j’ai attendu un ami à midi. J’ai fini à quatre heures. Je suis fatigué, mais je suis libre."
+          ]
+        ],
+        "speakingHints": [
+          "(travailler, étudier)",
+          "(manger, être)",
+          "(attendre, avoir)",
+          "(finir, travailler)",
+          "(être, avoir)",
+          "(travailler, étudier, manger, être, attendre, avoir)"
+        ],
+        "paragraph": {
+          "english": "Yesterday, Sami worked at the restaurant from nine o’clock to five o’clock. At noon, he ate with a colleague. Then he finished his work. In the evening, he studied French at home. He did not watch a film. Today, he has an appointment and he is very busy. He is tired, but he wants to be punctual. In the morning, he wants to take the bus to the appointment today.",
+          "french": "Hier, Sami a travaillé au restaurant de neuf heures à dix-sept heures. À midi, il a mangé avec un collègue. Ensuite, il a fini son travail. Le soir, il a étudié le français à la maison. Il n’a pas regardé de film. Aujourd’hui, il a un rendez-vous et il est très occupé. Il est fatigué, mais il veut être ponctuel. Le matin, il veut prendre le bus pour aller au rendez-vous aujourd’hui.",
+          "wordCount": 70
+        },
+        "writing": {
+          "prompt": "Write to your teacher: explain yesterday's work or study, what time you finished, and how you feel today.",
+          "words": "25–40"
+        },
+        "recallPlan": [
+          {
+            "id": "d37-D1",
+            "target": "où",
+            "firstIntroducedDay": 22,
+            "context": "a busy day",
+            "skill": "where",
+            "fingerprints": {
+              "prompt": "358f57859bb1bca0c0e3",
+              "model": "8af63b966c4956ed20f5"
+            },
+            "daysSinceIntroduction": 15,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d37-D2",
+            "target": "quand",
+            "firstIntroducedDay": 22,
+            "context": "a busy day",
+            "skill": "when",
+            "fingerprints": {
+              "prompt": "e9707b72f0068ded9a00",
+              "model": "571137f99e4feae27651"
+            },
+            "daysSinceIntroduction": 15,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d37-D3",
+            "target": "à quelle heure",
+            "firstIntroducedDay": 22,
+            "context": "a busy day",
+            "skill": "time",
+            "fingerprints": {
+              "prompt": "f3a2c4953a98461ac3da",
+              "model": "18b23327a8a65490cb9f"
+            },
+            "daysSinceIntroduction": 15,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d37-D4",
+            "target": "yes/no question",
+            "firstIntroducedDay": 22,
+            "context": "a busy day",
+            "skill": "yes/no",
+            "fingerprints": {
+              "prompt": "ca6b5df1b95d56b10216",
+              "model": "bf992d7efd16db0b0aab"
+            },
+            "daysSinceIntroduction": 15,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d37-D5",
+            "target": "pourquoi",
+            "firstIntroducedDay": 22,
+            "context": "a busy day",
+            "skill": "why",
+            "fingerprints": {
+              "prompt": "269241f1d75cf9802942",
+              "model": "8f68884912dc384b0dfb"
+            },
+            "daysSinceIntroduction": 15,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d37-D6",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a busy day",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "78e93a20460e3da84e9e",
+              "model": "749b179019216b7f88e2"
+            },
+            "daysSinceIntroduction": 24,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d37-D7",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "a busy day",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "6bb2e920c202c4b8fa09",
+              "model": "dc73859c451922924e3d"
+            },
+            "daysSinceIntroduction": 24,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d37-D8",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a busy day",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "606df39b82291b274d6f",
+              "model": "a7a5d1b25896e73ee90f"
+            },
+            "daysSinceIntroduction": 24,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d37-D9",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a busy day",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "4983ce182b1e7c7badb5",
+              "model": "ac62c047099e4787cc0f"
+            },
+            "daysSinceIntroduction": 24,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d37-D10",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "a busy day",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "6b00cce0037dd5e6dc2f",
+              "model": "b530b72a12bd53db2a99"
+            },
+            "daysSinceIntroduction": 24,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d37-B1",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a busy day",
+            "fingerprints": {
+              "prompt": "e340c8610b18e1786a1f",
+              "model": "10037c9842e02416c447"
+            },
+            "daysSinceIntroduction": 36,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d37-B2",
+            "target": "le professeur",
+            "firstIntroducedDay": 10,
+            "context": "a busy day",
+            "fingerprints": {
+              "prompt": "e07caaebec8d7f5960fb",
+              "model": "854161dced43ab1a0b4a"
+            },
+            "daysSinceIntroduction": 27,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          }
+        ],
+        "previousScore": {
+          "revision": "guided_v3",
+          "max": 21
+        }
+      }
     },
     {
       "day": 38,
@@ -2154,7 +3032,446 @@
       "sentencesRevision": "guided_v3",
       "oralRevision": "daily_v3",
       "listeningRevision": "story_v3",
-      "practiceFormat": "guided_story_v3"
+      "practiceFormat": "guided_story_v3",
+      "exerciseV2": {
+        "version": "methodology_v2",
+        "theme": "a visit to a clinic",
+        "drills": [
+          {
+            "prompt": "She took medication this morning.",
+            "answer": "Elle a pris un médicament ce matin.",
+            "accept": [
+              "Elle a pris un médicament ce matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "We did our shopping, then we took the bus.",
+            "answer": "Nous avons fait les courses, puis nous avons pris le bus.",
+            "accept": [
+              "Nous avons fait les courses, puis nous avons pris le bus."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The medication is necessary.",
+            "answer": "Le médicament est nécessaire.",
+            "accept": [
+              "Le médicament est nécessaire."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "I have back pain today.",
+            "answer": "J’ai mal au dos aujourd’hui.",
+            "accept": [
+              "J’ai mal au dos aujourd’hui."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The information is useful.",
+            "answer": "Le renseignement est utile.",
+            "accept": [
+              "Le renseignement est utile."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "You (formal) waited at the clinic yesterday.",
+            "answer": "Vous avez attendu à la clinique hier.",
+            "accept": [
+              "Vous avez attendu à la clinique hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          }
+        ],
+        "sentences": [
+          {
+            "prompt": "Tell a friend what you did yesterday morning. (faire, travailler)",
+            "answer": "J’ai fait le ménage hier matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say how you traveled to work yesterday. (prendre, aller)",
+            "answer": "J’ai pris le métro pour aller au travail.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Tell someone why you need medication. (avoir, prendre)",
+            "answer": "J’ai mal au dos.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say whom you waited for at the clinic. (attendre, parler)",
+            "answer": "J’ai attendu le médecin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe a health issue: what hurts, how you traveled and what you took. Write three linked sentences. (faire, prendre, attendre)",
+            "answer": "J’ai mal au dos ce matin. J’ai pris le bus pour aller à la clinique. Puis, j’ai pris un médicament.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          },
+          {
+            "prompt": "Describe two past errands and a meal: what you did and how you traveled. Write three linked sentences.",
+            "answer": "Hier, nous avons fait les courses. Nous avons pris le métro. Nous avons mangé à la maison.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          }
+        ],
+        "changes": [
+          {
+            "prompt": "Who works here?",
+            "answer": "Qui travaille ici ?",
+            "accept": [
+              "Qui travaille ici ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "who subject"
+          },
+          {
+            "prompt": "Who did you call?",
+            "answer": "Qui est-ce que tu as appelé ?",
+            "accept": [
+              "Qui est-ce que tu as appelé ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "who object"
+          },
+          {
+            "prompt": "Who do you study with?",
+            "answer": "Avec qui est-ce que tu étudies ?",
+            "accept": [
+              "Avec qui est-ce que tu étudies ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "with"
+          },
+          {
+            "prompt": "Who do you speak to?",
+            "answer": "À qui est-ce que tu parles ?",
+            "accept": [
+              "À qui est-ce que tu parles ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "to"
+          },
+          {
+            "prompt": "What did you (informal) take this morning?",
+            "answer": "Qu’est-ce que tu as pris ce matin ?",
+            "accept": [
+              "Qu’est-ce que tu as pris ce matin ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "what"
+          },
+          {
+            "prompt": "I never take the train in the evening.",
+            "answer": "Je ne prends jamais le train le soir.",
+            "accept": [
+              "Je ne prends jamais le train le soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "We did not do our homework.",
+            "answer": "Nous n’avons pas fait nos devoirs.",
+            "accept": [
+              "Nous n’avons pas fait nos devoirs."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "pas"
+          },
+          {
+            "prompt": "He did not take the medication.",
+            "answer": "Il n’a pas pris le médicament.",
+            "accept": [
+              "Il n’a pas pris le médicament."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "pas"
+          },
+          {
+            "prompt": "We never take the bus on Monday.",
+            "answer": "Nous ne prenons jamais le bus le lundi.",
+            "accept": [
+              "Nous ne prenons jamais le bus le lundi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "I do not have a backache today.",
+            "answer": "Je n’ai pas mal au dos aujourd’hui.",
+            "accept": [
+              "Je n’ai pas mal au dos aujourd’hui."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "pas"
+          }
+        ],
+        "oral": [
+          [
+            "Est-ce que tu as mal au dos ?",
+            "Oui, j’ai mal au dos."
+          ],
+          [
+            "À quelle heure est-ce que tu as pris le médicament ?",
+            "J’ai pris le médicament à huit heures."
+          ],
+          [
+            "Comment est-ce que tu vas à la clinique ?",
+            "Je prends le bus."
+          ],
+          [
+            "Qu’est-ce que tu as fait à la clinique ?",
+            "J’ai parlé au médecin."
+          ],
+          [
+            "Où est-ce que tu vas après le rendez-vous ?",
+            "Je vais à la maison pour faire une pause."
+          ],
+          [
+            "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
+            "Oui, j’ai mal au dos. J’ai pris le médicament à huit heures. Je prends le bus. J’ai parlé au médecin. Je vais à la maison pour faire une pause."
+          ]
+        ],
+        "speakingHints": [
+          "(avoir, être)",
+          "(prendre, avoir)",
+          "(aller, prendre)",
+          "(faire, parler)",
+          "(aller, faire)",
+          "(avoir, être, prendre, aller, faire, parler)"
+        ],
+        "paragraph": {
+          "english": "Lina has a backache. This morning, she took some medication and worked at home. Then she took the bus. She spoke to the doctor at ten o’clock. After the appointment, she bought a book. Today, she does not want to work because she is tired. The medication is necessary. Her friend is available in the evening, so they eat at home together. Lina takes a break and reads a book in French.",
+          "french": "Lina a mal au dos. Ce matin, elle a pris un médicament et elle a travaillé à la maison. Puis, elle a pris le bus. Elle a parlé au médecin à dix heures. Après le rendez-vous, elle a acheté un livre. Aujourd’hui, elle ne veut pas travailler parce qu’elle est fatiguée. Le médicament est nécessaire. Son amie est disponible le soir, alors elles mangent ensemble à la maison. Lina fait une pause et lit un livre en français.",
+          "wordCount": 72
+        },
+        "writing": {
+          "prompt": "Write a short message to a family member about a clinic visit: the problem, what you took and your plans today (use the present for today's plans).",
+          "words": "25–40"
+        },
+        "recallPlan": [
+          {
+            "id": "d38-D1",
+            "target": "qui, subject",
+            "firstIntroducedDay": 22,
+            "context": "a visit to a clinic",
+            "skill": "who subject",
+            "fingerprints": {
+              "prompt": "be604846744d2b3c2a59",
+              "model": "63a042ed7adf6a8be153"
+            },
+            "daysSinceIntroduction": 16,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d38-D2",
+            "target": "qui, object",
+            "firstIntroducedDay": 22,
+            "context": "a visit to a clinic",
+            "skill": "who object",
+            "fingerprints": {
+              "prompt": "af5b78c0a74680a5eca2",
+              "model": "de8de5d222a94cd0d506"
+            },
+            "daysSinceIntroduction": 16,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d38-D3",
+            "target": "avec qui",
+            "firstIntroducedDay": 22,
+            "context": "a visit to a clinic",
+            "skill": "with",
+            "fingerprints": {
+              "prompt": "8f723a9423760092abd7",
+              "model": "d0f91da7ab687ecb3b18"
+            },
+            "daysSinceIntroduction": 16,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d38-D4",
+            "target": "à qui",
+            "firstIntroducedDay": 29,
+            "context": "a visit to a clinic",
+            "skill": "to",
+            "fingerprints": {
+              "prompt": "352c2af27440a9661a2f",
+              "model": "1db3c514ae4a78f0ed3f"
+            },
+            "daysSinceIntroduction": 9,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d38-D5",
+            "target": "qu’est-ce que",
+            "firstIntroducedDay": 22,
+            "context": "a visit to a clinic",
+            "skill": "what",
+            "fingerprints": {
+              "prompt": "0ad0a812298288a3375c",
+              "model": "5b9934fc2da6d1c9b213"
+            },
+            "daysSinceIntroduction": 16,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d38-D6",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "a visit to a clinic",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "09cd92e38bbeb49f4f05",
+              "model": "3573b35e2dfa7a44ed54"
+            },
+            "daysSinceIntroduction": 25,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d38-D7",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a visit to a clinic",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "ab81dd59442f6047f7a8",
+              "model": "075eb5b07972e1adc7ca"
+            },
+            "daysSinceIntroduction": 25,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d38-D8",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a visit to a clinic",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "75b439866f18f8265724",
+              "model": "8648e9f1753565dccdfa"
+            },
+            "daysSinceIntroduction": 25,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d38-D9",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "a visit to a clinic",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "dd4b4c3f9ee3b9e2e6f4",
+              "model": "b1103eccb37daa6d34e1"
+            },
+            "daysSinceIntroduction": 25,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d38-D10",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a visit to a clinic",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "c07b6667ffbc25b74215",
+              "model": "eb506927a78078e64bd9"
+            },
+            "daysSinceIntroduction": 25,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d38-B1",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "0808bea719c82a568178",
+              "model": "7d6c358b0c1417f0fb83"
+            },
+            "daysSinceIntroduction": 37,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d38-B2",
+            "target": "puis",
+            "firstIntroducedDay": 31,
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "83a3846eadb000c3cf48",
+              "model": "7800a51cd8fe926156f4"
+            },
+            "daysSinceIntroduction": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          }
+        ],
+        "previousScore": {
+          "revision": "guided_v3",
+          "max": 21
+        }
+      }
     },
     {
       "day": 39,
@@ -2850,7 +4167,444 @@
       "sentencesRevision": "guided_v3",
       "oralRevision": "daily_v3",
       "listeningRevision": "story_v3",
-      "practiceFormat": "guided_story_v3"
+      "practiceFormat": "guided_story_v3",
+      "exerciseV2": {
+        "version": "methodology_v2",
+        "theme": "a train journey",
+        "drills": [
+          {
+            "prompt": "My mother arrived at nine o'clock yesterday.",
+            "answer": "Ma mère est arrivée à neuf heures hier.",
+            "accept": [
+              "Ma mère est arrivée à neuf heures hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "We (women) went to the station.",
+            "answer": "Nous sommes allées à la gare.",
+            "accept": [
+              "Nous sommes allées à la gare."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The journey is pleasant and the train is fast.",
+            "answer": "Le trajet est agréable et le train est rapide.",
+            "accept": [
+              "Le trajet est agréable et le train est rapide."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The departure is at seven o'clock.",
+            "answer": "Le départ est à sept heures.",
+            "accept": [
+              "Le départ est à sept heures."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "They (men) arrived early, and afterwards they ate.",
+            "answer": "Ils sont arrivés tôt et après, ils ont mangé.",
+            "accept": [
+              "Ils sont arrivés tôt et après, ils ont mangé."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "I no longer take the metro in the evening.",
+            "answer": "Je ne prends plus le métro le soir.",
+            "accept": [
+              "Je ne prends plus le métro le soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          }
+        ],
+        "sentences": [
+          {
+            "prompt": "Tell a friend where your brother went yesterday. (aller, acheter)",
+            "answer": "Mon frère est allé au supermarché.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say when your friends (women) arrived at home. (arriver, être)",
+            "answer": "Elles sont arrivées à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe a train departure time. (partir, attendre)",
+            "answer": "Le train part à huit heures quinze.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe why you like a mode of transport. (aimer, prendre)",
+            "answer": "J’aime le métro parce que le trajet est rapide.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe a relative’s trip yesterday: destination, arrival time and meal afterward. Write three linked sentences. (aller, arriver, prendre)",
+            "answer": "Ma sœur est allée au parc hier. Elle est arrivée à onze heures. Après, elle a mangé avec son amie.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          },
+          {
+            "prompt": "Describe a trip to the station: arrival time, transport and opinion. Write three linked sentences.",
+            "answer": "Hier, nous sommes arrivés à la gare à sept heures. Nous avons pris le train. Le trajet est agréable.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          }
+        ],
+        "changes": [
+          {
+            "prompt": "How did you (informal) go to the station?",
+            "answer": "Comment est-ce que tu es allé à la gare ?",
+            "accept": [
+              "Comment est-ce que tu es allé à la gare ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "how"
+          },
+          {
+            "prompt": "Why did you go to the station?",
+            "answer": "Pourquoi est-ce que tu es allé à la gare ?",
+            "accept": [
+              "Pourquoi est-ce que tu es allé à la gare ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "why"
+          },
+          {
+            "prompt": "How much do you pay?",
+            "answer": "Combien est-ce que tu paies ?",
+            "accept": [
+              "Combien est-ce que tu paies ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "amount"
+          },
+          {
+            "prompt": "How many books do you buy?",
+            "answer": "Combien de livres est-ce que tu achètes ?",
+            "accept": [
+              "Combien de livres est-ce que tu achètes ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "number"
+          },
+          {
+            "prompt": "When did they (women) arrive at the station?",
+            "answer": "Quand est-ce qu’elles sont arrivées à la gare ?",
+            "accept": [
+              "Quand est-ce qu’elles sont arrivées à la gare ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "when"
+          },
+          {
+            "prompt": "I no longer live here.",
+            "answer": "Je n’habite plus ici.",
+            "accept": [
+              "Je n’habite plus ici."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "plus"
+          },
+          {
+            "prompt": "She didn't go to the park.",
+            "answer": "Elle n’est pas allée au parc.",
+            "accept": [
+              "Elle n’est pas allée au parc."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "pas"
+          },
+          {
+            "prompt": "They never take the train.",
+            "answer": "Ils ne prennent jamais le train.",
+            "accept": [
+              "Ils ne prennent jamais le train."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "You (formal) did not arrive early.",
+            "answer": "Vous n’êtes pas arrivé tôt.",
+            "accept": [
+              "Vous n’êtes pas arrivé tôt."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "pas"
+          },
+          {
+            "prompt": "We no longer work on Saturdays.",
+            "answer": "Nous ne travaillons plus le samedi.",
+            "accept": [
+              "Nous ne travaillons plus le samedi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "plus"
+          }
+        ],
+        "oral": [
+          [
+            "Où est-ce que tu es allé hier ?",
+            "Je suis allé à la gare."
+          ],
+          [
+            "Avec qui est-ce que tu es allé à la gare ?",
+            "Je suis allé avec ma sœur."
+          ],
+          [
+            "À quelle heure est-ce que vous êtes arrivés ?",
+            "Nous sommes arrivés à neuf heures."
+          ],
+          [
+            "Comment est le trajet ?",
+            "Le trajet est rapide et agréable."
+          ],
+          [
+            "Qu’est-ce que tu as fait après le trajet ?",
+            "J’ai mangé au restaurant."
+          ],
+          [
+            "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
+            "Je suis allé à la gare. Je suis allé avec ma sœur. Nous sommes arrivés à neuf heures. Le trajet est rapide et agréable. J’ai mangé au restaurant."
+          ]
+        ],
+        "speakingHints": [
+          "(aller, arriver)",
+          "(aller, prendre)",
+          "(arriver, être)",
+          "(être, aimer)",
+          "(faire, manger)",
+          "(aller, arriver, prendre, être, aimer, faire)"
+        ],
+        "paragraph": {
+          "english": "Yesterday, Anna went to the station with her sister. They arrived at eight thirty. They took the train and listened to music. After the journey, Anna ate at a restaurant. Today, she no longer takes the bus because the train is fast. Today, her sister goes to the station alone and Anna works at home. The departure is at nine o'clock. Anna likes the train because the journey is pleasant.",
+          "french": "Hier, Anna est allée à la gare avec sa sœur. Elles sont arrivées à huit heures trente. Elles ont pris le train et elles ont écouté de la musique. Après le trajet, Anna a mangé au restaurant. Aujourd’hui, elle ne prend plus le bus parce que le train est rapide. Aujourd’hui, sa sœur va seule à la gare et Anna travaille à la maison. Le départ est à neuf heures. Anna aime le train parce que le trajet est agréable.",
+          "wordCount": 70
+        },
+        "writing": {
+          "prompt": "Write a message to a friend about a trip yesterday: where you went, arrival time and your opinion of the journey.",
+          "words": "25–40"
+        },
+        "recallPlan": [
+          {
+            "id": "d39-D1",
+            "target": "comment",
+            "firstIntroducedDay": 22,
+            "context": "a train journey",
+            "skill": "how",
+            "fingerprints": {
+              "prompt": "35f3e9b89554ff3dcc16",
+              "model": "a9591e9b418eb36b7eb2"
+            },
+            "daysSinceIntroduction": 17,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d39-D2",
+            "target": "pourquoi",
+            "firstIntroducedDay": 22,
+            "context": "a train journey",
+            "skill": "why",
+            "fingerprints": {
+              "prompt": "cba36658d2ce2fad26d1",
+              "model": "bb44f3135b0b2ba5c99d"
+            },
+            "daysSinceIntroduction": 17,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d39-D3",
+            "target": "combien",
+            "firstIntroducedDay": 22,
+            "context": "a train journey",
+            "skill": "amount",
+            "fingerprints": {
+              "prompt": "73cb52e24b873d763f20",
+              "model": "1700b03a84bfc05af468"
+            },
+            "daysSinceIntroduction": 17,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d39-D4",
+            "target": "combien de",
+            "firstIntroducedDay": 22,
+            "context": "a train journey",
+            "skill": "number",
+            "fingerprints": {
+              "prompt": "bb38496a7ac3104cdb4b",
+              "model": "c4d20657bed23dfb9b1a"
+            },
+            "daysSinceIntroduction": 17,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d39-D5",
+            "target": "quand",
+            "firstIntroducedDay": 22,
+            "context": "a train journey",
+            "skill": "when",
+            "fingerprints": {
+              "prompt": "58e69a2a061e11d19864",
+              "model": "b7e318db454fed5637b3"
+            },
+            "daysSinceIntroduction": 17,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d39-D7",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a train journey",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "422c8ba391d29d638dd8",
+              "model": "af3e94c0977412268b54"
+            },
+            "daysSinceIntroduction": 26,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d39-D8",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "a train journey",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "55badf10c706691fdd18",
+              "model": "2821a3107c0189372eb6"
+            },
+            "daysSinceIntroduction": 26,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d39-D9",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a train journey",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "975d8b6af7fc2a811388",
+              "model": "55f2a619c094e1224d3b"
+            },
+            "daysSinceIntroduction": 26,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d39-B1",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a train journey",
+            "fingerprints": {
+              "prompt": "ac3e9fe8f8ca54aeda5a",
+              "model": "a308618085fd6a69331e"
+            },
+            "daysSinceIntroduction": 38,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d39-B2",
+            "target": "la gare",
+            "firstIntroducedDay": 19,
+            "context": "a train journey",
+            "fingerprints": {
+              "prompt": "75ac0f039dfc364b1544",
+              "model": "134efaa6124d95fdeca5"
+            },
+            "daysSinceIntroduction": 20,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d39-B3",
+            "target": "le trajet",
+            "firstIntroducedDay": 23,
+            "context": "a train journey",
+            "fingerprints": {
+              "prompt": "619bd1a1ae788ac9ec8c",
+              "model": "83dd1449f58a3320ef35"
+            },
+            "daysSinceIntroduction": 16,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d39-B4",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a train journey",
+            "fingerprints": {
+              "prompt": "18ea809ecfb9a3390d9d",
+              "model": "278109dcf0ef4ab6bf7e"
+            },
+            "daysSinceIntroduction": 38,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          }
+        ],
+        "previousScore": {
+          "revision": "guided_v3",
+          "max": 22
+        }
+      }
     },
     {
       "day": 40,
@@ -3553,7 +5307,444 @@
       "sentencesRevision": "guided_v3",
       "oralRevision": "daily_v3",
       "listeningRevision": "story_v3",
-      "practiceFormat": "guided_story_v3"
+      "practiceFormat": "guided_story_v3",
+      "exerciseV2": {
+        "version": "methodology_v2",
+        "theme": "a call to the doctor",
+        "drills": [
+          {
+            "prompt": "I called the doctor yesterday.",
+            "answer": "J’ai appelé le médecin hier.",
+            "accept": [
+              "J’ai appelé le médecin hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "She saw her neighbor at the clinic.",
+            "answer": "Elle a vu sa voisine à la clinique.",
+            "accept": [
+              "Elle a vu sa voisine à la clinique."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The doctor is available at noon.",
+            "answer": "Le médecin est disponible à midi.",
+            "accept": [
+              "Le médecin est disponible à midi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "My friend is worried because he has a backache.",
+            "answer": "Mon ami est inquiet parce qu’il a mal au dos.",
+            "accept": [
+              "Mon ami est inquiet parce qu’il a mal au dos."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The prescription is on the table.",
+            "answer": "L’ordonnance est sur la table.",
+            "accept": [
+              "L’ordonnance est sur la table."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "We saw nothing at the park.",
+            "answer": "Nous n’avons rien vu au parc.",
+            "accept": [
+              "Nous n’avons rien vu au parc."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          }
+        ],
+        "sentences": [
+          {
+            "prompt": "Say whom you called for information yesterday. (appeler, demander)",
+            "answer": "J’ai appelé le professeur.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe whom your sister saw yesterday. (voir, aller)",
+            "answer": "Elle a vu une amie au restaurant.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say where your prescription is. (être, mettre)",
+            "answer": "Elle est dans mon sac.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say why a friend is worried. (être, arriver)",
+            "answer": "Il est inquiet parce qu’il est en retard.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Tell a short story about a call, a clinic visit and seeing a doctor. Write three linked sentences. (voir, appeler, avoir)",
+            "answer": "Hier, j’ai appelé mon frère. Il est allé à la clinique. Il a vu le médecin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          },
+          {
+            "prompt": "Tell a different story about yesterday: a place, what you did not buy and whom you called. Write three linked sentences.",
+            "answer": "Je suis allé au parc hier. Je n’ai rien acheté au supermarché. J’ai appelé un ami le soir.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          }
+        ],
+        "changes": [
+          {
+            "prompt": "Who did she see at the clinic?",
+            "answer": "Qui est-ce qu’elle a vu à la clinique ?",
+            "accept": [
+              "Qui est-ce qu’elle a vu à la clinique ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "who object"
+          },
+          {
+            "prompt": "Why does your friend call the doctor?",
+            "answer": "Pourquoi est-ce que ton ami appelle le médecin ?",
+            "accept": [
+              "Pourquoi est-ce que ton ami appelle le médecin ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "why"
+          },
+          {
+            "prompt": "What did you (informal) buy at the pharmacy?",
+            "answer": "Qu’est-ce que tu as acheté à la pharmacie ?",
+            "accept": [
+              "Qu’est-ce que tu as acheté à la pharmacie ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "what"
+          },
+          {
+            "prompt": "Do you (informal) often see your brother?",
+            "answer": "Tu vois souvent ton frère ?",
+            "accept": [
+              "Tu vois souvent ton frère ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "yes/no"
+          },
+          {
+            "prompt": "Where did they (men) go yesterday?",
+            "answer": "Où est-ce qu’ils sont allés hier ?",
+            "accept": [
+              "Où est-ce qu’ils sont allés hier ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "where"
+          },
+          {
+            "prompt": "I saw nothing.",
+            "answer": "Je n’ai rien vu.",
+            "accept": [
+              "Je n’ai rien vu."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "rien"
+          },
+          {
+            "prompt": "He no longer calls his friend.",
+            "answer": "Il n’appelle plus son ami.",
+            "accept": [
+              "Il n’appelle plus son ami."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "plus"
+          },
+          {
+            "prompt": "We did not call yesterday.",
+            "answer": "Nous n’avons pas appelé hier.",
+            "accept": [
+              "Nous n’avons pas appelé hier."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "pas"
+          },
+          {
+            "prompt": "She has never seen this film.",
+            "answer": "Elle n’a jamais vu ce film.",
+            "accept": [
+              "Elle n’a jamais vu ce film."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "They (women) bought nothing yesterday.",
+            "answer": "Elles n’ont rien acheté hier.",
+            "accept": [
+              "Elles n’ont rien acheté hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "rien"
+          }
+        ],
+        "oral": [
+          [
+            "Est-ce que tu as mal au dos aujourd’hui ?",
+            "Oui, j’ai mal au dos ce matin."
+          ],
+          [
+            "Qui est-ce que tu as appelé ?",
+            "J’ai appelé la clinique."
+          ],
+          [
+            "Quand est-ce que tu es allé à la clinique ?",
+            "Je suis allé à dix heures."
+          ],
+          [
+            "Qui est-ce que tu as vu à la clinique ?",
+            "J’ai vu le médecin."
+          ],
+          [
+            "Qu’est-ce que tu as fait après le rendez-vous ?",
+            "J’ai acheté un médicament."
+          ],
+          [
+            "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
+            "Oui, j’ai mal au dos ce matin. J’ai appelé la clinique. Je suis allé à dix heures. J’ai vu le médecin. J’ai acheté un médicament."
+          ]
+        ],
+        "speakingHints": [
+          "(avoir, être)",
+          "(appeler, demander)",
+          "(aller, arriver)",
+          "(voir, parler)",
+          "(acheter, prendre)",
+          "(avoir, être, appeler, demander, aller, arriver)"
+        ],
+        "paragraph": {
+          "english": "Éric has a headache. Yesterday, he called the clinic for an appointment. The doctor is available today. This morning, Éric went to the clinic and saw the doctor. After the appointment, he bought a medication. At noon, he called his friend. He did not buy anything at the supermarket. Éric is worried because he has pain. His prescription is on the table. In the evening, he takes a break at home.",
+          "french": "Éric a mal à la tête. Hier, il a appelé la clinique pour un rendez-vous. Le médecin est disponible aujourd’hui. Ce matin, Éric est allé à la clinique et il a vu le médecin. Après le rendez-vous, il a acheté un médicament. À midi, il a appelé son ami. Il n’a rien acheté au supermarché. Éric est inquiet parce qu’il a mal. Son ordonnance est sur la table. Le soir, il fait une pause à la maison.",
+          "wordCount": 71
+        },
+        "writing": {
+          "prompt": "Write a message to a colleague about a medical appointment: whom you called, why, and whom you saw.",
+          "words": "25–40"
+        },
+        "recallPlan": [
+          {
+            "id": "d40-D1",
+            "target": "qui, object",
+            "firstIntroducedDay": 22,
+            "context": "a call to the doctor",
+            "skill": "who object",
+            "fingerprints": {
+              "prompt": "b25c266b31ae229325e7",
+              "model": "321ca301a57b75d3b100"
+            },
+            "daysSinceIntroduction": 18,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d40-D2",
+            "target": "pourquoi",
+            "firstIntroducedDay": 22,
+            "context": "a call to the doctor",
+            "skill": "why",
+            "fingerprints": {
+              "prompt": "c8280677fb740056fd45",
+              "model": "b18d4275cdd5ddbd8591"
+            },
+            "daysSinceIntroduction": 18,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d40-D3",
+            "target": "qu’est-ce que",
+            "firstIntroducedDay": 22,
+            "context": "a call to the doctor",
+            "skill": "what",
+            "fingerprints": {
+              "prompt": "34d365c0cddbee6e6f94",
+              "model": "14d83fa9f7173ddfe805"
+            },
+            "daysSinceIntroduction": 18,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d40-D4",
+            "target": "yes/no question",
+            "firstIntroducedDay": 22,
+            "context": "a call to the doctor",
+            "skill": "yes/no",
+            "fingerprints": {
+              "prompt": "3c2c3507b72a7d90a7a6",
+              "model": "d24e2cbe7b5dad25a7c1"
+            },
+            "daysSinceIntroduction": 18,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d40-D5",
+            "target": "où",
+            "firstIntroducedDay": 22,
+            "context": "a call to the doctor",
+            "skill": "where",
+            "fingerprints": {
+              "prompt": "078d35d955db37438f79",
+              "model": "e97392e5b5ade79c5828"
+            },
+            "daysSinceIntroduction": 18,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d40-D7",
+            "target": "ne…plus",
+            "firstIntroducedDay": 39,
+            "context": "a call to the doctor",
+            "skill": "plus",
+            "fingerprints": {
+              "prompt": "eb899a668e46418e628a",
+              "model": "feb56bb522bf1e8ad71a"
+            },
+            "daysSinceIntroduction": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d40-D8",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a call to the doctor",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "dc1d26b7326afa7f206b",
+              "model": "1a4dc847c4df086327ec"
+            },
+            "daysSinceIntroduction": 27,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d40-D9",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "a call to the doctor",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "c013d6fccaf233da00d4",
+              "model": "708b850789f4bb84cfcf"
+            },
+            "daysSinceIntroduction": 27,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d40-B1",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a call to the doctor",
+            "fingerprints": {
+              "prompt": "3fb6f5639141c8eb0246",
+              "model": "911d6154f9966068fee3"
+            },
+            "daysSinceIntroduction": 39,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d40-B2",
+            "target": "la clinique",
+            "firstIntroducedDay": 38,
+            "context": "a call to the doctor",
+            "fingerprints": {
+              "prompt": "34c5e4ae9a218c6a65a1",
+              "model": "fd806fc76030fec965f4"
+            },
+            "daysSinceIntroduction": 2,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d40-B3",
+            "target": "disponible",
+            "firstIntroducedDay": 34,
+            "context": "a call to the doctor",
+            "fingerprints": {
+              "prompt": "540b8b7cd8454f053ccd",
+              "model": "4eedace1e894ef751648"
+            },
+            "daysSinceIntroduction": 6,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d40-B4",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a call to the doctor",
+            "fingerprints": {
+              "prompt": "e2302456158fd6e3632d",
+              "model": "e8b5e77df5da80b8f60e"
+            },
+            "daysSinceIntroduction": 39,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          }
+        ],
+        "previousScore": {
+          "revision": "guided_v3",
+          "max": 23
+        }
+      }
     },
     {
       "day": 41,
@@ -4309,7 +6500,445 @@
       "sentencesRevision": "guided_v3",
       "oralRevision": "daily_v3",
       "listeningRevision": "story_v3",
-      "practiceFormat": "guided_story_v3"
+      "practiceFormat": "guided_story_v3",
+      "exerciseV2": {
+        "version": "methodology_v2",
+        "theme": "a visit from friends",
+        "drills": [
+          {
+            "prompt": "My friends (women) came on Saturday.",
+            "answer": "Mes amies sont venues samedi.",
+            "accept": [
+              "Mes amies sont venues samedi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "We (men) left the restaurant at ten o'clock.",
+            "answer": "Nous sommes partis du restaurant à dix heures.",
+            "accept": [
+              "Nous sommes partis du restaurant à dix heures."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "It is raining today; the weather is bad.",
+            "answer": "Il pleut aujourd’hui ; il fait mauvais.",
+            "accept": [
+              "Il pleut aujourd’hui ; il fait mauvais."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "My sister is satisfied with the outing.",
+            "answer": "Ma sœur est satisfaite de la sortie.",
+            "accept": [
+              "Ma sœur est satisfaite de la sortie."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "He spent time with his friends.",
+            "answer": "Il a passé du temps avec ses amis.",
+            "accept": [
+              "Il a passé du temps avec ses amis."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "Finally, they (women) want to go home.",
+            "answer": "Enfin, elles veulent rentrer à la maison.",
+            "accept": [
+              "Enfin, elles veulent rentrer à la maison."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          }
+        ],
+        "sentences": [
+          {
+            "prompt": "Say who came to your school yesterday. (venir, arriver)",
+            "answer": "Mes amis sont venus à l’école.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say when your family left the park. (partir, être)",
+            "answer": "Ma famille est partie à quatre heures.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe how you feel about an outing. (être, aimer)",
+            "answer": "Je suis contente de la sortie.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say what you did with a friend yesterday. (parler, passer)",
+            "answer": "J’ai parlé français avec mon amie.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe a visit yesterday: who came, what you did together and when they left. Write three linked sentences. (venir, partir, passer)",
+            "answer": "Samedi, mes amis sont venus à la maison. Nous avons mangé des légumes et du riz. Enfin, ils sont partis à onze heures.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          },
+          {
+            "prompt": "Describe a relative’s day: departure, transport and arrival at your home. Write three linked sentences.",
+            "answer": "Hier, ma sœur est partie tôt. Elle a pris le métro. Elle est venue chez moi à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          }
+        ],
+        "changes": [
+          {
+            "prompt": "What did you do Saturday?",
+            "answer": "Qu’est-ce que tu as fait samedi ?",
+            "accept": [
+              "Qu’est-ce que tu as fait samedi ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "what"
+          },
+          {
+            "prompt": "What are you talking about?",
+            "answer": "De quoi est-ce que tu parles ?",
+            "accept": [
+              "De quoi est-ce que tu parles ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "about"
+          },
+          {
+            "prompt": "Where are you from?",
+            "answer": "D’où est-ce que tu viens ?",
+            "accept": [
+              "D’où est-ce que tu viens ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "origin"
+          },
+          {
+            "prompt": "What did you watch?",
+            "answer": "Tu as regardé quoi ?",
+            "accept": [
+              "Tu as regardé quoi ?"
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "quoi"
+          },
+          {
+            "prompt": "Who came to your house yesterday?",
+            "answer": "Qui est venu chez toi hier ?",
+            "accept": [
+              "Qui est venu chez toi hier ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "who subject"
+          },
+          {
+            "prompt": "I saw nobody yesterday.",
+            "answer": "Je n’ai vu personne hier.",
+            "accept": [
+              "Je n’ai vu personne hier."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "personne"
+          },
+          {
+            "prompt": "She does not work today.",
+            "answer": "Elle ne travaille pas aujourd’hui.",
+            "accept": [
+              "Elle ne travaille pas aujourd’hui."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "pas"
+          },
+          {
+            "prompt": "We never arrive late.",
+            "answer": "Nous n’arrivons jamais en retard.",
+            "accept": [
+              "Nous n’arrivons jamais en retard."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "He no longer lives here.",
+            "answer": "Il n’habite plus ici.",
+            "accept": [
+              "Il n’habite plus ici."
+            ],
+            "assessment": "teacher",
+            "explanation": "Check meaning, grammar and agreement. Accept natural correct alternatives, including tu/vous and gender where appropriate.",
+            "skill": "plus"
+          },
+          {
+            "prompt": "They (men) bought nothing yesterday.",
+            "answer": "Ils n’ont rien acheté hier.",
+            "accept": [
+              "Ils n’ont rien acheté hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "rien"
+          }
+        ],
+        "oral": [
+          [
+            "Qui est venu chez toi samedi ?",
+            "Mes amis sont venus chez moi."
+          ],
+          [
+            "À quelle heure est-ce que tes amis sont arrivés ?",
+            "Ils sont arrivés à midi."
+          ],
+          [
+            "Qu’est-ce que vous avez fait ensemble ?",
+            "Nous avons regardé un film."
+          ],
+          [
+            "À quelle heure est-ce que tes amis sont partis ?",
+            "Ils sont partis à neuf heures."
+          ],
+          [
+            "Est-ce que tu es satisfait de la journée ?",
+            "Oui, je suis très satisfait."
+          ],
+          [
+            "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
+            "Mes amis sont venus chez moi. Ils sont arrivés à midi. Nous avons regardé un film. Ils sont partis à neuf heures. Oui, je suis très satisfait."
+          ]
+        ],
+        "speakingHints": [
+          "(venir, être)",
+          "(arriver, venir)",
+          "(faire, regarder)",
+          "(partir, être)",
+          "(être, aimer)",
+          "(venir, être, arriver, faire, regarder, partir)"
+        ],
+        "paragraph": {
+          "english": "On Saturday, my friends came to my house at six o’clock. First, we ate together. Then we watched a film and spoke French. One friend did not watch the film. Finally, my friends left at ten o’clock. Today, I am happy because I spent time with my friends. The weather is bad today because of the rain. I want to go to the park, but my sister is not available this morning.",
+          "french": "Samedi, mes amis sont venus chez moi à six heures. D’abord, nous avons mangé ensemble. Ensuite, nous avons regardé un film et nous avons parlé français. Un ami n’a pas regardé le film. Enfin, mes amis sont partis à dix heures. Aujourd’hui, je suis content parce que j’ai passé du temps avec mes amis. Il fait mauvais aujourd’hui à cause de la pluie. Je veux aller au parc, mais ma sœur n’est pas disponible ce matin.",
+          "wordCount": 72
+        },
+        "writing": {
+          "prompt": "Write a thank-you message to a friend about a recent visit: what you did together and when they left.",
+          "words": "25–40"
+        },
+        "recallPlan": [
+          {
+            "id": "d41-D1",
+            "target": "qu’est-ce que",
+            "firstIntroducedDay": 22,
+            "context": "a visit from friends",
+            "skill": "what",
+            "fingerprints": {
+              "prompt": "0d1b25d58088a49e99f2",
+              "model": "28f7dd10a59a0d342462"
+            },
+            "daysSinceIntroduction": 19,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d41-D2",
+            "target": "de quoi",
+            "firstIntroducedDay": 29,
+            "context": "a visit from friends",
+            "skill": "about",
+            "fingerprints": {
+              "prompt": "2115271d3a1339c61b9a",
+              "model": "66c29ed9f76919e21f24"
+            },
+            "daysSinceIntroduction": 12,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d41-D3",
+            "target": "d’où",
+            "firstIntroducedDay": 29,
+            "context": "a visit from friends",
+            "skill": "origin",
+            "fingerprints": {
+              "prompt": "a41b1881009e9940700c",
+              "model": "566f8cf97332d2bdd4f6"
+            },
+            "daysSinceIntroduction": 12,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d41-D4",
+            "target": "quoi",
+            "firstIntroducedDay": 22,
+            "context": "a visit from friends",
+            "skill": "quoi",
+            "fingerprints": {
+              "prompt": "a6fa4a0eac753dc98aa1",
+              "model": "81e8bcadab0896853191"
+            },
+            "daysSinceIntroduction": 19,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d41-D5",
+            "target": "qui, subject",
+            "firstIntroducedDay": 22,
+            "context": "a visit from friends",
+            "skill": "who subject",
+            "fingerprints": {
+              "prompt": "9270eeea579dd66fc8d4",
+              "model": "78296d9d55b179d289a9"
+            },
+            "daysSinceIntroduction": 19,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d41-D7",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a visit from friends",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "c1a89e49faaa3e11c875",
+              "model": "7f5c9361452e33757c33"
+            },
+            "daysSinceIntroduction": 28,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d41-D8",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "a visit from friends",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "0a9ae1e6a5b9f9a8a283",
+              "model": "ef2e2735b775f2a841a9"
+            },
+            "daysSinceIntroduction": 28,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d41-D9",
+            "target": "ne…plus",
+            "firstIntroducedDay": 39,
+            "context": "a visit from friends",
+            "skill": "plus",
+            "fingerprints": {
+              "prompt": "013dc64454c3ed4514cb",
+              "model": "89817d07de95fe6cdcda"
+            },
+            "daysSinceIntroduction": 2,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d41-D10",
+            "target": "ne…rien",
+            "firstIntroducedDay": 40,
+            "context": "a visit from friends",
+            "skill": "rien",
+            "fingerprints": {
+              "prompt": "919dda0d99603395f4d5",
+              "model": "1a125e2a74d9df24f0ed"
+            },
+            "daysSinceIntroduction": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d41-B1",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a visit from friends",
+            "fingerprints": {
+              "prompt": "3bdc814ebd96bbbc46b0",
+              "model": "01e4eb93e0bac33535a4"
+            },
+            "daysSinceIntroduction": 40,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d41-B2",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a visit from friends",
+            "fingerprints": {
+              "prompt": "260504ce82cf951ef62e",
+              "model": "d3f6879cce7caf7903d4"
+            },
+            "daysSinceIntroduction": 40,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d41-B3",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a visit from friends",
+            "fingerprints": {
+              "prompt": "2f448c74e029b1935091",
+              "model": "16f586cdcf62958b0b8c"
+            },
+            "daysSinceIntroduction": 40,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          }
+        ],
+        "previousScore": {
+          "revision": "guided_v3",
+          "max": 24
+        }
+      }
     },
     {
       "day": 42,

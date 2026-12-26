@@ -604,7 +604,446 @@
         }
       ],
       "previousExpandedWrittenMax": 26,
-      "changesRevision": "independent_qn_v1"
+      "changesRevision": "independent_qn_v1",
+      "exerciseV2": {
+        "version": "methodology_v2",
+        "theme": "a morning trip to school",
+        "drills": [
+          {
+            "prompt": "The students are at the library.",
+            "answer": "Les étudiants sont à la bibliothèque.",
+            "accept": [
+              "Les étudiants sont à la bibliothèque."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "I am looking for my friend's phone.",
+            "answer": "Je cherche le téléphone de mon ami.",
+            "accept": [
+              "Je cherche le téléphone de mon ami."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "We go to the restaurant at noon.",
+            "answer": "Nous allons au restaurant à midi.",
+            "accept": [
+              "Nous allons au restaurant à midi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "She talks to the students in the evening.",
+            "answer": "Elle parle aux étudiants le soir.",
+            "accept": [
+              "Elle parle aux étudiants le soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "You (informal) leave the supermarket at five o'clock.",
+            "answer": "Tu pars du supermarché à cinq heures.",
+            "accept": [
+              "Tu pars du supermarché à cinq heures."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "First, I read the message from the teacher.",
+            "answer": "D’abord, je lis le message du professeur.",
+            "accept": [
+              "D’abord, je lis le message du professeur."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          }
+        ],
+        "sentences": [
+          {
+            "prompt": "Describe where your brother goes to study. (aller, étudier)",
+            "answer": "Mon frère va à la bibliothèque.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Imagine a colleague has a question: say who she talks to. (parler, demander)",
+            "answer": "Elle parle au professeur.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say where you leave from at noon. (partir, travailler)",
+            "answer": "Je pars du restaurant à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe something that belongs to your sister. (être, mettre)",
+            "answer": "Le cahier de ma sœur est sur le lit.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Tell three linked sentences about leaving work, going shopping and your first purchase. Write three linked sentences. (aller, parler, partir)",
+            "answer": "Le lundi, je pars du travail à six heures. Je vais à l’épicerie. D’abord, j’achète du lait.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          },
+          {
+            "prompt": "Describe a relative’s routine: home city, destination with a friend, and topic of conversation. Write three linked sentences.",
+            "answer": "Ma sœur habite à Québec. Elle va au parc avec son ami. Elle parle du travail.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          }
+        ],
+        "changes": [
+          {
+            "prompt": "Where do you go after work?",
+            "answer": "Où est-ce que tu vas après le travail ?",
+            "accept": [
+              "Où est-ce que tu vas après le travail ?",
+              "Tu vas où après le travail ?"
+            ],
+            "explanation": "Où asks about a place.",
+            "assessment": "closed",
+            "skill": "where"
+          },
+          {
+            "prompt": "When do you leave the house?",
+            "answer": "Quand est-ce que tu pars de la maison ?",
+            "accept": [
+              "Quand est-ce que tu pars de la maison ?",
+              "Tu pars de la maison quand ?"
+            ],
+            "explanation": "Quand asks about time.",
+            "assessment": "closed",
+            "skill": "when"
+          },
+          {
+            "prompt": "Who works at the school?",
+            "answer": "Qui travaille à l’école ?",
+            "accept": [
+              "Qui travaille à l’école ?"
+            ],
+            "explanation": "Qui is the subject; use qui followed by the verb.",
+            "assessment": "closed",
+            "skill": "who subject"
+          },
+          {
+            "prompt": "How many books do you have in your bag?",
+            "answer": "Combien de livres est-ce que tu as dans ton sac ?",
+            "accept": [
+              "Combien de livres est-ce que tu as dans ton sac ?",
+              "Tu as combien de livres dans ton sac ?"
+            ],
+            "explanation": "Combien de is followed by a noun without an article.",
+            "assessment": "closed",
+            "skill": "how many"
+          },
+          {
+            "prompt": "Where do you leave from in the morning?",
+            "answer": "D’où est-ce que tu pars le matin ?",
+            "accept": [
+              "D’où est-ce que tu pars le matin ?",
+              "Tu pars d’où le matin ?"
+            ],
+            "explanation": "D’où asks about the starting point or origin.",
+            "assessment": "closed",
+            "skill": "origin"
+          },
+          {
+            "prompt": "I do not go to the park today.",
+            "answer": "Je ne vais pas au parc aujourd’hui.",
+            "accept": [
+              "Je ne vais pas au parc aujourd’hui."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          },
+          {
+            "prompt": "She never talks about work at home.",
+            "answer": "Elle ne parle jamais du travail à la maison.",
+            "accept": [
+              "Elle ne parle jamais du travail à la maison."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+            "assessment": "closed",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "We do not take the metro in the morning.",
+            "answer": "Nous ne prenons pas le métro le matin.",
+            "accept": [
+              "Nous ne prenons pas le métro le matin."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          },
+          {
+            "prompt": "He never studies at the library.",
+            "answer": "Il n’étudie jamais à la bibliothèque.",
+            "accept": [
+              "Il n’étudie jamais à la bibliothèque."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+            "assessment": "closed",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "You (formal or plural) do not have the teacher’s book.",
+            "answer": "Vous n’avez pas le livre du professeur.",
+            "accept": [
+              "Vous n’avez pas le livre du professeur."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          }
+        ],
+        "oral": [
+          [
+            "Où est-ce que tu vas le matin ?",
+            "Je vais à l’école."
+          ],
+          [
+            "À quelle heure est-ce que tu pars de chez toi ?",
+            "Je pars à sept heures trente."
+          ],
+          [
+            "À qui est-ce que tu parles à l’école ?",
+            "Je parle au professeur."
+          ],
+          [
+            "De quoi est-ce que tu parles avec le professeur ?",
+            "Je parle de mon travail."
+          ],
+          [
+            "Où est-ce que tu étudies après le cours ?",
+            "J’étudie à la maison."
+          ],
+          [
+            "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
+            "Je vais à l’école. Je pars à sept heures trente. Je parle au professeur. Je parle de mon travail. J’étudie à la maison."
+          ]
+        ],
+        "speakingHints": [
+          "(aller, partir)",
+          "(arriver, être)",
+          "(parler, demander)",
+          "(parler, expliquer)",
+          "(étudier, lire)",
+          "(aller, partir, arriver, être, parler, demander)"
+        ],
+        "paragraph": {
+          "english": "In the morning, I leave home. First, I go to school. I speak to the teacher and I read the teacher’s book. At eight o’clock, I study French. In the evening, I go to the park with a friend. We talk about work. My friend lives in Montréal. On Saturday, we go to the supermarket and buy bread for the family. I do not take the bus on Saturday morning.",
+          "french": "Le matin, je pars de la maison. D’abord, je vais à l’école. Je parle au professeur et je lis le livre du professeur. À huit heures, j’étudie le français. Le soir, je vais au parc avec un ami. Nous parlons du travail. Mon ami habite à Montréal. Samedi, nous allons au supermarché et nous achetons du pain pour la famille. Je ne prends pas le bus le samedi matin.",
+          "wordCount": 70
+        },
+        "writing": null,
+        "recallPlan": [
+          {
+            "id": "d29-D1",
+            "target": "où",
+            "firstIntroducedDay": 22,
+            "context": "a morning trip to school",
+            "skill": "where",
+            "fingerprints": {
+              "prompt": "0bed4d1c5d64e766980c",
+              "model": "ebffc17445bf570fd8fb"
+            },
+            "daysSinceIntroduction": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d29-D2",
+            "target": "quand",
+            "firstIntroducedDay": 22,
+            "context": "a morning trip to school",
+            "skill": "when",
+            "fingerprints": {
+              "prompt": "15080712adb524b4ff15",
+              "model": "d008e7e8847d4dec5a2d"
+            },
+            "daysSinceIntroduction": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d29-D3",
+            "target": "qui, subject",
+            "firstIntroducedDay": 22,
+            "context": "a morning trip to school",
+            "skill": "who subject",
+            "fingerprints": {
+              "prompt": "895eb86bdf449102f8e9",
+              "model": "d09a32c3f16956ec8c43"
+            },
+            "daysSinceIntroduction": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d29-D4",
+            "target": "combien de",
+            "firstIntroducedDay": 22,
+            "context": "a morning trip to school",
+            "skill": "how many",
+            "fingerprints": {
+              "prompt": "2c0301bc8c8fe598c1bb",
+              "model": "4688ea9371f4e8e71c3c"
+            },
+            "daysSinceIntroduction": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d29-D6",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a morning trip to school",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "f5dbc82bbad3fcb9cd68",
+              "model": "352565638628c17ad470"
+            },
+            "daysSinceIntroduction": 16,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d29-D7",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "a morning trip to school",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "22403df722992ad38517",
+              "model": "5026e881be1a12a3aef5"
+            },
+            "daysSinceIntroduction": 16,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d29-D8",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a morning trip to school",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "91fbe487bca701d1516d",
+              "model": "2e72aa0cf44a02d4609c"
+            },
+            "daysSinceIntroduction": 16,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d29-D9",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "a morning trip to school",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "3993b053734ddfc00aa5",
+              "model": "7f61d57cf1d6d4c92ed3"
+            },
+            "daysSinceIntroduction": 16,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d29-D10",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a morning trip to school",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "7ef28c3309e35ff645c5",
+              "model": "f17832e4d39f58089c6e"
+            },
+            "daysSinceIntroduction": 16,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d29-B1",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a morning trip to school",
+            "fingerprints": {
+              "prompt": "7f198de197f8a652b206",
+              "model": "8e2ff3805a95010cbeec"
+            },
+            "daysSinceIntroduction": 28,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d29-B2",
+            "target": "le téléphone",
+            "firstIntroducedDay": 9,
+            "context": "a morning trip to school",
+            "fingerprints": {
+              "prompt": "366b0419cb0d5764c8c8",
+              "model": "4842c16066db9b9ed848"
+            },
+            "daysSinceIntroduction": 20,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d29-B3",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a morning trip to school",
+            "fingerprints": {
+              "prompt": "4c970cdda45e493a8620",
+              "model": "6a53eb500e39db358cfa"
+            },
+            "daysSinceIntroduction": 28,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          }
+        ],
+        "previousScore": {
+          "revision": "independent_qn_v1",
+          "max": 28
+        }
+      }
     },
     {
       "day": 30,
@@ -1241,7 +1680,449 @@
         }
       ],
       "previousExpandedWrittenMax": 26,
-      "changesRevision": "independent_qn_v1"
+      "changesRevision": "independent_qn_v1",
+      "exerciseV2": {
+        "version": "methodology_v2",
+        "theme": "an outing with a friend",
+        "drills": [
+          {
+            "prompt": "We want to buy two tickets.",
+            "answer": "Nous voulons acheter deux billets.",
+            "accept": [
+              "Nous voulons acheter deux billets."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "You (formal) can ask for permission.",
+            "answer": "Vous pouvez demander la permission.",
+            "accept": [
+              "Vous pouvez demander la permission."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The outing is possible on Saturday.",
+            "answer": "La sortie est possible samedi.",
+            "accept": [
+              "La sortie est possible samedi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "They (women) are free in the morning.",
+            "answer": "Elles sont libres le matin.",
+            "accept": [
+              "Elles sont libres le matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "I have a choice: I can go to school or to the library.",
+            "answer": "J’ai le choix : je peux aller à l’école ou à la bibliothèque.",
+            "accept": [
+              "J’ai le choix : je peux aller à l’école ou à la bibliothèque."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "She pays for the ticket, then she takes the train.",
+            "answer": "Elle paie le billet, ensuite elle prend le train.",
+            "accept": [
+              "Elle paie le billet, ensuite elle prend le train."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          }
+        ],
+        "sentences": [
+          {
+            "prompt": "Ask for help with a question politely. (pouvoir, aider)",
+            "answer": "Vous pouvez m’aider, s’il vous plaît ?",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say what your friend wants for lunch. (vouloir, manger)",
+            "answer": "Mon ami veut manger du poisson.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Give a choice between two places. (pouvoir, aller)",
+            "answer": "Je peux aller au parc ou à la gare.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say what your family can do in the evening. (pouvoir, regarder)",
+            "answer": "Ma famille peut regarder un film.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Plan an outing: desire, a friend’s availability and your next action. Write three linked sentences. (vouloir, pouvoir, acheter)",
+            "answer": "Je veux acheter un billet samedi. Ma sœur ne peut pas venir le matin. Ensuite, je prends le métro.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          },
+          {
+            "prompt": "Describe a relative’s free day: availability, destination and what they can do. Write three linked sentences.",
+            "answer": "Mon frère est libre dimanche. Il veut aller à la bibliothèque. Il peut étudier avec moi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          }
+        ],
+        "changes": [
+          {
+            "prompt": "Can you (formal or plural) help your colleague?",
+            "answer": "Est-ce que vous pouvez aider votre collègue ?",
+            "accept": [
+              "Est-ce que vous pouvez aider votre collègue ?",
+              "Vous pouvez aider votre collègue ?"
+            ],
+            "explanation": "Est-ce que or rising intonation forms a yes/no question.",
+            "assessment": "closed",
+            "skill": "yes/no"
+          },
+          {
+            "prompt": "What do you want to buy?",
+            "answer": "Qu’est-ce que tu veux acheter ?",
+            "accept": [
+              "Qu’est-ce que tu veux acheter ?",
+              "Tu veux acheter quoi ?"
+            ],
+            "explanation": "Qu’est-ce que asks about the object of the verb.",
+            "assessment": "closed",
+            "skill": "what"
+          },
+          {
+            "prompt": "Why do you want to learn French?",
+            "answer": "Pourquoi est-ce que tu veux apprendre le français ?",
+            "accept": [
+              "Pourquoi est-ce que tu veux apprendre le français ?",
+              "Pourquoi tu veux apprendre le français ?"
+            ],
+            "explanation": "Pourquoi asks for a reason.",
+            "assessment": "closed",
+            "skill": "why"
+          },
+          {
+            "prompt": "How much do you pay for the meal?",
+            "answer": "Combien est-ce que tu paies pour le repas ?",
+            "accept": [
+              "Combien est-ce que tu paies pour le repas ?",
+              "Tu paies combien pour le repas ?",
+              "Combien est-ce que tu payes pour le repas ?"
+            ],
+            "explanation": "Combien asks about an amount or price.",
+            "assessment": "closed",
+            "skill": "how much"
+          },
+          {
+            "prompt": "When can you (informal) go out?",
+            "answer": "Quand est-ce que tu peux sortir ?",
+            "accept": [
+              "Quand est-ce que tu peux sortir ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "when"
+          },
+          {
+            "prompt": "I cannot work tonight.",
+            "answer": "Je ne peux pas travailler ce soir.",
+            "accept": [
+              "Je ne peux pas travailler ce soir."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          },
+          {
+            "prompt": "They (women) never want to leave early.",
+            "answer": "Elles ne veulent jamais partir tôt.",
+            "accept": [
+              "Elles ne veulent jamais partir tôt."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+            "assessment": "closed",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "He does not want to watch television.",
+            "answer": "Il ne veut pas regarder la télévision.",
+            "accept": [
+              "Il ne veut pas regarder la télévision."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          },
+          {
+            "prompt": "We never buy clothes on Sundays.",
+            "answer": "Nous n’achetons jamais de vêtements le dimanche.",
+            "accept": [
+              "Nous n’achetons jamais de vêtements le dimanche.",
+              "Nous n’achetons jamais de vêtements les dimanches."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+            "assessment": "closed",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "You (informal) do not want to eat now.",
+            "answer": "Tu ne veux pas manger maintenant.",
+            "accept": [
+              "Tu ne veux pas manger maintenant."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          }
+        ],
+        "oral": [
+          [
+            "Où est-ce que tu veux aller samedi ?",
+            "Je veux aller au parc."
+          ],
+          [
+            "Avec qui est-ce que tu veux sortir ?",
+            "Je veux sortir avec un ami."
+          ],
+          [
+            "À quelle heure est-ce que tu es libre ?",
+            "Je suis libre à deux heures."
+          ],
+          [
+            "Comment est-ce que tu peux aller au parc ?",
+            "Je peux prendre le métro."
+          ],
+          [
+            "Qu’est-ce que tu veux faire au parc ?",
+            "Je veux faire du sport."
+          ],
+          [
+            "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
+            "Je veux aller au parc. Je veux sortir avec un ami. Je suis libre à deux heures. Je peux prendre le métro. Je veux faire du sport."
+          ]
+        ],
+        "speakingHints": [
+          "(vouloir, aller)",
+          "(vouloir, sortir)",
+          "(être, pouvoir)",
+          "(pouvoir, prendre)",
+          "(faire, vouloir)",
+          "(vouloir, aller, sortir, être, pouvoir, prendre)"
+        ],
+        "paragraph": {
+          "english": "Lina wants to go to school in the morning. She takes the metro. She can read French, but she cannot answer the questions. She speaks to the teacher. Then she studies at home. In the evening, she wants to go to the park because she is free. Her friend wants to buy a ticket for the outing. The outing is possible on Saturday morning. He asks his mother for permission.",
+          "french": "Lina veut aller à l’école le matin. Elle prend le métro. Elle peut lire le français, mais elle ne peut pas répondre aux questions. Elle parle au professeur. Ensuite, elle étudie à la maison. Le soir, elle veut aller au parc parce qu’elle est libre. Son ami veut acheter un billet pour la sortie. La sortie est possible samedi matin. Il demande la permission à sa mère.",
+          "wordCount": 70
+        },
+        "writing": null,
+        "recallPlan": [
+          {
+            "id": "d30-D1",
+            "target": "yes/no question",
+            "firstIntroducedDay": 22,
+            "context": "an outing with a friend",
+            "skill": "yes/no",
+            "fingerprints": {
+              "prompt": "08daa1f07b7321418926",
+              "model": "89f51b6bf5aca72dbc27"
+            },
+            "daysSinceIntroduction": 8,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d30-D2",
+            "target": "qu’est-ce que",
+            "firstIntroducedDay": 22,
+            "context": "an outing with a friend",
+            "skill": "what",
+            "fingerprints": {
+              "prompt": "b5ff2f483a65efa42220",
+              "model": "eb49c660bafc3a6d2597"
+            },
+            "daysSinceIntroduction": 8,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d30-D3",
+            "target": "pourquoi",
+            "firstIntroducedDay": 22,
+            "context": "an outing with a friend",
+            "skill": "why",
+            "fingerprints": {
+              "prompt": "f1055540bbc8e0a2cca2",
+              "model": "7de42c0ba0f6b7898410"
+            },
+            "daysSinceIntroduction": 8,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d30-D4",
+            "target": "combien",
+            "firstIntroducedDay": 22,
+            "context": "an outing with a friend",
+            "skill": "how much",
+            "fingerprints": {
+              "prompt": "c1f07de533e302a39efd",
+              "model": "2396a6492f91f4a01e40"
+            },
+            "daysSinceIntroduction": 8,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d30-D5",
+            "target": "quand",
+            "firstIntroducedDay": 22,
+            "context": "an outing with a friend",
+            "skill": "when",
+            "fingerprints": {
+              "prompt": "0ec1635842be55dd3bc9",
+              "model": "145b70922bf53d1f610c"
+            },
+            "daysSinceIntroduction": 8,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d30-D6",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "an outing with a friend",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "49a628a6edfc770850ab",
+              "model": "706118adc54086c5ec84"
+            },
+            "daysSinceIntroduction": 17,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d30-D7",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "an outing with a friend",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "e8c2e91e68cf4511cac4",
+              "model": "0013f3efd7eebe812ff7"
+            },
+            "daysSinceIntroduction": 17,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d30-D8",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "an outing with a friend",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "3d0fda03064462922dc2",
+              "model": "a63a992c1f58d37844db"
+            },
+            "daysSinceIntroduction": 17,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d30-D9",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "an outing with a friend",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "90d0ffc6e08b110cd3f4",
+              "model": "ff90f68f9b2b1a713a13"
+            },
+            "daysSinceIntroduction": 17,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d30-D10",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "an outing with a friend",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "1427ccde65e62fbb561d",
+              "model": "fdd20bde7f51d596dbc9"
+            },
+            "daysSinceIntroduction": 17,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d30-B1",
+            "target": "acheter",
+            "firstIntroducedDay": 11,
+            "context": "an outing with a friend",
+            "fingerprints": {
+              "prompt": "70af9d09b24ec82b720e",
+              "model": "c857562c4feeaac68ca0"
+            },
+            "daysSinceIntroduction": 19,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d30-B2",
+            "target": "demander",
+            "firstIntroducedDay": 3,
+            "context": "an outing with a friend",
+            "fingerprints": {
+              "prompt": "0b32b88de025cdeb1f33",
+              "model": "86e810f62282b4ae813f"
+            },
+            "daysSinceIntroduction": 27,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          }
+        ],
+        "previousScore": {
+          "revision": "independent_qn_v1",
+          "max": 28
+        }
+      }
     },
     {
       "day": 31,
@@ -1878,7 +2759,450 @@
         }
       ],
       "previousExpandedWrittenMax": 26,
-      "changesRevision": "independent_qn_v1"
+      "changesRevision": "independent_qn_v1",
+      "exerciseV2": {
+        "version": "methodology_v2",
+        "theme": "an appointment",
+        "drills": [
+          {
+            "prompt": "You (informal) have to wait until noon.",
+            "answer": "Tu dois attendre jusqu’à midi.",
+            "accept": [
+              "Tu dois attendre jusqu’à midi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The appointment is at ten o'clock.",
+            "answer": "Le rendez-vous est à dix heures.",
+            "accept": [
+              "Le rendez-vous est à dix heures."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "My sister is patient in the queue.",
+            "answer": "Ma sœur est patiente dans la file d’attente.",
+            "accept": [
+              "Ma sœur est patiente dans la file d’attente."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "They (men) are punctual at work.",
+            "answer": "Ils sont ponctuels au travail.",
+            "accept": [
+              "Ils sont ponctuels au travail."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "We have to read the message, then answer.",
+            "answer": "Nous devons lire le message, puis répondre.",
+            "accept": [
+              "Nous devons lire le message, puis répondre."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "He is late, but he can take the bus.",
+            "answer": "Il est en retard, mais il peut prendre le bus.",
+            "accept": [
+              "Il est en retard, mais il peut prendre le bus."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          }
+        ],
+        "sentences": [
+          {
+            "prompt": "Say why you need to leave this evening. (devoir, partir)",
+            "answer": "Je dois aller au travail.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe a person waiting for a friend. (attendre, être)",
+            "answer": "Mon père attend son ami à la gare.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say when your colleague has an appointment. (avoir, arriver)",
+            "answer": "Ma collègue a un rendez-vous à onze heures.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say how your sister gets to school when late. (prendre, aller)",
+            "answer": "Ma sœur prend le métro.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe your responsibilities before a trip: departure time, waiting and next action. Write three linked sentences. (devoir, attendre, arriver)",
+            "answer": "Je dois aller à la gare à sept heures. J’attends le train dans la file d’attente. Puis, je pars.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          },
+          {
+            "prompt": "Describe a family member’s appointment: time, punctuality and transport. Write three linked sentences.",
+            "answer": "Ma mère a un rendez-vous à midi. Elle est ponctuelle. Elle prend le bus pour aller au travail.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          }
+        ],
+        "changes": [
+          {
+            "prompt": "What time do you have to leave?",
+            "answer": "À quelle heure est-ce que tu dois partir ?",
+            "accept": [
+              "À quelle heure est-ce que tu dois partir ?",
+              "Tu dois partir à quelle heure ?"
+            ],
+            "explanation": "À quelle heure asks for a specific time.",
+            "assessment": "closed",
+            "skill": "what time"
+          },
+          {
+            "prompt": "How do you go to work?",
+            "answer": "Comment est-ce que tu vas au travail ?",
+            "accept": [
+              "Comment est-ce que tu vas au travail ?",
+              "Tu vas au travail comment ?"
+            ],
+            "explanation": "Comment asks about the method.",
+            "assessment": "closed",
+            "skill": "how"
+          },
+          {
+            "prompt": "Who do you go to the park with?",
+            "answer": "Avec qui est-ce que tu vas au parc ?",
+            "accept": [
+              "Avec qui est-ce que tu vas au parc ?",
+              "Tu vas au parc avec qui ?"
+            ],
+            "explanation": "Avec qui asks about the person accompanying you.",
+            "assessment": "closed",
+            "skill": "with whom"
+          },
+          {
+            "prompt": "Who are you waiting for?",
+            "answer": "Qui est-ce que tu attends ?",
+            "accept": [
+              "Qui est-ce que tu attends ?",
+              "Tu attends qui ?"
+            ],
+            "explanation": "Qui asks about the person receiving the action.",
+            "assessment": "closed",
+            "skill": "who object"
+          },
+          {
+            "prompt": "When do you finish your homework?",
+            "answer": "Quand est-ce que tu finis tes devoirs ?",
+            "accept": [
+              "Quand est-ce que tu finis tes devoirs ?",
+              "Tu finis tes devoirs quand ?"
+            ],
+            "explanation": "Quand asks about time.",
+            "assessment": "closed",
+            "skill": "when"
+          },
+          {
+            "prompt": "She is not waiting for the bus.",
+            "answer": "Elle n’attend pas le bus.",
+            "accept": [
+              "Elle n’attend pas le bus.",
+              "Elle n’attend pas l’autobus."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          },
+          {
+            "prompt": "I never arrive late.",
+            "answer": "Je n’arrive jamais en retard.",
+            "accept": [
+              "Je n’arrive jamais en retard."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+            "assessment": "closed",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "We cannot leave now.",
+            "answer": "Nous ne pouvons pas partir maintenant.",
+            "accept": [
+              "Nous ne pouvons pas partir maintenant."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          },
+          {
+            "prompt": "They (men) never get up early on Sundays.",
+            "answer": "Ils ne se lèvent jamais tôt le dimanche.",
+            "accept": [
+              "Ils ne se lèvent jamais tôt le dimanche.",
+              "Ils ne se lèvent jamais tôt les dimanches."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+            "assessment": "closed",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "You (formal or plural) do not have an appointment today.",
+            "answer": "Vous n’avez pas de rendez-vous aujourd’hui.",
+            "accept": [
+              "Vous n’avez pas de rendez-vous aujourd’hui."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          }
+        ],
+        "oral": [
+          [
+            "À quelle heure est ton rendez-vous ?",
+            "Mon rendez-vous est à dix heures."
+          ],
+          [
+            "Où est-ce que tu dois aller ?",
+            "Je dois aller à l’école."
+          ],
+          [
+            "Comment est-ce que tu vas à l’école ?",
+            "Je prends le métro."
+          ],
+          [
+            "Où est-ce que tu attends ?",
+            "J’attends à l’arrêt."
+          ],
+          [
+            "Qu’est-ce que tu fais après le rendez-vous ?",
+            "Je travaille au restaurant."
+          ],
+          [
+            "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
+            "Mon rendez-vous est à dix heures. Je dois aller à l’école. Je prends le métro. J’attends à l’arrêt. Je travaille au restaurant."
+          ]
+        ],
+        "speakingHints": [
+          "(avoir, être)",
+          "(devoir, aller)",
+          "(aller, prendre)",
+          "(attendre, être)",
+          "(faire, travailler)",
+          "(avoir, être, devoir, aller, prendre, attendre)"
+        ],
+        "paragraph": {
+          "english": "In the morning, Marc has an appointment at nine o’clock. He has to go to the school. He waits for the bus at the stop, then he goes to school. He is patient. He speaks to the teacher. He does not work in the evening. There is a queue at the school. Marc is punctual, but his friend is late. They can study French together at noon at school today.",
+          "french": "Le matin, Marc a un rendez-vous à neuf heures. Il doit aller à l’école. Il attend le bus à l’arrêt, puis il va à l’école. Il est patient. Il parle au professeur. Il ne travaille pas le soir. Il y a une file d’attente à l’école. Marc est ponctuel, mais son ami est en retard. Ils peuvent étudier le français ensemble à midi à l’école aujourd’hui.",
+          "wordCount": 70
+        },
+        "writing": null,
+        "recallPlan": [
+          {
+            "id": "d31-D1",
+            "target": "à quelle heure",
+            "firstIntroducedDay": 22,
+            "context": "an appointment",
+            "skill": "what time",
+            "fingerprints": {
+              "prompt": "5e984216b48a3402ef66",
+              "model": "2e10a646d23246dd21b8"
+            },
+            "daysSinceIntroduction": 9,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d31-D2",
+            "target": "comment",
+            "firstIntroducedDay": 22,
+            "context": "an appointment",
+            "skill": "how",
+            "fingerprints": {
+              "prompt": "861a25bd18cd13435957",
+              "model": "2548e3e06fce37e2f5c8"
+            },
+            "daysSinceIntroduction": 9,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d31-D3",
+            "target": "avec qui",
+            "firstIntroducedDay": 22,
+            "context": "an appointment",
+            "skill": "with whom",
+            "fingerprints": {
+              "prompt": "138cbf88f13f8d378f55",
+              "model": "cfaa9358013332e187e2"
+            },
+            "daysSinceIntroduction": 9,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d31-D4",
+            "target": "qui, object",
+            "firstIntroducedDay": 22,
+            "context": "an appointment",
+            "skill": "who object",
+            "fingerprints": {
+              "prompt": "c494f4ff9ee5144951f3",
+              "model": "f59dd9bc03ca9272a92b"
+            },
+            "daysSinceIntroduction": 9,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d31-D5",
+            "target": "quand",
+            "firstIntroducedDay": 22,
+            "context": "an appointment",
+            "skill": "when",
+            "fingerprints": {
+              "prompt": "fd8b9daa80449bf05fc6",
+              "model": "3a161fee3d553723a3c0"
+            },
+            "daysSinceIntroduction": 9,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d31-D6",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "an appointment",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "dfa57c44f735392e5ec4",
+              "model": "6475f46039c2b46da216"
+            },
+            "daysSinceIntroduction": 18,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d31-D7",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "an appointment",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "6ff8fa01effcb31ce7c9",
+              "model": "f3c2e07f158465a1d075"
+            },
+            "daysSinceIntroduction": 18,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d31-D8",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "an appointment",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "b38a00d0b11e7329bab2",
+              "model": "92581553c38982c9cba7"
+            },
+            "daysSinceIntroduction": 18,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d31-D9",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "an appointment",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "05097482f05c4de0673c",
+              "model": "637829d2bd3412256251"
+            },
+            "daysSinceIntroduction": 18,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d31-D10",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "an appointment",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "29588c142a8adf2ef3e0",
+              "model": "e874a6b91cc5ddc74cc0"
+            },
+            "daysSinceIntroduction": 18,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d31-B1",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "an appointment",
+            "fingerprints": {
+              "prompt": "2057c584f1e0d40f6e8f",
+              "model": "1d44e69409939f914ad1"
+            },
+            "daysSinceIntroduction": 30,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d31-B2",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "an appointment",
+            "fingerprints": {
+              "prompt": "ff6370de9d37a9e1f14b",
+              "model": "a38e9009ffe611fb996a"
+            },
+            "daysSinceIntroduction": 30,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": true,
+            "status": "planned, not assessed"
+          }
+        ],
+        "previousScore": {
+          "revision": "independent_qn_v1",
+          "max": 28
+        }
+      }
     },
     {
       "day": 32,
@@ -2514,7 +3838,447 @@
         }
       ],
       "previousExpandedWrittenMax": 26,
-      "changesRevision": "independent_qn_v1"
+      "changesRevision": "independent_qn_v1",
+      "exerciseV2": {
+        "version": "methodology_v2",
+        "theme": "helping a visitor find information",
+        "drills": [
+          {
+            "prompt": "We know the neighbor's address.",
+            "answer": "Nous connaissons l’adresse du voisin.",
+            "accept": [
+              "Nous connaissons l’adresse du voisin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "She knows how to ask a question.",
+            "answer": "Elle sait poser une question.",
+            "accept": [
+              "Elle sait poser une question."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The number is correct.",
+            "answer": "Le numéro est exact.",
+            "accept": [
+              "Le numéro est exact."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "They (men) know a well-known restaurant.",
+            "answer": "Ils connaissent un restaurant connu.",
+            "accept": [
+              "Ils connaissent un restaurant connu."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "You (formal) can ask the teacher for information.",
+            "answer": "Vous pouvez demander un renseignement au professeur.",
+            "accept": [
+              "Vous pouvez demander un renseignement au professeur."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "I know some French words, for example the word 'school'.",
+            "answer": "Je connais des mots français, par exemple le mot « école ».",
+            "accept": [
+              "Je connais des mots français, par exemple le mot « école »."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          }
+        ],
+        "sentences": [
+          {
+            "prompt": "Describe a skill your brother has in French. (savoir, répondre)",
+            "answer": "Il sait répondre aux questions.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say what information you need from a teacher. (demander, connaître)",
+            "answer": "Je demande le numéro de la page.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say whether your family knows a place. (connaître, aller)",
+            "answer": "Nous connaissons bien le parc.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe a neighbor's practical skill. (savoir, utiliser)",
+            "answer": "Mon voisin sait utiliser un ordinateur.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Explain how you help a visitor: a street you know, reading an address and asking for information. Write three linked sentences. (savoir, connaître, demander)",
+            "answer": "Je connais bien cette rue. Je sais lire le nom de l’école. Je demande un renseignement à un étudiant.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          },
+          {
+            "prompt": "Describe a relative who knows an area: the place, one example and a skill. Write three linked sentences.",
+            "answer": "Mon frère connaît ce quartier. Il connaît des restaurants, par exemple ce restaurant. Il sait demander le prix du repas.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          }
+        ],
+        "changes": [
+          {
+            "prompt": "Where do you (formal or plural) live?",
+            "answer": "Où est-ce que vous habitez ?",
+            "accept": [
+              "Où est-ce que vous habitez ?",
+              "Vous habitez où ?"
+            ],
+            "explanation": "Où asks about a place.",
+            "assessment": "closed",
+            "skill": "where"
+          },
+          {
+            "prompt": "Who knows the address?",
+            "answer": "Qui connaît l’adresse ?",
+            "accept": [
+              "Qui connaît l’adresse ?"
+            ],
+            "explanation": "Qui is the subject; use qui followed by the verb.",
+            "assessment": "closed",
+            "skill": "who subject"
+          },
+          {
+            "prompt": "What are you looking for?",
+            "answer": "Qu’est-ce que tu cherches ?",
+            "accept": [
+              "Qu’est-ce que tu cherches ?",
+              "Tu cherches quoi ?"
+            ],
+            "explanation": "Qu’est-ce que asks about the object of the verb.",
+            "assessment": "closed",
+            "skill": "what"
+          },
+          {
+            "prompt": "Do you (formal or plural) know the neighbourhood?",
+            "answer": "Est-ce que vous connaissez le quartier ?",
+            "accept": [
+              "Est-ce que vous connaissez le quartier ?",
+              "Vous connaissez le quartier ?"
+            ],
+            "explanation": "Est-ce que or rising intonation forms a yes/no question.",
+            "assessment": "closed",
+            "skill": "yes/no"
+          },
+          {
+            "prompt": "How do you (informal) know the neighbor?",
+            "answer": "Comment est-ce que tu connais le voisin ?",
+            "accept": [
+              "Comment est-ce que tu connais le voisin ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "how"
+          },
+          {
+            "prompt": "I do not know the phone number.",
+            "answer": "Je ne connais pas le numéro de téléphone.",
+            "accept": [
+              "Je ne connais pas le numéro de téléphone."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          },
+          {
+            "prompt": "My neighbour (female) never takes the metro.",
+            "answer": "Ma voisine ne prend jamais le métro.",
+            "accept": [
+              "Ma voisine ne prend jamais le métro."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+            "assessment": "closed",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "He does not know how to read French.",
+            "answer": "Il ne sait pas lire en français.",
+            "accept": [
+              "Il ne sait pas lire en français.",
+              "Il ne sait pas lire le français."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          },
+          {
+            "prompt": "We never talk about money at work.",
+            "answer": "Nous ne parlons jamais d’argent au travail.",
+            "accept": [
+              "Nous ne parlons jamais d’argent au travail."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+            "assessment": "closed",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "They (men) do not understand the explanation.",
+            "answer": "Ils ne comprennent pas l’explication.",
+            "accept": [
+              "Ils ne comprennent pas l’explication."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          }
+        ],
+        "oral": [
+          [
+            "Où est-ce que tu habites ?",
+            "J’habite à Montréal."
+          ],
+          [
+            "Est-ce que tu connais ton quartier ?",
+            "Oui, je connais bien mon quartier."
+          ],
+          [
+            "Qui est-ce que tu connais dans ton quartier ?",
+            "Je connais une voisine."
+          ],
+          [
+            "Est-ce que tu sais lire l’adresse de l’école ?",
+            "Oui, je sais lire l’adresse."
+          ],
+          [
+            "À qui est-ce que tu demandes un renseignement ?",
+            "Je demande un renseignement au professeur."
+          ],
+          [
+            "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
+            "J’habite à Montréal. Oui, je connais bien mon quartier. Je connais une voisine. Oui, je sais lire l’adresse. Je demande un renseignement au professeur."
+          ]
+        ],
+        "speakingHints": [
+          "(habiter, connaître)",
+          "(connaître, habiter)",
+          "(connaître, parler)",
+          "(savoir, lire)",
+          "(demander, parler)",
+          "(habiter, connaître, parler, savoir, lire, demander)"
+        ],
+        "paragraph": {
+          "english": "Sarah knows Montréal well. She lives in the neighborhood and speaks to a neighbor. She knows the address of the school. She knows how to read in French, but she does not know how to write a letter. She studies at home and asks the teacher for information. She also knows the phone number of the school. The address is correct. For example, she can read the name of the street.",
+          "french": "Sarah connaît bien Montréal. Elle habite dans le quartier et parle à une voisine. Elle connaît l’adresse de l’école. Elle sait lire en français, mais elle ne sait pas écrire une lettre. Elle étudie à la maison et demande un renseignement au professeur. Elle connaît aussi le numéro de téléphone de l’école. L’adresse est exacte. Par exemple, elle sait lire le nom de la rue.",
+          "wordCount": 71
+        },
+        "writing": null,
+        "recallPlan": [
+          {
+            "id": "d32-D1",
+            "target": "où",
+            "firstIntroducedDay": 22,
+            "context": "helping a visitor find information",
+            "skill": "where",
+            "fingerprints": {
+              "prompt": "3c2c519d1a71438e472b",
+              "model": "fb7d8b086a917969ec28"
+            },
+            "daysSinceIntroduction": 10,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d32-D2",
+            "target": "qui, subject",
+            "firstIntroducedDay": 22,
+            "context": "helping a visitor find information",
+            "skill": "who subject",
+            "fingerprints": {
+              "prompt": "bc8dc4ded297f475ff6b",
+              "model": "0a9f471d2b2be75f3975"
+            },
+            "daysSinceIntroduction": 10,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d32-D3",
+            "target": "qu’est-ce que",
+            "firstIntroducedDay": 22,
+            "context": "helping a visitor find information",
+            "skill": "what",
+            "fingerprints": {
+              "prompt": "678cc4250bb5c19f7a05",
+              "model": "532c7bfefa1dd936a74a"
+            },
+            "daysSinceIntroduction": 10,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d32-D4",
+            "target": "yes/no question",
+            "firstIntroducedDay": 22,
+            "context": "helping a visitor find information",
+            "skill": "yes/no",
+            "fingerprints": {
+              "prompt": "9056741d02751f5f08cf",
+              "model": "082973e912aa6e31d0f6"
+            },
+            "daysSinceIntroduction": 10,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d32-D5",
+            "target": "comment",
+            "firstIntroducedDay": 22,
+            "context": "helping a visitor find information",
+            "skill": "how",
+            "fingerprints": {
+              "prompt": "29d66a4a20ffbe83ccc4",
+              "model": "966afa70401ec8497f42"
+            },
+            "daysSinceIntroduction": 10,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d32-D6",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "helping a visitor find information",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "b2979ee624654b7e1a10",
+              "model": "32bf3eaf2995a82155d0"
+            },
+            "daysSinceIntroduction": 19,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d32-D7",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "helping a visitor find information",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "dc6bce97a81fbe0a373e",
+              "model": "8156a3e296a8ce5a9747"
+            },
+            "daysSinceIntroduction": 19,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d32-D8",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "helping a visitor find information",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "8a2a51dac27c77689849",
+              "model": "dea1698bef3878ad9aa9"
+            },
+            "daysSinceIntroduction": 19,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d32-D9",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "helping a visitor find information",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "b043303db569a0eddd31",
+              "model": "328ace199aaa3ab02cf1"
+            },
+            "daysSinceIntroduction": 19,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d32-D10",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "helping a visitor find information",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "bda31bd5b4f1c02215ec",
+              "model": "d8fcc726bea690039bc6"
+            },
+            "daysSinceIntroduction": 19,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d32-B1",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "helping a visitor find information",
+            "fingerprints": {
+              "prompt": "c2dea6fa8601a20c6e76",
+              "model": "d9b85c84e9b0eb4e526e"
+            },
+            "daysSinceIntroduction": 31,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d32-B2",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "helping a visitor find information",
+            "fingerprints": {
+              "prompt": "4fa31b6f2a2837deec35",
+              "model": "0f297e2be4fd6c648dde"
+            },
+            "daysSinceIntroduction": 31,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          }
+        ],
+        "previousScore": {
+          "revision": "independent_qn_v1",
+          "max": 28
+        }
+      }
     },
     {
       "day": 33,
@@ -3153,7 +4917,450 @@
         }
       ],
       "previousExpandedWrittenMax": 26,
-      "changesRevision": "independent_qn_v1"
+      "changesRevision": "independent_qn_v1",
+      "exerciseV2": {
+        "version": "methodology_v2",
+        "theme": "drinks with a friend",
+        "drills": [
+          {
+            "prompt": "My brothers drink cold juice.",
+            "answer": "Mes frères boivent du jus froid.",
+            "accept": [
+              "Mes frères boivent du jus froid."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "We see a cup on the table.",
+            "answer": "Nous voyons une tasse sur la table.",
+            "accept": [
+              "Nous voyons une tasse sur la table."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The drink is hot, so she waits.",
+            "answer": "La boisson est chaude, alors elle attend.",
+            "accept": [
+              "La boisson est chaude, alors elle attend."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "She sees my glasses near the book.",
+            "answer": "Elle voit mes lunettes près du livre.",
+            "accept": [
+              "Elle voit mes lunettes près du livre."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "You (formal) drink water with the meal.",
+            "answer": "Vous buvez de l’eau avec le repas.",
+            "accept": [
+              "Vous buvez de l’eau avec le repas."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "They want to buy drinks for their friends.",
+            "answer": "Ils veulent acheter des boissons pour leurs amis.",
+            "accept": [
+              "Ils veulent acheter des boissons pour leurs amis."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          }
+        ],
+        "sentences": [
+          {
+            "prompt": "Describe a drink for breakfast. (boire, manger)",
+            "answer": "Je bois du lait le matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say where you can see a neighbor this evening. (voir, pouvoir)",
+            "answer": "Je peux voir ma voisine au supermarché.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe what a friend chooses to drink. (prendre, choisir)",
+            "answer": "Il prend une tasse de café chaud.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say why you want a cold drink. (vouloir, boire)",
+            "answer": "Je veux boire de l’eau froide.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe a meeting at home: whom you see, their drink and your own choice. Write three linked sentences. (voir, boire, prendre)",
+            "answer": "Je vois mon père à la maison. Il a une boisson chaude. Alors, je prends du lait froid.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          },
+          {
+            "prompt": "Describe a meal with a family member: place, drinks and paying. Write three linked sentences.",
+            "answer": "Nous mangeons au restaurant. Je bois de l’eau et ma sœur boit du jus. Nous payons le repas.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          }
+        ],
+        "changes": [
+          {
+            "prompt": "Why do you drink the juice in the morning?",
+            "answer": "Pourquoi est-ce que tu bois le jus le matin ?",
+            "accept": [
+              "Pourquoi est-ce que tu bois le jus le matin ?",
+              "Pourquoi tu bois le jus le matin ?"
+            ],
+            "explanation": "Pourquoi asks for a reason.",
+            "assessment": "closed",
+            "skill": "why"
+          },
+          {
+            "prompt": "How many cups do you buy?",
+            "answer": "Combien de tasses est-ce que tu achètes ?",
+            "accept": [
+              "Combien de tasses est-ce que tu achètes ?",
+              "Tu achètes combien de tasses ?"
+            ],
+            "explanation": "Combien de is followed by a noun without an article.",
+            "assessment": "closed",
+            "skill": "how many"
+          },
+          {
+            "prompt": "How much do you pay for the glasses?",
+            "answer": "Combien est-ce que tu paies pour les lunettes ?",
+            "accept": [
+              "Combien est-ce que tu paies pour les lunettes ?",
+              "Tu paies combien pour les lunettes ?",
+              "Combien est-ce que tu payes pour les lunettes ?"
+            ],
+            "explanation": "Combien asks about an amount or price.",
+            "assessment": "closed",
+            "skill": "how much"
+          },
+          {
+            "prompt": "How do you pay for the ticket?",
+            "answer": "Comment est-ce que tu paies le billet ?",
+            "accept": [
+              "Comment est-ce que tu paies le billet ?",
+              "Tu paies le billet comment ?",
+              "Comment est-ce que tu payes le billet ?"
+            ],
+            "explanation": "Comment asks about the method.",
+            "assessment": "closed",
+            "skill": "how"
+          },
+          {
+            "prompt": "Who do you see at the park?",
+            "answer": "Qui est-ce que tu vois au parc ?",
+            "accept": [
+              "Qui est-ce que tu vois au parc ?",
+              "Tu vois qui au parc ?"
+            ],
+            "explanation": "Qui asks about the person receiving the action.",
+            "assessment": "closed",
+            "skill": "who object"
+          },
+          {
+            "prompt": "I do not see the glasses on the table.",
+            "answer": "Je ne vois pas les lunettes sur la table.",
+            "accept": [
+              "Je ne vois pas les lunettes sur la table."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          },
+          {
+            "prompt": "She never drinks coffee in the evening.",
+            "answer": "Elle ne boit jamais de café le soir.",
+            "accept": [
+              "Elle ne boit jamais de café le soir."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+            "assessment": "closed",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "We do not know the price.",
+            "answer": "Nous ne connaissons pas le prix.",
+            "accept": [
+              "Nous ne connaissons pas le prix."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          },
+          {
+            "prompt": "He never watches television at work.",
+            "answer": "Il ne regarde jamais la télévision au travail.",
+            "accept": [
+              "Il ne regarde jamais la télévision au travail."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+            "assessment": "closed",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "You (formal or plural) do not buy the shoes.",
+            "answer": "Vous n’achetez pas les chaussures.",
+            "accept": [
+              "Vous n’achetez pas les chaussures."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          }
+        ],
+        "oral": [
+          [
+            "Avec qui est-ce que tu manges le midi ?",
+            "Je mange avec mon ami."
+          ],
+          [
+            "Où est-ce que tu manges avec ton ami ?",
+            "Nous mangeons au restaurant."
+          ],
+          [
+            "Qu’est-ce que tu bois avec le repas ?",
+            "Je bois un jus froid."
+          ],
+          [
+            "Est-ce que ton ami boit du jus aussi ?",
+            "Non, il boit de l’eau."
+          ],
+          [
+            "Qu’est-ce que vous faites après le repas ?",
+            "Nous allons au parc."
+          ],
+          [
+            "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
+            "Je mange avec mon ami. Nous mangeons au restaurant. Je bois un jus froid. Non, il boit de l’eau. Nous allons au parc."
+          ]
+        ],
+        "speakingHints": [
+          "(manger, voir)",
+          "(manger, aller)",
+          "(boire, prendre)",
+          "(boire, aimer)",
+          "(faire, aller)",
+          "(manger, voir, aller, boire, prendre, aimer)"
+        ],
+        "paragraph": {
+          "english": "In the morning, Noah sees his neighbor at the park. His neighbor has a hot drink. Noah drinks a juice. The juice is cold. He is free, so he goes to the supermarket. In the evening, he sees a friend at home. They do not watch television. At home, his friend drinks water in a cup. Noah sees his glasses on the table. He reads a book with his friend.",
+          "french": "Le matin, Noah voit son voisin au parc. Son voisin a une boisson chaude. Noah boit un jus. Le jus est froid. Il est libre, alors il va au supermarché. Le soir, il voit un ami à la maison. Ils ne regardent pas la télévision. À la maison, son ami boit de l’eau dans une tasse. Noah voit ses lunettes sur la table. Il lit un livre avec son ami.",
+          "wordCount": 70
+        },
+        "writing": null,
+        "recallPlan": [
+          {
+            "id": "d33-D1",
+            "target": "pourquoi",
+            "firstIntroducedDay": 22,
+            "context": "drinks with a friend",
+            "skill": "why",
+            "fingerprints": {
+              "prompt": "f5abe4acf8dd30bf389e",
+              "model": "a2490827ceeaeff92a3a"
+            },
+            "daysSinceIntroduction": 11,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d33-D2",
+            "target": "combien de",
+            "firstIntroducedDay": 22,
+            "context": "drinks with a friend",
+            "skill": "how many",
+            "fingerprints": {
+              "prompt": "42ab99ecd6bc7632dfd7",
+              "model": "1f9283f9be2939b41d0d"
+            },
+            "daysSinceIntroduction": 11,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d33-D3",
+            "target": "combien",
+            "firstIntroducedDay": 22,
+            "context": "drinks with a friend",
+            "skill": "how much",
+            "fingerprints": {
+              "prompt": "4746019b835bc3d3dde8",
+              "model": "0c16fa70bdfd76a1f87e"
+            },
+            "daysSinceIntroduction": 11,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d33-D4",
+            "target": "comment",
+            "firstIntroducedDay": 22,
+            "context": "drinks with a friend",
+            "skill": "how",
+            "fingerprints": {
+              "prompt": "1ef53fca0262631c6c90",
+              "model": "be391bc69c1d14959811"
+            },
+            "daysSinceIntroduction": 11,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d33-D5",
+            "target": "qui, object",
+            "firstIntroducedDay": 22,
+            "context": "drinks with a friend",
+            "skill": "who object",
+            "fingerprints": {
+              "prompt": "4b17e645ed9536da0abe",
+              "model": "21b3bfb9296ddead5574"
+            },
+            "daysSinceIntroduction": 11,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d33-D6",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "drinks with a friend",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "1b88ef6aa6d6cf107b23",
+              "model": "a8bd9056808d0fea9efe"
+            },
+            "daysSinceIntroduction": 20,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d33-D7",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "drinks with a friend",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "34396b3ee645eba6a978",
+              "model": "977f8bf39459f386cbae"
+            },
+            "daysSinceIntroduction": 20,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d33-D8",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "drinks with a friend",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "c3c4f414774daf83cd45",
+              "model": "c175be309651428b13d2"
+            },
+            "daysSinceIntroduction": 20,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d33-D9",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "drinks with a friend",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "694617d7a965f91d49d2",
+              "model": "9ce9ec9fa8ae4df849c3"
+            },
+            "daysSinceIntroduction": 20,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d33-D10",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "drinks with a friend",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "e08da84a1830adbf2f18",
+              "model": "dd5e25e9a0c034359fc9"
+            },
+            "daysSinceIntroduction": 20,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d33-B1",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "drinks with a friend",
+            "fingerprints": {
+              "prompt": "f3ea6bbffc840a7aa34f",
+              "model": "efca267fd22e2c1d394e"
+            },
+            "daysSinceIntroduction": 32,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d33-B2",
+            "target": "la table",
+            "firstIntroducedDay": 2,
+            "context": "drinks with a friend",
+            "fingerprints": {
+              "prompt": "e5dbe2bfa39945de973a",
+              "model": "499884d7385a30cc1836"
+            },
+            "daysSinceIntroduction": 31,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          }
+        ],
+        "previousScore": {
+          "revision": "independent_qn_v1",
+          "max": 28
+        }
+      }
     },
     {
       "day": 34,
@@ -3796,7 +6003,449 @@
         }
       ],
       "previousExpandedWrittenMax": 26,
-      "changesRevision": "independent_qn_v1"
+      "changesRevision": "independent_qn_v1",
+      "exerciseV2": {
+        "version": "methodology_v2",
+        "theme": "a parcel and a visit",
+        "drills": [
+          {
+            "prompt": "We receive good news today.",
+            "answer": "Nous recevons une bonne nouvelle aujourd’hui.",
+            "accept": [
+              "Nous recevons une bonne nouvelle aujourd’hui."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "My sister is happy with her gift.",
+            "answer": "Ma sœur est contente de son cadeau.",
+            "accept": [
+              "Ma sœur est contente de son cadeau."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "The neighbors come to our house this evening.",
+            "answer": "Les voisins viennent chez nous ce soir.",
+            "accept": [
+              "Les voisins viennent chez nous ce soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "You (formal) receive the parcel at work.",
+            "answer": "Vous recevez le colis au travail.",
+            "accept": [
+              "Vous recevez le colis au travail."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "I am available for a visit tomorrow.",
+            "answer": "Je suis disponible pour une visite demain.",
+            "accept": [
+              "Je suis disponible pour une visite demain."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "First she writes a message, then she reads; finally she answers.",
+            "answer": "D’abord, elle écrit un message, puis elle lit ; enfin, elle répond.",
+            "accept": [
+              "D’abord, elle écrit un message, puis elle lit ; enfin, elle répond."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          }
+        ],
+        "sentences": [
+          {
+            "prompt": "Say when your relative comes to your home. (venir, arriver)",
+            "answer": "Mon frère vient à la maison dimanche.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Tell someone about a parcel at school. (recevoir, ouvrir)",
+            "answer": "Les étudiants reçoivent un colis à l’école.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe how you feel about good news. (être, recevoir)",
+            "answer": "Je suis contente de la nouvelle.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Say what you do when a friend is available. (appeler, parler)",
+            "answer": "J’appelle mon ami.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "B"
+          },
+          {
+            "prompt": "Describe receiving a letter, reading it and responding. Write three linked sentences. (venir, recevoir, écrire)",
+            "answer": "Je reçois une lettre de mon ami. Je lis la lettre au bureau. Enfin, je réponds à mon ami.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          },
+          {
+            "prompt": "Describe a relative arriving from somewhere, receiving something and reacting. Write three linked sentences.",
+            "answer": "Mon frère vient de l’école. Il reçoit un cadeau de ma mère. Il est très content.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+            "part": "C"
+          }
+        ],
+        "changes": [
+          {
+            "prompt": "Who do you come with?",
+            "answer": "Avec qui est-ce que tu viens ?",
+            "accept": [
+              "Avec qui est-ce que tu viens ?",
+              "Tu viens avec qui ?"
+            ],
+            "explanation": "Avec qui asks about the person accompanying you.",
+            "assessment": "closed",
+            "skill": "with whom"
+          },
+          {
+            "prompt": "What time do you come to the office?",
+            "answer": "À quelle heure est-ce que tu viens au bureau ?",
+            "accept": [
+              "À quelle heure est-ce que tu viens au bureau ?",
+              "Tu viens au bureau à quelle heure ?"
+            ],
+            "explanation": "À quelle heure asks for a specific time.",
+            "assessment": "closed",
+            "skill": "what time"
+          },
+          {
+            "prompt": "Where do you (formal or plural) come from?",
+            "answer": "D’où est-ce que vous venez ?",
+            "accept": [
+              "D’où est-ce que vous venez ?",
+              "Vous venez d’où ?"
+            ],
+            "explanation": "D’où asks about the starting point or origin.",
+            "assessment": "closed",
+            "skill": "origin"
+          },
+          {
+            "prompt": "Do you (formal or plural) receive packages at work?",
+            "answer": "Est-ce que vous recevez des colis au travail ?",
+            "accept": [
+              "Est-ce que vous recevez des colis au travail ?",
+              "Vous recevez des colis au travail ?"
+            ],
+            "explanation": "Est-ce que or rising intonation forms a yes/no question.",
+            "assessment": "closed",
+            "skill": "yes/no"
+          },
+          {
+            "prompt": "Why do you (informal) receive this gift?",
+            "answer": "Pourquoi est-ce que tu reçois ce cadeau ?",
+            "accept": [
+              "Pourquoi est-ce que tu reçois ce cadeau ?"
+            ],
+            "assessment": "closed",
+            "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
+            "skill": "why"
+          },
+          {
+            "prompt": "I do not receive letters at home.",
+            "answer": "Je ne reçois pas de lettres à la maison.",
+            "accept": [
+              "Je ne reçois pas de lettres à la maison."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          },
+          {
+            "prompt": "They (women) never come to the office on Sundays.",
+            "answer": "Elles ne viennent jamais au bureau le dimanche.",
+            "accept": [
+              "Elles ne viennent jamais au bureau le dimanche.",
+              "Elles ne viennent jamais au bureau les dimanches."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+            "assessment": "closed",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "He does not want to open the package.",
+            "answer": "Il ne veut pas ouvrir le colis.",
+            "accept": [
+              "Il ne veut pas ouvrir le colis."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          },
+          {
+            "prompt": "We never write emails in the evening.",
+            "answer": "Nous n’écrivons jamais de courriels le soir.",
+            "accept": [
+              "Nous n’écrivons jamais de courriels le soir.",
+              "Nous n’écrivons jamais d’e-mails le soir."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+            "assessment": "closed",
+            "skill": "jamais"
+          },
+          {
+            "prompt": "You (informal) do not see your friends today.",
+            "answer": "Tu ne vois pas tes amis aujourd’hui.",
+            "accept": [
+              "Tu ne vois pas tes amis aujourd’hui."
+            ],
+            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+            "assessment": "closed",
+            "skill": "pas"
+          }
+        ],
+        "oral": [
+          [
+            "Qu’est-ce que tu reçois à la maison ?",
+            "Je reçois un colis."
+          ],
+          [
+            "Est-ce que c’est un cadeau ?",
+            "Oui, c’est un cadeau de mon ami."
+          ],
+          [
+            "Est-ce que tu es content ?",
+            "Oui, je suis très content."
+          ],
+          [
+            "Quand est-ce que ton ami vient chez toi ?",
+            "Il vient samedi."
+          ],
+          [
+            "Qu’est-ce que vous faites ensemble ?",
+            "Nous lisons et nous parlons français."
+          ],
+          [
+            "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
+            "Je reçois un colis. Oui, c’est un cadeau de mon ami. Oui, je suis très content. Il vient samedi. Nous lisons et nous parlons français."
+          ]
+        ],
+        "speakingHints": [
+          "(recevoir, ouvrir)",
+          "(être, recevoir)",
+          "(être, aimer)",
+          "(venir, arriver)",
+          "(lire, parler)",
+          "(recevoir, ouvrir, être, aimer, venir, arriver)"
+        ],
+        "paragraph": {
+          "english": "In the morning, Maya comes from the supermarket. She receives a parcel at home. The parcel is a gift from her friend. She is happy. Then she writes a message to her friend. In the evening, she is available. Finally, she goes to the park with a friend. Maya also receives good news from her sister. Her sister wants to come for a visit on Saturday. Maya is free on Saturday.",
+          "french": "Le matin, Maya vient du supermarché. Elle reçoit un colis à la maison. Le colis est un cadeau de son ami. Elle est contente. Puis elle écrit un message à son ami. Le soir, elle est disponible. Enfin, elle va au parc avec un ami. Maya reçoit aussi une bonne nouvelle de sa sœur. Sa sœur veut venir pour une visite samedi. Maya est libre le samedi.",
+          "wordCount": 71
+        },
+        "writing": null,
+        "recallPlan": [
+          {
+            "id": "d34-D1",
+            "target": "avec qui",
+            "firstIntroducedDay": 22,
+            "context": "a parcel and a visit",
+            "skill": "with whom",
+            "fingerprints": {
+              "prompt": "156878ddf5f586099a3d",
+              "model": "f26049069c564d4dc283"
+            },
+            "daysSinceIntroduction": 12,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d34-D2",
+            "target": "à quelle heure",
+            "firstIntroducedDay": 22,
+            "context": "a parcel and a visit",
+            "skill": "what time",
+            "fingerprints": {
+              "prompt": "01d19efd1a1bcd87d7ad",
+              "model": "451b9b60a3996629e7a3"
+            },
+            "daysSinceIntroduction": 12,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d34-D3",
+            "target": "d’où",
+            "firstIntroducedDay": 29,
+            "context": "a parcel and a visit",
+            "skill": "origin",
+            "fingerprints": {
+              "prompt": "a5ba5d10d0d28964eb81",
+              "model": "2f8747d546c20a31d6ba"
+            },
+            "daysSinceIntroduction": 5,
+            "nearestReviewInterval": 3,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d34-D4",
+            "target": "yes/no question",
+            "firstIntroducedDay": 22,
+            "context": "a parcel and a visit",
+            "skill": "yes/no",
+            "fingerprints": {
+              "prompt": "a3b9f27b3a1ae8aec51d",
+              "model": "bd89b60c613d5680b376"
+            },
+            "daysSinceIntroduction": 12,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d34-D5",
+            "target": "pourquoi",
+            "firstIntroducedDay": 22,
+            "context": "a parcel and a visit",
+            "skill": "why",
+            "fingerprints": {
+              "prompt": "f75c2095e9a1ce077855",
+              "model": "b77419695ab69c489d52"
+            },
+            "daysSinceIntroduction": 12,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d34-D6",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a parcel and a visit",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "c0c961d001a8dbd44fea",
+              "model": "1b3bd1f0294afad81628"
+            },
+            "daysSinceIntroduction": 21,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d34-D7",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "a parcel and a visit",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "1c0ccfb2b6cfbcb7ffd1",
+              "model": "e5bdeda6c4d865487dd7"
+            },
+            "daysSinceIntroduction": 21,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d34-D8",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a parcel and a visit",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "7a24d619cebce08464f5",
+              "model": "08389b076217ae6a53a5"
+            },
+            "daysSinceIntroduction": 21,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d34-D9",
+            "target": "ne…jamais",
+            "firstIntroducedDay": 13,
+            "context": "a parcel and a visit",
+            "skill": "jamais",
+            "fingerprints": {
+              "prompt": "2f5881247f2d63a3111a",
+              "model": "a52a6893d2ffcd7109fe"
+            },
+            "daysSinceIntroduction": 21,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d34-D10",
+            "target": "ne…pas",
+            "firstIntroducedDay": 13,
+            "context": "a parcel and a visit",
+            "skill": "pas",
+            "fingerprints": {
+              "prompt": "b7d1bb4a040544d3bb4d",
+              "model": "04d0527d3fd52314fb55"
+            },
+            "daysSinceIntroduction": 21,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d34-B1",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a parcel and a visit",
+            "fingerprints": {
+              "prompt": "e0768e6e0512b87692fa",
+              "model": "a27c2ff9cf5b3b357a29"
+            },
+            "daysSinceIntroduction": 33,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          },
+          {
+            "id": "d34-B2",
+            "target": "full sentence: subject + conjugated verb, article and agreement",
+            "firstIntroducedDay": 1,
+            "context": "a parcel and a visit",
+            "fingerprints": {
+              "prompt": "31da0e87ad127aae34d3",
+              "model": "b01a7b3428ca8cb61745"
+            },
+            "daysSinceIntroduction": 33,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "status": "planned, not assessed"
+          }
+        ],
+        "previousScore": {
+          "revision": "independent_qn_v1",
+          "max": 28
+        }
+      }
     },
     {
       "day": 35,
