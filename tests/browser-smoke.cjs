@@ -498,7 +498,7 @@ const checkRedesign=async(browser,device)=>{
  assert.equal(await page.locator('#answer_oral_0').isVisible(),false);
  await page.locator('[data-oral-done="0"]').check();
  await page.locator('[data-answer="oral:0"]').click();
- assert.equal(await page.locator('#answer_oral_0').innerText(),'Je veux aller au parc.');
+ assert.match(await page.locator('#answer_oral_0').innerText(),/^Model answer: Je veux aller au parc\./);
  assert.equal(await page.locator('#answer_oral_0').isVisible(),true);
  await page.locator('[data-journey-open="finish"]').click();
  assert.match(await page.locator('#ai-prompt-manual').inputValue(),/TOTAL WRITTEN SCORE: X \/ 22/);
