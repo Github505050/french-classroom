@@ -298,13 +298,13 @@ test('methodology v2 uses 18 regular lessons and protects assessments',()=>{
  const updated=all.filter(d=>d.exerciseV2);assert.equal(updated.length,18);
  for(const d of all){
   const x=d.exerciseV2;if(d.day<=28||d.lessonType==='assessment'){assert.equal(x,undefined);continue}
-  assert.ok(x);assert.equal(x.drills.length,18);assert.equal(x.sentences.length,19);
-  assert.equal(x.sentences.filter(q=>q.part==='B').length,17);
+  assert.ok(x);assert.equal(x.drills.length,10);assert.equal(x.sentences.length,12);
+  assert.equal(x.sentences.filter(q=>q.part==='B').length,10);
   assert.equal(x.sentences.filter(q=>q.part==='C').length,2);
   assert.equal(x.changes.length,10);assert.ok(x.changes.slice(0,5).every(q=>q.prompt.endsWith('?')));assert.ok(x.changes.slice(5).every(q=>!q.prompt.endsWith('?')));
   assert.equal(x.oral.length,6);assert.equal(x.speakingHints.length,6);
   assert.equal(x.paragraph.wordCount,x.paragraph.english.trim().split(/\s+/).length);assert.ok(x.paragraph.wordCount>=70&&x.paragraph.wordCount<=80);
-  assert.equal(!!x.writing,d.day>=36);assert.equal(x.recallPlan.length,12);assert.equal(new Set(x.recallPlan.map(i=>i.id)).size,12);assert.ok(x.recallPlan.every(i=>i.firstIntroducedDay<d.day));
+  assert.equal(!!x.writing,d.day>=36);assert.equal(x.recallPlan.length,15);assert.equal(new Set(x.recallPlan.map(i=>i.id)).size,15);assert.ok(x.recallPlan.every(i=>i.sourceDay<d.day));
  }
 });
 test('methodology overlay retains legacy data and notebook-first stage and scores',()=>{
@@ -316,11 +316,11 @@ test('methodology overlay retains legacy data and notebook-first stage and score
    for(const raw of data.days){
      const d=context.activateExerciseV2(raw);
      if(!raw.exerciseV2){assert.equal(d,raw);continue}
-     assert.equal(d.scoreRevision,'methodology_v3_47');assert.equal(d.drillsRevision,'methodology_v2');assert.equal(d.sentencesRevision,'methodology_v2');assert.equal(d.changesRevision,'methodology_v2');assert.equal(d.previousPracticeScore.max,22);assert.equal(d.day,raw.day);assert.equal(d.listening,raw.listening);
-     assert.equal(d.drills.length+d.sentences.length+d.changes.length,47);assert.deepEqual(Array.from(d.recall),[]);
+     assert.equal(d.scoreRevision,'methodology_v4_32');assert.equal(d.drillsRevision,'methodology_v2');assert.equal(d.sentencesRevision,'methodology_v2');assert.equal(d.changesRevision,'methodology_v2');assert.equal(d.previousPracticeScore.max,47);assert.equal(d.day,raw.day);assert.equal(d.listening,raw.listening);
+     assert.equal(d.drills.length+d.sentences.length+d.changes.length,32);assert.deepEqual(Array.from(d.recall),[]);
      assert.deepEqual(Array.from(context.methodologyStages(d),s=>s.id),[...(d.day<36?['listen']:[]),'learn','practice','speak','story',...(d.day>=36?['writing']:[]),'finish']);
      const story=context.methodologyContents(d,'story');assert.ok(story.includes(d.exerciseV2.paragraph.english));assert.ok(!story.includes(d.exerciseV2.paragraph.french));assert.match(story,/data-v2-paragraph-model disabled/);
-     assert.match(context.methodologyCorrection(d,[],[]),/TOTAL WRITTEN SCORE: X \/ 47/);
+     assert.match(context.methodologyCorrection(d,[],[]),/TOTAL WRITTEN SCORE: X \/ 32/);
    }
  }
 });
@@ -352,7 +352,7 @@ test('methodology themes recur and speaking follows five questions plus one conn
  assert.match(html,/data-v2-paragraph-model disabled>Show answer/);
 });
 
-test('expanded practice integrates fifteen extra tracked review items with stable storage and labels',()=>{
+test('expanded practice integrates fifteen embedded tracked review items with stable storage and labels',()=>{
  const ledger=JSON.parse(read('tests/expanded-recall-plan.json'));assert.equal(ledger.total,270);assert.equal(ledger.items.length,270);
  const ids=new Set(),newPrompts=new Set(),newAnswers=new Set(),priorPrompts=new Set(),priorAnswers=new Set();
  const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
@@ -360,19 +360,23 @@ test('expanded practice integrates fifteen extra tracked review items with stabl
  for(const d of daily){const x=d.exerciseV2;for(const q of [...x.drills.slice(0,6),...x.sentences.slice(0,6),...x.changes]){priorPrompts.add(norm(q.prompt));priorAnswers.add(norm(q.answer));}}
  for(const d of daily){
   const x=d.exerciseV2,e=x.expandedPractice;
-  assert.equal(e.scoreRevision,'methodology_v3_47');assert.deepEqual(e.baseCounts,{A:10,B:10,C:2,questions:5,negatives:5});assert.equal(e.extraRecallCount,15);
-  assert.equal(e.displayOrder.A.length,18);assert.deepEqual([...e.displayOrder.A].sort((a,b)=>a-b),Array.from({length:18},(_,i)=>i));
-  assert.equal(e.displayOrder.B.length,17);assert.equal(e.displayOrder.C.length,2);assert.deepEqual(e.displayOrder.C,[4,5]);assert.deepEqual([...e.displayOrder.B,...e.displayOrder.C].sort((a,b)=>a-b),Array.from({length:19},(_,i)=>i));
+  assert.equal(e.scoreRevision,'methodology_v4_32');assert.deepEqual(e.baseCounts,{A:10,B:10,C:2,questions:5,negatives:5});assert.equal(e.recallCount,15);assert.equal(e.previousTeachingDayCount,10);assert.equal(e.previousTeachingDay,[29,36,43].includes(d.day)?d.day-2:d.day-1);assert.equal(e.newAnswerRevision,"methodology_v4_32");assert.equal(x.archivedPractice47.scoreRevision,"methodology_v3_47");
+  assert.equal(e.displayOrder.A.length,10);assert.deepEqual([...e.displayOrder.A].sort((a,b)=>a-b),Array.from({length:10},(_,i)=>i));
+  assert.equal(e.displayOrder.B.length,10);assert.equal(e.displayOrder.C.length,2);assert.deepEqual(e.displayOrder.C,[4,5]);assert.deepEqual([...e.displayOrder.B,...e.displayOrder.C].sort((a,b)=>a-b),Array.from({length:12},(_,i)=>i));
   assert.ok(e.displayOrder.B.every(i=>x.sentences[i].part==='B'));
-  assert.deepEqual(ledger.items.filter(p=>p.day===d.day).map(({day,...p})=>p),e.extraRecallPlan);
-  assert.equal(e.extraRecallPlan.filter(p=>p.storageKind==='drills').length,8);assert.equal(e.extraRecallPlan.filter(p=>p.storageKind==='sentences').length,7);
-  assert.equal(e.extraRecallPlan.filter(p=>p.allocation==='recent').length,6);assert.equal(e.extraRecallPlan.filter(p=>p.allocation==='older').length,6);assert.equal(e.extraRecallPlan.filter(p=>p.allocation==='less-practised').length,3);
-  for(const p of e.extraRecallPlan){
-   assert.ok(!ids.has(p.id));ids.add(p.id);assert.ok(p.firstIntroducedDay<d.day);assert.ok(p.previousScheduledOrPlannedDay<d.day);assert.ok(p.status.includes('not assessed'));
+  assert.deepEqual(ledger.items.filter(p=>p.day===d.day).map(({day,...p})=>p),x.recallPlan);
+  assert.equal(x.recallPlan.filter(p=>p.allocation==='previous-teaching-day').length,10);
+  assert.equal(x.recallPlan.filter(p=>p.allocation==='older').length,5);
+  assert.equal(new Set(x.recallPlan.map(p=>p.storageKind+':'+p.storageIndex)).size,15);
+  for(const p of x.recallPlan){
+   assert.ok(!ids.has(p.id));ids.add(p.id);assert.ok(p.sourceDay<d.day);assert.ok(p.status.includes('not assessed'));
+   if(p.allocation==='previous-teaching-day')assert.equal(p.sourceDay,e.previousTeachingDay);
+   else assert.ok(p.sourceDay<e.previousTeachingDay);
    const q=x[p.storageKind][p.storageIndex];assert.ok(q.prompt&&q.answer);
-   const key=p.storageKind==='drills'?'A':'B';assert.equal(p.displayId,key+(e.displayOrder[key].indexOf(p.storageIndex)+1));
+   const key=p.storageKind==='drills'?'A':p.storageKind==='changes'?'D':q.part;
+   assert.equal(p.displayId,key+(key==='D'?p.storageIndex+1:e.displayOrder[key].indexOf(p.storageIndex)+1));
   }
   for(const q of [...x.drills.slice(6),...x.sentences.slice(6)]){let p=norm(q.prompt),a=norm(q.answer);assert.ok(!priorPrompts.has(p)&&!newPrompts.has(p),'Duplicated new question '+q.prompt);assert.ok(!priorAnswers.has(a)&&!newAnswers.has(a),'Duplicated new model '+q.answer);newPrompts.add(p);newAnswers.add(a);}
  }
- assert.equal(newPrompts.size,450);
+ assert.equal(newPrompts.size,180);
 });
