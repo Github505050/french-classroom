@@ -501,8 +501,14 @@ const checkRedesign=async(browser,device)=>{
  assert.match(await page.locator('#answer_oral_0').innerText(),/^Model answer: Je veux aller au parc\./);
  assert.equal(await page.locator('#answer_oral_0').isVisible(),true);
  await page.locator('[data-journey-open="finish"]').click();
- assert.match(await page.locator('#ai-prompt-manual').inputValue(),/TOTAL WRITTEN SCORE: X \/ 22/);
+ assert.match(await page.locator('#ai-prompt-manual').inputValue(),/TOTAL WRITTEN SCORE: X \/ 47/);
  assert.match(await page.locator('#main').innerText(),/Previous workbook score: 14 \/ 28/);
+ assert.equal(await page.locator('#daily-score').getAttribute('max'),'47');
+ await page.locator('#daily-score').fill('42.5');
+ await page.locator('[data-save-score]').click();
+ assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v2_week5_day2_score_methodology_v3_47')),'42.5');
+ assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v2_week5_day2_score')),'14');
+
  await page.locator('[data-journey-open="practice"]').click();
  assert.equal(await page.locator('#response_sentences_0').inputValue(),'');
  assert.equal(await page.locator('#stage-changes .wp-question:visible').count(),10);
@@ -522,8 +528,15 @@ const checkRedesign=async(browser,device)=>{
  await page.locator('[data-validate="sentences:0"]').click();
  assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_sentences_0')),'legacy week5');
  assert.equal(await page.evaluate(()=>localStorage.getItem('frenchportal_v1_week5_day2_redesign_sentences_methodology_v2_0')),'Nous pouvons parler au professeur.');
- assert.equal(await page.locator('#stage-drills .wp-question:visible').count(),6);
- assert.equal(await page.locator('#stage-sentences .wp-question:visible').count(),6);
+ assert.equal(await page.locator('#stage-drills .wp-question:visible').count(),18);
+ assert.equal(await page.locator('#stage-sentences .wp-question:visible').count(),17);
+ assert.equal(await page.locator('#stage-connected-sentences .wp-question:visible').count(),2);
+ assert.equal(await page.locator('#stage-drills .wp-number').last().innerText(),'A18');
+ assert.equal(await page.locator('#stage-sentences .wp-number').last().innerText(),'B17');
+ assert.equal(await page.locator('#stage-connected-sentences .wp-number').last().innerText(),'C2');
+ assert.equal(await page.locator('#stage-sentences [data-daily-counter]').innerText(),'1 / 17 answered');
+ assert.equal(await page.locator('#stage-connected-sentences [data-daily-counter]').innerText(),'0 / 2 answered');
+ assert.equal(await page.locator('.wp-question:visible').count(),47);
  assert.equal(await page.getByRole('button',{name:'Focus mode',exact:true}).count(),0);
  await openDay(4,6);
  await page.locator('[data-journey-open="assessment-0"]').click();

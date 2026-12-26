@@ -844,6 +844,114 @@
             ],
             "assessment": "closed",
             "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "Yesterday, you (informal) studied French at home.",
+            "answer": "Hier, tu as étudié le français à la maison.",
+            "accept": [
+              "Hier, tu as étudié le français à la maison."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "Last night, she listened to music.",
+            "answer": "Hier soir, elle a écouté de la musique.",
+            "accept": [
+              "Hier soir, elle a écouté de la musique."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "We worked at the school yesterday morning.",
+            "answer": "Hier matin, nous avons travaillé à l’école.",
+            "accept": [
+              "Hier matin, nous avons travaillé à l’école."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "They (women) did not watch television yesterday.",
+            "answer": "Elles n’ont pas regardé la télévision hier.",
+            "accept": [
+              "Elles n’ont pas regardé la télévision hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "I have to finish the work this morning.",
+            "answer": "Je dois finir le travail ce matin.",
+            "accept": [
+              "Je dois finir le travail ce matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "The students receive a parcel at home on Monday.",
+            "answer": "Les étudiants reçoivent un colis à la maison lundi.",
+            "accept": [
+              "Les étudiants reçoivent un colis à la maison lundi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "The students put the pen on the table tonight.",
+            "answer": "Les étudiants mettent le stylo sur la table ce soir.",
+            "accept": [
+              "Les étudiants mettent le stylo sur la table ce soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My sister works at the office this morning.",
+            "answer": "Ma sœur travaille au bureau ce matin.",
+            "accept": [
+              "Ma sœur travaille au bureau ce matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "You (informal) give the book to the teacher tonight.",
+            "answer": "Tu donnes le livre au professeur ce soir.",
+            "accept": [
+              "Tu donnes le livre au professeur ce soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "We find the notebook this morning.",
+            "answer": "Nous trouvons le cahier ce matin.",
+            "accept": [
+              "Nous trouvons le cahier ce matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "We do not help the student at noon.",
+            "answer": "Nous n’aidons pas l’étudiant à midi.",
+            "accept": [
+              "Nous n’aidons pas l’étudiant à midi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My brother does not finish the assignment on Monday.",
+            "answer": "Mon frère ne finit pas le devoir lundi.",
+            "accept": [
+              "Mon frère ne finit pas le devoir lundi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
           }
         ],
         "sentences": [
@@ -894,6 +1002,110 @@
             "assessment": "teacher",
             "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
             "part": "C"
+          },
+          {
+            "prompt": "Write one sentence about where you worked yesterday. (travailler, étudier)",
+            "answer": "Hier, j’ai travaillé au bureau.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about something you bought yesterday morning. (acheter, payer)",
+            "answer": "J’ai acheté du fromage hier matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about a completed activity after lunch yesterday. (écouter, regarder)",
+            "answer": "Après le repas, j’ai écouté la radio.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about a relative who studied yesterday evening. (étudier, travailler)",
+            "answer": "Ma sœur a étudié le français hier soir.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one negative sentence about something you did not do yesterday. (manger, regarder)",
+            "answer": "Je n’ai pas mangé au restaurant hier.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence using d’abord for the first activity yesterday. (chercher, trouver)",
+            "answer": "D’abord, j’ai cherché mon cahier.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your friend: a language skill. (savoir, écrire)",
+            "answer": "Mon ami sait écrire une lettre.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about you and your group: understanding an explanation. (comprendre, étudier)",
+            "answer": "Nous comprenons l’explication.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your colleagues: a message on paper (this afternoon). (écrire, lire)",
+            "answer": "Mes collègues écrivent une lettre cet après-midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your mother: success at school (this morning). (réussir, étudier)",
+            "answer": "Ma mère réussit l’examen ce matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence addressing one person politely about learning French at home (this afternoon). (étudier, travailler)",
+            "answer": "Vous étudiez le français à la maison cet après-midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about you and your group: the subject of a discussion about schoolwork (this morning). (parler, expliquer)",
+            "answer": "Nous parlons du devoir ce matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your father: a tool used at work (tonight). (utiliser, travailler)",
+            "answer": "Mon père utilise l’ordinateur au travail ce soir.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
           }
         ],
         "changes": [
@@ -1276,7 +1488,365 @@
           "max": 20
         },
         "themeCategory": "Work & studies",
-        "speakingContext": "Imagine yesterday was a day of work and study at home."
+        "speakingContext": "Imagine yesterday was a day of work and study at home.",
+        "expandedPractice": {
+          "scoreRevision": "methodology_v3_47",
+          "baseCounts": {
+            "A": 10,
+            "B": 10,
+            "C": 2,
+            "questions": 5,
+            "negatives": 5
+          },
+          "extraRecallCount": 15,
+          "displayOrder": {
+            "A": [
+              0,
+              1,
+              10,
+              2,
+              11,
+              3,
+              12,
+              4,
+              13,
+              5,
+              14,
+              6,
+              15,
+              7,
+              16,
+              8,
+              17,
+              9
+            ],
+            "B": [
+              0,
+              1,
+              12,
+              2,
+              13,
+              3,
+              14,
+              6,
+              15,
+              7,
+              16,
+              8,
+              17,
+              9,
+              18,
+              10,
+              11
+            ],
+            "C": [
+              4,
+              5
+            ]
+          },
+          "extraRecallPlan": [
+            {
+              "id": "d36-extra-recall-01",
+              "storageKind": "drills",
+              "storageIndex": 10,
+              "target": "devoir",
+              "targetVerb": "devoir",
+              "firstIntroducedDay": 31,
+              "previousScheduledOrPlannedDay": 33,
+              "daysSincePreviousScheduledOrPlanned": 3,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a responsibility before leaving",
+              "fingerprints": {
+                "prompt": "6077c2f99430f9656a14",
+                "model": "5ce3342d12fdb8f352d5"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A3"
+            },
+            {
+              "id": "d36-extra-recall-02",
+              "storageKind": "sentences",
+              "storageIndex": 12,
+              "target": "savoir",
+              "targetVerb": "savoir",
+              "firstIntroducedDay": 32,
+              "previousScheduledOrPlannedDay": 33,
+              "daysSincePreviousScheduledOrPlanned": 3,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a language skill",
+              "fingerprints": {
+                "prompt": "2e8dc75aabe5df1069b4",
+                "model": "c1ee900e3b9554922eba"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B3"
+            },
+            {
+              "id": "d36-extra-recall-03",
+              "storageKind": "drills",
+              "storageIndex": 11,
+              "target": "recevoir",
+              "targetVerb": "recevoir",
+              "firstIntroducedDay": 34,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 2,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": false,
+              "allocation": "recent",
+              "context": "receiving a package",
+              "fingerprints": {
+                "prompt": "6cbf219498e41bfc3191",
+                "model": "2f47767c8fa2933df939"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A5"
+            },
+            {
+              "id": "d36-extra-recall-04",
+              "storageKind": "sentences",
+              "storageIndex": 13,
+              "target": "comprendre",
+              "targetVerb": "comprendre",
+              "firstIntroducedDay": 24,
+              "previousScheduledOrPlannedDay": 33,
+              "daysSincePreviousScheduledOrPlanned": 3,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "understanding an explanation",
+              "fingerprints": {
+                "prompt": "a186e5145644b15e0291",
+                "model": "f2d0daf819bfaec9be74"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B5"
+            },
+            {
+              "id": "d36-extra-recall-05",
+              "storageKind": "drills",
+              "storageIndex": 12,
+              "target": "mettre",
+              "targetVerb": "mettre",
+              "firstIntroducedDay": 26,
+              "previousScheduledOrPlannedDay": 32,
+              "daysSincePreviousScheduledOrPlanned": 4,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": false,
+              "allocation": "recent",
+              "context": "where a pen belongs",
+              "fingerprints": {
+                "prompt": "7bbf9943fcaa9463b94e",
+                "model": "f972f8221209afa54fb1"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A7"
+            },
+            {
+              "id": "d36-extra-recall-06",
+              "storageKind": "sentences",
+              "storageIndex": 14,
+              "target": "écrire",
+              "targetVerb": "écrire",
+              "firstIntroducedDay": 26,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 2,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": false,
+              "allocation": "recent",
+              "context": "a message on paper",
+              "fingerprints": {
+                "prompt": "7a38eec77920493228ff",
+                "model": "356317d3ce18c0bedc4e"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B7"
+            },
+            {
+              "id": "d36-extra-recall-07",
+              "storageKind": "drills",
+              "storageIndex": 13,
+              "target": "travailler",
+              "targetVerb": "travailler",
+              "firstIntroducedDay": 1,
+              "previousScheduledOrPlannedDay": 29,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "the workplace",
+              "fingerprints": {
+                "prompt": "c4d127a93eee8ec53fed",
+                "model": "69121131558066f05845"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A9"
+            },
+            {
+              "id": "d36-extra-recall-08",
+              "storageKind": "sentences",
+              "storageIndex": 15,
+              "target": "réussir",
+              "targetVerb": "réussir",
+              "firstIntroducedDay": 16,
+              "previousScheduledOrPlannedDay": 29,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "success at school",
+              "fingerprints": {
+                "prompt": "5613817379cfc700f6e1",
+                "model": "fbf2a93b0e9d2a012606"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B9"
+            },
+            {
+              "id": "d36-extra-recall-09",
+              "storageKind": "drills",
+              "storageIndex": 14,
+              "target": "donner",
+              "targetVerb": "donner",
+              "firstIntroducedDay": 8,
+              "previousScheduledOrPlannedDay": 33,
+              "daysSincePreviousScheduledOrPlanned": 3,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "an object for a teacher",
+              "fingerprints": {
+                "prompt": "5fb8a809352585e41ee7",
+                "model": "a60237db0ddd874240b2"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A11"
+            },
+            {
+              "id": "d36-extra-recall-10",
+              "storageKind": "sentences",
+              "storageIndex": 16,
+              "target": "étudier",
+              "targetVerb": "étudier",
+              "firstIntroducedDay": 8,
+              "previousScheduledOrPlannedDay": 8,
+              "daysSincePreviousScheduledOrPlanned": 28,
+              "nearestReviewInterval": 30,
+              "exactDueMatch": false,
+              "allocation": "older",
+              "context": "learning French at home",
+              "fingerprints": {
+                "prompt": "5d9ac4527aa2b6d47ad6",
+                "model": "4afa908050b03caa7c74"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B11"
+            },
+            {
+              "id": "d36-extra-recall-11",
+              "storageKind": "drills",
+              "storageIndex": 15,
+              "target": "trouver",
+              "targetVerb": "trouver",
+              "firstIntroducedDay": 8,
+              "previousScheduledOrPlannedDay": 8,
+              "daysSincePreviousScheduledOrPlanned": 28,
+              "nearestReviewInterval": 30,
+              "exactDueMatch": false,
+              "allocation": "older",
+              "context": "finding school supplies",
+              "fingerprints": {
+                "prompt": "2db9e94a31bb59503d68",
+                "model": "102b9edca1ed413d17d9"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A13"
+            },
+            {
+              "id": "d36-extra-recall-12",
+              "storageKind": "sentences",
+              "storageIndex": 17,
+              "target": "parler",
+              "targetVerb": "parler",
+              "firstIntroducedDay": 1,
+              "previousScheduledOrPlannedDay": 32,
+              "daysSincePreviousScheduledOrPlanned": 4,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": false,
+              "allocation": "older",
+              "context": "the subject of a discussion about schoolwork",
+              "fingerprints": {
+                "prompt": "58ebcb544bcaf0a51d11",
+                "model": "dcd74e14025609fb4ae2"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B13"
+            },
+            {
+              "id": "d36-extra-recall-13",
+              "storageKind": "drills",
+              "storageIndex": 16,
+              "target": "aider",
+              "targetVerb": "aider",
+              "firstIntroducedDay": 9,
+              "previousScheduledOrPlannedDay": 9,
+              "daysSincePreviousScheduledOrPlanned": 27,
+              "nearestReviewInterval": 30,
+              "exactDueMatch": false,
+              "allocation": "less-practised",
+              "context": "help for a student",
+              "fingerprints": {
+                "prompt": "dc2f6d8b1468b4c388c6",
+                "model": "42050422a28084c2d6cd"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A15"
+            },
+            {
+              "id": "d36-extra-recall-14",
+              "storageKind": "sentences",
+              "storageIndex": 18,
+              "target": "utiliser",
+              "targetVerb": "utiliser",
+              "firstIntroducedDay": 9,
+              "previousScheduledOrPlannedDay": 9,
+              "daysSincePreviousScheduledOrPlanned": 27,
+              "nearestReviewInterval": 30,
+              "exactDueMatch": false,
+              "allocation": "less-practised",
+              "context": "a tool used at work",
+              "fingerprints": {
+                "prompt": "15343b86b73b61ade048",
+                "model": "e9ebe15bbdd730f6a0b7"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B15"
+            },
+            {
+              "id": "d36-extra-recall-15",
+              "storageKind": "drills",
+              "storageIndex": 17,
+              "target": "finir",
+              "targetVerb": "finir",
+              "firstIntroducedDay": 15,
+              "previousScheduledOrPlannedDay": 31,
+              "daysSincePreviousScheduledOrPlanned": 5,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": false,
+              "allocation": "less-practised",
+              "context": "completion of schoolwork",
+              "fingerprints": {
+                "prompt": "ce82c7b337d1e32cc297",
+                "model": "cc86de9c8ea8d057e9e4"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A17"
+            }
+          ]
+        }
       }
     },
     {
@@ -2021,6 +2591,114 @@
             ],
             "assessment": "closed",
             "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "We finished our homework at four o'clock.",
+            "answer": "Nous avons fini nos devoirs à quatre heures.",
+            "accept": [
+              "Nous avons fini nos devoirs à quatre heures."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "They waited for their colleague after work.",
+            "answer": "Ils ont attendu leur collègue après le travail.",
+            "accept": [
+              "Ils ont attendu leur collègue après le travail."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "She did not finish the form yesterday.",
+            "answer": "Elle n’a pas fini le formulaire hier.",
+            "accept": [
+              "Elle n’a pas fini le formulaire hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "You (formal) worked at home, then studied French.",
+            "answer": "Vous avez travaillé à la maison, ensuite vous avez étudié le français.",
+            "accept": [
+              "Vous avez travaillé à la maison, ensuite vous avez étudié le français."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "You (formal) talked about the assignment yesterday evening.",
+            "answer": "Vous avez parlé du devoir hier soir.",
+            "accept": [
+              "Vous avez parlé du devoir hier soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My father has to finish the work on Monday.",
+            "answer": "Mon père doit finir le travail lundi.",
+            "accept": [
+              "Mon père doit finir le travail lundi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "I write a letter this morning.",
+            "answer": "J’écris une lettre ce matin.",
+            "accept": [
+              "J’écris une lettre ce matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "We help the student today.",
+            "answer": "Nous aidons l’étudiant aujourd’hui.",
+            "accept": [
+              "Nous aidons l’étudiant aujourd’hui."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "I find a solution this morning.",
+            "answer": "Je trouve une solution ce matin.",
+            "accept": [
+              "Je trouve une solution ce matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My sister does not open the bag in the evening.",
+            "answer": "Ma sœur n’ouvre pas le sac le soir.",
+            "accept": [
+              "Ma sœur n’ouvre pas le sac le soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My friend arrives at school on Monday.",
+            "answer": "Mon ami arrive à l’école lundi.",
+            "accept": [
+              "Mon ami arrive à l’école lundi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "You (informal) work at the office this morning.",
+            "answer": "Tu travailles au bureau ce matin.",
+            "accept": [
+              "Tu travailles au bureau ce matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
           }
         ],
         "sentences": [
@@ -2071,6 +2749,110 @@
             "assessment": "teacher",
             "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
             "part": "C"
+          },
+          {
+            "prompt": "Write one sentence about where you worked yesterday. (travailler, être)",
+            "answer": "J’ai travaillé au restaurant hier.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about something you finished before the break. (finir, remplir)",
+            "answer": "J’ai fini mon devoir avant la pause.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about a person who waited for the bus yesterday. (attendre, travailler)",
+            "answer": "Mon collègue a attendu le bus hier matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one negative sentence about a task you did not finish. (finir, remplir)",
+            "answer": "Je n’ai pas rempli le formulaire.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about how you feel today after yesterday's work. (être, travailler)",
+            "answer": "Je suis fatigué aujourd’hui.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence linking two completed actions yesterday using ensuite. (manger, étudier)",
+            "answer": "J’ai mangé à midi, ensuite j’ai étudié le français.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your friend: receiving a package (at noon). (recevoir, ouvrir)",
+            "answer": "Mon ami reçoit un colis à la maison à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence addressing one person politely about a language skill. (savoir, écrire)",
+            "answer": "Vous savez écrire une lettre.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about yourself: a word used in French (tonight). (dire, parler)",
+            "answer": "Je dis le mot en français ce soir.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your sister: a tool used at work (this morning). (utiliser, travailler)",
+            "answer": "Ma sœur utilise l’ordinateur au travail ce matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your sister: learning French at home (at noon). (étudier, travailler)",
+            "answer": "Ma sœur étudie le français à la maison à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence addressing one person politely about a form at an office (today). (remplir, écrire)",
+            "answer": "Vous remplissez le formulaire aujourd’hui.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about the students: completion of schoolwork (at noon). (finir, travailler)",
+            "answer": "Les étudiants finissent le devoir à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
           }
         ],
         "changes": [
@@ -2453,7 +3235,365 @@
           "max": 21
         },
         "themeCategory": "Work & studies",
-        "speakingContext": "Imagine a busy workday yesterday, from start to finish."
+        "speakingContext": "Imagine a busy workday yesterday, from start to finish.",
+        "expandedPractice": {
+          "scoreRevision": "methodology_v3_47",
+          "baseCounts": {
+            "A": 10,
+            "B": 10,
+            "C": 2,
+            "questions": 5,
+            "negatives": 5
+          },
+          "extraRecallCount": 15,
+          "displayOrder": {
+            "A": [
+              0,
+              1,
+              10,
+              2,
+              11,
+              3,
+              12,
+              4,
+              13,
+              5,
+              14,
+              6,
+              15,
+              7,
+              16,
+              8,
+              17,
+              9
+            ],
+            "B": [
+              0,
+              1,
+              12,
+              2,
+              13,
+              3,
+              14,
+              6,
+              15,
+              7,
+              16,
+              8,
+              17,
+              9,
+              18,
+              10,
+              11
+            ],
+            "C": [
+              4,
+              5
+            ]
+          },
+          "extraRecallPlan": [
+            {
+              "id": "d37-extra-recall-01",
+              "storageKind": "drills",
+              "storageIndex": 10,
+              "target": "passé composé — regular -er",
+              "targetVerb": "parler",
+              "firstIntroducedDay": 36,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "the subject of a discussion about schoolwork",
+              "fingerprints": {
+                "prompt": "47717c5352a2c915728d",
+                "model": "13d8fdb868beeba03dac"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A3"
+            },
+            {
+              "id": "d37-extra-recall-02",
+              "storageKind": "sentences",
+              "storageIndex": 12,
+              "target": "recevoir",
+              "targetVerb": "recevoir",
+              "firstIntroducedDay": 34,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "receiving a package",
+              "fingerprints": {
+                "prompt": "300c07fe07dd6aa50480",
+                "model": "8b6b08c495021daa6fee"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B3"
+            },
+            {
+              "id": "d37-extra-recall-03",
+              "storageKind": "drills",
+              "storageIndex": 11,
+              "target": "devoir",
+              "targetVerb": "devoir",
+              "firstIntroducedDay": 31,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a responsibility before leaving",
+              "fingerprints": {
+                "prompt": "f3fc403aa6cb6f5e304c",
+                "model": "8648000167b5e5bdaa60"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A5"
+            },
+            {
+              "id": "d37-extra-recall-04",
+              "storageKind": "sentences",
+              "storageIndex": 13,
+              "target": "savoir",
+              "targetVerb": "savoir",
+              "firstIntroducedDay": 32,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a language skill",
+              "fingerprints": {
+                "prompt": "bb7703c779f7b36527a7",
+                "model": "68ed992fe77d7c96c3d4"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B5"
+            },
+            {
+              "id": "d37-extra-recall-05",
+              "storageKind": "drills",
+              "storageIndex": 12,
+              "target": "écrire",
+              "targetVerb": "écrire",
+              "firstIntroducedDay": 26,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a message on paper",
+              "fingerprints": {
+                "prompt": "fed8d94e363581bfc755",
+                "model": "e2564378b8892da311ac"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A7"
+            },
+            {
+              "id": "d37-extra-recall-06",
+              "storageKind": "sentences",
+              "storageIndex": 14,
+              "target": "dire",
+              "targetVerb": "dire",
+              "firstIntroducedDay": 25,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 3,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a word used in French",
+              "fingerprints": {
+                "prompt": "f98470c37863cc1a3526",
+                "model": "4f653425d1ff356b630d"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B7"
+            },
+            {
+              "id": "d37-extra-recall-07",
+              "storageKind": "drills",
+              "storageIndex": 13,
+              "target": "aider",
+              "targetVerb": "aider",
+              "firstIntroducedDay": 9,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "help for a student",
+              "fingerprints": {
+                "prompt": "fb9cbddb7c1c52e0f1d9",
+                "model": "e7646d35cf6b4d581dd9"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A9"
+            },
+            {
+              "id": "d37-extra-recall-08",
+              "storageKind": "sentences",
+              "storageIndex": 15,
+              "target": "utiliser",
+              "targetVerb": "utiliser",
+              "firstIntroducedDay": 9,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "a tool used at work",
+              "fingerprints": {
+                "prompt": "c8fa923bd375e9e25a9c",
+                "model": "7de8ea4d32e2554d5f49"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B9"
+            },
+            {
+              "id": "d37-extra-recall-09",
+              "storageKind": "drills",
+              "storageIndex": 14,
+              "target": "trouver",
+              "targetVerb": "trouver",
+              "firstIntroducedDay": 8,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "solving a problem",
+              "fingerprints": {
+                "prompt": "50e39cecb2a657c433b3",
+                "model": "97b24b6e0ec2a72712ba"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A11"
+            },
+            {
+              "id": "d37-extra-recall-10",
+              "storageKind": "sentences",
+              "storageIndex": 16,
+              "target": "étudier",
+              "targetVerb": "étudier",
+              "firstIntroducedDay": 8,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "learning French at home",
+              "fingerprints": {
+                "prompt": "efc0b4b031737ac590e8",
+                "model": "458cbb13ff5df71dc6c6"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B11"
+            },
+            {
+              "id": "d37-extra-recall-11",
+              "storageKind": "drills",
+              "storageIndex": 15,
+              "target": "ouvrir",
+              "targetVerb": "ouvrir",
+              "firstIntroducedDay": 20,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 3,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "opening a bag",
+              "fingerprints": {
+                "prompt": "46d4cda468656b14ce3a",
+                "model": "ed22b8ade26db3427d48"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A13"
+            },
+            {
+              "id": "d37-extra-recall-12",
+              "storageKind": "sentences",
+              "storageIndex": 17,
+              "target": "remplir",
+              "targetVerb": "remplir",
+              "firstIntroducedDay": 16,
+              "previousScheduledOrPlannedDay": 30,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "a form at an office",
+              "fingerprints": {
+                "prompt": "2278f4c77b9077bad0d1",
+                "model": "60ead044fe2a409007c9"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B13"
+            },
+            {
+              "id": "d37-extra-recall-13",
+              "storageKind": "drills",
+              "storageIndex": 16,
+              "target": "arriver",
+              "targetVerb": "arriver",
+              "firstIntroducedDay": 10,
+              "previousScheduledOrPlannedDay": 31,
+              "daysSincePreviousScheduledOrPlanned": 6,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": false,
+              "allocation": "less-practised",
+              "context": "arrival at school",
+              "fingerprints": {
+                "prompt": "c7bddcf97df7d14442da",
+                "model": "8f3cc4ade98edb0399c1"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A15"
+            },
+            {
+              "id": "d37-extra-recall-14",
+              "storageKind": "sentences",
+              "storageIndex": 18,
+              "target": "finir",
+              "targetVerb": "finir",
+              "firstIntroducedDay": 15,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "less-practised",
+              "context": "completion of schoolwork",
+              "fingerprints": {
+                "prompt": "2849ec26807067c6449d",
+                "model": "efdd2ee0ea67b2a1a86e"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B15"
+            },
+            {
+              "id": "d37-extra-recall-15",
+              "storageKind": "drills",
+              "storageIndex": 17,
+              "target": "travailler",
+              "targetVerb": "travailler",
+              "firstIntroducedDay": 1,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "less-practised",
+              "context": "the workplace",
+              "fingerprints": {
+                "prompt": "fa5d8b7b61f2b772988a",
+                "model": "cd3b991a5d3d1292d3e2"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A17"
+            }
+          ]
+        }
       }
     },
     {
@@ -3194,6 +4334,114 @@
             ],
             "assessment": "closed",
             "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "My sister took her medication at eight o'clock.",
+            "answer": "Ma sœur a pris son médicament à huit heures.",
+            "accept": [
+              "Ma sœur a pris son médicament à huit heures."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "We did the housework yesterday.",
+            "answer": "Nous avons fait le ménage hier.",
+            "accept": [
+              "Nous avons fait le ménage hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "He took the metro, then he spoke to the doctor.",
+            "answer": "Il a pris le métro, puis il a parlé au médecin.",
+            "accept": [
+              "Il a pris le métro, puis il a parlé au médecin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "I have never taken the bus in the evening.",
+            "answer": "Je n’ai jamais pris le bus le soir.",
+            "accept": [
+              "Je n’ai jamais pris le bus le soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My friend filled in the form last Saturday.",
+            "answer": "Mon ami a rempli le formulaire samedi dernier.",
+            "accept": [
+              "Mon ami a rempli le formulaire samedi dernier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My colleagues drink a cold juice this afternoon.",
+            "answer": "Mes collègues boivent un jus froid cet après-midi.",
+            "accept": [
+              "Mes collègues boivent un jus froid cet après-midi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My mother can take the metro tonight.",
+            "answer": "Ma mère peut prendre le métro ce soir.",
+            "accept": [
+              "Ma mère peut prendre le métro ce soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "I arrive at school this morning.",
+            "answer": "J’arrive à l’école ce matin.",
+            "accept": [
+              "J’arrive à l’école ce matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My father does not sleep at home tonight.",
+            "answer": "Mon père ne dort pas à la maison ce soir.",
+            "accept": [
+              "Mon père ne dort pas à la maison ce soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "We find a solution in the evening.",
+            "answer": "Nous trouvons une solution le soir.",
+            "accept": [
+              "Nous trouvons une solution le soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My sister comes to the house every morning.",
+            "answer": "Ma sœur vient à la maison chaque matin.",
+            "accept": [
+              "Ma sœur vient à la maison chaque matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My mother explains the answer on Saturday.",
+            "answer": "Ma mère explique la réponse samedi.",
+            "accept": [
+              "Ma mère explique la réponse samedi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
           }
         ],
         "sentences": [
@@ -3244,6 +4492,110 @@
             "assessment": "teacher",
             "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
             "part": "C"
+          },
+          {
+            "prompt": "Write one sentence describing a relative’s back pain today. (avoir, être)",
+            "answer": "Ma sœur a mal au dos aujourd’hui.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about what you took before an appointment. (prendre, avoir)",
+            "answer": "J’ai pris mon médicament à la maison.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about an activity you did this morning. (faire, travailler)",
+            "answer": "J’ai fait mes devoirs ce matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about how you traveled to an appointment. (prendre, aller)",
+            "answer": "J’ai pris le métro pour aller à la clinique.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one negative sentence about something you did not do yesterday. (faire, prendre)",
+            "answer": "Je n’ai pas fait de sport hier.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence using puis to describe two activities after the clinic. (prendre, appeler)",
+            "answer": "J’ai pris une pause, puis j’ai appelé mon ami.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your father: a responsibility before leaving (this afternoon). (devoir, finir)",
+            "answer": "Mon père doit finir le travail cet après-midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence addressing one person politely about waiting for transport (today). (attendre, être)",
+            "answer": "Vous attendez à l’arrêt aujourd’hui.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence addressing one person politely about a physical activity (every morning). (faire, aimer)",
+            "answer": "Vous faites du sport chaque matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about yourself: a break in the day (today). (prendre, faire)",
+            "answer": "Je prends une pause aujourd’hui.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your friends: contact with a friend (today). (appeler, parler)",
+            "answer": "Mes amis appellent un ami aujourd’hui.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your friends: a tool used at work (every morning). (utiliser, travailler)",
+            "answer": "Mes amis utilisent l’ordinateur au travail chaque matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence in the past about the students: an object that is missing at home (yesterday at noon). (chercher, trouver)",
+            "answer": "Les étudiants ont cherché la clé hier à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
           }
         ],
         "changes": [
@@ -3626,7 +4978,365 @@
           "max": 21
         },
         "themeCategory": "Health & appointments",
-        "speakingContext": "Imagine a clinic visit to discuss your back pain."
+        "speakingContext": "Imagine a clinic visit to discuss your back pain.",
+        "expandedPractice": {
+          "scoreRevision": "methodology_v3_47",
+          "baseCounts": {
+            "A": 10,
+            "B": 10,
+            "C": 2,
+            "questions": 5,
+            "negatives": 5
+          },
+          "extraRecallCount": 15,
+          "displayOrder": {
+            "A": [
+              0,
+              1,
+              10,
+              2,
+              11,
+              3,
+              12,
+              4,
+              13,
+              5,
+              14,
+              6,
+              15,
+              7,
+              16,
+              8,
+              17,
+              9
+            ],
+            "B": [
+              0,
+              1,
+              12,
+              2,
+              13,
+              3,
+              14,
+              6,
+              15,
+              7,
+              16,
+              8,
+              17,
+              9,
+              18,
+              10,
+              11
+            ],
+            "C": [
+              4,
+              5
+            ]
+          },
+          "extraRecallPlan": [
+            {
+              "id": "d38-extra-recall-01",
+              "storageKind": "drills",
+              "storageIndex": 10,
+              "target": "passé composé — regular -ir / attendre",
+              "targetVerb": "remplir",
+              "firstIntroducedDay": 37,
+              "previousScheduledOrPlannedDay": 37,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a form at an office",
+              "fingerprints": {
+                "prompt": "ba7511fdcf19c3d6b3c4",
+                "model": "db958210cc8d558b956f"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A3"
+            },
+            {
+              "id": "d38-extra-recall-02",
+              "storageKind": "sentences",
+              "storageIndex": 12,
+              "target": "devoir",
+              "targetVerb": "devoir",
+              "firstIntroducedDay": 31,
+              "previousScheduledOrPlannedDay": 37,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a responsibility before leaving",
+              "fingerprints": {
+                "prompt": "19133240be2e32baa60d",
+                "model": "a6afbf4a25e56a0401b7"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B3"
+            },
+            {
+              "id": "d38-extra-recall-03",
+              "storageKind": "drills",
+              "storageIndex": 11,
+              "target": "boire",
+              "targetVerb": "boire",
+              "firstIntroducedDay": 33,
+              "previousScheduledOrPlannedDay": 33,
+              "daysSincePreviousScheduledOrPlanned": 5,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": false,
+              "allocation": "recent",
+              "context": "a cold beverage",
+              "fingerprints": {
+                "prompt": "07ae54c2b941df267aa9",
+                "model": "499650036b40421c0f87"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A5"
+            },
+            {
+              "id": "d38-extra-recall-04",
+              "storageKind": "sentences",
+              "storageIndex": 13,
+              "target": "attendre",
+              "targetVerb": "attendre",
+              "firstIntroducedDay": 31,
+              "previousScheduledOrPlannedDay": 33,
+              "daysSincePreviousScheduledOrPlanned": 5,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": false,
+              "allocation": "recent",
+              "context": "waiting for transport",
+              "fingerprints": {
+                "prompt": "2081962912a541ce755f",
+                "model": "7e0c61ea62e764c21762"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B5"
+            },
+            {
+              "id": "d38-extra-recall-05",
+              "storageKind": "drills",
+              "storageIndex": 12,
+              "target": "pouvoir",
+              "targetVerb": "pouvoir",
+              "firstIntroducedDay": 30,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 4,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": false,
+              "allocation": "recent",
+              "context": "transport that is possible",
+              "fingerprints": {
+                "prompt": "0348db56cc2c064fa72c",
+                "model": "63528fccc92d725e4eec"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A7"
+            },
+            {
+              "id": "d38-extra-recall-06",
+              "storageKind": "sentences",
+              "storageIndex": 14,
+              "target": "faire",
+              "targetVerb": "faire",
+              "firstIntroducedDay": 27,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 2,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": false,
+              "allocation": "recent",
+              "context": "a physical activity",
+              "fingerprints": {
+                "prompt": "6461df843a17a66f44f8",
+                "model": "9fc479e10dbf7bdcfa5f"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B7"
+            },
+            {
+              "id": "d38-extra-recall-07",
+              "storageKind": "drills",
+              "storageIndex": 13,
+              "target": "arriver",
+              "targetVerb": "arriver",
+              "firstIntroducedDay": 10,
+              "previousScheduledOrPlannedDay": 37,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "arrival at school",
+              "fingerprints": {
+                "prompt": "54bcb1569e9fbaf2d560",
+                "model": "82e51bf8976f441db9e3"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A9"
+            },
+            {
+              "id": "d38-extra-recall-08",
+              "storageKind": "sentences",
+              "storageIndex": 15,
+              "target": "prendre",
+              "targetVerb": "prendre",
+              "firstIntroducedDay": 23,
+              "previousScheduledOrPlannedDay": 31,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "a break in the day",
+              "fingerprints": {
+                "prompt": "e6908fc301126af89833",
+                "model": "5c7355c1a66e96d055bf"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B9"
+            },
+            {
+              "id": "d38-extra-recall-09",
+              "storageKind": "drills",
+              "storageIndex": 14,
+              "target": "dormir",
+              "targetVerb": "dormir",
+              "firstIntroducedDay": 20,
+              "previousScheduledOrPlannedDay": 32,
+              "daysSincePreviousScheduledOrPlanned": 6,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": false,
+              "allocation": "older",
+              "context": "a sleep routine",
+              "fingerprints": {
+                "prompt": "218066498b5db34833c8",
+                "model": "275a92d78e5e3568f856"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A11"
+            },
+            {
+              "id": "d38-extra-recall-10",
+              "storageKind": "sentences",
+              "storageIndex": 16,
+              "target": "appeler",
+              "targetVerb": "appeler",
+              "firstIntroducedDay": 12,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 4,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": false,
+              "allocation": "older",
+              "context": "contact with a friend",
+              "fingerprints": {
+                "prompt": "f8f0f274dec31a2de5a2",
+                "model": "ea1609bc52740b4cb329"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B11"
+            },
+            {
+              "id": "d38-extra-recall-11",
+              "storageKind": "drills",
+              "storageIndex": 15,
+              "target": "trouver",
+              "targetVerb": "trouver",
+              "firstIntroducedDay": 8,
+              "previousScheduledOrPlannedDay": 37,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "solving a problem",
+              "fingerprints": {
+                "prompt": "54326af185222d9b4f52",
+                "model": "93cc322689de1b30baad"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A13"
+            },
+            {
+              "id": "d38-extra-recall-12",
+              "storageKind": "sentences",
+              "storageIndex": 17,
+              "target": "utiliser",
+              "targetVerb": "utiliser",
+              "firstIntroducedDay": 9,
+              "previousScheduledOrPlannedDay": 37,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "a tool used at work",
+              "fingerprints": {
+                "prompt": "6300e9baff5e415127a9",
+                "model": "2d8c1701b3664fe978c0"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B13"
+            },
+            {
+              "id": "d38-extra-recall-13",
+              "storageKind": "drills",
+              "storageIndex": 16,
+              "target": "venir",
+              "targetVerb": "venir",
+              "firstIntroducedDay": 34,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 4,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": false,
+              "allocation": "less-practised",
+              "context": "a visit at home",
+              "fingerprints": {
+                "prompt": "0da7e9a9cda370479f49",
+                "model": "050e47a1fe9ad99ab00b"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A15"
+            },
+            {
+              "id": "d38-extra-recall-14",
+              "storageKind": "sentences",
+              "storageIndex": 18,
+              "target": "passé composé — regular -er",
+              "targetVerb": "chercher",
+              "firstIntroducedDay": 36,
+              "previousScheduledOrPlannedDay": 37,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "less-practised",
+              "context": "an object that is missing at home",
+              "fingerprints": {
+                "prompt": "fdf9bde33e99db1bcfef",
+                "model": "ec25616ee652668c2cbe"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B15"
+            },
+            {
+              "id": "d38-extra-recall-15",
+              "storageKind": "drills",
+              "storageIndex": 17,
+              "target": "expliquer",
+              "targetVerb": "expliquer",
+              "firstIntroducedDay": 10,
+              "previousScheduledOrPlannedDay": 10,
+              "daysSincePreviousScheduledOrPlanned": 28,
+              "nearestReviewInterval": 30,
+              "exactDueMatch": false,
+              "allocation": "less-practised",
+              "context": "help with a school answer",
+              "fingerprints": {
+                "prompt": "8123f6e5b17a313ad202",
+                "model": "a63073ebdc3cbbe399dd"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A17"
+            }
+          ]
+        }
       }
     },
     {
@@ -4381,6 +6091,114 @@
             ],
             "assessment": "closed",
             "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "My mother went to the station yesterday.",
+            "answer": "Ma mère est allée à la gare hier.",
+            "accept": [
+              "Ma mère est allée à la gare hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "We (women) arrived at ten o'clock.",
+            "answer": "Nous sommes arrivées à dix heures.",
+            "accept": [
+              "Nous sommes arrivées à dix heures."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "The journey is short, but the departure is late.",
+            "answer": "Le trajet est court, mais le départ est en retard.",
+            "accept": [
+              "Le trajet est court, mais le départ est en retard."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "They no longer take the bus in the morning.",
+            "answer": "Ils ne prennent plus le bus le matin.",
+            "accept": [
+              "Ils ne prennent plus le bus le matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My mother took the metro yesterday at noon.",
+            "answer": "Ma mère a pris le métro hier à midi.",
+            "accept": [
+              "Ma mère a pris le métro hier à midi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My colleagues looked at the street last Saturday.",
+            "answer": "Mes collègues ont regardé la rue samedi dernier.",
+            "accept": [
+              "Mes collègues ont regardé la rue samedi dernier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "I looked for the train station yesterday.",
+            "answer": "J’ai cherché la gare hier.",
+            "accept": [
+              "J’ai cherché la gare hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "I arrive at school in the evening.",
+            "answer": "J’arrive à l’école le soir.",
+            "accept": [
+              "J’arrive à l’école le soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "You (formal) explain the answer on Saturday.",
+            "answer": "Vous expliquez la réponse samedi.",
+            "accept": [
+              "Vous expliquez la réponse samedi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My friends sleep at home tonight.",
+            "answer": "Mes amis dorment à la maison ce soir.",
+            "accept": [
+              "Mes amis dorment à la maison ce soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "The students come to the house on Monday.",
+            "answer": "Les étudiants viennent à la maison lundi.",
+            "accept": [
+              "Les étudiants viennent à la maison lundi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My brother buys a bottle of water tonight.",
+            "answer": "Mon frère achète une bouteille d’eau ce soir.",
+            "accept": [
+              "Mon frère achète une bouteille d’eau ce soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
           }
         ],
         "sentences": [
@@ -4431,6 +6249,110 @@
             "assessment": "teacher",
             "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
             "part": "C"
+          },
+          {
+            "prompt": "Write one sentence about a place you went yesterday (choose your gender agreement). (aller, arriver)",
+            "answer": "Je suis allé à l’école hier.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about when two women arrived. (arriver, être)",
+            "answer": "Mes amies sont arrivées à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about who went to the station with a friend. (aller, prendre)",
+            "answer": "Mon frère est allé à la gare avec son ami.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about a habit a relative no longer has. (prendre, aller)",
+            "answer": "Mon frère ne prend plus le bus le matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence describing the journey. (être, aimer)",
+            "answer": "Le trajet est rapide.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about an activity after your arrival using après. (arriver, manger)",
+            "answer": "Après mon arrivée, j’ai mangé au restaurant.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence in the past about your father: waiting for transport (last Saturday). (attendre, être)",
+            "answer": "Mon père a attendu à l’arrêt samedi dernier.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your friend: familiarity with a neighborhood. (connaître, habiter)",
+            "answer": "Mon ami connaît bien le quartier.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your friend: a cold beverage (tonight). (boire, choisir)",
+            "answer": "Mon ami boit un jus froid ce soir.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your father: departure for a journey (today). (partir, aller)",
+            "answer": "Mon père part pour la gare aujourd’hui.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your mother: learning French at home (every morning). (étudier, travailler)",
+            "answer": "Ma mère étudie le français à la maison chaque matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your sister: success at school (on Monday). (réussir, étudier)",
+            "answer": "Ma sœur réussit l’examen lundi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your friend: ordering food (tonight). (commander, manger)",
+            "answer": "Mon ami commande un repas ce soir.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
           }
         ],
         "changes": [
@@ -4813,7 +6735,365 @@
           "max": 22
         },
         "themeCategory": "Transport & appointments",
-        "speakingContext": "Imagine yesterday you traveled by train with someone."
+        "speakingContext": "Imagine yesterday you traveled by train with someone.",
+        "expandedPractice": {
+          "scoreRevision": "methodology_v3_47",
+          "baseCounts": {
+            "A": 10,
+            "B": 10,
+            "C": 2,
+            "questions": 5,
+            "negatives": 5
+          },
+          "extraRecallCount": 15,
+          "displayOrder": {
+            "A": [
+              0,
+              1,
+              10,
+              2,
+              11,
+              3,
+              12,
+              4,
+              13,
+              5,
+              14,
+              6,
+              15,
+              7,
+              16,
+              8,
+              17,
+              9
+            ],
+            "B": [
+              0,
+              1,
+              12,
+              2,
+              13,
+              3,
+              14,
+              6,
+              15,
+              7,
+              16,
+              8,
+              17,
+              9,
+              18,
+              10,
+              11
+            ],
+            "C": [
+              4,
+              5
+            ]
+          },
+          "extraRecallPlan": [
+            {
+              "id": "d39-extra-recall-01",
+              "storageKind": "drills",
+              "storageIndex": 10,
+              "target": "passé composé — faire / prendre",
+              "targetVerb": "prendre",
+              "firstIntroducedDay": 38,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a method of transport",
+              "fingerprints": {
+                "prompt": "5909bef367f4889acfd0",
+                "model": "c1bf1eb8ff61c048679e"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A3"
+            },
+            {
+              "id": "d39-extra-recall-02",
+              "storageKind": "sentences",
+              "storageIndex": 12,
+              "target": "passé composé — regular -ir / attendre",
+              "targetVerb": "attendre",
+              "firstIntroducedDay": 37,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "waiting for transport",
+              "fingerprints": {
+                "prompt": "be86ba9a6b9c8443fcf0",
+                "model": "68a779d2b3027f7e9709"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B3"
+            },
+            {
+              "id": "d39-extra-recall-03",
+              "storageKind": "drills",
+              "storageIndex": 11,
+              "target": "passé composé — regular -er",
+              "targetVerb": "regarder",
+              "firstIntroducedDay": 36,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "looking at the street",
+              "fingerprints": {
+                "prompt": "b26e1ee4c26170c5b44f",
+                "model": "3bec18b0d6edc4c5ff37"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A5"
+            },
+            {
+              "id": "d39-extra-recall-04",
+              "storageKind": "sentences",
+              "storageIndex": 13,
+              "target": "connaître",
+              "targetVerb": "connaître",
+              "firstIntroducedDay": 32,
+              "previousScheduledOrPlannedDay": 33,
+              "daysSincePreviousScheduledOrPlanned": 6,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": false,
+              "allocation": "recent",
+              "context": "familiarity with a neighborhood",
+              "fingerprints": {
+                "prompt": "6431e99c6ea1c9452a43",
+                "model": "4d7c3c9761d8d87ef015"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B5"
+            },
+            {
+              "id": "d39-extra-recall-05",
+              "storageKind": "drills",
+              "storageIndex": 12,
+              "target": "passé composé — regular -er",
+              "targetVerb": "chercher",
+              "firstIntroducedDay": 36,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "finding the station",
+              "fingerprints": {
+                "prompt": "4c778ef1950d43667aa4",
+                "model": "2ef8ecfa27de22e60758"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A7"
+            },
+            {
+              "id": "d39-extra-recall-06",
+              "storageKind": "sentences",
+              "storageIndex": 14,
+              "target": "boire",
+              "targetVerb": "boire",
+              "firstIntroducedDay": 33,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a cold beverage",
+              "fingerprints": {
+                "prompt": "eea4595bc6efa7027f9b",
+                "model": "05a1ae13f8231f427304"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B7"
+            },
+            {
+              "id": "d39-extra-recall-07",
+              "storageKind": "drills",
+              "storageIndex": 13,
+              "target": "arriver",
+              "targetVerb": "arriver",
+              "firstIntroducedDay": 10,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "arrival at school",
+              "fingerprints": {
+                "prompt": "13728b4fa640bca8bc8e",
+                "model": "de840b329f24baeb5950"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A9"
+            },
+            {
+              "id": "d39-extra-recall-08",
+              "storageKind": "sentences",
+              "storageIndex": 15,
+              "target": "partir",
+              "targetVerb": "partir",
+              "firstIntroducedDay": 19,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 5,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": false,
+              "allocation": "older",
+              "context": "departure for a journey",
+              "fingerprints": {
+                "prompt": "55e7d81a7b0697d39145",
+                "model": "389d22d94b11f4cdc496"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B9"
+            },
+            {
+              "id": "d39-extra-recall-09",
+              "storageKind": "drills",
+              "storageIndex": 14,
+              "target": "expliquer",
+              "targetVerb": "expliquer",
+              "firstIntroducedDay": 10,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "help with a school answer",
+              "fingerprints": {
+                "prompt": "7c79b3db4e2bcd525a8b",
+                "model": "ffa6adc90166299c3f71"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A11"
+            },
+            {
+              "id": "d39-extra-recall-10",
+              "storageKind": "sentences",
+              "storageIndex": 16,
+              "target": "étudier",
+              "targetVerb": "étudier",
+              "firstIntroducedDay": 8,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "learning French at home",
+              "fingerprints": {
+                "prompt": "f7cc3483f57797264099",
+                "model": "22dba1d54bed22ddece3"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B11"
+            },
+            {
+              "id": "d39-extra-recall-11",
+              "storageKind": "drills",
+              "storageIndex": 15,
+              "target": "dormir",
+              "targetVerb": "dormir",
+              "firstIntroducedDay": 20,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "a sleep routine",
+              "fingerprints": {
+                "prompt": "d5f4521e1ee8a34b5bfb",
+                "model": "f21b5a6f25ead5879683"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A13"
+            },
+            {
+              "id": "d39-extra-recall-12",
+              "storageKind": "sentences",
+              "storageIndex": 17,
+              "target": "réussir",
+              "targetVerb": "réussir",
+              "firstIntroducedDay": 16,
+              "previousScheduledOrPlannedDay": 36,
+              "daysSincePreviousScheduledOrPlanned": 3,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "success at school",
+              "fingerprints": {
+                "prompt": "a77f713f012bf973d46f",
+                "model": "327aff588c827ce27e4a"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B13"
+            },
+            {
+              "id": "d39-extra-recall-13",
+              "storageKind": "drills",
+              "storageIndex": 16,
+              "target": "venir",
+              "targetVerb": "venir",
+              "firstIntroducedDay": 34,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "less-practised",
+              "context": "a visit at home",
+              "fingerprints": {
+                "prompt": "d927f77904bcea364de7",
+                "model": "34c94b26bad94fcbb71d"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A15"
+            },
+            {
+              "id": "d39-extra-recall-14",
+              "storageKind": "sentences",
+              "storageIndex": 18,
+              "target": "commander",
+              "targetVerb": "commander",
+              "firstIntroducedDay": 9,
+              "previousScheduledOrPlannedDay": 33,
+              "daysSincePreviousScheduledOrPlanned": 6,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": false,
+              "allocation": "less-practised",
+              "context": "ordering food",
+              "fingerprints": {
+                "prompt": "2567d2de5375d5bc7823",
+                "model": "8cd45760646ea37ed667"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B15"
+            },
+            {
+              "id": "d39-extra-recall-15",
+              "storageKind": "drills",
+              "storageIndex": 17,
+              "target": "acheter",
+              "targetVerb": "acheter",
+              "firstIntroducedDay": 11,
+              "previousScheduledOrPlannedDay": 33,
+              "daysSincePreviousScheduledOrPlanned": 6,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": false,
+              "allocation": "less-practised",
+              "context": "a grocery purchase",
+              "fingerprints": {
+                "prompt": "bd450d891a39e381bd50",
+                "model": "c16a531b742f42066032"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A17"
+            }
+          ]
+        }
       }
     },
     {
@@ -5575,6 +7855,114 @@
             ],
             "assessment": "closed",
             "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "You (informal) called the clinic yesterday.",
+            "answer": "Tu as appelé la clinique hier.",
+            "accept": [
+              "Tu as appelé la clinique hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "We saw our neighbor near the clinic.",
+            "answer": "Nous avons vu notre voisin près de la clinique.",
+            "accept": [
+              "Nous avons vu notre voisin près de la clinique."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "She does not see anything on the table.",
+            "answer": "Elle ne voit rien sur la table.",
+            "accept": [
+              "Elle ne voit rien sur la table."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "The prescription is important because he has pain.",
+            "answer": "L’ordonnance est importante parce qu’il a mal.",
+            "accept": [
+              "L’ordonnance est importante parce qu’il a mal."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My friends arrived at school yesterday at noon.",
+            "answer": "Mes amis sont arrivés à l’école hier à midi.",
+            "accept": [
+              "Mes amis sont arrivés à l’école hier à midi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "The students waited at the bus stop yesterday.",
+            "answer": "Les étudiants ont attendu à l’arrêt hier.",
+            "accept": [
+              "Les étudiants ont attendu à l’arrêt hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "We can take the metro at noon.",
+            "answer": "Nous pouvons prendre le métro à midi.",
+            "accept": [
+              "Nous pouvons prendre le métro à midi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My colleagues do not sleep at home tonight.",
+            "answer": "Mes collègues ne dorment pas à la maison ce soir.",
+            "accept": [
+              "Mes collègues ne dorment pas à la maison ce soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My brother calls a friend today.",
+            "answer": "Mon frère appelle un ami aujourd’hui.",
+            "accept": [
+              "Mon frère appelle un ami aujourd’hui."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "I do not pay for the meal this morning.",
+            "answer": "Je ne paie pas le repas ce matin.",
+            "accept": [
+              "Je ne paie pas le repas ce matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My colleagues see a friend in the park today.",
+            "answer": "Mes collègues voient un ami au parc aujourd’hui.",
+            "accept": [
+              "Mes collègues voient un ami au parc aujourd’hui."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "I do not explain the answer tonight.",
+            "answer": "Je n’explique pas la réponse ce soir.",
+            "accept": [
+              "Je n’explique pas la réponse ce soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
           }
         ],
         "sentences": [
@@ -5625,6 +8013,110 @@
             "assessment": "teacher",
             "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
             "part": "C"
+          },
+          {
+            "prompt": "Write one sentence about who you called for an appointment. (appeler, demander)",
+            "answer": "J’ai appelé le médecin ce matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about a person you saw at work yesterday. (voir, travailler)",
+            "answer": "J’ai vu ma collègue au bureau.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about an object you did not see (nothing). (voir, chercher)",
+            "answer": "Je ne vois rien dans mon sac.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about where you put a prescription. (mettre, être)",
+            "answer": "Je mets l’ordonnance sur la table.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about why your friend calls the clinic. (appeler, avoir)",
+            "answer": "Mon ami appelle la clinique parce qu’il a mal à la tête.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about what you did after seeing the doctor. (acheter, prendre)",
+            "answer": "J’ai acheté le médicament après le rendez-vous.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence in the past addressing a friend informally about a method of transport (yesterday). (prendre, aller)",
+            "answer": "Tu as pris le métro hier.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your colleagues: a cold beverage (at noon). (boire, choisir)",
+            "answer": "Mes collègues boivent un jus froid à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence addressing one person politely about a responsibility before leaving (on Saturday). (devoir, finir)",
+            "answer": "Vous devez finir le travail samedi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your mother: a form at an office (in the evening). (remplir, écrire)",
+            "answer": "Ma mère remplit le formulaire le soir.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence addressing a friend informally about a physical activity (today). (faire, aimer)",
+            "answer": "Tu fais du sport aujourd’hui.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your sister: a food to buy (on Saturday). (acheter, choisir)",
+            "answer": "Ma sœur achète le fromage samedi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your father: a visit at home (at noon). (venir, arriver)",
+            "answer": "Mon père vient à la maison à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
           }
         ],
         "changes": [
@@ -6007,7 +8499,365 @@
           "max": 23
         },
         "themeCategory": "Health & appointments",
-        "speakingContext": "Imagine you called a clinic about pain and saw a doctor."
+        "speakingContext": "Imagine you called a clinic about pain and saw a doctor.",
+        "expandedPractice": {
+          "scoreRevision": "methodology_v3_47",
+          "baseCounts": {
+            "A": 10,
+            "B": 10,
+            "C": 2,
+            "questions": 5,
+            "negatives": 5
+          },
+          "extraRecallCount": 15,
+          "displayOrder": {
+            "A": [
+              0,
+              1,
+              10,
+              2,
+              11,
+              3,
+              12,
+              4,
+              13,
+              5,
+              14,
+              6,
+              15,
+              7,
+              16,
+              8,
+              17,
+              9
+            ],
+            "B": [
+              0,
+              1,
+              12,
+              2,
+              13,
+              3,
+              14,
+              6,
+              15,
+              7,
+              16,
+              8,
+              17,
+              9,
+              18,
+              10,
+              11
+            ],
+            "C": [
+              4,
+              5
+            ]
+          },
+          "extraRecallPlan": [
+            {
+              "id": "d40-extra-recall-01",
+              "storageKind": "drills",
+              "storageIndex": 10,
+              "target": "passé composé — être (aller / arriver)",
+              "targetVerb": "arriver",
+              "firstIntroducedDay": 39,
+              "previousScheduledOrPlannedDay": 39,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "arrival at school",
+              "fingerprints": {
+                "prompt": "d037065007a7e04d0822",
+                "model": "57fae356c70420a51225"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A3"
+            },
+            {
+              "id": "d40-extra-recall-02",
+              "storageKind": "sentences",
+              "storageIndex": 12,
+              "target": "passé composé — faire / prendre",
+              "targetVerb": "prendre",
+              "firstIntroducedDay": 38,
+              "previousScheduledOrPlannedDay": 39,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a method of transport",
+              "fingerprints": {
+                "prompt": "2190f35ad8e218617de2",
+                "model": "09343bc971bcf92c4f4d"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B3"
+            },
+            {
+              "id": "d40-extra-recall-03",
+              "storageKind": "drills",
+              "storageIndex": 11,
+              "target": "passé composé — regular -ir / attendre",
+              "targetVerb": "attendre",
+              "firstIntroducedDay": 37,
+              "previousScheduledOrPlannedDay": 39,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "waiting for transport",
+              "fingerprints": {
+                "prompt": "8486aef9c96dbdef0b63",
+                "model": "e3fda15b436a0eeef608"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A5"
+            },
+            {
+              "id": "d40-extra-recall-04",
+              "storageKind": "sentences",
+              "storageIndex": 13,
+              "target": "boire",
+              "targetVerb": "boire",
+              "firstIntroducedDay": 33,
+              "previousScheduledOrPlannedDay": 39,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a cold beverage",
+              "fingerprints": {
+                "prompt": "2aa61883cc82f7c48623",
+                "model": "937d707fef6096dc6f24"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B5"
+            },
+            {
+              "id": "d40-extra-recall-05",
+              "storageKind": "drills",
+              "storageIndex": 12,
+              "target": "pouvoir",
+              "targetVerb": "pouvoir",
+              "firstIntroducedDay": 30,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 2,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": false,
+              "allocation": "recent",
+              "context": "transport that is possible",
+              "fingerprints": {
+                "prompt": "43994ae378086610a168",
+                "model": "24e1cf925dce17332a28"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A7"
+            },
+            {
+              "id": "d40-extra-recall-06",
+              "storageKind": "sentences",
+              "storageIndex": 14,
+              "target": "devoir",
+              "targetVerb": "devoir",
+              "firstIntroducedDay": 31,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 2,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": false,
+              "allocation": "recent",
+              "context": "a responsibility before leaving",
+              "fingerprints": {
+                "prompt": "749b7f1ed2b48659842a",
+                "model": "ffd1dbb697cff05c8a53"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B7"
+            },
+            {
+              "id": "d40-extra-recall-07",
+              "storageKind": "drills",
+              "storageIndex": 13,
+              "target": "dormir",
+              "targetVerb": "dormir",
+              "firstIntroducedDay": 20,
+              "previousScheduledOrPlannedDay": 39,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "a sleep routine",
+              "fingerprints": {
+                "prompt": "bc566ffea4a1d6cc212b",
+                "model": "035c0b055be77dc9983a"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A9"
+            },
+            {
+              "id": "d40-extra-recall-08",
+              "storageKind": "sentences",
+              "storageIndex": 15,
+              "target": "remplir",
+              "targetVerb": "remplir",
+              "firstIntroducedDay": 16,
+              "previousScheduledOrPlannedDay": 37,
+              "daysSincePreviousScheduledOrPlanned": 3,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "a form at an office",
+              "fingerprints": {
+                "prompt": "b729fdb5c7878446fee5",
+                "model": "d61ae5ac49c16489b5e2"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B9"
+            },
+            {
+              "id": "d40-extra-recall-09",
+              "storageKind": "drills",
+              "storageIndex": 14,
+              "target": "appeler",
+              "targetVerb": "appeler",
+              "firstIntroducedDay": 12,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 2,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": false,
+              "allocation": "older",
+              "context": "contact with a friend",
+              "fingerprints": {
+                "prompt": "8275d8428d5c227eb1cb",
+                "model": "b95497f5e59df98f29a6"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A11"
+            },
+            {
+              "id": "d40-extra-recall-10",
+              "storageKind": "sentences",
+              "storageIndex": 16,
+              "target": "faire",
+              "targetVerb": "faire",
+              "firstIntroducedDay": 27,
+              "previousScheduledOrPlannedDay": 38,
+              "daysSincePreviousScheduledOrPlanned": 2,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": false,
+              "allocation": "older",
+              "context": "a physical activity",
+              "fingerprints": {
+                "prompt": "efa0320b584debcbacef",
+                "model": "58f2062ac55c82b979b9"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B11"
+            },
+            {
+              "id": "d40-extra-recall-11",
+              "storageKind": "drills",
+              "storageIndex": 15,
+              "target": "payer",
+              "targetVerb": "payer",
+              "firstIntroducedDay": 11,
+              "previousScheduledOrPlannedDay": 39,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "payment at a restaurant",
+              "fingerprints": {
+                "prompt": "60d6fa25ef577c65cae1",
+                "model": "695caab35ed04522ebea"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A13"
+            },
+            {
+              "id": "d40-extra-recall-12",
+              "storageKind": "sentences",
+              "storageIndex": 17,
+              "target": "acheter",
+              "targetVerb": "acheter",
+              "firstIntroducedDay": 11,
+              "previousScheduledOrPlannedDay": 39,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "a food to buy",
+              "fingerprints": {
+                "prompt": "311919dfb45601d048f7",
+                "model": "f8b398ec3d0360ba569a"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B13"
+            },
+            {
+              "id": "d40-extra-recall-13",
+              "storageKind": "drills",
+              "storageIndex": 16,
+              "target": "voir",
+              "targetVerb": "voir",
+              "firstIntroducedDay": 33,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 6,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": false,
+              "allocation": "less-practised",
+              "context": "meeting someone in a park",
+              "fingerprints": {
+                "prompt": "dd1ba70c8099884691bf",
+                "model": "f69c8998a3dd4972d7f5"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A15"
+            },
+            {
+              "id": "d40-extra-recall-14",
+              "storageKind": "sentences",
+              "storageIndex": 18,
+              "target": "venir",
+              "targetVerb": "venir",
+              "firstIntroducedDay": 34,
+              "previousScheduledOrPlannedDay": 39,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "less-practised",
+              "context": "a visit at home",
+              "fingerprints": {
+                "prompt": "0ad7d22cc645e2ae1fbc",
+                "model": "33c336548a5432c723e6"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B15"
+            },
+            {
+              "id": "d40-extra-recall-15",
+              "storageKind": "drills",
+              "storageIndex": 17,
+              "target": "expliquer",
+              "targetVerb": "expliquer",
+              "firstIntroducedDay": 10,
+              "previousScheduledOrPlannedDay": 39,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "less-practised",
+              "context": "help with a school answer",
+              "fingerprints": {
+                "prompt": "3fecefe204268f0a3894",
+                "model": "6b9afa5be66398bd8ef1"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A17"
+            }
+          ]
+        }
       }
     },
     {
@@ -6822,6 +9672,114 @@
             ],
             "assessment": "closed",
             "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+          },
+          {
+            "prompt": "My two sisters came to my house yesterday.",
+            "answer": "Mes deux sœurs sont venues chez moi hier.",
+            "accept": [
+              "Mes deux sœurs sont venues chez moi hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "They (men) left at eight o'clock.",
+            "answer": "Ils sont partis à huit heures.",
+            "accept": [
+              "Ils sont partis à huit heures."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "We do not know anyone in this neighborhood.",
+            "answer": "Nous ne connaissons personne dans ce quartier.",
+            "accept": [
+              "Nous ne connaissons personne dans ce quartier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "The weather is bad because of the rain.",
+            "answer": "Il fait mauvais à cause de la pluie.",
+            "accept": [
+              "Il fait mauvais à cause de la pluie."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My mother called a friend yesterday morning.",
+            "answer": "Ma mère a appelé un ami hier matin.",
+            "accept": [
+              "Ma mère a appelé un ami hier matin."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My mother chose the meal last Saturday.",
+            "answer": "Ma mère a choisi le repas samedi dernier.",
+            "accept": [
+              "Ma mère a choisi le repas samedi dernier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My sister ate an apple yesterday.",
+            "answer": "Ma sœur a mangé une pomme hier.",
+            "accept": [
+              "Ma sœur a mangé une pomme hier."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My friend listens to the explanation at noon.",
+            "answer": "Mon ami écoute l’explication à midi.",
+            "accept": [
+              "Mon ami écoute l’explication à midi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "You (formal) look for the train station on Monday.",
+            "answer": "Vous cherchez la gare lundi.",
+            "accept": [
+              "Vous cherchez la gare lundi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "My father does not read the newspaper in the evening.",
+            "answer": "Mon père ne lit pas le journal le soir.",
+            "accept": [
+              "Mon père ne lit pas le journal le soir."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "The students want to buy a ticket at noon.",
+            "answer": "Les étudiants veulent acheter un billet à midi.",
+            "accept": [
+              "Les étudiants veulent acheter un billet à midi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
+          },
+          {
+            "prompt": "I do not leave for the station on Monday.",
+            "answer": "Je ne pars pas pour la gare lundi.",
+            "accept": [
+              "Je ne pars pas pour la gare lundi."
+            ],
+            "assessment": "closed",
+            "explanation": "Accept accurate natural French equivalents with the same meaning."
           }
         ],
         "sentences": [
@@ -6872,6 +9830,110 @@
             "assessment": "teacher",
             "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
             "part": "C"
+          },
+          {
+            "prompt": "Write one sentence about a friend who came to visit. (venir, arriver)",
+            "answer": "Mon ami est venu chez moi samedi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about when a woman left your home. (partir, être)",
+            "answer": "Ma voisine est partie à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about a person who did not come to the outing. (venir, pouvoir)",
+            "answer": "Mon frère n’est pas venu à la sortie.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence using nobody in a new everyday situation. (connaître, voir)",
+            "answer": "Je ne connais personne à l’école.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence describing what you do when it rains. (regarder, être)",
+            "answer": "Je regarde un film à la maison.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence using enfin for the last event of a visit. (partir, venir)",
+            "answer": "Enfin, mes amis sont partis à neuf heures.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence in the past about yourself: a physical activity (yesterday at noon). (faire, aimer)",
+            "answer": "J’ai fait du sport hier à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence addressing one person politely about meeting someone in a park (every morning). (voir, parler)",
+            "answer": "Vous voyez un ami au parc chaque matin.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence addressing a friend informally about a visit at home (this afternoon). (venir, arriver)",
+            "answer": "Tu viens à la maison cet après-midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence addressing one person politely about a food preference. (aimer, manger)",
+            "answer": "Vous aimez les légumes.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your colleagues: an outing with a friend (at noon). (sortir, aller)",
+            "answer": "Mes collègues sortent avec un ami à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your friends: an activity at home (in the evening). (regarder, aimer)",
+            "answer": "Mes amis regardent la télévision le soir.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
+          },
+          {
+            "prompt": "Write one sentence about your friends: a word used in French (at noon). (dire, parler)",
+            "answer": "Mes amis disent le mot en français à midi.",
+            "accept": [],
+            "assessment": "teacher",
+            "explanation": "Accept any natural correct alternative meeting the situation; check the taught grammar and vocabulary.",
+            "part": "B"
           }
         ],
         "changes": [
@@ -7254,7 +10316,365 @@
           "max": 24
         },
         "themeCategory": "Leisure & social life",
-        "speakingContext": "Imagine some friends visited you last Saturday."
+        "speakingContext": "Imagine some friends visited you last Saturday.",
+        "expandedPractice": {
+          "scoreRevision": "methodology_v3_47",
+          "baseCounts": {
+            "A": 10,
+            "B": 10,
+            "C": 2,
+            "questions": 5,
+            "negatives": 5
+          },
+          "extraRecallCount": 15,
+          "displayOrder": {
+            "A": [
+              0,
+              1,
+              10,
+              2,
+              11,
+              3,
+              12,
+              4,
+              13,
+              5,
+              14,
+              6,
+              15,
+              7,
+              16,
+              8,
+              17,
+              9
+            ],
+            "B": [
+              0,
+              1,
+              12,
+              2,
+              13,
+              3,
+              14,
+              6,
+              15,
+              7,
+              16,
+              8,
+              17,
+              9,
+              18,
+              10,
+              11
+            ],
+            "C": [
+              4,
+              5
+            ]
+          },
+          "extraRecallPlan": [
+            {
+              "id": "d41-extra-recall-01",
+              "storageKind": "drills",
+              "storageIndex": 10,
+              "target": "passé composé — voir / appeler",
+              "targetVerb": "appeler",
+              "firstIntroducedDay": 40,
+              "previousScheduledOrPlannedDay": 40,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "contact with a friend",
+              "fingerprints": {
+                "prompt": "731573979d8519511f55",
+                "model": "8e0977fe3919a20a1311"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A3"
+            },
+            {
+              "id": "d41-extra-recall-02",
+              "storageKind": "sentences",
+              "storageIndex": 12,
+              "target": "passé composé — faire / prendre",
+              "targetVerb": "faire",
+              "firstIntroducedDay": 38,
+              "previousScheduledOrPlannedDay": 40,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a physical activity",
+              "fingerprints": {
+                "prompt": "012c38343078acdcaf74",
+                "model": "3cb43f2fa92993399b71"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B3"
+            },
+            {
+              "id": "d41-extra-recall-03",
+              "storageKind": "drills",
+              "storageIndex": 11,
+              "target": "passé composé — regular -ir / attendre",
+              "targetVerb": "choisir",
+              "firstIntroducedDay": 37,
+              "previousScheduledOrPlannedDay": 40,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a choice at a restaurant",
+              "fingerprints": {
+                "prompt": "95f6c4d9410410e3f340",
+                "model": "3fe4f14ed4aea1da75b1"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A5"
+            },
+            {
+              "id": "d41-extra-recall-04",
+              "storageKind": "sentences",
+              "storageIndex": 13,
+              "target": "voir",
+              "targetVerb": "voir",
+              "firstIntroducedDay": 33,
+              "previousScheduledOrPlannedDay": 40,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "meeting someone in a park",
+              "fingerprints": {
+                "prompt": "09afcabc6a3df27f3c40",
+                "model": "d17f8e4225085c3f4b2f"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B5"
+            },
+            {
+              "id": "d41-extra-recall-05",
+              "storageKind": "drills",
+              "storageIndex": 12,
+              "target": "passé composé — regular -er",
+              "targetVerb": "manger",
+              "firstIntroducedDay": 36,
+              "previousScheduledOrPlannedDay": 39,
+              "daysSincePreviousScheduledOrPlanned": 2,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": false,
+              "allocation": "recent",
+              "context": "a simple snack",
+              "fingerprints": {
+                "prompt": "365767b65de1124f7b0e",
+                "model": "956ff3859bd619d3e7b9"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A7"
+            },
+            {
+              "id": "d41-extra-recall-06",
+              "storageKind": "sentences",
+              "storageIndex": 14,
+              "target": "venir",
+              "targetVerb": "venir",
+              "firstIntroducedDay": 34,
+              "previousScheduledOrPlannedDay": 40,
+              "daysSincePreviousScheduledOrPlanned": 1,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": true,
+              "allocation": "recent",
+              "context": "a visit at home",
+              "fingerprints": {
+                "prompt": "34c34a12f8a5116eeb84",
+                "model": "3c57d82c85b0d5c01f62"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B7"
+            },
+            {
+              "id": "d41-extra-recall-07",
+              "storageKind": "drills",
+              "storageIndex": 13,
+              "target": "écouter",
+              "targetVerb": "écouter",
+              "firstIntroducedDay": 4,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "listening during class",
+              "fingerprints": {
+                "prompt": "62592fc9acd69a4da654",
+                "model": "33ee587fceca8f4082d1"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A9"
+            },
+            {
+              "id": "d41-extra-recall-08",
+              "storageKind": "sentences",
+              "storageIndex": 15,
+              "target": "aimer",
+              "targetVerb": "aimer",
+              "firstIntroducedDay": 2,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "a food preference",
+              "fingerprints": {
+                "prompt": "071616fd09c7aa780835",
+                "model": "4f1a3167d0f714bd3380"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B9"
+            },
+            {
+              "id": "d41-extra-recall-09",
+              "storageKind": "drills",
+              "storageIndex": 14,
+              "target": "chercher",
+              "targetVerb": "chercher",
+              "firstIntroducedDay": 3,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "finding the station",
+              "fingerprints": {
+                "prompt": "394fdb83684cf5ae8ece",
+                "model": "c3977eecf8e61770eb43"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A11"
+            },
+            {
+              "id": "d41-extra-recall-10",
+              "storageKind": "sentences",
+              "storageIndex": 16,
+              "target": "sortir",
+              "targetVerb": "sortir",
+              "firstIntroducedDay": 19,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "an outing with a friend",
+              "fingerprints": {
+                "prompt": "893776307c0627646779",
+                "model": "8ddd59a7ac0d34a27992"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B11"
+            },
+            {
+              "id": "d41-extra-recall-11",
+              "storageKind": "drills",
+              "storageIndex": 15,
+              "target": "lire",
+              "targetVerb": "lire",
+              "firstIntroducedDay": 25,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "something to read",
+              "fingerprints": {
+                "prompt": "fc7b0a74b569c04c64eb",
+                "model": "90b99b37c6ab80184cae"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A13"
+            },
+            {
+              "id": "d41-extra-recall-12",
+              "storageKind": "sentences",
+              "storageIndex": 17,
+              "target": "regarder",
+              "targetVerb": "regarder",
+              "firstIntroducedDay": 4,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "context": "an activity at home",
+              "fingerprints": {
+                "prompt": "8168bac4dfe0070ba781",
+                "model": "41d66a0696ed0c453008"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B13"
+            },
+            {
+              "id": "d41-extra-recall-13",
+              "storageKind": "drills",
+              "storageIndex": 16,
+              "target": "vouloir",
+              "targetVerb": "vouloir",
+              "firstIntroducedDay": 30,
+              "previousScheduledOrPlannedDay": 34,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "less-practised",
+              "context": "a ticket for a planned outing",
+              "fingerprints": {
+                "prompt": "edc86029623648d6e2c5",
+                "model": "7cb81287ab0ab339015c"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A15"
+            },
+            {
+              "id": "d41-extra-recall-14",
+              "storageKind": "sentences",
+              "storageIndex": 18,
+              "target": "dire",
+              "targetVerb": "dire",
+              "firstIntroducedDay": 25,
+              "previousScheduledOrPlannedDay": 37,
+              "daysSincePreviousScheduledOrPlanned": 4,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": false,
+              "allocation": "less-practised",
+              "context": "a word used in French",
+              "fingerprints": {
+                "prompt": "1061c71e0bda61622c43",
+                "model": "1438edc2767788f20807"
+              },
+              "status": "planned, not assessed",
+              "displayId": "B15"
+            },
+            {
+              "id": "d41-extra-recall-15",
+              "storageKind": "drills",
+              "storageIndex": 17,
+              "target": "partir",
+              "targetVerb": "partir",
+              "firstIntroducedDay": 19,
+              "previousScheduledOrPlannedDay": 39,
+              "daysSincePreviousScheduledOrPlanned": 2,
+              "nearestReviewInterval": 1,
+              "exactDueMatch": false,
+              "allocation": "less-practised",
+              "context": "departure for a journey",
+              "fingerprints": {
+                "prompt": "7e8a4e9de755072a24a0",
+                "model": "dd98eeb4b6fb003ae8c9"
+              },
+              "status": "planned, not assessed",
+              "displayId": "A17"
+            }
+          ]
+        }
       }
     },
     {

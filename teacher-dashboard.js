@@ -39,7 +39,7 @@
       var lessons=[];
       (w.days||[]).forEach(function(d,i){
         var prefix='frenchportal_v2_'+w.id+'_day'+(i+1)+'_', old='frenchportal_v1_'+w.id+'_day'+(i+1)+'_';
-        var done=values[prefix+'completed']==='yes', maximum=scoreMax(d), score=num(values[prefix+(d.scoreRevision?'score_'+d.scoreRevision:'score')]); if(score===null&&d.previousPracticeScore){score=num(values[prefix+'score_'+d.previousPracticeScore.revision]);if(score!==null)maximum=d.previousPracticeScore.max;} if(score===null&&d._legacyPreviousPracticeScore){score=num(values[prefix+'score_'+d._legacyPreviousPracticeScore.revision]);if(score!==null)maximum=d._legacyPreviousPracticeScore.max;} if(score===null&&d.previousExpandedWrittenMax){score=num(values[prefix+'score_expanded']);if(score!==null)maximum=d.previousExpandedWrittenMax;} if(d.scoreRevision&&score===null&&d.previousWrittenMax){score=num(values[prefix+'score']);if(score!==null)maximum=d.previousWrittenMax;}
+        var done=values[prefix+'completed']==='yes', maximum=scoreMax(d), score=num(values[prefix+(d.scoreRevision?'score_'+d.scoreRevision:'score')]); if(score===null&&d.previousPracticeScore){score=num(values[prefix+'score_'+d.previousPracticeScore.revision]);if(score!==null)maximum=d.previousPracticeScore.max;} if(score===null&&d._legacyPreviousPracticeScore){score=num(values[prefix+'score_'+d._legacyPreviousPracticeScore.revision]);if(score!==null)maximum=d._legacyPreviousPracticeScore.max;} if(score===null&&d._olderPracticeScore){score=num(values[prefix+'score_'+d._olderPracticeScore.revision]);if(score!==null)maximum=d._olderPracticeScore.max;} if(score===null&&d.previousExpandedWrittenMax){score=num(values[prefix+'score_expanded']);if(score!==null)maximum=d.previousExpandedWrittenMax;} if(d.scoreRevision&&score===null&&d.previousWrittenMax){score=num(values[prefix+'score']);if(score!==null)maximum=d.previousWrittenMax;}
         if(d.lessonType==='assessment'||score!==null&&(maximum<=0||score>maximum))score=null;
         var redesigned=!!(d.lessonType&&Array.isArray(d.requiredPath)); if(redesigned)old+='redesign_'; var answers=0, oral=0, fields=[];
         ['recall','drills','sentences','changes','exit'].forEach(function(kind){
@@ -48,7 +48,8 @@
             if(typeof answer==='string' && answer.trim()){
               answers++;
               var prompt=Array.isArray(q)?q[0]:q.prompt;
-              fields.push({label:kind+' '+(j+1),prompt:prompt||'',answer:answer});
+              var label=kind+' '+(j+1),expanded=d.exerciseV2?.expandedPractice;if(expanded){var order=expanded.displayOrder;if(kind==='drills')label='A'+(order.A.indexOf(j)+1);else if(kind==='sentences')label=order.B.includes(j)?'B'+(order.B.indexOf(j)+1):'C'+(order.C.indexOf(j)+1);else if(kind==='changes')label='D'+(j+1);}
+              fields.push({label:label,prompt:prompt||'',answer:answer});
             }
           });
         });
