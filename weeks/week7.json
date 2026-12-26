@@ -986,12 +986,12 @@
             "Oui, je suis libre demain."
           ],
           [
-            "Où est-ce que tu vas aller ?",
+            "Où est-ce que tu vas aller demain ?",
             "Je vais aller au parc."
           ],
           [
-            "Avec qui est-ce que tu vas faire une sortie ?",
-            "Je vais faire une sortie avec mes amis."
+            "Avec qui est-ce que tu vas aller au parc ?",
+            "Je vais aller avec mes amis."
           ],
           [
             "Comment est-ce que vous allez aller au parc ?",
@@ -1003,16 +1003,16 @@
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Oui, je suis libre demain. Je vais aller au parc. Je vais faire une sortie avec mes amis. Nous allons prendre le métro. Nous allons manger au restaurant."
+            "Demain, je suis libre. Je vais aller au parc avec mes amis. Nous allons prendre le métro. Ensuite, nous allons manger au restaurant."
           ]
         ],
         "speakingHints": [
           "(être, avoir)",
-          "(aller, partir)",
-          "(faire, aller)",
+          "(aller, sortir)",
+          "(aller, voir)",
           "(prendre, aller)",
           "(manger, faire)",
-          "(être, avoir, aller, partir, faire, prendre)"
+          "(être, avoir, aller, sortir, voir, prendre)"
         ],
         "paragraph": {
           "english": "Yesterday, Léo worked at the restaurant and finished at six o’clock. Today, he is free. He studies French at home and calls his friend. Tomorrow, they are going to take the train and eat at a restaurant. Then they are going to watch a film. Léo is not going to work tomorrow because he has plans. They are going to buy two tickets for the outing. His friend is free in the morning and Léo is happy.",
@@ -1256,7 +1256,9 @@
         "previousScore": {
           "revision": "guided_v3",
           "max": 21
-        }
+        },
+        "themeCategory": "Leisure & social life",
+        "speakingContext": "Imagine you are planning a trip to the park tomorrow."
       }
     },
     {
@@ -2196,11 +2198,11 @@
         ],
         "oral": [
           [
-            "Qu’est-ce que tu veux faire samedi ?",
-            "Je veux sortir avec mon ami."
+            "Où est-ce que tu veux manger samedi soir ?",
+            "Je veux manger au restaurant avec mon ami."
           ],
           [
-            "Est-ce que ton ami peut venir ?",
+            "Est-ce que ton ami peut venir le soir ?",
             "Oui, il peut venir le soir."
           ],
           [
@@ -2208,25 +2210,25 @@
             "Nous pouvons manger à six heures."
           ],
           [
-            "Où est-ce que vous allez faire une réservation ?",
-            "Nous allons faire une réservation au restaurant."
+            "Comment est-ce que vous allez faire la réservation ?",
+            "Nous allons appeler le restaurant."
           ],
           [
-            "Qu’est-ce que vous voulez faire après ?",
+            "Qu’est-ce que vous voulez faire après le repas ?",
             "Nous voulons regarder un film."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Je veux sortir avec mon ami. Oui, il peut venir le soir. Nous pouvons manger à six heures. Nous allons faire une réservation au restaurant. Nous voulons regarder un film."
+            "Samedi, je veux manger au restaurant avec mon ami. Il peut venir le soir et nous pouvons manger à six heures. Alors, nous allons appeler le restaurant pour la réservation. Après le repas, nous voulons regarder un film."
           ]
         ],
         "speakingHints": [
-          "(vouloir, sortir)",
+          "(vouloir, manger)",
           "(pouvoir, venir)",
           "(pouvoir, manger)",
-          "(faire, aller)",
+          "(appeler, faire)",
           "(vouloir, regarder)",
-          "(vouloir, sortir, pouvoir, venir, manger, faire)"
+          "(vouloir, manger, pouvoir, venir, appeler, faire)"
         ],
         "paragraph": {
           "english": "Marie wants to go out with her friend this weekend. Yesterday, she called her friend. Her friend cannot come in the morning, but he is free in the evening. They are going to make a reservation at the restaurant for six o’clock. Then they are going to watch a film. Marie is happy because she does not work on Saturdays. The outing is possible on Saturday. Marie wants to spend time with her friend. She is free on Sunday too.",
@@ -2470,7 +2472,9 @@
         "previousScore": {
           "revision": "guided_v3",
           "max": 25
-        }
+        },
+        "themeCategory": "Food & drinks",
+        "speakingContext": "Imagine arranging a restaurant outing with a friend this weekend."
       }
     },
     {
@@ -3408,11 +3412,11 @@
         ],
         "oral": [
           [
-            "Est-ce que tu habites à Montréal ?",
-            "Oui, j’habite près de la gare."
+            "Où est-ce que tu habites ?",
+            "J’habite près de la gare."
           ],
           [
-            "Depuis combien de temps est-ce que tu habites ici ?",
+            "Depuis combien de temps est-ce que tu habites dans ce quartier ?",
             "J’habite ici depuis deux ans."
           ],
           [
@@ -3424,12 +3428,12 @@
             "Oui, mon loyer est cher."
           ],
           [
-            "Où est-ce que tu travailles ?",
-            "Je travaille près du supermarché."
+            "Est-ce que tu travailles près de chez toi ?",
+            "Oui, je travaille près du supermarché."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Oui, j’habite près de la gare. J’habite ici depuis deux ans. Mon quartier est calme. Oui, mon loyer est cher. Je travaille près du supermarché."
+            "J’habite près de la gare depuis deux ans. Mon quartier est calme, mais mon loyer est cher. Je travaille aussi près de chez moi, près du supermarché."
           ]
         ],
         "speakingHints": [
@@ -3682,7 +3686,9 @@
         "previousScore": {
           "revision": "guided_v3",
           "max": 26
-        }
+        },
+        "themeCategory": "Home & neighborhood",
+        "speakingContext": "Imagine describing your home, your neighborhood and the nearby workplace."
       }
     },
     {
@@ -4630,7 +4636,7 @@
             "J’étudie le français depuis septembre."
           ],
           [
-            "Combien de temps est-ce que tu as étudié hier ?",
+            "Pendant combien de temps est-ce que tu as étudié hier ?",
             "J’ai étudié pendant deux heures."
           ],
           [
@@ -4638,16 +4644,16 @@
             "J’apprends de nouveaux mots."
           ],
           [
-            "Comment est ton horaire ?",
-            "Mon horaire est difficile."
+            "Est-ce que ton horaire de cours est difficile ?",
+            "Oui, mon horaire de cours est difficile."
           ],
           [
-            "Combien de temps est-ce que tu vas étudier demain ?",
+            "Pendant combien de temps est-ce que tu vas étudier demain ?",
             "Je vais étudier pendant une heure."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "J’étudie le français depuis septembre. J’ai étudié pendant deux heures. J’apprends de nouveaux mots. Mon horaire est difficile. Je vais étudier pendant une heure."
+            "J’étudie le français depuis septembre. Hier, j’ai étudié pendant deux heures. Cette semaine, j’apprends de nouveaux mots. Mon horaire est difficile, mais demain, je vais aussi étudier pendant une heure."
           ]
         ],
         "speakingHints": [
@@ -4900,7 +4906,9 @@
         "previousScore": {
           "revision": "guided_v3",
           "max": 26
-        }
+        },
+        "themeCategory": "Work & studies",
+        "speakingContext": "Imagine explaining your French course and the time you spend studying."
       }
     },
     {
@@ -5834,15 +5842,15 @@
         ],
         "oral": [
           [
-            "Quand est-ce que tu dois aller à la clinique ?",
-            "Je dois aller à la clinique à onze heures."
+            "À quelle heure est ton rendez-vous à la clinique ?",
+            "Mon rendez-vous est à onze heures."
           ],
           [
-            "Qu’est-ce que tu dois finir ?",
-            "Je dois finir mes devoirs."
+            "Qu’est-ce que tu dois finir avant le rendez-vous ?",
+            "Je dois finir mon travail."
           ],
           [
-            "En combien de temps est-ce que tu peux finir ?",
+            "En combien de temps est-ce que tu peux finir ton travail ?",
             "Je peux finir en vingt minutes."
           ],
           [
@@ -5850,12 +5858,12 @@
             "Je vais partir dans une demi-heure."
           ],
           [
-            "Comment est-ce que tu vas arriver à temps ?",
+            "Comment est-ce que tu vas aller à la clinique ?",
             "Je vais prendre le métro."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Je dois aller à la clinique à onze heures. Je dois finir mes devoirs. Je peux finir en vingt minutes. Je vais partir dans une demi-heure. Je vais prendre le métro."
+            "Mon rendez-vous à la clinique est à onze heures. Je dois finir mon travail. Je peux finir en vingt minutes. Je vais donc partir dans une demi-heure et je vais prendre le métro."
           ]
         ],
         "speakingHints": [
@@ -5863,7 +5871,7 @@
           "(devoir, finir)",
           "(pouvoir, finir)",
           "(aller, partir)",
-          "(arriver, prendre)",
+          "(aller, prendre)",
           "(avoir, être, devoir, finir, pouvoir, aller)"
         ],
         "paragraph": {
@@ -6108,7 +6116,9 @@
         "previousScore": {
           "revision": "guided_v3",
           "max": 25
-        }
+        },
+        "themeCategory": "Transport & appointments",
+        "speakingContext": "Imagine finishing work before you leave for a clinic appointment."
       }
     },
     {
@@ -7120,37 +7130,37 @@
         ],
         "oral": [
           [
-            "Quand est-ce que tu as reçu un message ?",
-            "J’ai reçu un message il y a deux jours."
+            "Quand est-ce que tu as reçu le message de la clinique ?",
+            "J’ai reçu le message il y a deux jours."
           ],
           [
-            "Qui est-ce que tu connais au travail ?",
-            "Je connais mon collègue."
+            "De quoi est-ce que le message parle ?",
+            "Le message parle de mon rendez-vous."
           ],
           [
-            "À qui est-ce que tu vas écrire ?",
-            "Je vais écrire à mon ami."
+            "À quelle heure est ton rendez-vous ?",
+            "Mon rendez-vous est à dix heures demain."
           ],
           [
-            "Est-ce que le message est urgent ?",
-            "Oui, le message est urgent."
+            "Ça fait combien de temps que tu attends ce rendez-vous ?",
+            "Ça fait une semaine que j’attends ce rendez-vous."
           ],
           [
-            "Quand est-ce que tu vas répondre ?",
+            "Quand est-ce que tu vas répondre au message ?",
             "Je vais répondre à midi."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "J’ai reçu un message il y a deux jours. Je connais mon collègue. Je vais écrire à mon ami. Oui, le message est urgent. Je vais répondre à midi."
+            "J’ai reçu un message de la clinique il y a deux jours. Le message parle de mon rendez-vous à dix heures demain. Ça fait une semaine que j’attends ce rendez-vous. Je vais répondre à midi."
           ]
         ],
         "speakingHints": [
           "(recevoir, lire)",
-          "(connaître, travailler)",
-          "(écrire, répondre)",
-          "(être, comprendre)",
+          "(parler, recevoir)",
+          "(avoir, être)",
+          "(attendre, avoir)",
           "(répondre, écrire)",
-          "(recevoir, lire, connaître, travailler, écrire, répondre)"
+          "(recevoir, lire, parler, avoir, être, attendre)"
         ],
         "paragraph": {
           "english": "Camille has lived in this neighborhood for two years. Two days ago, she received an important email about an appointment. Yesterday, she studied French for one hour. Today, she is busy, but she can write a message in ten minutes (time needed). Tomorrow, she is going to go to the clinic. After the appointment, she is going to eat with her friend. The confirmation is urgent. Her friend is also available tomorrow at noon.",
@@ -7394,7 +7404,9 @@
         "previousScore": {
           "revision": "guided_v3",
           "max": 27
-        }
+        },
+        "themeCategory": "Health & appointments",
+        "speakingContext": "Imagine a clinic sent you a message about an appointment and you need to reply."
       }
     },
     {

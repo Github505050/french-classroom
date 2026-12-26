@@ -822,12 +822,16 @@
         ],
         "oral": [
           [
+            "D’où est-ce que tu pars le matin ?",
+            "Je pars de la maison."
+          ],
+          [
             "Où est-ce que tu vas le matin ?",
             "Je vais à l’école."
           ],
           [
-            "À quelle heure est-ce que tu pars de chez toi ?",
-            "Je pars à sept heures trente."
+            "À quelle heure est-ce que tu arrives à l’école ?",
+            "J’arrive à huit heures."
           ],
           [
             "À qui est-ce que tu parles à l’école ?",
@@ -835,24 +839,20 @@
           ],
           [
             "De quoi est-ce que tu parles avec le professeur ?",
-            "Je parle de mon travail."
-          ],
-          [
-            "Où est-ce que tu étudies après le cours ?",
-            "J’étudie à la maison."
+            "Je parle de mon devoir."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Je vais à l’école. Je pars à sept heures trente. Je parle au professeur. Je parle de mon travail. J’étudie à la maison."
+            "D’abord, je pars de la maison. Je vais à l’école et j’arrive à huit heures. À l’école, je parle au professeur de mon devoir."
           ]
         ],
         "speakingHints": [
-          "(aller, partir)",
+          "(partir, aller)",
+          "(aller, arriver)",
           "(arriver, être)",
           "(parler, demander)",
           "(parler, expliquer)",
-          "(étudier, lire)",
-          "(aller, partir, arriver, être, parler, demander)"
+          "(partir, aller, arriver, être, parler, demander)"
         ],
         "paragraph": {
           "english": "In the morning, I leave home. First, I go to school. I speak to the teacher and I read the teacher’s book. At eight o’clock, I study French. In the evening, I go to the park with a friend. We talk about work. My friend lives in Montréal. On Saturday, we go to the supermarket and buy a loaf of bread for the family. I do not take the bus on Saturday morning.",
@@ -1093,7 +1093,9 @@
         "previousScore": {
           "revision": "independent_qn_v1",
           "max": 28
-        }
+        },
+        "themeCategory": "Work & studies",
+        "speakingContext": "Imagine your morning journey from home to school."
       }
     },
     {
@@ -1951,37 +1953,37 @@
         ],
         "oral": [
           [
-            "Où est-ce que tu veux aller samedi ?",
+            "Qu’est-ce que tu veux faire samedi ?",
             "Je veux aller au parc."
           ],
           [
             "Avec qui est-ce que tu veux sortir ?",
-            "Je veux sortir avec un ami."
+            "Je veux sortir avec mon ami."
           ],
           [
-            "À quelle heure est-ce que tu es libre ?",
-            "Je suis libre à deux heures."
+            "À quelle heure est-ce que vous êtes libres ?",
+            "Nous sommes libres à deux heures."
           ],
           [
-            "Comment est-ce que tu peux aller au parc ?",
-            "Je peux prendre le métro."
+            "Comment est-ce que vous pouvez aller au parc ?",
+            "Nous pouvons prendre le métro."
           ],
           [
-            "Qu’est-ce que tu veux faire au parc ?",
-            "Je veux faire du sport."
+            "Qu’est-ce que vous voulez faire au parc ?",
+            "Nous voulons faire du sport."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Je veux aller au parc. Je veux sortir avec un ami. Je suis libre à deux heures. Je peux prendre le métro. Je veux faire du sport."
+            "Samedi, je veux aller au parc avec mon ami. Nous sommes libres à deux heures. D’abord, nous pouvons prendre le métro. Ensuite, nous voulons faire du sport au parc."
           ]
         ],
         "speakingHints": [
           "(vouloir, aller)",
           "(vouloir, sortir)",
-          "(être, pouvoir)",
+          "(être, avoir)",
           "(pouvoir, prendre)",
-          "(faire, vouloir)",
-          "(vouloir, aller, sortir, être, pouvoir, prendre)"
+          "(vouloir, faire)",
+          "(vouloir, aller, sortir, être, avoir, pouvoir)"
         ],
         "paragraph": {
           "english": "Lina wants to go to school in the morning. She takes the metro. She can read French, but she cannot answer the questions. She speaks to the teacher. Then she studies at home. In the evening, she wants to go to the park because she is free. Her friend wants to buy a ticket for the outing. The outing is possible on Saturday morning. He asks his mother for permission.",
@@ -2222,7 +2224,9 @@
         "previousScore": {
           "revision": "independent_qn_v1",
           "max": 28
-        }
+        },
+        "themeCategory": "Leisure & social life",
+        "speakingContext": "Imagine you are planning an outing with a friend."
       }
     },
     {
@@ -3081,37 +3085,37 @@
         ],
         "oral": [
           [
-            "À quelle heure est ton rendez-vous ?",
+            "À quelle heure est ton rendez-vous à l’école ?",
             "Mon rendez-vous est à dix heures."
           ],
           [
-            "Où est-ce que tu dois aller ?",
-            "Je dois aller à l’école."
+            "À quelle heure est-ce que tu dois partir ?",
+            "Je dois partir à neuf heures."
           ],
           [
-            "Comment est-ce que tu vas à l’école ?",
-            "Je prends le métro."
+            "Où est-ce que tu attends le bus ?",
+            "J’attends le bus à l’arrêt."
           ],
           [
-            "Où est-ce que tu attends ?",
-            "J’attends à l’arrêt."
+            "Est-ce que tu arrives à l’heure pour le rendez-vous ?",
+            "Oui, j’arrive à neuf heures trente."
           ],
           [
             "Qu’est-ce que tu fais après le rendez-vous ?",
-            "Je travaille au restaurant."
+            "Je travaille à la bibliothèque."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Mon rendez-vous est à dix heures. Je dois aller à l’école. Je prends le métro. J’attends à l’arrêt. Je travaille au restaurant."
+            "Mon rendez-vous à l’école est à dix heures. Je dois partir à neuf heures. J’attends le bus à l’arrêt, puis j’arrive à l’école à neuf heures trente. Après le rendez-vous, je travaille à la bibliothèque."
           ]
         ],
         "speakingHints": [
           "(avoir, être)",
-          "(devoir, aller)",
-          "(aller, prendre)",
+          "(devoir, partir)",
           "(attendre, être)",
+          "(arriver, aller)",
           "(faire, travailler)",
-          "(avoir, être, devoir, aller, prendre, attendre)"
+          "(avoir, être, devoir, partir, attendre, arriver)"
         ],
         "paragraph": {
           "english": "In the morning, Marc has an appointment at nine o’clock. He has to go to the school. He waits for the bus at the stop, then he goes to school. He is patient. He speaks to the teacher. He does not work in the evening. There is a queue at the school. Marc is punctual, but his friend is late. They can study French together at noon at school today.",
@@ -3352,7 +3356,9 @@
         "previousScore": {
           "revision": "independent_qn_v1",
           "max": 28
-        }
+        },
+        "themeCategory": "Transport & appointments",
+        "speakingContext": "Imagine a school appointment and the journey there."
       }
     },
     {
@@ -4207,37 +4213,37 @@
         ],
         "oral": [
           [
-            "Où est-ce que tu habites ?",
-            "J’habite à Montréal."
+            "Est-ce que tu connais le quartier de ton école ?",
+            "Oui, je connais bien le quartier."
           ],
           [
-            "Est-ce que tu connais ton quartier ?",
-            "Oui, je connais bien mon quartier."
+            "Est-ce que tu connais l’adresse de l’école ?",
+            "Oui, je connais l’adresse de l’école."
           ],
           [
-            "Qui est-ce que tu connais dans ton quartier ?",
-            "Je connais une voisine."
+            "Comment est-ce que ton ami peut aller à l’école ?",
+            "Il peut prendre le bus."
           ],
           [
-            "Est-ce que tu sais lire l’adresse de l’école ?",
-            "Oui, je sais lire l’adresse."
+            "Est-ce que tu connais le numéro de téléphone de l’école ?",
+            "Non, je ne connais pas le numéro."
           ],
           [
-            "À qui est-ce que tu demandes un renseignement ?",
-            "Je demande un renseignement au professeur."
+            "À qui est-ce que tu demandes ce numéro ?",
+            "Je demande le numéro au professeur."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "J’habite à Montréal. Oui, je connais bien mon quartier. Je connais une voisine. Oui, je sais lire l’adresse. Je demande un renseignement au professeur."
+            "Je connais bien le quartier et l’adresse de mon école. Mon ami peut prendre le bus. Mais je ne connais pas le numéro de téléphone de l’école. Je demande ce numéro au professeur."
           ]
         ],
         "speakingHints": [
-          "(habiter, connaître)",
           "(connaître, habiter)",
-          "(connaître, parler)",
-          "(savoir, lire)",
+          "(connaître, savoir)",
+          "(pouvoir, prendre)",
+          "(connaître, savoir)",
           "(demander, parler)",
-          "(habiter, connaître, parler, savoir, lire, demander)"
+          "(connaître, habiter, savoir, pouvoir, prendre, demander)"
         ],
         "paragraph": {
           "english": "Sarah knows Montréal well. She lives in the neighborhood and speaks to a neighbor. She knows the address of the school. She knows how to read in French, but she does not know how to write a letter. She studies at home and asks the teacher for information. She also knows the phone number of the school. The address is correct. For example, she can read the name of the street.",
@@ -4478,7 +4484,9 @@
         "previousScore": {
           "revision": "independent_qn_v1",
           "max": 28
-        }
+        },
+        "themeCategory": "Home & neighborhood",
+        "speakingContext": "Imagine a friend is visiting your neighborhood and needs information about your school."
       }
     },
     {
@@ -5343,7 +5351,7 @@
             "Je mange avec mon ami."
           ],
           [
-            "Où est-ce que tu manges avec ton ami ?",
+            "Où est-ce que vous mangez ensemble ?",
             "Nous mangeons au restaurant."
           ],
           [
@@ -5351,8 +5359,8 @@
             "Je bois un jus froid."
           ],
           [
-            "Est-ce que ton ami boit du jus aussi ?",
-            "Non, il prend une boisson chaude."
+            "Qu’est-ce que ton ami boit ?",
+            "Il prend une boisson chaude."
           ],
           [
             "Qu’est-ce que vous faites après le repas ?",
@@ -5360,16 +5368,16 @@
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Je mange avec mon ami. Nous mangeons au restaurant. Je bois un jus froid. Non, il prend une boisson chaude. Nous allons au parc."
+            "À midi, je vois mon ami. Nous mangeons au restaurant. Je bois un jus froid et mon ami prend une boisson chaude. Nous sommes libres, alors nous allons au parc après le repas."
           ]
         ],
         "speakingHints": [
           "(manger, voir)",
           "(manger, aller)",
           "(boire, prendre)",
-          "(boire, aimer)",
+          "(boire, prendre)",
           "(faire, aller)",
-          "(manger, voir, aller, boire, prendre, aimer)"
+          "(manger, voir, aller, boire, prendre, faire)"
         ],
         "paragraph": {
           "english": "In the morning, Noah sees his neighbor at the park. His neighbor has a hot drink. Noah drinks a juice. The juice is cold. He is free, so he goes to the supermarket. In the evening, he sees a friend at home. They do not watch television. At home, his friend has a hot drink in a cup. Noah sees his glasses on the table. He reads a book with his friend.",
@@ -5610,7 +5618,9 @@
         "previousScore": {
           "revision": "independent_qn_v1",
           "max": 28
-        }
+        },
+        "themeCategory": "Food & drinks",
+        "speakingContext": "Imagine having lunch and a drink with a friend."
       }
     },
     {
@@ -6478,11 +6488,11 @@
             "Je reçois un colis."
           ],
           [
-            "Est-ce que c’est un cadeau ?",
-            "Oui, c’est un cadeau de mon ami."
+            "De qui est le cadeau ?",
+            "C’est un cadeau de mon ami."
           ],
           [
-            "Est-ce que tu es content ?",
+            "Est-ce que tu es content de ce cadeau ?",
             "Oui, je suis très content."
           ],
           [
@@ -6490,12 +6500,12 @@
             "Il vient samedi."
           ],
           [
-            "Qu’est-ce que vous faites ensemble ?",
-            "Nous lisons et nous parlons français."
+            "Qu’est-ce que vous faites ensemble samedi ?",
+            "Nous regardons un film ensemble."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Je reçois un colis. Oui, c’est un cadeau de mon ami. Oui, je suis très content. Il vient samedi. Nous lisons et nous parlons français."
+            "Je reçois un colis à la maison. C’est un cadeau de mon ami et je suis très content. Mon ami vient chez moi samedi. Enfin, nous regardons un film ensemble."
           ]
         ],
         "speakingHints": [
@@ -6503,7 +6513,7 @@
           "(être, recevoir)",
           "(être, aimer)",
           "(venir, arriver)",
-          "(lire, parler)",
+          "(regarder, faire)",
           "(recevoir, ouvrir, être, aimer, venir, arriver)"
         ],
         "paragraph": {
@@ -6745,7 +6755,9 @@
         "previousScore": {
           "revision": "independent_qn_v1",
           "max": 28
-        }
+        },
+        "themeCategory": "Leisure & social life",
+        "speakingContext": "Imagine receiving a gift and arranging a visit from the friend who sent it."
       }
     },
     {

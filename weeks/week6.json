@@ -1000,11 +1000,7 @@
         ],
         "oral": [
           [
-            "Où est-ce que tu travailles d’habitude ?",
-            "Je travaille dans une école."
-          ],
-          [
-            "Où est-ce que tu as travaillé hier ?",
+            "Où est-ce que tu as travaillé hier matin ?",
             "J’ai travaillé à la maison."
           ],
           [
@@ -1012,25 +1008,29 @@
             "J’ai mangé à midi."
           ],
           [
+            "Qu’est-ce que tu as étudié après le repas ?",
+            "J’ai étudié le français."
+          ],
+          [
             "Qu’est-ce que tu as regardé le soir ?",
             "J’ai regardé un film."
           ],
           [
-            "Est-ce que tu es content aujourd’hui ?",
-            "Oui, je suis content."
+            "Est-ce que tu es fatigué aujourd’hui ?",
+            "Non, je ne suis pas fatigué."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Je travaille dans une école. J’ai travaillé à la maison. J’ai mangé à midi. J’ai regardé un film. Oui, je suis content."
+            "Hier matin, j’ai travaillé à la maison. J’ai mangé à midi, puis j’ai étudié le français. Le soir, j’ai regardé un film. Aujourd’hui, je ne suis pas fatigué."
           ]
         ],
         "speakingHints": [
-          "(travailler, être)",
           "(travailler, étudier)",
           "(manger, avoir)",
+          "(étudier, apprendre)",
           "(regarder, écouter)",
           "(être, avoir)",
-          "(travailler, être, étudier, manger, avoir, regarder)"
+          "(travailler, étudier, manger, avoir, apprendre, regarder)"
         ],
         "paragraph": {
           "english": "Nina usually works at a restaurant. Yesterday, she worked at home. In the morning, she studied French and listened to a song. At noon, she studied at the library. Then she ate with her friend. In the evening, she did not watch television. Today, she has an appointment and she is happy. She takes the bus to work in the morning. At noon, she drinks a juice and takes a break at the restaurant.",
@@ -1274,7 +1274,9 @@
         "previousScore": {
           "revision": "guided_v3",
           "max": 20
-        }
+        },
+        "themeCategory": "Work & studies",
+        "speakingContext": "Imagine yesterday was a day of work and study at home."
       }
     },
     {
@@ -2175,37 +2177,37 @@
         ],
         "oral": [
           [
-            "Est-ce que tu as travaillé hier matin ?",
-            "Oui, j’ai travaillé à l’école."
+            "Où est-ce que tu as travaillé hier ?",
+            "J’ai travaillé au restaurant."
           ],
           [
-            "Est-ce que tu as étudié à midi ?",
-            "Non, j’ai étudié le soir."
+            "Est-ce que tu as travaillé le matin ou le soir ?",
+            "J’ai travaillé le matin."
           ],
           [
-            "Est-ce que tu as attendu un ami ?",
-            "Oui, j’ai attendu un ami à midi."
+            "Avec qui est-ce que tu as mangé à midi ?",
+            "J’ai mangé avec un collègue."
           ],
           [
-            "À quelle heure est-ce que tu as fini ?",
-            "J’ai fini à quatre heures."
+            "À quelle heure est-ce que tu as fini le travail ?",
+            "J’ai fini à cinq heures."
           ],
           [
-            "Comment est ta journée aujourd’hui ?",
-            "Je suis fatigué, mais je suis libre."
+            "Qu’est-ce que tu as étudié le soir ?",
+            "J’ai étudié le français."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Oui, j’ai travaillé à l’école. Non, j’ai étudié le soir. Oui, j’ai attendu un ami à midi. J’ai fini à quatre heures. Je suis fatigué, mais je suis libre."
+            "Hier matin, j’ai travaillé au restaurant. À midi, j’ai mangé avec un collègue. Ensuite, j’ai fini le travail à cinq heures. Le soir, j’ai étudié le français."
           ]
         ],
         "speakingHints": [
           "(travailler, étudier)",
-          "(manger, être)",
-          "(attendre, avoir)",
+          "(travailler, être)",
+          "(manger, parler)",
           "(finir, travailler)",
-          "(être, avoir)",
-          "(travailler, étudier, manger, être, attendre, avoir)"
+          "(étudier, lire)",
+          "(travailler, étudier, être, manger, parler, finir)"
         ],
         "paragraph": {
           "english": "Yesterday, Sami worked at the restaurant from nine o’clock to five o’clock. At noon, he ate with a colleague. Then he finished his work. In the evening, he studied French at home. He did not watch a film. Today, he has an appointment and he is very busy. He is tired, but he wants to be punctual. In the morning, he wants to take the bus to the appointment today.",
@@ -2449,7 +2451,9 @@
         "previousScore": {
           "revision": "guided_v3",
           "max": 21
-        }
+        },
+        "themeCategory": "Work & studies",
+        "speakingContext": "Imagine a busy workday yesterday, from start to finish."
       }
     },
     {
@@ -3346,36 +3350,36 @@
         ],
         "oral": [
           [
-            "Est-ce que tu as mal au dos ?",
-            "Oui, j’ai mal au dos."
+            "Où est-ce que tu as mal ?",
+            "J’ai mal au dos."
           ],
           [
             "À quelle heure est-ce que tu as pris le médicament ?",
             "J’ai pris le médicament à huit heures."
           ],
           [
-            "Comment est-ce que tu vas à la clinique ?",
-            "Je prends le bus."
+            "Quel bus est-ce que tu as pris pour aller à la clinique ?",
+            "J’ai pris le bus numéro dix."
           ],
           [
             "Qu’est-ce que tu as fait à la clinique ?",
             "J’ai parlé au médecin."
           ],
           [
-            "Où est-ce que tu vas après le rendez-vous ?",
-            "Je vais à la maison pour faire une pause."
+            "Qu’est-ce que tu as fait après le rendez-vous ?",
+            "J’ai pris une pause à la maison."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Oui, j’ai mal au dos. J’ai pris le médicament à huit heures. Je prends le bus. J’ai parlé au médecin. Je vais à la maison pour faire une pause."
+            "J’ai mal au dos. J’ai pris le médicament à huit heures. Puis, j’ai pris le bus numéro dix pour aller à la clinique. À la clinique, j’ai parlé au médecin. Après le rendez-vous, j’ai pris une pause à la maison."
           ]
         ],
         "speakingHints": [
           "(avoir, être)",
           "(prendre, avoir)",
-          "(aller, prendre)",
+          "(prendre, aller)",
           "(faire, parler)",
-          "(aller, faire)",
+          "(prendre, faire)",
           "(avoir, être, prendre, aller, faire, parler)"
         ],
         "paragraph": {
@@ -3620,7 +3624,9 @@
         "previousScore": {
           "revision": "guided_v3",
           "max": 21
-        }
+        },
+        "themeCategory": "Health & appointments",
+        "speakingContext": "Imagine a clinic visit to discuss your back pain."
       }
     },
     {
@@ -4539,29 +4545,29 @@
             "Je suis allé avec ma sœur."
           ],
           [
-            "À quelle heure est-ce que vous êtes arrivés ?",
+            "À quelle heure est-ce que vous êtes arrivés à la gare ?",
             "Nous sommes arrivés à neuf heures."
           ],
           [
-            "Comment est le trajet ?",
-            "Le trajet est rapide et agréable."
+            "Est-ce que tu aimes le trajet en train ?",
+            "Oui, j’aime le trajet en train."
           ],
           [
-            "Qu’est-ce que tu as fait après le trajet ?",
-            "J’ai mangé au restaurant."
+            "Qu’est-ce que vous avez fait après le trajet ?",
+            "Nous avons mangé au restaurant."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Je suis allé à la gare. Je suis allé avec ma sœur. Nous sommes arrivés à neuf heures. Le trajet est rapide et agréable. J’ai mangé au restaurant."
+            "Hier, je suis allé à la gare avec ma sœur. Nous sommes arrivés à neuf heures. Nous avons pris le train. J’aime le trajet en train. Après le trajet, nous avons mangé au restaurant."
           ]
         ],
         "speakingHints": [
           "(aller, arriver)",
           "(aller, prendre)",
           "(arriver, être)",
-          "(être, aimer)",
-          "(faire, manger)",
-          "(aller, arriver, prendre, être, aimer, faire)"
+          "(aimer, être)",
+          "(manger, faire)",
+          "(aller, arriver, prendre, être, aimer, manger)"
         ],
         "paragraph": {
           "english": "Yesterday, Anna went to the station with her sister. They arrived at eight thirty. They took the train and listened to music. After the journey, Anna ate at a restaurant. Today, she no longer takes the bus because the train is fast. Today, her sister goes to the station alone and Anna works at home. The departure is at nine o'clock. Anna likes the train because the journey is pleasant.",
@@ -4805,7 +4811,9 @@
         "previousScore": {
           "revision": "guided_v3",
           "max": 22
-        }
+        },
+        "themeCategory": "Transport & appointments",
+        "speakingContext": "Imagine yesterday you traveled by train with someone."
       }
     },
     {
@@ -5723,15 +5731,15 @@
         ],
         "oral": [
           [
-            "Est-ce que tu as mal au dos aujourd’hui ?",
-            "Oui, j’ai mal au dos ce matin."
+            "Est-ce que tu as mal à la tête aujourd’hui ?",
+            "Oui, j’ai mal à la tête."
           ],
           [
-            "Qui est-ce que tu as appelé ?",
+            "Qui est-ce que tu as appelé pour un rendez-vous ?",
             "J’ai appelé la clinique."
           ],
           [
-            "Quand est-ce que tu es allé à la clinique ?",
+            "À quelle heure est-ce que tu es allé à la clinique ?",
             "Je suis allé à dix heures."
           ],
           [
@@ -5739,12 +5747,12 @@
             "J’ai vu le médecin."
           ],
           [
-            "Qu’est-ce que tu as fait après le rendez-vous ?",
+            "Qu’est-ce que tu as acheté après le rendez-vous ?",
             "J’ai acheté un médicament."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Oui, j’ai mal au dos ce matin. J’ai appelé la clinique. Je suis allé à dix heures. J’ai vu le médecin. J’ai acheté un médicament."
+            "J’ai mal à la tête, alors j’ai appelé la clinique. Je suis allé à la clinique à dix heures et j’ai vu le médecin. Après le rendez-vous, j’ai acheté un médicament."
           ]
         ],
         "speakingHints": [
@@ -5997,7 +6005,9 @@
         "previousScore": {
           "revision": "guided_v3",
           "max": 23
-        }
+        },
+        "themeCategory": "Health & appointments",
+        "speakingContext": "Imagine you called a clinic about pain and saw a doctor."
       }
     },
     {
@@ -6984,12 +6994,12 @@
             "Ils sont partis à neuf heures."
           ],
           [
-            "Est-ce que tu es satisfait de la journée ?",
-            "Oui, je suis très satisfait."
+            "Pourquoi est-ce que tu es content de cette journée ?",
+            "Je suis content parce que j’aime voir mes amis."
           ],
           [
             "Raconte toute la situation en reliant tes cinq réponses (30–45 secondes).",
-            "Mes amis sont venus chez moi. Ils sont arrivés à midi. Nous avons regardé un film. Ils sont partis à neuf heures. Oui, je suis très satisfait."
+            "Samedi, mes amis sont venus chez moi. Ils sont arrivés à midi. Nous avons regardé un film ensemble. Enfin, mes amis sont partis à neuf heures. Je suis content parce que j’aime voir mes amis."
           ]
         ],
         "speakingHints": [
@@ -7242,7 +7252,9 @@
         "previousScore": {
           "revision": "guided_v3",
           "max": 24
-        }
+        },
+        "themeCategory": "Leisure & social life",
+        "speakingContext": "Imagine some friends visited you last Saturday."
       }
     },
     {

@@ -333,3 +333,21 @@ test('notebook sentence-building prompts explicitly instruct writing, not speaki
     }
   }
 });
+
+test('methodology themes recur and speaking follows five questions plus one connected retell',()=>{
+ const categories=new Map(),prompts=new Set();
+ for(const w of [5,6,7])for(const d of JSON.parse(read('weeks/week'+w+'.json')).days.filter(d=>d.exerciseV2)){
+  const x=d.exerciseV2;
+  assert.ok(x.theme&&x.themeCategory&&x.speakingContext.startsWith('Imagine '),'Day '+d.day);
+  categories.set(x.themeCategory,(categories.get(x.themeCategory)||0)+1);
+  assert.equal(x.oral.length,6);assert.equal(x.speakingHints.length,6);
+  x.oral.slice(0,5).forEach(([q,a],i)=>{assert.match(q,/\?$/);assert.ok(a.trim());assert.ok(!prompts.has(q),'Repeated speaking prompt: '+q);prompts.add(q);assert.match(x.speakingHints[i],/^\([^()]+\)$/);});
+  assert.match(x.oral[5][0],/Raconte toute la situation en reliant tes cinq réponses/);
+  assert.ok(x.oral[5][1].split(/[.!?]/).filter(q=>q.trim()).length>=3);
+ }
+ assert.ok(categories.size>=4);assert.ok([...categories.values()].every(n=>n>=2),'Themes must recur');
+ assert.match(html,/Today’s theme: /);
+ assert.match(html,/if\(d.exerciseV2\)return '';/);
+ assert.doesNotMatch(html,/Compare after notebook attempt|Suggested verbs \(optional\):/);
+ assert.match(html,/data-v2-paragraph-model disabled>Show answer/);
+});
