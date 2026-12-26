@@ -848,7 +848,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Tell a friend what you watched yesterday. (regarder, écouter)",
+            "prompt": "Write one sentence to a friend about what you watched yesterday. (regarder, écouter)",
             "answer": "J’ai regardé la télévision hier soir.",
             "accept": [],
             "assessment": "teacher",
@@ -856,7 +856,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say what you ate at school yesterday. (manger, étudier)",
+            "prompt": "Write one sentence explaining what you ate at school yesterday. (manger, étudier)",
             "answer": "J’ai mangé du riz à l’école.",
             "accept": [],
             "assessment": "teacher",
@@ -864,7 +864,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe your usual break at work. (faire, travailler)",
+            "prompt": "Write one sentence describing your usual break at work. (faire, travailler)",
             "answer": "Je fais une pause à trois heures.",
             "accept": [],
             "assessment": "teacher",
@@ -872,7 +872,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say what you studied last night. (étudier, travailler)",
+            "prompt": "Write one sentence explaining what you studied last night. (étudier, travailler)",
             "answer": "J’ai étudié les questions hier soir.",
             "accept": [],
             "assessment": "teacher",
@@ -880,7 +880,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe yesterday morning and evening: study, a meal and listening. Write three linked sentences. (travailler, étudier, manger)",
+            "prompt": "Write three linked sentences describing yesterday morning and evening: study, a meal and listening. (travailler, étudier, manger)",
             "answer": "Hier, j’ai étudié à huit heures. J’ai mangé à la maison. Le soir, j’ai écouté de la musique.",
             "accept": [],
             "assessment": "teacher",
@@ -888,7 +888,7 @@
             "part": "C"
           },
           {
-            "prompt": "Compare today’s visit with yesterday’s work and your availability tonight. Write three linked sentences.",
+            "prompt": "Write three linked sentences comparing today’s visit with yesterday’s work and your availability tonight.",
             "answer": "Aujourd’hui, j’ai une visite à midi. Hier, j’ai travaillé au restaurant. Je suis libre ce soir.",
             "accept": [],
             "assessment": "teacher",
@@ -1128,7 +1128,7 @@
             "exactDueMatch": false,
             "context": "yesterday's activities",
             "fingerprints": {
-              "prompt": "53d1654bafcd8684f8c7",
+              "prompt": "7ba378dc7dac495dc7e9",
               "model": "f8eed28a99a629de3a53"
             },
             "status": "planned, not assessed",
@@ -1147,7 +1147,7 @@
             "exactDueMatch": false,
             "context": "yesterday's activities",
             "fingerprints": {
-              "prompt": "e18ebcd5763625e7cde0",
+              "prompt": "281dc416de111dccda79",
               "model": "ef8f343348b069cf93ac"
             },
             "status": "planned, not assessed",
@@ -1166,7 +1166,7 @@
             "exactDueMatch": false,
             "context": "yesterday's activities",
             "fingerprints": {
-              "prompt": "7bb2c0d004943d9a0a3c",
+              "prompt": "18683858e642be2b2d66",
               "model": "dab06289920673544a1a"
             },
             "status": "planned, not assessed",
@@ -1185,7 +1185,7 @@
             "exactDueMatch": false,
             "context": "yesterday's activities",
             "fingerprints": {
-              "prompt": "492ba56e4b75d7d97ae7",
+              "prompt": "95b33546bee61fafe67c",
               "model": "8f24d9f3961129ba0040"
             },
             "status": "planned, not assessed",
@@ -2023,7 +2023,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Say when you finished studying yesterday. (finir, étudier)",
+            "prompt": "Write one sentence explaining when you finished studying yesterday. (finir, étudier)",
             "answer": "J’ai fini à sept heures hier soir.",
             "accept": [],
             "assessment": "teacher",
@@ -2031,7 +2031,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe who you waited for yesterday. (attendre, appeler)",
+            "prompt": "Write one sentence describing who you waited for yesterday. (attendre, appeler)",
             "answer": "J’ai attendu mon frère à l’école.",
             "accept": [],
             "assessment": "teacher",
@@ -2039,7 +2039,7 @@
             "part": "B"
           },
           {
-            "prompt": "Give a reason why your friend is busy today. (travailler, être)",
+            "prompt": "Write one sentence giving a reason why your friend is busy today. (travailler, être)",
             "answer": "Il travaille au restaurant aujourd’hui.",
             "accept": [],
             "assessment": "teacher",
@@ -2047,7 +2047,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say when you usually take a break. (faire, travailler)",
+            "prompt": "Write one sentence explaining when you usually take a break. (faire, travailler)",
             "answer": "Je fais une pause à deux heures.",
             "accept": [],
             "assessment": "teacher",
@@ -2055,7 +2055,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe yesterday: where you worked, who you waited for and when you finished. Write three linked sentences. (travailler, finir, attendre)",
+            "prompt": "Write three linked sentences describing yesterday: where you worked, who you waited for and when you finished. (travailler, finir, attendre)",
             "answer": "Hier, j’ai travaillé à la maison. Ensuite, j’ai attendu mon ami. J’ai fini mon travail à six heures.",
             "accept": [],
             "assessment": "teacher",
@@ -2063,7 +2063,7 @@
             "part": "C"
           },
           {
-            "prompt": "Describe a relative’s study day yesterday and how they feel today. Write three linked sentences.",
+            "prompt": "Write three linked sentences describing a relative’s study day yesterday and how they feel today.",
             "answer": "Ma sœur a étudié hier matin. Elle a fini ses devoirs à midi. Elle est fatiguée aujourd’hui.",
             "accept": [],
             "assessment": "teacher",
@@ -2303,7 +2303,7 @@
             "exactDueMatch": true,
             "context": "a busy day",
             "fingerprints": {
-              "prompt": "bed3722b3715d9312c82",
+              "prompt": "8e9d39d66b451795b215",
               "model": "74a11894839416c5e0c0"
             },
             "status": "planned, not assessed",
@@ -2398,7 +2398,7 @@
             "exactDueMatch": false,
             "context": "a busy day",
             "fingerprints": {
-              "prompt": "0a35d91b21780b5463b1",
+              "prompt": "ff7dc6ad68af85b5c030",
               "model": "0aafc570ffeabe740ae0"
             },
             "status": "planned, not assessed",
@@ -2417,7 +2417,7 @@
             "exactDueMatch": true,
             "context": "a busy day",
             "fingerprints": {
-              "prompt": "7def9430a3710eb35352",
+              "prompt": "90e0bc100c34d9066387",
               "model": "185efbc2d628aac9f26e"
             },
             "status": "planned, not assessed",
@@ -2436,7 +2436,7 @@
             "exactDueMatch": true,
             "context": "a busy day",
             "fingerprints": {
-              "prompt": "5c6d3b178a222a9b6976",
+              "prompt": "45d5c6de26944f4bdb01",
               "model": "8f786bd52a48175f9503"
             },
             "status": "planned, not assessed",
@@ -3194,7 +3194,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Tell a friend what you did yesterday morning. (faire, travailler)",
+            "prompt": "Write one sentence to a friend about what you did yesterday morning. (faire, travailler)",
             "answer": "J’ai fait le ménage hier matin.",
             "accept": [],
             "assessment": "teacher",
@@ -3202,7 +3202,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say how you traveled to work yesterday. (prendre, aller)",
+            "prompt": "Write one sentence explaining how you traveled to work yesterday. (prendre, aller)",
             "answer": "J’ai pris le métro pour aller au travail.",
             "accept": [],
             "assessment": "teacher",
@@ -3210,7 +3210,7 @@
             "part": "B"
           },
           {
-            "prompt": "Tell someone why you need medication. (avoir, prendre)",
+            "prompt": "Write one sentence explaining to someone why you need medication. (avoir, prendre)",
             "answer": "J’ai mal au dos.",
             "accept": [],
             "assessment": "teacher",
@@ -3218,7 +3218,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say whom you waited for at the clinic. (attendre, parler)",
+            "prompt": "Write one sentence explaining whom you waited for at the clinic. (attendre, parler)",
             "answer": "J’ai attendu le médecin.",
             "accept": [],
             "assessment": "teacher",
@@ -3226,7 +3226,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe a health issue: what hurts, how you traveled and what you took. Write three linked sentences. (faire, prendre, attendre)",
+            "prompt": "Write three linked sentences describing a health issue: what hurts, how you traveled and what you took. (faire, prendre, attendre)",
             "answer": "J’ai mal au dos ce matin. J’ai pris le bus pour aller à la clinique. Puis, j’ai pris un médicament.",
             "accept": [],
             "assessment": "teacher",
@@ -3234,7 +3234,7 @@
             "part": "C"
           },
           {
-            "prompt": "Describe two past errands and a meal: what you did and how you traveled. Write three linked sentences.",
+            "prompt": "Write three linked sentences describing two past errands and a meal: what you did and how you traveled.",
             "answer": "Hier, nous avons fait les courses. Nous avons pris le métro. Nous avons mangé à la maison.",
             "accept": [],
             "assessment": "teacher",
@@ -3512,7 +3512,7 @@
             "exactDueMatch": false,
             "context": "a visit to a clinic",
             "fingerprints": {
-              "prompt": "4df98d20b49a3bca6c80",
+              "prompt": "c3b518ca1d6af9635c14",
               "model": "1b2eaf4069e024da4d15"
             },
             "status": "planned, not assessed",
@@ -3569,7 +3569,7 @@
             "exactDueMatch": false,
             "context": "a visit to a clinic",
             "fingerprints": {
-              "prompt": "969770b8f4d2f4d61e00",
+              "prompt": "0ecc550591a593246daf",
               "model": "6f4577e1b4c6bb8cb723"
             },
             "status": "planned, not assessed",
@@ -3588,7 +3588,7 @@
             "exactDueMatch": false,
             "context": "a visit to a clinic",
             "fingerprints": {
-              "prompt": "204c5164d45cd9eee8d6",
+              "prompt": "90ab481fd84c29c777a7",
               "model": "3c35238a7b2681ad21ea"
             },
             "status": "planned, not assessed",
@@ -3607,7 +3607,7 @@
             "exactDueMatch": false,
             "context": "a visit to a clinic",
             "fingerprints": {
-              "prompt": "c924625670fcea63618a",
+              "prompt": "787aaea3b5fa75018a67",
               "model": "b03358ebb1935ec0247f"
             },
             "status": "planned, not assessed",
@@ -4379,7 +4379,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Tell a friend where your brother went yesterday. (aller, acheter)",
+            "prompt": "Write one sentence to a friend about where your brother went yesterday. (aller, acheter)",
             "answer": "Mon frère est allé au supermarché.",
             "accept": [],
             "assessment": "teacher",
@@ -4387,7 +4387,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say when your friends (women) arrived at home. (arriver, être)",
+            "prompt": "Write one sentence explaining when your friends (women) arrived at home. (arriver, être)",
             "answer": "Elles sont arrivées à midi.",
             "accept": [],
             "assessment": "teacher",
@@ -4395,7 +4395,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe a train departure time. (partir, attendre)",
+            "prompt": "Write one sentence describing a train departure time. (partir, attendre)",
             "answer": "Le train part à huit heures quinze.",
             "accept": [],
             "assessment": "teacher",
@@ -4403,7 +4403,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe why you like a mode of transport. (aimer, prendre)",
+            "prompt": "Write one sentence describing why you like a mode of transport. (aimer, prendre)",
             "answer": "J’aime le métro parce que le trajet est rapide.",
             "accept": [],
             "assessment": "teacher",
@@ -4411,7 +4411,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe a relative’s trip yesterday: destination, arrival time and meal afterward. Write three linked sentences. (aller, arriver, prendre)",
+            "prompt": "Write three linked sentences describing a relative’s trip yesterday: destination, arrival time and meal afterward. (aller, arriver, prendre)",
             "answer": "Ma sœur est allée au parc hier. Elle est arrivée à onze heures. Après, elle a mangé avec son amie.",
             "accept": [],
             "assessment": "teacher",
@@ -4419,7 +4419,7 @@
             "part": "C"
           },
           {
-            "prompt": "Describe a trip to the station: arrival time, transport and opinion. Write three linked sentences.",
+            "prompt": "Write three linked sentences describing a trip to the station: arrival time, transport and opinion.",
             "answer": "Hier, nous sommes arrivés à la gare à sept heures. Nous avons pris le train. Le trajet est agréable.",
             "accept": [],
             "assessment": "teacher",
@@ -4659,7 +4659,7 @@
             "exactDueMatch": true,
             "context": "a train journey",
             "fingerprints": {
-              "prompt": "763c0785218e07ba4924",
+              "prompt": "907abbb95550059226aa",
               "model": "e9be54e8fc63b375683b"
             },
             "status": "planned, not assessed",
@@ -4697,7 +4697,7 @@
             "exactDueMatch": false,
             "context": "a train journey",
             "fingerprints": {
-              "prompt": "b014bf5464bdb69d4eaa",
+              "prompt": "3b4ac208fecfa8c9d109",
               "model": "4b3417a926be014878d0"
             },
             "status": "planned, not assessed",
@@ -4735,7 +4735,7 @@
             "exactDueMatch": false,
             "context": "a train journey",
             "fingerprints": {
-              "prompt": "c9af0b9eeac391cf0363",
+              "prompt": "37cf27ec7419c317b249",
               "model": "4704df11a40eb39ba2a6"
             },
             "status": "planned, not assessed",
@@ -5571,7 +5571,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Say whom you called for information yesterday. (appeler, demander)",
+            "prompt": "Write one sentence explaining whom you called for information yesterday. (appeler, demander)",
             "answer": "J’ai appelé le professeur.",
             "accept": [],
             "assessment": "teacher",
@@ -5579,7 +5579,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe whom your sister saw yesterday. (voir, aller)",
+            "prompt": "Write one sentence describing whom your sister saw yesterday. (voir, aller)",
             "answer": "Elle a vu une amie au restaurant.",
             "accept": [],
             "assessment": "teacher",
@@ -5587,7 +5587,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say where your prescription is. (être, mettre)",
+            "prompt": "Write one sentence explaining where your prescription is. (être, mettre)",
             "answer": "Elle est dans mon sac.",
             "accept": [],
             "assessment": "teacher",
@@ -5595,7 +5595,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say why a friend is worried. (être, arriver)",
+            "prompt": "Write one sentence explaining why a friend is worried. (être, arriver)",
             "answer": "Il est inquiet parce qu’il est en retard.",
             "accept": [],
             "assessment": "teacher",
@@ -5603,7 +5603,7 @@
             "part": "B"
           },
           {
-            "prompt": "Tell a short story about a call, a clinic visit and seeing a doctor. Write three linked sentences. (voir, appeler, avoir)",
+            "prompt": "Write three linked sentences about a call, a clinic visit and seeing a doctor. (voir, appeler, avoir)",
             "answer": "Hier, j’ai appelé mon frère. Il est allé à la clinique. Il a vu le médecin.",
             "accept": [],
             "assessment": "teacher",
@@ -5611,7 +5611,7 @@
             "part": "C"
           },
           {
-            "prompt": "Tell a different story about yesterday: a place, what you did not buy and whom you called. Write three linked sentences.",
+            "prompt": "Write three linked sentences about a different situation yesterday: a place, what you did not buy and whom you called.",
             "answer": "Je suis allé au parc hier. Je n’ai rien acheté au supermarché. J’ai appelé un ami le soir.",
             "accept": [],
             "assessment": "teacher",
@@ -5813,7 +5813,7 @@
             "exactDueMatch": true,
             "context": "a call to the doctor",
             "fingerprints": {
-              "prompt": "05db275002d886df9e31",
+              "prompt": "f7cbc5c76f24070c4fdc",
               "model": "30749bed84e471eae051"
             },
             "status": "planned, not assessed",
@@ -5832,7 +5832,7 @@
             "exactDueMatch": true,
             "context": "a call to the doctor",
             "fingerprints": {
-              "prompt": "5a9d1d12339c0638c0a8",
+              "prompt": "15e42ca12862111ca4dd",
               "model": "89f2fc92a043f7e4055b"
             },
             "status": "planned, not assessed",
@@ -5889,7 +5889,7 @@
             "exactDueMatch": false,
             "context": "a call to the doctor",
             "fingerprints": {
-              "prompt": "519c407698ca1b6be0ef",
+              "prompt": "6df7c97102e01e0792ec",
               "model": "13649e92ef35f8ab7d3d"
             },
             "status": "planned, not assessed",
@@ -5908,7 +5908,7 @@
             "exactDueMatch": false,
             "context": "a call to the doctor",
             "fingerprints": {
-              "prompt": "0383cbd5798be426cd59",
+              "prompt": "a62d0d36c9670ce8ddec",
               "model": "192de40e9f41d5b1f56f"
             },
             "status": "planned, not assessed",
@@ -6816,7 +6816,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Say who came to your school yesterday. (venir, arriver)",
+            "prompt": "Write one sentence explaining who came to your school yesterday. (venir, arriver)",
             "answer": "Mes amis sont venus à l’école.",
             "accept": [],
             "assessment": "teacher",
@@ -6824,7 +6824,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say when your family left the park. (partir, être)",
+            "prompt": "Write one sentence explaining when your family left the park. (partir, être)",
             "answer": "Ma famille est partie à quatre heures.",
             "accept": [],
             "assessment": "teacher",
@@ -6832,7 +6832,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe how you feel about an outing. (être, aimer)",
+            "prompt": "Write one sentence describing how you feel about an outing. (être, aimer)",
             "answer": "Je suis contente de la sortie.",
             "accept": [],
             "assessment": "teacher",
@@ -6840,7 +6840,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say what you did with a friend yesterday. (parler, passer)",
+            "prompt": "Write one sentence explaining what you did with a friend yesterday. (parler, passer)",
             "answer": "J’ai parlé français avec mon amie.",
             "accept": [],
             "assessment": "teacher",
@@ -6848,7 +6848,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe a visit yesterday: who came, what you did together and when they left. Write three linked sentences. (venir, partir, passer)",
+            "prompt": "Write three linked sentences describing a visit yesterday: who came, what you did together and when they left. (venir, partir, passer)",
             "answer": "Samedi, mes amis sont venus à la maison. Nous avons mangé des légumes et du riz. Enfin, ils sont partis à onze heures.",
             "accept": [],
             "assessment": "teacher",
@@ -6856,7 +6856,7 @@
             "part": "C"
           },
           {
-            "prompt": "Describe a relative’s day: departure, transport and arrival at your home. Write three linked sentences.",
+            "prompt": "Write three linked sentences describing a relative’s day: departure, transport and arrival at your home.",
             "answer": "Hier, ma sœur est partie tôt. Elle a pris le métro. Elle est venue chez moi à midi.",
             "accept": [],
             "assessment": "teacher",
@@ -7115,7 +7115,7 @@
             "exactDueMatch": true,
             "context": "a visit from friends",
             "fingerprints": {
-              "prompt": "4b20a5eea7ffee024548",
+              "prompt": "ad53123558efb3e35786",
               "model": "f347677868e633269696"
             },
             "status": "planned, not assessed",
@@ -7210,7 +7210,7 @@
             "exactDueMatch": false,
             "context": "a visit from friends",
             "fingerprints": {
-              "prompt": "846bdca13793d3113243",
+              "prompt": "d3a20bfef1a3de339f10",
               "model": "57071c3c9a64a3b57673"
             },
             "status": "planned, not assessed",

@@ -666,7 +666,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Describe where your brother goes to study. (aller, étudier)",
+            "prompt": "Write one sentence describing where your brother goes to study. (aller, étudier)",
             "answer": "Mon frère va à la bibliothèque.",
             "accept": [],
             "assessment": "teacher",
@@ -674,7 +674,7 @@
             "part": "B"
           },
           {
-            "prompt": "Imagine a colleague has a question: say who she talks to. (parler, demander)",
+            "prompt": "Imagine a colleague has a question. Write one sentence explaining who she talks to. (parler, demander)",
             "answer": "Elle parle au professeur.",
             "accept": [],
             "assessment": "teacher",
@@ -682,7 +682,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say where you leave from at noon. (partir, travailler)",
+            "prompt": "Write one sentence explaining where you leave from at noon. (partir, travailler)",
             "answer": "Je pars du restaurant à midi.",
             "accept": [],
             "assessment": "teacher",
@@ -690,7 +690,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe something that belongs to your sister. (être, mettre)",
+            "prompt": "Write one sentence describing something that belongs to your sister. (être, mettre)",
             "answer": "Le cahier de ma sœur est sur le lit.",
             "accept": [],
             "assessment": "teacher",
@@ -698,7 +698,7 @@
             "part": "B"
           },
           {
-            "prompt": "Tell three linked sentences about leaving work, going shopping and your first purchase. Write three linked sentences. (aller, parler, partir)",
+            "prompt": "Write three linked sentences about leaving work, going shopping and your first purchase. (aller, parler, partir)",
             "answer": "Le lundi, je pars du travail à six heures. Je vais à l’épicerie. D’abord, j’achète du lait.",
             "accept": [],
             "assessment": "teacher",
@@ -706,7 +706,7 @@
             "part": "C"
           },
           {
-            "prompt": "Describe a relative’s routine: home city, destination with a friend, and topic of conversation. Write three linked sentences.",
+            "prompt": "Write three linked sentences describing a relative’s routine: home city, destination with a friend, and topic of conversation.",
             "answer": "Ma sœur habite à Québec. Elle va au parc avec son ami. Elle parle du travail.",
             "accept": [],
             "assessment": "teacher",
@@ -966,7 +966,7 @@
             "exactDueMatch": true,
             "context": "a morning trip to school",
             "fingerprints": {
-              "prompt": "622f88604d876069c0d3",
+              "prompt": "1f0e2c4cf3b7421124dd",
               "model": "2914758aa70979564ae3"
             },
             "status": "planned, not assessed",
@@ -1042,7 +1042,7 @@
             "exactDueMatch": false,
             "context": "a morning trip to school",
             "fingerprints": {
-              "prompt": "c120e414d7de26880114",
+              "prompt": "3967a66f61cb69263abe",
               "model": "3befe316d28885464bef"
             },
             "status": "planned, not assessed",
@@ -1793,7 +1793,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Ask for help with a question politely. (pouvoir, aider)",
+            "prompt": "Write one polite question asking for help with a question. (pouvoir, aider)",
             "answer": "Vous pouvez m’aider, s’il vous plaît ?",
             "accept": [],
             "assessment": "teacher",
@@ -1801,7 +1801,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say what your friend wants for lunch. (vouloir, manger)",
+            "prompt": "Write one sentence explaining what your friend wants for lunch. (vouloir, manger)",
             "answer": "Mon ami veut manger du poisson.",
             "accept": [],
             "assessment": "teacher",
@@ -1809,7 +1809,7 @@
             "part": "B"
           },
           {
-            "prompt": "Give a choice between two places. (pouvoir, aller)",
+            "prompt": "Write one sentence giving a choice between two places. (pouvoir, aller)",
             "answer": "Je peux aller au parc ou à la gare.",
             "accept": [],
             "assessment": "teacher",
@@ -1817,7 +1817,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say what your family can do in the evening. (pouvoir, regarder)",
+            "prompt": "Write one sentence explaining what your family can do in the evening. (pouvoir, regarder)",
             "answer": "Ma famille peut regarder un film.",
             "accept": [],
             "assessment": "teacher",
@@ -1825,7 +1825,7 @@
             "part": "B"
           },
           {
-            "prompt": "Plan an outing: desire, a friend’s availability and your next action. Write three linked sentences. (vouloir, pouvoir, acheter)",
+            "prompt": "Write three linked sentences planning an outing: desire, a friend’s availability and your next action. (vouloir, pouvoir, acheter)",
             "answer": "Je veux acheter un billet samedi. Ma sœur ne peut pas venir le matin. Ensuite, je prends le métro.",
             "accept": [],
             "assessment": "teacher",
@@ -1833,7 +1833,7 @@
             "part": "C"
           },
           {
-            "prompt": "Describe a relative’s free day: availability, destination and what they can do. Write three linked sentences.",
+            "prompt": "Write three linked sentences describing a relative’s free day: availability, destination and what they can do.",
             "answer": "Mon frère est libre dimanche. Il veut aller à la bibliothèque. Il peut étudier avec moi.",
             "accept": [],
             "assessment": "teacher",
@@ -2019,7 +2019,7 @@
             "exactDueMatch": true,
             "context": "an outing with a friend",
             "fingerprints": {
-              "prompt": "51d304db4f79c8759974",
+              "prompt": "f5588e35f270f0bc76f3",
               "model": "94a6fedf6e7a6435d9d3"
             },
             "status": "planned, not assessed",
@@ -2209,7 +2209,7 @@
             "exactDueMatch": false,
             "context": "an outing with a friend",
             "fingerprints": {
-              "prompt": "2161e68abee0390204df",
+              "prompt": "3abb0538667c11538bcc",
               "model": "cb4940db964359100da5"
             },
             "status": "planned, not assessed",
@@ -2922,7 +2922,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Say why you need to leave this evening. (devoir, partir)",
+            "prompt": "Write one sentence explaining why you need to leave this evening. (devoir, partir)",
             "answer": "Je dois aller au travail.",
             "accept": [],
             "assessment": "teacher",
@@ -2930,7 +2930,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe a person waiting for a friend. (attendre, être)",
+            "prompt": "Write one sentence describing a person waiting for a friend. (attendre, être)",
             "answer": "Mon père attend son ami à la gare.",
             "accept": [],
             "assessment": "teacher",
@@ -2938,7 +2938,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say when your colleague has an appointment. (avoir, arriver)",
+            "prompt": "Write one sentence explaining when your colleague has an appointment. (avoir, arriver)",
             "answer": "Ma collègue a un rendez-vous à onze heures.",
             "accept": [],
             "assessment": "teacher",
@@ -2946,7 +2946,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say how your sister gets to school when late. (prendre, aller)",
+            "prompt": "Write one sentence explaining how your sister gets to school when late. (prendre, aller)",
             "answer": "Ma sœur prend le métro.",
             "accept": [],
             "assessment": "teacher",
@@ -2954,7 +2954,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe your responsibilities before a trip: departure time, waiting and next action. Write three linked sentences. (devoir, attendre, arriver)",
+            "prompt": "Write three linked sentences describing your responsibilities before a trip: departure time, waiting and next action. (devoir, attendre, arriver)",
             "answer": "Je dois aller à la gare à sept heures. J’attends le train dans la file d’attente. Puis, je pars.",
             "accept": [],
             "assessment": "teacher",
@@ -2962,7 +2962,7 @@
             "part": "C"
           },
           {
-            "prompt": "Describe a family member’s appointment: time, punctuality and transport. Write three linked sentences.",
+            "prompt": "Write three linked sentences describing a family member’s appointment: time, punctuality and transport.",
             "answer": "Ma mère a un rendez-vous à midi. Elle est ponctuelle. Elle prend le bus pour aller au travail.",
             "accept": [],
             "assessment": "teacher",
@@ -3168,7 +3168,7 @@
             "exactDueMatch": true,
             "context": "an appointment",
             "fingerprints": {
-              "prompt": "650afec210fb936d5849",
+              "prompt": "78eed353deacec0d32bd",
               "model": "23e1a1bc4565d0bbc1bc"
             },
             "status": "planned, not assessed",
@@ -3187,7 +3187,7 @@
             "exactDueMatch": true,
             "context": "an appointment",
             "fingerprints": {
-              "prompt": "98a1c3b2d7e30c97b3ce",
+              "prompt": "657b20bba77c5efa8fc5",
               "model": "b4bfda896ff97c1755e5"
             },
             "status": "planned, not assessed",
@@ -3339,7 +3339,7 @@
             "exactDueMatch": false,
             "context": "an appointment",
             "fingerprints": {
-              "prompt": "0a54d9f2f037ac2edc6c",
+              "prompt": "f051393c45a213ac6027",
               "model": "5f267850587d33fb8be9"
             },
             "status": "planned, not assessed",
@@ -4051,7 +4051,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Describe a skill your brother has in French. (savoir, répondre)",
+            "prompt": "Write one sentence describing a skill your brother has in French. (savoir, répondre)",
             "answer": "Il sait répondre aux questions.",
             "accept": [],
             "assessment": "teacher",
@@ -4059,7 +4059,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say what information you need from a teacher. (demander, connaître)",
+            "prompt": "Write one sentence explaining what information you need from a teacher. (demander, connaître)",
             "answer": "Je demande le numéro de la page.",
             "accept": [],
             "assessment": "teacher",
@@ -4067,7 +4067,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say whether your family knows a place. (connaître, aller)",
+            "prompt": "Write one sentence explaining whether your family knows a place. (connaître, aller)",
             "answer": "Nous connaissons bien le parc.",
             "accept": [],
             "assessment": "teacher",
@@ -4075,7 +4075,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe a neighbor's practical skill. (savoir, utiliser)",
+            "prompt": "Write one sentence describing a neighbor's practical skill. (savoir, utiliser)",
             "answer": "Mon voisin sait utiliser un ordinateur.",
             "accept": [],
             "assessment": "teacher",
@@ -4083,7 +4083,7 @@
             "part": "B"
           },
           {
-            "prompt": "Explain how you help a visitor: a street you know, reading an address and asking for information. Write three linked sentences. (savoir, connaître, demander)",
+            "prompt": "Write three linked sentences explaining how you help a visitor: a street you know, reading an address and asking for information. (savoir, connaître, demander)",
             "answer": "Je connais bien cette rue. Je sais lire le nom de l’école. Je demande un renseignement à un étudiant.",
             "accept": [],
             "assessment": "teacher",
@@ -4091,7 +4091,7 @@
             "part": "C"
           },
           {
-            "prompt": "Describe a relative who knows an area: the place, one example and a skill. Write three linked sentences.",
+            "prompt": "Write three linked sentences describing a relative who knows an area: the place, one example and a skill.",
             "answer": "Mon frère connaît ce quartier. Il connaît des restaurants, par exemple ce restaurant. Il sait demander le prix du repas.",
             "accept": [],
             "assessment": "teacher",
@@ -4294,7 +4294,7 @@
             "exactDueMatch": true,
             "context": "helping a visitor find information",
             "fingerprints": {
-              "prompt": "945352facb66b248cc53",
+              "prompt": "69649d44e71fe3a0c60c",
               "model": "39940af094c5d133b080"
             },
             "status": "planned, not assessed",
@@ -4313,7 +4313,7 @@
             "exactDueMatch": true,
             "context": "helping a visitor find information",
             "fingerprints": {
-              "prompt": "737b4cd269166d1953b9",
+              "prompt": "9ac823db190134ba4f55",
               "model": "24b9bfa63f86f98d2d87"
             },
             "status": "planned, not assessed",
@@ -4332,7 +4332,7 @@
             "exactDueMatch": true,
             "context": "helping a visitor find information",
             "fingerprints": {
-              "prompt": "c1f5c4423adef273e552",
+              "prompt": "e672c89efc1a39486347",
               "model": "5fdb35431167db9aa30a"
             },
             "status": "planned, not assessed",
@@ -4408,7 +4408,7 @@
             "exactDueMatch": false,
             "context": "helping a visitor find information",
             "fingerprints": {
-              "prompt": "b6fc59c32f4209e89028",
+              "prompt": "ba357b91b9f77a8a574a",
               "model": "5e303173a79d6e8a4758"
             },
             "status": "planned, not assessed",
@@ -4427,7 +4427,7 @@
             "exactDueMatch": false,
             "context": "helping a visitor find information",
             "fingerprints": {
-              "prompt": "3881ff0fc15a6841b404",
+              "prompt": "a0da8ff2519845dcfc07",
               "model": "71ae9684901043e15122"
             },
             "status": "planned, not assessed",
@@ -5180,7 +5180,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Describe a drink for breakfast. (boire, manger)",
+            "prompt": "Write one sentence describing a drink for breakfast. (boire, manger)",
             "answer": "Je bois un jus de pomme le matin.",
             "accept": [],
             "assessment": "teacher",
@@ -5188,7 +5188,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say where you can see a neighbor this evening. (voir, pouvoir)",
+            "prompt": "Write one sentence explaining where you can see a neighbor this evening. (voir, pouvoir)",
             "answer": "Je peux voir ma voisine au supermarché.",
             "accept": [],
             "assessment": "teacher",
@@ -5196,7 +5196,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe what a friend chooses to drink. (prendre, choisir)",
+            "prompt": "Write one sentence describing what a friend chooses to drink. (prendre, choisir)",
             "answer": "Il prend une boisson chaude.",
             "accept": [],
             "assessment": "teacher",
@@ -5204,7 +5204,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say why you want a cold drink. (vouloir, boire)",
+            "prompt": "Write one sentence explaining why you want a cold drink. (vouloir, boire)",
             "answer": "Je veux boire une boisson froide.",
             "accept": [],
             "assessment": "teacher",
@@ -5212,7 +5212,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe a meeting at home: whom you see, their drink and your own choice. Write three linked sentences. (voir, boire, prendre)",
+            "prompt": "Write three linked sentences describing a meeting at home: whom you see, their drink and your own choice. (voir, boire, prendre)",
             "answer": "Je vois mon père à la maison. Il a une boisson chaude. Alors, je prends un jus froid.",
             "accept": [],
             "assessment": "teacher",
@@ -5220,7 +5220,7 @@
             "part": "C"
           },
           {
-            "prompt": "Describe a meal with a family member: place, drinks and paying. Write three linked sentences.",
+            "prompt": "Write three linked sentences describing a meal with a family member: place, drinks and paying.",
             "answer": "Nous mangeons au restaurant. Je bois un jus et ma sœur prend une boisson chaude. Nous payons le repas.",
             "accept": [],
             "assessment": "teacher",
@@ -5445,7 +5445,7 @@
             "exactDueMatch": true,
             "context": "drinks with a friend",
             "fingerprints": {
-              "prompt": "b354e447a961f4f2270b",
+              "prompt": "42522461b3e2de1bafe2",
               "model": "406bfb82e2888b3f86d6"
             },
             "status": "planned, not assessed",
@@ -5483,7 +5483,7 @@
             "exactDueMatch": true,
             "context": "drinks with a friend",
             "fingerprints": {
-              "prompt": "867e522f2f663a8e2fd6",
+              "prompt": "94760b81ec1e55474dad",
               "model": "15985de57dc8ca9b8df6"
             },
             "status": "planned, not assessed",
@@ -5559,7 +5559,7 @@
             "exactDueMatch": false,
             "context": "drinks with a friend",
             "fingerprints": {
-              "prompt": "32ecfc045ab4fdf45082",
+              "prompt": "f61e9047893e39a07c6d",
               "model": "f59b164307260164af9d"
             },
             "status": "planned, not assessed",
@@ -5597,7 +5597,7 @@
             "exactDueMatch": false,
             "context": "drinks with a friend",
             "fingerprints": {
-              "prompt": "9cfb32c830ba2b747bb7",
+              "prompt": "029b34c2bb3bdca1f08f",
               "model": "3890afc607c701a9e75f"
             },
             "status": "planned, not assessed",
@@ -6316,7 +6316,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Say when your relative comes to your home. (venir, arriver)",
+            "prompt": "Write one sentence explaining when your relative comes to your home. (venir, arriver)",
             "answer": "Mon frère vient à la maison dimanche.",
             "accept": [],
             "assessment": "teacher",
@@ -6324,7 +6324,7 @@
             "part": "B"
           },
           {
-            "prompt": "Tell someone about a parcel at school. (recevoir, ouvrir)",
+            "prompt": "Write one sentence to someone about a parcel at school. (recevoir, ouvrir)",
             "answer": "Les étudiants reçoivent un colis à l’école.",
             "accept": [],
             "assessment": "teacher",
@@ -6332,7 +6332,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe how you feel about good news. (être, recevoir)",
+            "prompt": "Write one sentence describing how you feel about good news. (être, recevoir)",
             "answer": "Je suis contente de la nouvelle.",
             "accept": [],
             "assessment": "teacher",
@@ -6340,7 +6340,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say what you do when a friend is available. (appeler, parler)",
+            "prompt": "Write one sentence explaining what you do when a friend is available. (appeler, parler)",
             "answer": "J’appelle mon ami.",
             "accept": [],
             "assessment": "teacher",
@@ -6348,7 +6348,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe receiving a letter, reading it and responding. Write three linked sentences. (venir, recevoir, écrire)",
+            "prompt": "Write three linked sentences describing receiving a letter, reading it and responding. (venir, recevoir, écrire)",
             "answer": "Je reçois une lettre de mon ami. Je lis la lettre au bureau. Enfin, je réponds à mon ami.",
             "accept": [],
             "assessment": "teacher",
@@ -6356,7 +6356,7 @@
             "part": "C"
           },
           {
-            "prompt": "Describe a relative arriving from somewhere, receiving something and reacting. Write three linked sentences.",
+            "prompt": "Write three linked sentences describing a relative arriving from somewhere, receiving something and reacting.",
             "answer": "Mon frère vient de l’école. Il reçoit un cadeau de ma mère. Il est très content.",
             "accept": [],
             "assessment": "teacher",
@@ -6599,7 +6599,7 @@
             "exactDueMatch": true,
             "context": "a parcel and a visit",
             "fingerprints": {
-              "prompt": "d592081063a944647b80",
+              "prompt": "8ec718c9914345fc4413",
               "model": "f35929e6b6143b63a48b"
             },
             "status": "planned, not assessed",
@@ -6637,7 +6637,7 @@
             "exactDueMatch": false,
             "context": "a parcel and a visit",
             "fingerprints": {
-              "prompt": "4d6ba30498cf9dba6276",
+              "prompt": "3c8fa085b68dc9eb22b3",
               "model": "874b200ca9061f18ec5b"
             },
             "status": "planned, not assessed",
@@ -6732,7 +6732,7 @@
             "exactDueMatch": false,
             "context": "a parcel and a visit",
             "fingerprints": {
-              "prompt": "b7f3807e8bd6866a640d",
+              "prompt": "cc5bbfd789f1f6906d04",
               "model": "b29e4fe599b24bb67145"
             },
             "status": "planned, not assessed",

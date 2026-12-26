@@ -830,7 +830,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Tell a colleague what you are going to do at noon. (aller, faire)",
+            "prompt": "Write one sentence to a colleague about what you are going to do at noon. (aller, faire)",
             "answer": "Je vais faire une pause à midi.",
             "accept": [],
             "assessment": "teacher",
@@ -838,7 +838,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say what your family is going to buy tomorrow. (aller, acheter)",
+            "prompt": "Write one sentence explaining what your family is going to buy tomorrow. (aller, acheter)",
             "answer": "Nous allons acheter du pain demain.",
             "accept": [],
             "assessment": "teacher",
@@ -846,7 +846,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say where your sister is going to study. (aller, étudier)",
+            "prompt": "Write one sentence explaining where your sister is going to study. (aller, étudier)",
             "answer": "Elle va étudier à la bibliothèque.",
             "accept": [],
             "assessment": "teacher",
@@ -854,7 +854,7 @@
             "part": "B"
           },
           {
-            "prompt": "Explain why you are going to leave early. (aller, partir)",
+            "prompt": "Write one sentence explaining why you are going to leave early. (aller, partir)",
             "answer": "Je vais partir tôt parce que j’ai un rendez-vous.",
             "accept": [],
             "assessment": "teacher",
@@ -862,7 +862,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe tomorrow’s shopping: what you will do, buy and do afterward. Write three linked sentences. (aller, faire, acheter)",
+            "prompt": "Write three linked sentences describing tomorrow’s shopping: what you will do, buy and do afterward. (aller, faire, acheter)",
             "answer": "Demain, je vais faire les courses. Je vais acheter des fruits et du fromage. Ensuite, je vais manger avec ma famille.",
             "accept": [],
             "assessment": "teacher",
@@ -870,7 +870,7 @@
             "part": "C"
           },
           {
-            "prompt": "Compare yesterday, today and tomorrow for a relative using three activities. Write three linked sentences.",
+            "prompt": "Write three linked sentences comparing yesterday, today and tomorrow for a relative using three activities.",
             "answer": "Hier, ma sœur a étudié. Aujourd’hui, elle travaille. Demain, elle va faire du sport.",
             "accept": [],
             "assessment": "teacher",
@@ -1072,7 +1072,7 @@
             "exactDueMatch": true,
             "context": "tomorrow's outing",
             "fingerprints": {
-              "prompt": "6a31e23f0798bb86ed6e",
+              "prompt": "daca1cb19085dfdb814d",
               "model": "9d504f53bf725ec4471b"
             },
             "status": "planned, not assessed",
@@ -1091,7 +1091,7 @@
             "exactDueMatch": true,
             "context": "tomorrow's outing",
             "fingerprints": {
-              "prompt": "5b4e55d4606cd055ce9e",
+              "prompt": "44bf5ef5dfef4ffdb450",
               "model": "8a107982da459b73235f"
             },
             "status": "planned, not assessed",
@@ -1148,7 +1148,7 @@
             "exactDueMatch": false,
             "context": "tomorrow's outing",
             "fingerprints": {
-              "prompt": "ebc0a07273d8f1f71b0d",
+              "prompt": "03c5ec9f705ba9311cea",
               "model": "16cd8b494b15782dfea6"
             },
             "status": "planned, not assessed",
@@ -2044,7 +2044,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Invite a friend to eat with you on Sunday. (vouloir, manger)",
+            "prompt": "Write one sentence inviting a friend to eat with you on Sunday. (vouloir, manger)",
             "answer": "Tu veux manger avec moi dimanche ?",
             "accept": [],
             "assessment": "teacher",
@@ -2052,7 +2052,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say why you cannot come to a friend's house. (pouvoir, venir)",
+            "prompt": "Write one sentence explaining why you cannot come to a friend's house. (pouvoir, venir)",
             "answer": "Je ne peux pas venir parce que je travaille.",
             "accept": [],
             "assessment": "teacher",
@@ -2060,7 +2060,7 @@
             "part": "B"
           },
           {
-            "prompt": "Give a time for a reservation. (faire, aller)",
+            "prompt": "Write one sentence giving a time for a reservation. (faire, aller)",
             "answer": "Nous allons faire une réservation pour huit heures.",
             "accept": [],
             "assessment": "teacher",
@@ -2068,7 +2068,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say what your brother wants to do on his day off. (vouloir, aller)",
+            "prompt": "Write one sentence explaining what your brother wants to do on his day off. (vouloir, aller)",
             "answer": "Il veut aller au cinéma.",
             "accept": [],
             "assessment": "teacher",
@@ -2076,7 +2076,7 @@
             "part": "B"
           },
           {
-            "prompt": "Plan an evening with a friend: desire, availability and a reservation. Write three linked sentences. (vouloir, pouvoir, faire)",
+            "prompt": "Write three linked sentences planning an evening with a friend: desire, availability and a reservation. (vouloir, pouvoir, faire)",
             "answer": "Je veux manger au restaurant samedi. Mon ami peut venir à sept heures. Alors, nous allons faire une réservation.",
             "accept": [],
             "assessment": "teacher",
@@ -2084,7 +2084,7 @@
             "part": "C"
           },
           {
-            "prompt": "Plan a weekend outing: a past call, someone’s wish and a future destination. Write three linked sentences.",
+            "prompt": "Write three linked sentences planning a weekend outing: a past call, someone’s wish and a future destination.",
             "answer": "Hier, j’ai appelé mon frère. Il veut sortir dimanche. Nous allons aller au parc.",
             "accept": [],
             "assessment": "teacher",
@@ -2343,7 +2343,7 @@
             "exactDueMatch": true,
             "context": "making weekend plans",
             "fingerprints": {
-              "prompt": "30471e9bf95b71360da2",
+              "prompt": "e989ec4ba695401de189",
               "model": "88f4455553dd9ca7096e"
             },
             "status": "planned, not assessed",
@@ -2438,7 +2438,7 @@
             "exactDueMatch": false,
             "context": "making weekend plans",
             "fingerprints": {
-              "prompt": "aa74da6d28868ae02abb",
+              "prompt": "f3d44681aa0cedc0dde9",
               "model": "c7fae942c1ffefaf5d54"
             },
             "status": "planned, not assessed",
@@ -2457,7 +2457,7 @@
             "exactDueMatch": true,
             "context": "making weekend plans",
             "fingerprints": {
-              "prompt": "0d055408a11345be2377",
+              "prompt": "75a82ed408ae3bc17273",
               "model": "0cd216d56c2fb28ec62f"
             },
             "status": "planned, not assessed",
@@ -3256,7 +3256,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Say how long your sister has studied French. (étudier, apprendre)",
+            "prompt": "Write one sentence explaining how long your sister has studied French. (étudier, apprendre)",
             "answer": "Elle étudie le français depuis six mois.",
             "accept": [],
             "assessment": "teacher",
@@ -3264,7 +3264,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe the cost of your housing. (être, payer)",
+            "prompt": "Write one sentence describing the cost of your housing. (être, payer)",
             "answer": "Mon logement est cher.",
             "accept": [],
             "assessment": "teacher",
@@ -3272,7 +3272,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say how long your parents have worked here. (travailler, habiter)",
+            "prompt": "Write one sentence explaining how long your parents have worked here. (travailler, habiter)",
             "answer": "Ils travaillent ici depuis trois ans.",
             "accept": [],
             "assessment": "teacher",
@@ -3280,7 +3280,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe a place you often visit in your neighborhood. (aller, aimer)",
+            "prompt": "Write one sentence describing a place you often visit in your neighborhood. (aller, aimer)",
             "answer": "Je vais souvent à la bibliothèque.",
             "accept": [],
             "assessment": "teacher",
@@ -3288,7 +3288,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe your housing: how long you have lived there, its qualities and work location. Write three linked sentences. (habiter, travailler, payer)",
+            "prompt": "Write three linked sentences describing your housing: how long you have lived there, its qualities and work location. (habiter, travailler, payer)",
             "answer": "J’habite à Montréal depuis quatre ans. Mon appartement est petit, mais il est calme. Je travaille près de la maison.",
             "accept": [],
             "assessment": "teacher",
@@ -3296,7 +3296,7 @@
             "part": "C"
           },
           {
-            "prompt": "Describe a relative’s ongoing job, yesterday’s transport and tomorrow’s destination. Write three linked sentences.",
+            "prompt": "Write three linked sentences describing a relative’s ongoing job, yesterday’s transport and tomorrow’s destination.",
             "answer": "Ma sœur travaille ici depuis janvier. Elle a pris le bus hier. Demain, elle va aller à la gare.",
             "accept": [],
             "assessment": "teacher",
@@ -3460,7 +3460,7 @@
             "exactDueMatch": true,
             "context": "housing and work",
             "fingerprints": {
-              "prompt": "deba3a37adaee02e5d80",
+              "prompt": "a8cb1626b624ead30f6a",
               "model": "4eeddc7b77f5dc3b04c8"
             },
             "status": "planned, not assessed",
@@ -3631,7 +3631,7 @@
             "exactDueMatch": false,
             "context": "housing and work",
             "fingerprints": {
-              "prompt": "edbdda7822c5155dc172",
+              "prompt": "3592d89ccb062381a075",
               "model": "72d4541cafb674d6877e"
             },
             "status": "planned, not assessed",
@@ -4474,7 +4474,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Say how long you watched a film yesterday. (regarder, écouter)",
+            "prompt": "Write one sentence explaining how long you watched a film yesterday. (regarder, écouter)",
             "answer": "J’ai regardé un film pendant une heure.",
             "accept": [],
             "assessment": "teacher",
@@ -4482,7 +4482,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say how long your friend is leaving for. (partir, aller)",
+            "prompt": "Write one sentence explaining how long your friend is leaving for. (partir, aller)",
             "answer": "Mon ami part pour quatre jours.",
             "accept": [],
             "assessment": "teacher",
@@ -4490,7 +4490,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe what you learn in a training course. (apprendre, étudier)",
+            "prompt": "Write one sentence describing what you learn in a training course. (apprendre, étudier)",
             "answer": "J’apprends des mots en français.",
             "accept": [],
             "assessment": "teacher",
@@ -4498,7 +4498,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say why you like your course. (aimer, être)",
+            "prompt": "Write one sentence explaining why you like your course. (aimer, être)",
             "answer": "J’aime la formation parce qu’elle est intéressante.",
             "accept": [],
             "assessment": "teacher",
@@ -4506,7 +4506,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe your French studies: since when, yesterday’s duration and current learning. Write three linked sentences. (étudier, apprendre, travailler)",
+            "prompt": "Write three linked sentences describing your French studies: since when, yesterday’s duration and current learning. (étudier, apprendre, travailler)",
             "answer": "J’étudie le français depuis janvier. Hier, j’ai étudié pendant trois heures. J’apprends aussi des mots à la maison.",
             "accept": [],
             "assessment": "teacher",
@@ -4514,7 +4514,7 @@
             "part": "C"
           },
           {
-            "prompt": "Plan a short trip: intended duration, transport and meal. Write three linked sentences.",
+            "prompt": "Write three linked sentences planning a short trip: intended duration, transport and meal.",
             "answer": "Nous partons pour quatre jours. Nous allons prendre le train. Nous allons manger au restaurant.",
             "accept": [],
             "assessment": "teacher",
@@ -4792,7 +4792,7 @@
             "exactDueMatch": true,
             "context": "a French course",
             "fingerprints": {
-              "prompt": "13ceaa5c1879c214be32",
+              "prompt": "7e4980d9519eb5b5dcb0",
               "model": "613c8477981263e2a263"
             },
             "status": "planned, not assessed",
@@ -4849,7 +4849,7 @@
             "exactDueMatch": false,
             "context": "a French course",
             "fingerprints": {
-              "prompt": "840a0cb1cf71da67057b",
+              "prompt": "f7d96180314f15265110",
               "model": "c05d1efb5fbcd1ab56b4"
             },
             "status": "planned, not assessed",
@@ -5682,7 +5682,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Say how long you need to read a page. (pouvoir, lire)",
+            "prompt": "Write one sentence explaining how long you need to read a page. (pouvoir, lire)",
             "answer": "Je peux lire la page en cinq minutes.",
             "accept": [],
             "assessment": "teacher",
@@ -5690,7 +5690,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say when your friend is going to arrive from now. (arriver, aller)",
+            "prompt": "Write one sentence explaining when your friend is going to arrive from now. (arriver, aller)",
             "answer": "Il va arriver dans une heure.",
             "accept": [],
             "assessment": "teacher",
@@ -5698,7 +5698,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say what your sister must do before work. (devoir, acheter)",
+            "prompt": "Write one sentence explaining what your sister must do before work. (devoir, acheter)",
             "answer": "Elle doit acheter du pain.",
             "accept": [],
             "assessment": "teacher",
@@ -5706,7 +5706,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say what you are going to do because you are late. (être, prendre)",
+            "prompt": "Write one sentence explaining what you are going to do because you are late. (être, prendre)",
             "answer": "Je suis en retard, donc je vais prendre le métro.",
             "accept": [],
             "assessment": "teacher",
@@ -5714,7 +5714,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe a deadline: time needed, time until departure and your objective. Write three linked sentences. (devoir, finir, partir)",
+            "prompt": "Write three linked sentences describing a deadline: time needed, time until departure and your objective. (devoir, finir, partir)",
             "answer": "Je dois finir mon travail en une heure. Je vais partir dans deux heures. Je veux arriver à temps.",
             "accept": [],
             "assessment": "teacher",
@@ -5722,7 +5722,7 @@
             "part": "C"
           },
           {
-            "prompt": "A friend is delayed: describe the situation, time until arrival and your decision. Write three linked sentences.",
+            "prompt": "Write three linked sentences about a friend who is delayed: describe the situation, time until arrival and your decision.",
             "answer": "Mon ami est en retard. Il va arriver dans quinze minutes. Donc, je vais attendre à la gare.",
             "accept": [],
             "assessment": "teacher",
@@ -5943,7 +5943,7 @@
             "exactDueMatch": true,
             "context": "finishing before an appointment",
             "fingerprints": {
-              "prompt": "a1a5780b404475368a35",
+              "prompt": "f072da0eb13e3b75d03c",
               "model": "47e397b672731f46482b"
             },
             "status": "planned, not assessed",
@@ -5962,7 +5962,7 @@
             "exactDueMatch": true,
             "context": "finishing before an appointment",
             "fingerprints": {
-              "prompt": "5729975d772cd3c7e7e3",
+              "prompt": "81c61f0960fa44ad4910",
               "model": "8cc0e681f0bca13fd4d7"
             },
             "status": "planned, not assessed",
@@ -5981,7 +5981,7 @@
             "exactDueMatch": true,
             "context": "finishing before an appointment",
             "fingerprints": {
-              "prompt": "76a76ba86a0d53b706ea",
+              "prompt": "e8399eabd963d2223209",
               "model": "8fb2d925b1b8d872bb2e"
             },
             "status": "planned, not assessed",
@@ -6038,7 +6038,7 @@
             "exactDueMatch": false,
             "context": "finishing before an appointment",
             "fingerprints": {
-              "prompt": "393ca8eda5838c24fdd0",
+              "prompt": "89d216c05e35106c6e74",
               "model": "0574a245c058bd71eb02"
             },
             "status": "planned, not assessed",
@@ -6057,7 +6057,7 @@
             "exactDueMatch": false,
             "context": "finishing before an appointment",
             "fingerprints": {
-              "prompt": "01f48b390694bc49cfe0",
+              "prompt": "b8e19d7751bdd1050415",
               "model": "4c029304a655d6398431"
             },
             "status": "planned, not assessed",
@@ -6968,7 +6968,7 @@
         ],
         "sentences": [
           {
-            "prompt": "Say how long your friend has worked here, using the construction taught today. (travailler, être)",
+            "prompt": "Write one sentence explaining how long your friend has worked here, using the construction taught today. (travailler, être)",
             "answer": "Ça fait trois ans que mon ami travaille ici.",
             "accept": [],
             "assessment": "teacher",
@@ -6976,7 +6976,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say when your family received a parcel. (recevoir, ouvrir)",
+            "prompt": "Write one sentence explaining when your family received a parcel. (recevoir, ouvrir)",
             "answer": "Nous avons reçu un colis il y a une semaine.",
             "accept": [],
             "assessment": "teacher",
@@ -6984,7 +6984,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe a message your brother is going to write. (écrire, répondre)",
+            "prompt": "Write one sentence describing a message your brother is going to write. (écrire, répondre)",
             "answer": "Il va écrire un message à son professeur.",
             "accept": [],
             "assessment": "teacher",
@@ -6992,7 +6992,7 @@
             "part": "B"
           },
           {
-            "prompt": "Say why a confirmation is important. (être, avoir)",
+            "prompt": "Write one sentence explaining why a confirmation is important. (être, avoir)",
             "answer": "La confirmation est importante parce que j’ai un rendez-vous.",
             "accept": [],
             "assessment": "teacher",
@@ -7000,7 +7000,7 @@
             "part": "B"
           },
           {
-            "prompt": "Describe a past email: when you received it, why it matters and when you will reply. Write three linked sentences. (recevoir, écrire, aller)",
+            "prompt": "Write three linked sentences describing a past email: when you received it, why it matters and when you will reply. (recevoir, écrire, aller)",
             "answer": "J’ai reçu un courriel il y a une semaine. Il est important. Je vais répondre demain matin.",
             "accept": [],
             "assessment": "teacher",
@@ -7008,7 +7008,7 @@
             "part": "C"
           },
           {
-            "prompt": "Describe a relative’s continuing home and job situations, and a future message. Write three linked sentences.",
+            "prompt": "Write three linked sentences describing a relative’s continuing home and job situations, and a future message.",
             "answer": "Ça fait cinq ans que ma sœur habite ici. Elle travaille au restaurant depuis deux ans. Elle va écrire un message à sa collègue.",
             "accept": [],
             "assessment": "teacher",
@@ -7229,7 +7229,7 @@
             "exactDueMatch": true,
             "context": "messages and appointments",
             "fingerprints": {
-              "prompt": "378aee98e9efd53f0be7",
+              "prompt": "f0d56b6526504f41d204",
               "model": "fe10f230b67cb781defe"
             },
             "status": "planned, not assessed",
@@ -7267,7 +7267,7 @@
             "exactDueMatch": true,
             "context": "messages and appointments",
             "fingerprints": {
-              "prompt": "bd948a97cc7311388ff9",
+              "prompt": "43863b1fc801b510ca00",
               "model": "9f46a761520d3c808795"
             },
             "status": "planned, not assessed",
@@ -7324,7 +7324,7 @@
             "exactDueMatch": false,
             "context": "messages and appointments",
             "fingerprints": {
-              "prompt": "334473b5ad6c8bbfe360",
+              "prompt": "b63c97e982776fbb346c",
               "model": "b240b1c5553f0a3bd851"
             },
             "status": "planned, not assessed",
@@ -7381,7 +7381,7 @@
             "exactDueMatch": false,
             "context": "messages and appointments",
             "fingerprints": {
-              "prompt": "e3ad1fa21914ab1862c9",
+              "prompt": "b1ccd780cec6d472f047",
               "model": "b15c9a1ce3938fb871fb"
             },
             "status": "planned, not assessed",

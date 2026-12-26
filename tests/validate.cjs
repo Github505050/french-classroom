@@ -324,3 +324,12 @@ test('methodology overlay retains legacy data and notebook-first stage and score
    }
  }
 });
+
+test('notebook sentence-building prompts explicitly instruct writing, not speaking',()=>{
+  for(const n of [5,6,7])for(const d of JSON.parse(read('weeks/week'+n+'.json')).days.filter(d=>d.exerciseV2)){
+    for(const q of d.exerciseV2.sentences){
+      assert.match(q.prompt,q.part==='C'?/^Write three linked sentences\b/:/\bWrite one (?:sentence|polite question)\b/, 'Day '+d.day+' '+q.part);
+      assert.doesNotMatch(q.prompt,/\b(?:say|tell|speak|aloud)\b/i);
+    }
+  }
+});
