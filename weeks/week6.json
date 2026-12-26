@@ -1033,9 +1033,9 @@
           "(travailler, être, étudier, manger, avoir, regarder)"
         ],
         "paragraph": {
-          "english": "Nina usually works at a restaurant. Yesterday, she worked at home. In the morning, she studied French and listened to a song. At noon, she studied at the library. Then she ate with her friend. In the evening, she did not watch television. Today, she has an appointment and she is happy. She takes the bus to work in the morning. At noon, she drinks juice and takes a break at the restaurant.",
-          "french": "Nina travaille d’habitude dans un restaurant. Hier, elle a travaillé à la maison. Le matin, elle a étudié le français et elle a écouté une chanson. À midi, elle a étudié à la bibliothèque. Ensuite, elle a mangé avec son amie. Le soir, elle n’a pas regardé la télévision. Aujourd’hui, elle a un rendez-vous et elle est contente. Elle prend le bus pour aller au travail le matin. À midi, elle boit du jus et fait une pause au restaurant.",
-          "wordCount": 73
+          "english": "Nina usually works at a restaurant. Yesterday, she worked at home. In the morning, she studied French and listened to a song. At noon, she studied at the library. Then she ate with her friend. In the evening, she did not watch television. Today, she has an appointment and she is happy. She takes the bus to work in the morning. At noon, she drinks a juice and takes a break at the restaurant.",
+          "french": "Nina travaille d’habitude dans un restaurant. Hier, elle a travaillé à la maison. Le matin, elle a étudié le français et elle a écouté une chanson. À midi, elle a étudié à la bibliothèque. Ensuite, elle a mangé avec son amie. Le soir, elle n’a pas regardé la télévision. Aujourd’hui, elle a un rendez-vous et elle est contente. Elle prend le bus pour aller au travail le matin. À midi, elle boit un jus et fait une pause au restaurant.",
+          "wordCount": 74
         },
         "writing": {
           "prompt": "Write a message to a friend about yesterday: where you studied, what you ate, and what you did in the evening.",
@@ -1043,182 +1043,232 @@
         },
         "recallPlan": [
           {
-            "id": "d36-D1",
-            "target": "yes/no question",
-            "firstIntroducedDay": 22,
-            "context": "yesterday's activities",
-            "skill": "yes/no",
-            "fingerprints": {
-              "prompt": "9b736198a35b9f951673",
-              "model": "e7f2af22ae03a7d85638"
-            },
-            "daysSinceIntroduction": 14,
-            "nearestReviewInterval": 14,
+            "id": "d36-B6",
+            "target": "d’abord",
+            "firstIntroducedDay": 29,
+            "previousScheduledOrPlannedDay": 29,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
             "exactDueMatch": true,
-            "status": "planned, not assessed"
+            "context": "yesterday's activities",
+            "fingerprints": {
+              "prompt": "07b0e5c53ba49d1f1d99",
+              "model": "48eac01de39779738057"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 7,
+            "approximateSchedule": true
           },
           {
             "id": "d36-D2",
             "target": "où",
             "firstIntroducedDay": 22,
+            "previousScheduledOrPlannedDay": 29,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
             "context": "yesterday's activities",
-            "skill": "where",
             "fingerprints": {
               "prompt": "06bc24b8521f2fa09827",
               "model": "84bf156c5fc5b06503fa"
             },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "recent",
             "daysSinceIntroduction": 14,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": true,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d36-D3",
-            "target": "qu’est-ce que",
-            "firstIntroducedDay": 22,
-            "context": "yesterday's activities",
-            "skill": "what",
-            "fingerprints": {
-              "prompt": "56f962edc8fe1d2f8b38",
-              "model": "784003a13126379cbe76"
-            },
-            "daysSinceIntroduction": 14,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": true,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d36-D4",
-            "target": "quand",
-            "firstIntroducedDay": 22,
-            "context": "yesterday's activities",
-            "skill": "when",
-            "fingerprints": {
-              "prompt": "4bc1dc6b9a268b31dee7",
-              "model": "18bc51a86748f0cf6081"
-            },
-            "daysSinceIntroduction": 14,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": true,
-            "status": "planned, not assessed"
+            "approximateSchedule": true
           },
           {
             "id": "d36-D5",
-            "target": "qui, subject",
-            "firstIntroducedDay": 22,
+            "target": "parler",
+            "firstIntroducedDay": 1,
+            "previousScheduledOrPlannedDay": 29,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
             "context": "yesterday's activities",
-            "skill": "who subject",
             "fingerprints": {
               "prompt": "b548b060b19c37dbde50",
               "model": "ee6f92ab7690183595b0"
             },
-            "daysSinceIntroduction": 14,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": true,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d36-D6",
-            "target": "ne…pas",
-            "firstIntroducedDay": 13,
-            "context": "yesterday's activities",
-            "skill": "pas",
-            "fingerprints": {
-              "prompt": "17cf5a97ff9131797124",
-              "model": "6caaa577816b0dbbfff3"
-            },
-            "daysSinceIntroduction": 23,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d36-D7",
-            "target": "ne…jamais",
-            "firstIntroducedDay": 13,
-            "context": "yesterday's activities",
-            "skill": "jamais",
-            "fingerprints": {
-              "prompt": "9f31c9d6a77d161e61e8",
-              "model": "adcf896b74689306a78a"
-            },
-            "daysSinceIntroduction": 23,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d36-D8",
-            "target": "ne…pas",
-            "firstIntroducedDay": 13,
-            "context": "yesterday's activities",
-            "skill": "pas",
-            "fingerprints": {
-              "prompt": "426c916188328318c9dd",
-              "model": "4d75a13d7f1d97124395"
-            },
-            "daysSinceIntroduction": 23,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d36-D9",
-            "target": "ne…pas",
-            "firstIntroducedDay": 13,
-            "context": "yesterday's activities",
-            "skill": "pas",
-            "fingerprints": {
-              "prompt": "2f00a85588d22b397d87",
-              "model": "1c01895390d577925449"
-            },
-            "daysSinceIntroduction": 23,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d36-D10",
-            "target": "ne…jamais",
-            "firstIntroducedDay": 13,
-            "context": "yesterday's activities",
-            "skill": "jamais",
-            "fingerprints": {
-              "prompt": "ec17cbe65b076b251f92",
-              "model": "6a85d8bda74dae14df54"
-            },
-            "daysSinceIntroduction": 23,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d36-B1",
-            "target": "la maison",
-            "firstIntroducedDay": 1,
-            "context": "yesterday's activities",
-            "fingerprints": {
-              "prompt": "334b411f7861ea3a0956",
-              "model": "5175ee916fbf3d1837d7"
-            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "recent",
             "daysSinceIntroduction": 35,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "approximateSchedule": true
           },
           {
             "id": "d36-B2",
             "target": "le matin",
             "firstIntroducedDay": 12,
+            "previousScheduledOrPlannedDay": 33,
+            "daysSincePreviousScheduledOrPlanned": 3,
+            "nearestReviewInterval": 3,
+            "exactDueMatch": true,
             "context": "yesterday's activities",
             "fingerprints": {
               "prompt": "b683083befa705b1a377",
               "model": "cde586598449d2532962"
             },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
             "daysSinceIntroduction": 24,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d36-C6",
+            "target": "libre",
+            "firstIntroducedDay": 30,
+            "previousScheduledOrPlannedDay": 30,
+            "daysSincePreviousScheduledOrPlanned": 6,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "context": "yesterday's activities",
+            "fingerprints": {
+              "prompt": "53d1654bafcd8684f8c7",
+              "model": "f8eed28a99a629de3a53"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "recent",
+            "daysSinceIntroduction": 6,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d36-C2",
+            "target": "le riz",
+            "firstIntroducedDay": 4,
+            "previousScheduledOrPlannedDay": 4,
+            "daysSincePreviousScheduledOrPlanned": 32,
             "nearestReviewInterval": 30,
             "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "context": "yesterday's activities",
+            "fingerprints": {
+              "prompt": "e18ebcd5763625e7cde0",
+              "model": "ef8f343348b069cf93ac"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "older",
+            "daysSinceIntroduction": 32,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d36-C3",
+            "target": "faire",
+            "firstIntroducedDay": 27,
+            "previousScheduledOrPlannedDay": 27,
+            "daysSincePreviousScheduledOrPlanned": 9,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "context": "yesterday's activities",
+            "fingerprints": {
+              "prompt": "7bb2c0d004943d9a0a3c",
+              "model": "dab06289920673544a1a"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "older",
+            "daysSinceIntroduction": 9,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d36-C4",
+            "target": "la question",
+            "firstIntroducedDay": 10,
+            "previousScheduledOrPlannedDay": 10,
+            "daysSincePreviousScheduledOrPlanned": 26,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "context": "yesterday's activities",
+            "fingerprints": {
+              "prompt": "492ba56e4b75d7d97ae7",
+              "model": "8f24d9f3961129ba0040"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "older",
+            "daysSinceIntroduction": 26,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d36-D1",
+            "target": "travailler",
+            "firstIntroducedDay": 1,
+            "previousScheduledOrPlannedDay": 1,
+            "daysSincePreviousScheduledOrPlanned": 35,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "context": "yesterday's activities",
+            "fingerprints": {
+              "prompt": "9b736198a35b9f951673",
+              "model": "e7f2af22ae03a7d85638"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
+            "daysSinceIntroduction": 35,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d36-D10",
+            "target": "manger",
+            "firstIntroducedDay": 11,
+            "previousScheduledOrPlannedDay": 11,
+            "daysSincePreviousScheduledOrPlanned": 25,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "context": "yesterday's activities",
+            "fingerprints": {
+              "prompt": "ec17cbe65b076b251f92",
+              "model": "6a85d8bda74dae14df54"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
+            "daysSinceIntroduction": 25,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d36-D9",
+            "target": "la visite",
+            "firstIntroducedDay": 34,
+            "previousScheduledOrPlannedDay": 34,
+            "daysSincePreviousScheduledOrPlanned": 2,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": false,
+            "context": "yesterday's activities",
+            "fingerprints": {
+              "prompt": "2f00a85588d22b397d87",
+              "model": "1c01895390d577925449"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "less-practised",
+            "daysSinceIntroduction": 2,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d36-B4",
+            "target": "le rendez-vous",
+            "firstIntroducedDay": 31,
+            "previousScheduledOrPlannedDay": 31,
+            "daysSincePreviousScheduledOrPlanned": 5,
+            "nearestReviewInterval": 3,
+            "exactDueMatch": false,
+            "context": "yesterday's activities",
+            "fingerprints": {
+              "prompt": "3cb37ee721bf79bf5289",
+              "model": "9a2c5b309f015f1b9f72"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "less-practised",
+            "daysSinceIntroduction": 5,
+            "approximateSchedule": true
           }
         ],
         "previousScore": {
@@ -2168,182 +2218,232 @@
         },
         "recallPlan": [
           {
-            "id": "d37-D1",
-            "target": "où",
-            "firstIntroducedDay": 22,
-            "context": "a busy day",
-            "skill": "where",
-            "fingerprints": {
-              "prompt": "358f57859bb1bca0c0e3",
-              "model": "8af63b966c4956ed20f5"
-            },
-            "daysSinceIntroduction": 15,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d37-D2",
-            "target": "quand",
-            "firstIntroducedDay": 22,
-            "context": "a busy day",
-            "skill": "when",
-            "fingerprints": {
-              "prompt": "e9707b72f0068ded9a00",
-              "model": "571137f99e4feae27651"
-            },
-            "daysSinceIntroduction": 15,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d37-D3",
-            "target": "à quelle heure",
-            "firstIntroducedDay": 22,
-            "context": "a busy day",
-            "skill": "time",
-            "fingerprints": {
-              "prompt": "f3a2c4953a98461ac3da",
-              "model": "18b23327a8a65490cb9f"
-            },
-            "daysSinceIntroduction": 15,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d37-D4",
-            "target": "yes/no question",
-            "firstIntroducedDay": 22,
-            "context": "a busy day",
-            "skill": "yes/no",
-            "fingerprints": {
-              "prompt": "ca6b5df1b95d56b10216",
-              "model": "bf992d7efd16db0b0aab"
-            },
-            "daysSinceIntroduction": 15,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d37-D5",
-            "target": "pourquoi",
-            "firstIntroducedDay": 22,
-            "context": "a busy day",
-            "skill": "why",
-            "fingerprints": {
-              "prompt": "269241f1d75cf9802942",
-              "model": "8f68884912dc384b0dfb"
-            },
-            "daysSinceIntroduction": 15,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d37-D6",
-            "target": "ne…pas",
-            "firstIntroducedDay": 13,
-            "context": "a busy day",
-            "skill": "pas",
-            "fingerprints": {
-              "prompt": "78e93a20460e3da84e9e",
-              "model": "749b179019216b7f88e2"
-            },
-            "daysSinceIntroduction": 24,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d37-D7",
-            "target": "ne…jamais",
-            "firstIntroducedDay": 13,
-            "context": "a busy day",
-            "skill": "jamais",
-            "fingerprints": {
-              "prompt": "6bb2e920c202c4b8fa09",
-              "model": "dc73859c451922924e3d"
-            },
-            "daysSinceIntroduction": 24,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d37-D8",
-            "target": "ne…pas",
-            "firstIntroducedDay": 13,
-            "context": "a busy day",
-            "skill": "pas",
-            "fingerprints": {
-              "prompt": "606df39b82291b274d6f",
-              "model": "a7a5d1b25896e73ee90f"
-            },
-            "daysSinceIntroduction": 24,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d37-D9",
-            "target": "ne…pas",
-            "firstIntroducedDay": 13,
-            "context": "a busy day",
-            "skill": "pas",
-            "fingerprints": {
-              "prompt": "4983ce182b1e7c7badb5",
-              "model": "ac62c047099e4787cc0f"
-            },
-            "daysSinceIntroduction": 24,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d37-D10",
-            "target": "ne…jamais",
-            "firstIntroducedDay": 13,
-            "context": "a busy day",
-            "skill": "jamais",
-            "fingerprints": {
-              "prompt": "6b00cce0037dd5e6dc2f",
-              "model": "b530b72a12bd53db2a99"
-            },
-            "daysSinceIntroduction": 24,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
             "id": "d37-B1",
-            "target": "full sentence: subject + conjugated verb, article and agreement",
-            "firstIntroducedDay": 1,
+            "target": "avoir",
+            "firstIntroducedDay": 36,
+            "previousScheduledOrPlannedDay": 36,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
             "context": "a busy day",
             "fingerprints": {
               "prompt": "e340c8610b18e1786a1f",
               "model": "10037c9842e02416c447"
             },
-            "daysSinceIntroduction": 36,
-            "nearestReviewInterval": 30,
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 1,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d37-B3",
+            "target": "ensuite",
+            "firstIntroducedDay": 30,
+            "previousScheduledOrPlannedDay": 30,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "context": "a busy day",
+            "fingerprints": {
+              "prompt": "da65d1119348beebd602",
+              "model": "76536f9f490a0b3a8d51"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 7,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d37-B4",
+            "target": "être",
+            "firstIntroducedDay": 36,
+            "previousScheduledOrPlannedDay": 36,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
+            "context": "a busy day",
+            "fingerprints": {
+              "prompt": "989b783d81617f04908a",
+              "model": "5c4a00132482519ee0a9"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 1,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d37-B5",
+            "target": "le rendez-vous",
+            "firstIntroducedDay": 31,
+            "previousScheduledOrPlannedDay": 36,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
+            "context": "a busy day",
+            "fingerprints": {
+              "prompt": "0aeb063a46d5046ceb20",
+              "model": "57ebc9cc408c9cce1220"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 6,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d37-C1",
+            "target": "l’heure (f.)",
+            "firstIntroducedDay": 31,
+            "previousScheduledOrPlannedDay": 34,
+            "daysSincePreviousScheduledOrPlanned": 3,
+            "nearestReviewInterval": 3,
+            "exactDueMatch": true,
+            "context": "a busy day",
+            "fingerprints": {
+              "prompt": "bed3722b3715d9312c82",
+              "model": "74a11894839416c5e0c0"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "recent",
+            "daysSinceIntroduction": 6,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d37-D4",
+            "target": "yes/no question",
+            "firstIntroducedDay": 22,
+            "previousScheduledOrPlannedDay": 30,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "context": "a busy day",
+            "fingerprints": {
+              "prompt": "ca6b5df1b95d56b10216",
+              "model": "bf992d7efd16db0b0aab"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
+            "daysSinceIntroduction": 15,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d37-D2",
+            "target": "quand",
+            "firstIntroducedDay": 22,
+            "previousScheduledOrPlannedDay": 30,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "context": "a busy day",
+            "fingerprints": {
+              "prompt": "e9707b72f0068ded9a00",
+              "model": "571137f99e4feae27651"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
+            "daysSinceIntroduction": 15,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d37-D5",
+            "target": "pourquoi",
+            "firstIntroducedDay": 22,
+            "previousScheduledOrPlannedDay": 22,
+            "daysSincePreviousScheduledOrPlanned": 15,
+            "nearestReviewInterval": 14,
             "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "context": "a busy day",
+            "fingerprints": {
+              "prompt": "269241f1d75cf9802942",
+              "model": "8f68884912dc384b0dfb"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
+            "daysSinceIntroduction": 15,
+            "approximateSchedule": true
           },
           {
             "id": "d37-B2",
             "target": "le professeur",
             "firstIntroducedDay": 10,
+            "previousScheduledOrPlannedDay": 10,
+            "daysSincePreviousScheduledOrPlanned": 27,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
             "context": "a busy day",
             "fingerprints": {
               "prompt": "e07caaebec8d7f5960fb",
               "model": "854161dced43ab1a0b4a"
             },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "older",
             "daysSinceIntroduction": 27,
-            "nearestReviewInterval": 30,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d37-C4",
+            "target": "la pause",
+            "firstIntroducedDay": 27,
+            "previousScheduledOrPlannedDay": 27,
+            "daysSincePreviousScheduledOrPlanned": 10,
+            "nearestReviewInterval": 7,
             "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "context": "a busy day",
+            "fingerprints": {
+              "prompt": "0a35d91b21780b5463b1",
+              "model": "0aafc570ffeabe740ae0"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "older",
+            "daysSinceIntroduction": 10,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d37-C2",
+            "target": "l’école",
+            "firstIntroducedDay": 10,
+            "previousScheduledOrPlannedDay": 34,
+            "daysSincePreviousScheduledOrPlanned": 3,
+            "nearestReviewInterval": 3,
+            "exactDueMatch": true,
+            "context": "a busy day",
+            "fingerprints": {
+              "prompt": "7def9430a3710eb35352",
+              "model": "185efbc2d628aac9f26e"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "less-practised",
+            "daysSinceIntroduction": 27,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d37-C3",
+            "target": "travailler",
+            "firstIntroducedDay": 1,
+            "previousScheduledOrPlannedDay": 36,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
+            "context": "a busy day",
+            "fingerprints": {
+              "prompt": "5c6d3b178a222a9b6976",
+              "model": "8f786bd52a48175f9503"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "less-practised",
+            "daysSinceIntroduction": 36,
+            "approximateSchedule": true
           }
         ],
         "previousScore": {
@@ -3289,182 +3389,232 @@
         },
         "recallPlan": [
           {
-            "id": "d38-D1",
-            "target": "qui, subject",
-            "firstIntroducedDay": 22,
-            "context": "a visit to a clinic",
-            "skill": "who subject",
-            "fingerprints": {
-              "prompt": "be604846744d2b3c2a59",
-              "model": "63a042ed7adf6a8be153"
-            },
-            "daysSinceIntroduction": 16,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d38-D2",
-            "target": "qui, object",
-            "firstIntroducedDay": 22,
-            "context": "a visit to a clinic",
-            "skill": "who object",
-            "fingerprints": {
-              "prompt": "af5b78c0a74680a5eca2",
-              "model": "de8de5d222a94cd0d506"
-            },
-            "daysSinceIntroduction": 16,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d38-D3",
-            "target": "avec qui",
-            "firstIntroducedDay": 22,
-            "context": "a visit to a clinic",
-            "skill": "with",
-            "fingerprints": {
-              "prompt": "8f723a9423760092abd7",
-              "model": "d0f91da7ab687ecb3b18"
-            },
-            "daysSinceIntroduction": 16,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d38-D4",
-            "target": "à qui",
-            "firstIntroducedDay": 29,
-            "context": "a visit to a clinic",
-            "skill": "to",
-            "fingerprints": {
-              "prompt": "352c2af27440a9661a2f",
-              "model": "1db3c514ae4a78f0ed3f"
-            },
-            "daysSinceIntroduction": 9,
-            "nearestReviewInterval": 7,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d38-D5",
-            "target": "qu’est-ce que",
-            "firstIntroducedDay": 22,
-            "context": "a visit to a clinic",
-            "skill": "what",
-            "fingerprints": {
-              "prompt": "0ad0a812298288a3375c",
-              "model": "5b9934fc2da6d1c9b213"
-            },
-            "daysSinceIntroduction": 16,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d38-D6",
-            "target": "ne…jamais",
-            "firstIntroducedDay": 13,
-            "context": "a visit to a clinic",
-            "skill": "jamais",
-            "fingerprints": {
-              "prompt": "09cd92e38bbeb49f4f05",
-              "model": "3573b35e2dfa7a44ed54"
-            },
-            "daysSinceIntroduction": 25,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d38-D7",
-            "target": "ne…pas",
-            "firstIntroducedDay": 13,
-            "context": "a visit to a clinic",
-            "skill": "pas",
-            "fingerprints": {
-              "prompt": "ab81dd59442f6047f7a8",
-              "model": "075eb5b07972e1adc7ca"
-            },
-            "daysSinceIntroduction": 25,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d38-D8",
-            "target": "ne…pas",
-            "firstIntroducedDay": 13,
-            "context": "a visit to a clinic",
-            "skill": "pas",
-            "fingerprints": {
-              "prompt": "75b439866f18f8265724",
-              "model": "8648e9f1753565dccdfa"
-            },
-            "daysSinceIntroduction": 25,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d38-D9",
-            "target": "ne…jamais",
-            "firstIntroducedDay": 13,
-            "context": "a visit to a clinic",
-            "skill": "jamais",
-            "fingerprints": {
-              "prompt": "dd4b4c3f9ee3b9e2e6f4",
-              "model": "b1103eccb37daa6d34e1"
-            },
-            "daysSinceIntroduction": 25,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d38-D10",
-            "target": "ne…pas",
-            "firstIntroducedDay": 13,
-            "context": "a visit to a clinic",
-            "skill": "pas",
-            "fingerprints": {
-              "prompt": "c07b6667ffbc25b74215",
-              "model": "eb506927a78078e64bd9"
-            },
-            "daysSinceIntroduction": 25,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d38-B1",
-            "target": "full sentence: subject + conjugated verb, article and agreement",
-            "firstIntroducedDay": 1,
-            "context": "a visit to a clinic",
-            "fingerprints": {
-              "prompt": "0808bea719c82a568178",
-              "model": "7d6c358b0c1417f0fb83"
-            },
-            "daysSinceIntroduction": 37,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
             "id": "d38-B2",
-            "target": "puis",
-            "firstIntroducedDay": 31,
+            "target": "avoir",
+            "firstIntroducedDay": 36,
+            "previousScheduledOrPlannedDay": 37,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
             "context": "a visit to a clinic",
             "fingerprints": {
               "prompt": "83a3846eadb000c3cf48",
               "model": "7800a51cd8fe926156f4"
             },
-            "daysSinceIntroduction": 7,
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 2,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d38-B3",
+            "target": "être",
+            "firstIntroducedDay": 36,
+            "previousScheduledOrPlannedDay": 37,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "5ce333270836f530cddc",
+              "model": "b88ba211ec2a29f71dda"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 2,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d38-D2",
+            "target": "qui object",
+            "firstIntroducedDay": 22,
+            "previousScheduledOrPlannedDay": 31,
+            "daysSincePreviousScheduledOrPlanned": 7,
             "nearestReviewInterval": 7,
             "exactDueMatch": true,
-            "status": "planned, not assessed"
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "af5b78c0a74680a5eca2",
+              "model": "de8de5d222a94cd0d506"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "recent",
+            "daysSinceIntroduction": 16,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d38-D1",
+            "target": "travailler",
+            "firstIntroducedDay": 1,
+            "previousScheduledOrPlannedDay": 37,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "be604846744d2b3c2a59",
+              "model": "63a042ed7adf6a8be153"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "recent",
+            "daysSinceIntroduction": 37,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d38-D6",
+            "target": "prendre",
+            "firstIntroducedDay": 23,
+            "previousScheduledOrPlannedDay": 31,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "09cd92e38bbeb49f4f05",
+              "model": "3573b35e2dfa7a44ed54"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "recent",
+            "daysSinceIntroduction": 15,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d38-D3",
+            "target": "étudier",
+            "firstIntroducedDay": 8,
+            "previousScheduledOrPlannedDay": 8,
+            "daysSincePreviousScheduledOrPlanned": 30,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": true,
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "8f723a9423760092abd7",
+              "model": "d0f91da7ab687ecb3b18"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
+            "daysSinceIntroduction": 30,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d38-C2",
+            "target": "le métro",
+            "firstIntroducedDay": 23,
+            "previousScheduledOrPlannedDay": 30,
+            "daysSincePreviousScheduledOrPlanned": 8,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "4df98d20b49a3bca6c80",
+              "model": "1b2eaf4069e024da4d15"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "older",
+            "daysSinceIntroduction": 15,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d38-D5",
+            "target": "qu’est-ce que",
+            "firstIntroducedDay": 22,
+            "previousScheduledOrPlannedDay": 30,
+            "daysSincePreviousScheduledOrPlanned": 8,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "0ad0a812298288a3375c",
+              "model": "5b9934fc2da6d1c9b213"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
+            "daysSinceIntroduction": 16,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d38-B5",
+            "target": "utile",
+            "firstIntroducedDay": 26,
+            "previousScheduledOrPlannedDay": 26,
+            "daysSincePreviousScheduledOrPlanned": 12,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "55704ce197e1635ee32f",
+              "model": "ac78474cb6adc4aea958"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "older",
+            "daysSinceIntroduction": 12,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d38-C1",
+            "target": "le ménage",
+            "firstIntroducedDay": 27,
+            "previousScheduledOrPlannedDay": 27,
+            "daysSincePreviousScheduledOrPlanned": 11,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "969770b8f4d2f4d61e00",
+              "model": "6f4577e1b4c6bb8cb723"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "older",
+            "daysSinceIntroduction": 11,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d38-C6",
+            "target": "les courses (f. pl.)",
+            "firstIntroducedDay": 27,
+            "previousScheduledOrPlannedDay": 27,
+            "daysSincePreviousScheduledOrPlanned": 11,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "204c5164d45cd9eee8d6",
+              "model": "3c35238a7b2681ad21ea"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "less-practised",
+            "daysSinceIntroduction": 11,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d38-C5",
+            "target": "puis",
+            "firstIntroducedDay": 31,
+            "previousScheduledOrPlannedDay": 34,
+            "daysSincePreviousScheduledOrPlanned": 4,
+            "nearestReviewInterval": 3,
+            "exactDueMatch": false,
+            "context": "a visit to a clinic",
+            "fingerprints": {
+              "prompt": "c924625670fcea63618a",
+              "model": "b03358ebb1935ec0247f"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "less-practised",
+            "daysSinceIntroduction": 7,
+            "approximateSchedule": true
           }
         ],
         "previousScore": {
@@ -4424,180 +4574,232 @@
         },
         "recallPlan": [
           {
-            "id": "d39-D1",
-            "target": "comment",
-            "firstIntroducedDay": 22,
+            "id": "d39-D6",
+            "target": "habiter",
+            "firstIntroducedDay": 2,
+            "previousScheduledOrPlannedDay": 32,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
             "context": "a train journey",
-            "skill": "how",
             "fingerprints": {
-              "prompt": "35f3e9b89554ff3dcc16",
-              "model": "a9591e9b418eb36b7eb2"
+              "prompt": "2bb3896ba06afe7608bd",
+              "model": "4f4052d4c815a16d8c0b"
             },
-            "daysSinceIntroduction": 17,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d39-D2",
-            "target": "pourquoi",
-            "firstIntroducedDay": 22,
-            "context": "a train journey",
-            "skill": "why",
-            "fingerprints": {
-              "prompt": "cba36658d2ce2fad26d1",
-              "model": "bb44f3135b0b2ba5c99d"
-            },
-            "daysSinceIntroduction": 17,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d39-D3",
-            "target": "combien",
-            "firstIntroducedDay": 22,
-            "context": "a train journey",
-            "skill": "amount",
-            "fingerprints": {
-              "prompt": "73cb52e24b873d763f20",
-              "model": "1700b03a84bfc05af468"
-            },
-            "daysSinceIntroduction": 17,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d39-D4",
-            "target": "combien de",
-            "firstIntroducedDay": 22,
-            "context": "a train journey",
-            "skill": "number",
-            "fingerprints": {
-              "prompt": "bb38496a7ac3104cdb4b",
-              "model": "c4d20657bed23dfb9b1a"
-            },
-            "daysSinceIntroduction": 17,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d39-D5",
-            "target": "quand",
-            "firstIntroducedDay": 22,
-            "context": "a train journey",
-            "skill": "when",
-            "fingerprints": {
-              "prompt": "58e69a2a061e11d19864",
-              "model": "b7e318db454fed5637b3"
-            },
-            "daysSinceIntroduction": 17,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d39-D7",
-            "target": "ne…pas",
-            "firstIntroducedDay": 13,
-            "context": "a train journey",
-            "skill": "pas",
-            "fingerprints": {
-              "prompt": "422c8ba391d29d638dd8",
-              "model": "af3e94c0977412268b54"
-            },
-            "daysSinceIntroduction": 26,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d39-D8",
-            "target": "ne…jamais",
-            "firstIntroducedDay": 13,
-            "context": "a train journey",
-            "skill": "jamais",
-            "fingerprints": {
-              "prompt": "55badf10c706691fdd18",
-              "model": "2821a3107c0189372eb6"
-            },
-            "daysSinceIntroduction": 26,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d39-D9",
-            "target": "ne…pas",
-            "firstIntroducedDay": 13,
-            "context": "a train journey",
-            "skill": "pas",
-            "fingerprints": {
-              "prompt": "975d8b6af7fc2a811388",
-              "model": "55f2a619c094e1224d3b"
-            },
-            "daysSinceIntroduction": 26,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "recent",
+            "daysSinceIntroduction": 37,
+            "approximateSchedule": true
           },
           {
             "id": "d39-B1",
-            "target": "full sentence: subject + conjugated verb, article and agreement",
-            "firstIntroducedDay": 1,
+            "target": "être",
+            "firstIntroducedDay": 36,
+            "previousScheduledOrPlannedDay": 38,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
             "context": "a train journey",
             "fingerprints": {
               "prompt": "ac3e9fe8f8ca54aeda5a",
               "model": "a308618085fd6a69331e"
             },
-            "daysSinceIntroduction": 38,
-            "nearestReviewInterval": 30,
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 3,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d39-B5",
+            "target": "avoir",
+            "firstIntroducedDay": 36,
+            "previousScheduledOrPlannedDay": 38,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
+            "context": "a train journey",
+            "fingerprints": {
+              "prompt": "a9c6f731f6ed912c9b79",
+              "model": "4a09bbe3ab393658e3f5"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 3,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d39-B6",
+            "target": "le métro",
+            "firstIntroducedDay": 23,
+            "previousScheduledOrPlannedDay": 38,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
+            "context": "a train journey",
+            "fingerprints": {
+              "prompt": "4eb7c33bb46f5b9496da",
+              "model": "5e45476871633b434fff"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 16,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d39-C5",
+            "target": "le parc",
+            "firstIntroducedDay": 19,
+            "previousScheduledOrPlannedDay": 32,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "context": "a train journey",
+            "fingerprints": {
+              "prompt": "763c0785218e07ba4924",
+              "model": "e9be54e8fc63b375683b"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "recent",
+            "daysSinceIntroduction": 20,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d39-D1",
+            "target": "comment",
+            "firstIntroducedDay": 22,
+            "previousScheduledOrPlannedDay": 32,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "context": "a train journey",
+            "fingerprints": {
+              "prompt": "35f3e9b89554ff3dcc16",
+              "model": "a9591e9b418eb36b7eb2"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
+            "daysSinceIntroduction": 17,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d39-C4",
+            "target": "parce que",
+            "firstIntroducedDay": 24,
+            "previousScheduledOrPlannedDay": 24,
+            "daysSincePreviousScheduledOrPlanned": 15,
+            "nearestReviewInterval": 14,
             "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "context": "a train journey",
+            "fingerprints": {
+              "prompt": "b014bf5464bdb69d4eaa",
+              "model": "4b3417a926be014878d0"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "older",
+            "daysSinceIntroduction": 15,
+            "approximateSchedule": true
           },
           {
             "id": "d39-B2",
             "target": "la gare",
             "firstIntroducedDay": 19,
+            "previousScheduledOrPlannedDay": 31,
+            "daysSincePreviousScheduledOrPlanned": 8,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
             "context": "a train journey",
             "fingerprints": {
               "prompt": "75ac0f039dfc364b1544",
               "model": "134efaa6124d95fdeca5"
             },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "older",
             "daysSinceIntroduction": 20,
-            "nearestReviewInterval": 14,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d39-C3",
+            "target": "partir",
+            "firstIntroducedDay": 19,
+            "previousScheduledOrPlannedDay": 31,
+            "daysSincePreviousScheduledOrPlanned": 8,
+            "nearestReviewInterval": 7,
             "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "context": "a train journey",
+            "fingerprints": {
+              "prompt": "c9af0b9eeac391cf0363",
+              "model": "4704df11a40eb39ba2a6"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "older",
+            "daysSinceIntroduction": 20,
+            "approximateSchedule": true
           },
           {
             "id": "d39-B3",
             "target": "le trajet",
             "firstIntroducedDay": 23,
+            "previousScheduledOrPlannedDay": 23,
+            "daysSincePreviousScheduledOrPlanned": 16,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
             "context": "a train journey",
             "fingerprints": {
               "prompt": "619bd1a1ae788ac9ec8c",
               "model": "83dd1449f58a3320ef35"
             },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "older",
             "daysSinceIntroduction": 16,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "approximateSchedule": true
           },
           {
-            "id": "d39-B4",
-            "target": "full sentence: subject + conjugated verb, article and agreement",
-            "firstIntroducedDay": 1,
-            "context": "a train journey",
-            "fingerprints": {
-              "prompt": "18ea809ecfb9a3390d9d",
-              "model": "278109dcf0ef4ab6bf7e"
-            },
-            "daysSinceIntroduction": 38,
+            "id": "d39-D3",
+            "target": "payer",
+            "firstIntroducedDay": 11,
+            "previousScheduledOrPlannedDay": 11,
+            "daysSincePreviousScheduledOrPlanned": 28,
             "nearestReviewInterval": 30,
             "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "context": "a train journey",
+            "fingerprints": {
+              "prompt": "73cb52e24b873d763f20",
+              "model": "1700b03a84bfc05af468"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "less-practised",
+            "daysSinceIntroduction": 28,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d39-D4",
+            "target": "acheter",
+            "firstIntroducedDay": 11,
+            "previousScheduledOrPlannedDay": 11,
+            "daysSincePreviousScheduledOrPlanned": 28,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
+            "context": "a train journey",
+            "fingerprints": {
+              "prompt": "bb38496a7ac3104cdb4b",
+              "model": "c4d20657bed23dfb9b1a"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "less-practised",
+            "daysSinceIntroduction": 28,
+            "approximateSchedule": true
           }
         ],
         "previousScore": {
@@ -5340,10 +5542,10 @@
             "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
           },
           {
-            "prompt": "My friend is worried because he has a backache.",
-            "answer": "Mon ami est inquiet parce qu’il a mal au dos.",
+            "prompt": "My friend is worried because he has a backache today.",
+            "answer": "Mon ami est inquiet parce qu’il a mal au dos aujourd’hui.",
             "accept": [
-              "Mon ami est inquiet parce qu’il a mal au dos."
+              "Mon ami est inquiet parce qu’il a mal au dos aujourd’hui."
             ],
             "assessment": "closed",
             "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
@@ -5439,10 +5641,10 @@
             "skill": "why"
           },
           {
-            "prompt": "What did you (informal) buy at the pharmacy?",
-            "answer": "Qu’est-ce que tu as acheté à la pharmacie ?",
+            "prompt": "What did you (informal) buy at the supermarket?",
+            "answer": "Qu’est-ce que tu as acheté au supermarché ?",
             "accept": [
-              "Qu’est-ce que tu as acheté à la pharmacie ?"
+              "Qu’est-ce que tu as acheté au supermarché ?"
             ],
             "assessment": "closed",
             "explanation": "Accept natural equivalent French with the same meaning and correct grammar.",
@@ -5564,180 +5766,232 @@
         },
         "recallPlan": [
           {
-            "id": "d40-D1",
-            "target": "qui, object",
-            "firstIntroducedDay": 22,
+            "id": "d40-D7",
+            "target": "ne…plus",
+            "firstIntroducedDay": 39,
+            "previousScheduledOrPlannedDay": 39,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
             "context": "a call to the doctor",
-            "skill": "who object",
             "fingerprints": {
-              "prompt": "b25c266b31ae229325e7",
-              "model": "321ca301a57b75d3b100"
+              "prompt": "eb899a668e46418e628a",
+              "model": "feb56bb522bf1e8ad71a"
             },
-            "daysSinceIntroduction": 18,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "recent",
+            "daysSinceIntroduction": 1,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d40-B5",
+            "target": "la table",
+            "firstIntroducedDay": 2,
+            "previousScheduledOrPlannedDay": 33,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "context": "a call to the doctor",
+            "fingerprints": {
+              "prompt": "3687690117449cac605d",
+              "model": "65d9d3ba0582f6e3a850"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 38,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d40-C1",
+            "target": "le professeur",
+            "firstIntroducedDay": 10,
+            "previousScheduledOrPlannedDay": 37,
+            "daysSincePreviousScheduledOrPlanned": 3,
+            "nearestReviewInterval": 3,
+            "exactDueMatch": true,
+            "context": "a call to the doctor",
+            "fingerprints": {
+              "prompt": "05db275002d886df9e31",
+              "model": "30749bed84e471eae051"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "recent",
+            "daysSinceIntroduction": 30,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d40-C6",
+            "target": "le supermarché",
+            "firstIntroducedDay": 3,
+            "previousScheduledOrPlannedDay": 33,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "context": "a call to the doctor",
+            "fingerprints": {
+              "prompt": "5a9d1d12339c0638c0a8",
+              "model": "89f2fc92a043f7e4055b"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "recent",
+            "daysSinceIntroduction": 37,
+            "approximateSchedule": true
           },
           {
             "id": "d40-D2",
             "target": "pourquoi",
             "firstIntroducedDay": 22,
+            "previousScheduledOrPlannedDay": 37,
+            "daysSincePreviousScheduledOrPlanned": 3,
+            "nearestReviewInterval": 3,
+            "exactDueMatch": true,
             "context": "a call to the doctor",
-            "skill": "why",
             "fingerprints": {
               "prompt": "c8280677fb740056fd45",
               "model": "b18d4275cdd5ddbd8591"
             },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "recent",
             "daysSinceIntroduction": 18,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "approximateSchedule": true
           },
           {
-            "id": "d40-D3",
-            "target": "qu’est-ce que",
-            "firstIntroducedDay": 22,
-            "context": "a call to the doctor",
-            "skill": "what",
-            "fingerprints": {
-              "prompt": "34d365c0cddbee6e6f94",
-              "model": "14d83fa9f7173ddfe805"
-            },
-            "daysSinceIntroduction": 18,
-            "nearestReviewInterval": 14,
+            "id": "d40-B4",
+            "target": "l’ami",
+            "firstIntroducedDay": 12,
+            "previousScheduledOrPlannedDay": 12,
+            "daysSincePreviousScheduledOrPlanned": 28,
+            "nearestReviewInterval": 30,
             "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "context": "a call to the doctor",
+            "fingerprints": {
+              "prompt": "1ba3d5b7f881dc4f188c",
+              "model": "0980e76acd139f3e3a19"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "older",
+            "daysSinceIntroduction": 28,
+            "approximateSchedule": true
           },
           {
-            "id": "d40-D4",
-            "target": "yes/no question",
-            "firstIntroducedDay": 22,
-            "context": "a call to the doctor",
-            "skill": "yes/no",
-            "fingerprints": {
-              "prompt": "3c2c3507b72a7d90a7a6",
-              "model": "d24e2cbe7b5dad25a7c1"
-            },
-            "daysSinceIntroduction": 18,
-            "nearestReviewInterval": 14,
+            "id": "d40-C4",
+            "target": "le retard",
+            "firstIntroducedDay": 31,
+            "previousScheduledOrPlannedDay": 31,
+            "daysSincePreviousScheduledOrPlanned": 9,
+            "nearestReviewInterval": 7,
             "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "context": "a call to the doctor",
+            "fingerprints": {
+              "prompt": "519c407698ca1b6be0ef",
+              "model": "13649e92ef35f8ab7d3d"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "older",
+            "daysSinceIntroduction": 9,
+            "approximateSchedule": true
           },
           {
-            "id": "d40-D5",
-            "target": "où",
-            "firstIntroducedDay": 22,
-            "context": "a call to the doctor",
-            "skill": "where",
-            "fingerprints": {
-              "prompt": "078d35d955db37438f79",
-              "model": "e97392e5b5ade79c5828"
-            },
-            "daysSinceIntroduction": 18,
-            "nearestReviewInterval": 14,
+            "id": "d40-C2",
+            "target": "subject + conjugated verb and article",
+            "firstIntroducedDay": 1,
+            "previousScheduledOrPlannedDay": 31,
+            "daysSincePreviousScheduledOrPlanned": 9,
+            "nearestReviewInterval": 7,
             "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d40-D7",
-            "target": "ne…plus",
-            "firstIntroducedDay": 39,
             "context": "a call to the doctor",
-            "skill": "plus",
             "fingerprints": {
-              "prompt": "eb899a668e46418e628a",
-              "model": "feb56bb522bf1e8ad71a"
+              "prompt": "0383cbd5798be426cd59",
+              "model": "192de40e9f41d5b1f56f"
             },
-            "daysSinceIntroduction": 1,
-            "nearestReviewInterval": 1,
-            "exactDueMatch": true,
-            "status": "planned, not assessed"
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "older",
+            "daysSinceIntroduction": 39,
+            "approximateSchedule": true
           },
           {
             "id": "d40-D8",
             "target": "ne…pas",
             "firstIntroducedDay": 13,
+            "previousScheduledOrPlannedDay": 13,
+            "daysSincePreviousScheduledOrPlanned": 27,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
             "context": "a call to the doctor",
-            "skill": "pas",
             "fingerprints": {
               "prompt": "dc1d26b7326afa7f206b",
               "model": "1a4dc847c4df086327ec"
             },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
             "daysSinceIntroduction": 27,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "approximateSchedule": true
           },
           {
             "id": "d40-D9",
             "target": "ne…jamais",
             "firstIntroducedDay": 13,
+            "previousScheduledOrPlannedDay": 13,
+            "daysSincePreviousScheduledOrPlanned": 27,
+            "nearestReviewInterval": 30,
+            "exactDueMatch": false,
             "context": "a call to the doctor",
-            "skill": "jamais",
             "fingerprints": {
               "prompt": "c013d6fccaf233da00d4",
               "model": "708b850789f4bb84cfcf"
             },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
             "daysSinceIntroduction": 27,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d40-B1",
-            "target": "full sentence: subject + conjugated verb, article and agreement",
-            "firstIntroducedDay": 1,
-            "context": "a call to the doctor",
-            "fingerprints": {
-              "prompt": "3fb6f5639141c8eb0246",
-              "model": "911d6154f9966068fee3"
-            },
-            "daysSinceIntroduction": 39,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "approximateSchedule": true
           },
           {
             "id": "d40-B2",
             "target": "la clinique",
             "firstIntroducedDay": 38,
+            "previousScheduledOrPlannedDay": 38,
+            "daysSincePreviousScheduledOrPlanned": 2,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": false,
             "context": "a call to the doctor",
             "fingerprints": {
               "prompt": "34c5e4ae9a218c6a65a1",
               "model": "fd806fc76030fec965f4"
             },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "less-practised",
             "daysSinceIntroduction": 2,
-            "nearestReviewInterval": 1,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "approximateSchedule": true
           },
           {
             "id": "d40-B3",
             "target": "disponible",
             "firstIntroducedDay": 34,
+            "previousScheduledOrPlannedDay": 34,
+            "daysSincePreviousScheduledOrPlanned": 6,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
             "context": "a call to the doctor",
             "fingerprints": {
               "prompt": "540b8b7cd8454f053ccd",
               "model": "4eedace1e894ef751648"
             },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "less-practised",
             "daysSinceIntroduction": 6,
-            "nearestReviewInterval": 7,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d40-B4",
-            "target": "full sentence: subject + conjugated verb, article and agreement",
-            "firstIntroducedDay": 1,
-            "context": "a call to the doctor",
-            "fingerprints": {
-              "prompt": "e2302456158fd6e3632d",
-              "model": "e8b5e77df5da80b8f60e"
-            },
-            "daysSinceIntroduction": 39,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "approximateSchedule": true
           }
         ],
         "previousScore": {
@@ -6757,181 +7011,232 @@
         },
         "recallPlan": [
           {
-            "id": "d41-D1",
-            "target": "qu’est-ce que",
-            "firstIntroducedDay": 22,
+            "id": "d41-B6",
+            "target": "enfin",
+            "firstIntroducedDay": 34,
+            "previousScheduledOrPlannedDay": 34,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
             "context": "a visit from friends",
-            "skill": "what",
             "fingerprints": {
-              "prompt": "0d1b25d58088a49e99f2",
-              "model": "28f7dd10a59a0d342462"
+              "prompt": "a164f62f1eaaf643615a",
+              "model": "2d6e920a6ef6adb8325c"
             },
-            "daysSinceIntroduction": 19,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d41-D2",
-            "target": "de quoi",
-            "firstIntroducedDay": 29,
-            "context": "a visit from friends",
-            "skill": "about",
-            "fingerprints": {
-              "prompt": "2115271d3a1339c61b9a",
-              "model": "66c29ed9f76919e21f24"
-            },
-            "daysSinceIntroduction": 12,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d41-D3",
-            "target": "d’où",
-            "firstIntroducedDay": 29,
-            "context": "a visit from friends",
-            "skill": "origin",
-            "fingerprints": {
-              "prompt": "a41b1881009e9940700c",
-              "model": "566f8cf97332d2bdd4f6"
-            },
-            "daysSinceIntroduction": 12,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d41-D4",
-            "target": "quoi",
-            "firstIntroducedDay": 22,
-            "context": "a visit from friends",
-            "skill": "quoi",
-            "fingerprints": {
-              "prompt": "a6fa4a0eac753dc98aa1",
-              "model": "81e8bcadab0896853191"
-            },
-            "daysSinceIntroduction": 19,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d41-D5",
-            "target": "qui, subject",
-            "firstIntroducedDay": 22,
-            "context": "a visit from friends",
-            "skill": "who subject",
-            "fingerprints": {
-              "prompt": "9270eeea579dd66fc8d4",
-              "model": "78296d9d55b179d289a9"
-            },
-            "daysSinceIntroduction": 19,
-            "nearestReviewInterval": 14,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d41-D7",
-            "target": "ne…pas",
-            "firstIntroducedDay": 13,
-            "context": "a visit from friends",
-            "skill": "pas",
-            "fingerprints": {
-              "prompt": "c1a89e49faaa3e11c875",
-              "model": "7f5c9361452e33757c33"
-            },
-            "daysSinceIntroduction": 28,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d41-D8",
-            "target": "ne…jamais",
-            "firstIntroducedDay": 13,
-            "context": "a visit from friends",
-            "skill": "jamais",
-            "fingerprints": {
-              "prompt": "0a9ae1e6a5b9f9a8a283",
-              "model": "ef2e2735b775f2a841a9"
-            },
-            "daysSinceIntroduction": 28,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d41-D9",
-            "target": "ne…plus",
-            "firstIntroducedDay": 39,
-            "context": "a visit from friends",
-            "skill": "plus",
-            "fingerprints": {
-              "prompt": "013dc64454c3ed4514cb",
-              "model": "89817d07de95fe6cdcda"
-            },
-            "daysSinceIntroduction": 2,
-            "nearestReviewInterval": 1,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 7,
+            "approximateSchedule": true
           },
           {
             "id": "d41-D10",
             "target": "ne…rien",
             "firstIntroducedDay": 40,
+            "previousScheduledOrPlannedDay": 40,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
             "context": "a visit from friends",
-            "skill": "rien",
             "fingerprints": {
               "prompt": "919dda0d99603395f4d5",
               "model": "1a125e2a74d9df24f0ed"
             },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "recent",
             "daysSinceIntroduction": 1,
-            "nearestReviewInterval": 1,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d41-D3",
+            "target": "venir",
+            "firstIntroducedDay": 34,
+            "previousScheduledOrPlannedDay": 34,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
             "exactDueMatch": true,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d41-B1",
-            "target": "full sentence: subject + conjugated verb, article and agreement",
-            "firstIntroducedDay": 1,
             "context": "a visit from friends",
             "fingerprints": {
-              "prompt": "3bdc814ebd96bbbc46b0",
-              "model": "01e4eb93e0bac33535a4"
+              "prompt": "a41b1881009e9940700c",
+              "model": "566f8cf97332d2bdd4f6"
             },
-            "daysSinceIntroduction": 40,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
-          },
-          {
-            "id": "d41-B2",
-            "target": "full sentence: subject + conjugated verb, article and agreement",
-            "firstIntroducedDay": 1,
-            "context": "a visit from friends",
-            "fingerprints": {
-              "prompt": "260504ce82cf951ef62e",
-              "model": "d3f6879cce7caf7903d4"
-            },
-            "daysSinceIntroduction": 40,
-            "nearestReviewInterval": 30,
-            "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "recent",
+            "daysSinceIntroduction": 7,
+            "approximateSchedule": true
           },
           {
             "id": "d41-B3",
-            "target": "full sentence: subject + conjugated verb, article and agreement",
-            "firstIntroducedDay": 1,
+            "target": "faire",
+            "firstIntroducedDay": 27,
+            "previousScheduledOrPlannedDay": 38,
+            "daysSincePreviousScheduledOrPlanned": 3,
+            "nearestReviewInterval": 3,
+            "exactDueMatch": true,
             "context": "a visit from friends",
             "fingerprints": {
               "prompt": "2f448c74e029b1935091",
               "model": "16f586cdcf62958b0b8c"
             },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 14,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d41-B5",
+            "target": "l’ami",
+            "firstIntroducedDay": 12,
+            "previousScheduledOrPlannedDay": 40,
+            "daysSincePreviousScheduledOrPlanned": 1,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": true,
+            "context": "a visit from friends",
+            "fingerprints": {
+              "prompt": "82434e9f6791749d2121",
+              "model": "d38d92d1defc90846564"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "recent",
+            "daysSinceIntroduction": 29,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d41-C5",
+            "target": "la maison",
+            "firstIntroducedDay": 1,
+            "previousScheduledOrPlannedDay": 34,
+            "daysSincePreviousScheduledOrPlanned": 7,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": true,
+            "context": "a visit from friends",
+            "fingerprints": {
+              "prompt": "4b20a5eea7ffee024548",
+              "model": "f347677868e633269696"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "older",
             "daysSinceIntroduction": 40,
-            "nearestReviewInterval": 30,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d41-D2",
+            "target": "de quoi",
+            "firstIntroducedDay": 29,
+            "previousScheduledOrPlannedDay": 29,
+            "daysSincePreviousScheduledOrPlanned": 12,
+            "nearestReviewInterval": 14,
             "exactDueMatch": false,
-            "status": "planned, not assessed"
+            "context": "a visit from friends",
+            "fingerprints": {
+              "prompt": "2115271d3a1339c61b9a",
+              "model": "66c29ed9f76919e21f24"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
+            "daysSinceIntroduction": 12,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d41-D5",
+            "target": "qui subject",
+            "firstIntroducedDay": 22,
+            "previousScheduledOrPlannedDay": 32,
+            "daysSincePreviousScheduledOrPlanned": 9,
+            "nearestReviewInterval": 7,
+            "exactDueMatch": false,
+            "context": "a visit from friends",
+            "fingerprints": {
+              "prompt": "9270eeea579dd66fc8d4",
+              "model": "78296d9d55b179d289a9"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
+            "daysSinceIntroduction": 19,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d41-B4",
+            "target": "la sortie",
+            "firstIntroducedDay": 30,
+            "previousScheduledOrPlannedDay": 30,
+            "daysSincePreviousScheduledOrPlanned": 11,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "context": "a visit from friends",
+            "fingerprints": {
+              "prompt": "fb316751c854c22e288f",
+              "model": "3cd75bd44e25667f86d1"
+            },
+            "status": "planned, not assessed",
+            "group": "B",
+            "allocation": "older",
+            "daysSinceIntroduction": 11,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d41-D4",
+            "target": "quoi",
+            "firstIntroducedDay": 22,
+            "previousScheduledOrPlannedDay": 22,
+            "daysSincePreviousScheduledOrPlanned": 19,
+            "nearestReviewInterval": 14,
+            "exactDueMatch": false,
+            "context": "a visit from friends",
+            "fingerprints": {
+              "prompt": "a6fa4a0eac753dc98aa1",
+              "model": "81e8bcadab0896853191"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "older",
+            "daysSinceIntroduction": 19,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d41-C3",
+            "target": "content",
+            "firstIntroducedDay": 34,
+            "previousScheduledOrPlannedDay": 36,
+            "daysSincePreviousScheduledOrPlanned": 5,
+            "nearestReviewInterval": 3,
+            "exactDueMatch": false,
+            "context": "a visit from friends",
+            "fingerprints": {
+              "prompt": "846bdca13793d3113243",
+              "model": "57071c3c9a64a3b57673"
+            },
+            "status": "planned, not assessed",
+            "group": "C",
+            "allocation": "less-practised",
+            "daysSinceIntroduction": 7,
+            "approximateSchedule": true
+          },
+          {
+            "id": "d41-D8",
+            "target": "arriver",
+            "firstIntroducedDay": 10,
+            "previousScheduledOrPlannedDay": 39,
+            "daysSincePreviousScheduledOrPlanned": 2,
+            "nearestReviewInterval": 1,
+            "exactDueMatch": false,
+            "context": "a visit from friends",
+            "fingerprints": {
+              "prompt": "0a9ae1e6a5b9f9a8a283",
+              "model": "ef2e2735b775f2a841a9"
+            },
+            "status": "planned, not assessed",
+            "group": "D",
+            "allocation": "less-practised",
+            "daysSinceIntroduction": 31,
+            "approximateSchedule": true
           }
         ],
         "previousScore": {
