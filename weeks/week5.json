@@ -688,297 +688,487 @@
         "theme": "a morning trip to school",
         "drills": [
           {
-            "prompt": "The students are at the library.",
-            "answer": "Les étudiants sont à la bibliothèque.",
+            "prompt": "I leave home at seven o’clock and go to the cinema.",
+            "answer": "Je pars de la maison à sept heures et je vais au cinéma.",
             "accept": [
-              "Les étudiants sont à la bibliothèque."
+              "Je pars de la maison à sept heures et je vais au cinéma.",
+              "Je quitte la maison à sept heures et je vais au cinéma."
             ],
             "assessment": "closed",
-            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+            "explanation": "Partir de shows where you leave from. De + la stays de la. Use à for clock time, and à + le cinéma becomes au cinéma.",
+            "grammarTargets": [
+              "de-use",
+              "a-use",
+              "articles",
+              "patterns"
+            ]
           },
           {
-            "prompt": "I am looking for my friend's phone.",
-            "answer": "Je cherche le téléphone de mon ami.",
+            "prompt": "I speak to the students about the books.",
+            "answer": "Je parle aux étudiants des livres.",
             "accept": [
-              "Je cherche le téléphone de mon ami."
+              "Je parle aux étudiants des livres.",
+              "Je parle des livres aux étudiants."
             ],
             "assessment": "closed",
-            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+            "explanation": "Parler à identifies the people you speak to: à + les étudiants = aux étudiants. Parler de introduces the topic: de + les livres = des livres.",
+            "grammarTargets": [
+              "a-use",
+              "de-use",
+              "articles",
+              "patterns"
+            ]
           },
           {
-            "prompt": "We go to the restaurant at noon.",
-            "answer": "Nous allons au restaurant à midi.",
+            "prompt": "We go to the United States.",
+            "answer": "Nous allons aux États-Unis.",
             "accept": [
-              "Nous allons au restaurant à midi."
+              "Nous allons aux États-Unis.",
+              "On va aux États-Unis."
             ],
             "assessment": "closed",
-            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+            "explanation": "Les États-Unis is plural. Use aux for movement to or location in this country.",
+            "grammarTargets": [
+              "a-use",
+              "articles",
+              "countries"
+            ]
           },
           {
-            "prompt": "She talks to the students in the evening.",
-            "answer": "Elle parle aux étudiants le soir.",
+            "prompt": "I come from India and my sister lives in Canada.",
+            "answer": "Je viens d’Inde et ma sœur habite au Canada.",
             "accept": [
-              "Elle parle aux étudiants le soir."
+              "Je viens d’Inde et ma sœur habite au Canada.",
+              "Je viens d’Inde et ma sœur vit au Canada."
             ],
             "assessment": "closed",
-            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+            "explanation": "For origin, de becomes d’ before Inde. Canada is masculine, so location is au Canada.",
+            "grammarTargets": [
+              "de-use",
+              "elision",
+              "countries",
+              "a-use"
+            ]
           },
           {
-            "prompt": "You (informal) leave the supermarket at five o'clock.",
-            "answer": "Tu pars du supermarché à cinq heures.",
+            "prompt": "I buy some bread, some salad and some apples.",
+            "answer": "J’achète du pain, de la salade et des pommes.",
             "accept": [
-              "Tu pars du supermarché à cinq heures."
+              "J’achète du pain, de la salade et des pommes."
             ],
             "assessment": "closed",
-            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+            "explanation": "For an unspecified amount: du pain (masculine), de la salade (feminine), des pommes (indefinite plural). Here du and des are articles, not prepositions.",
+            "grammarTargets": [
+              "some"
+            ]
           },
           {
-            "prompt": "First, I read the message from the teacher.",
-            "answer": "D’abord, je lis le message du professeur.",
+            "prompt": "I read Alex’s book at the library.",
+            "answer": "Je lis le livre d’Alex à la bibliothèque.",
             "accept": [
-              "D’abord, je lis le message du professeur."
+              "Je lis le livre d’Alex à la bibliothèque."
             ],
             "assessment": "closed",
-            "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+            "explanation": "Ownership uses de + ordinary name, without an article. De becomes d’ before Alex; location uses à la bibliothèque.",
+            "grammarTargets": [
+              "de-use",
+              "no-article",
+              "elision",
+              "a-use",
+              "articles"
+            ]
           },
           {
-            "prompt": "I do my homework at the library.",
-            "answer": "Je fais mes devoirs à la bibliothèque.",
+            "prompt": "I do my homework at school.",
+            "answer": "Je fais mes devoirs à l’école.",
             "accept": [
-              "Je fais mes devoirs à la bibliothèque."
+              "Je fais mes devoirs à l’école."
             ],
             "assessment": "closed",
-            "explanation": "Accept accurate natural French equivalents with the same meaning."
+            "explanation": "Faire: je fais. For location, à + l’école stays à l’école.",
+            "grammarTargets": [
+              "a-use",
+              "articles"
+            ]
           },
           {
-            "prompt": "The students take a short break at school.",
-            "answer": "Les étudiants prennent une petite pause à l’école.",
+            "prompt": "The students take a short break at the library.",
+            "answer": "Les étudiants prennent une petite pause à la bibliothèque.",
             "accept": [
-              "Les étudiants prennent une petite pause à l’école."
+              "Les étudiants prennent une petite pause à la bibliothèque.",
+              "Les étudiants prennent une courte pause à la bibliothèque."
             ],
             "assessment": "closed",
-            "explanation": "Accept accurate natural French equivalents with the same meaning."
+            "explanation": "Prendre une pause is the Day 27 expression. At the library = à + la bibliothèque; the article does not contract.",
+            "grammarTargets": [
+              "a-use",
+              "articles"
+            ]
           },
           {
-            "prompt": "My father is busy, so he does not go to the park.",
-            "answer": "Mon père est occupé, donc il ne va pas au parc.",
+            "prompt": "My mother is busy, so she does not go to the bank.",
+            "answer": "Ma mère est occupée, donc elle ne va pas à la banque.",
             "accept": [
-              "Mon père est occupé, donc il ne va pas au parc."
+              "Ma mère est occupée, donc elle ne va pas à la banque."
             ],
             "assessment": "closed",
-            "explanation": "Accept accurate natural French equivalents with the same meaning."
+            "explanation": "Occupée agrees with mère. Donc gives the result. Negating aller does not remove à la from the destination.",
+            "grammarTargets": [
+              "a-use",
+              "articles",
+              "negation"
+            ]
           },
           {
-            "prompt": "You (informal) do the shopping at the supermarket.",
-            "answer": "Tu fais les courses au supermarché.",
+            "prompt": "We do the shopping at the supermarket and buy a bottle of water.",
+            "answer": "Nous faisons les courses au supermarché et nous achetons une bouteille d’eau.",
             "accept": [
-              "Tu fais les courses au supermarché."
+              "Nous faisons les courses au supermarché et nous achetons une bouteille d’eau.",
+              "On fait les courses au supermarché et on achète une bouteille d’eau.",
+              "Nous faisons les courses au supermarché et achetons une bouteille d’eau."
             ],
             "assessment": "closed",
-            "explanation": "Accept accurate natural French equivalents with the same meaning."
+            "explanation": "Faire les courses: nous faisons. À + le supermarché = au supermarché. After a measurement use de, which becomes d’ before eau.",
+            "grammarTargets": [
+              "a-use",
+              "articles",
+              "quantity",
+              "elision"
+            ]
           }
         ],
         "sentences": [
           {
-            "prompt": "Write one sentence describing where your brother goes to study. (aller, étudier)",
-            "answer": "Mon frère va à la bibliothèque.",
+            "prompt": "Write one sentence explaining that you leave the park to go to the bank.",
+            "answer": "Je pars du parc pour aller à la banque.",
             "accept": [],
             "assessment": "teacher",
-            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
-            "part": "B"
+            "explanation": "Partir de + le parc = du parc. Aller à + la banque = à la banque. Pour aller expresses the purpose. Accept a natural alternative that addresses the situation. If it bypasses the target rule, practise the target pattern once after feedback.",
+            "part": "B",
+            "grammarTargets": [
+              "a-use",
+              "de-use",
+              "articles",
+              "patterns"
+            ]
           },
           {
-            "prompt": "Imagine a colleague has a question. Write one sentence explaining who she talks to. (parler, demander)",
-            "answer": "Elle parle au professeur.",
-            "accept": [],
+            "prompt": "Write one sentence about talking to your friend about this boy’s book.",
+            "answer": "Je parle à mon ami du livre de ce garçon.",
+            "accept": [
+              "Je parle à mon ami du livre de ce garçon.",
+              "Je parle à mon amie du livre de ce garçon."
+            ],
             "assessment": "teacher",
-            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
-            "part": "B"
+            "explanation": "Parler à introduces the person (à mon ami). Parler de + le livre = du livre, and ownership uses de ce garçon without a contraction. Accept a natural alternative that addresses the situation. If it bypasses the target rule, practise the target pattern once after feedback.",
+            "part": "B",
+            "grammarTargets": [
+              "a-use",
+              "de-use",
+              "articles",
+              "no-article",
+              "patterns"
+            ]
           },
           {
-            "prompt": "Write one sentence explaining where you leave from at noon. (partir, travailler)",
-            "answer": "Je pars du restaurant à midi.",
+            "prompt": "Write one sentence describing what you take with your lunch: a glass of juice and some water.",
+            "answer": "Je prends un verre de jus et de l’eau avec mon repas.",
             "accept": [],
             "assessment": "teacher",
-            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
-            "part": "B"
+            "explanation": "Un verre de jus uses de after a measurement; de l’eau is an article expressing an unspecified amount. Do not confuse the two. Accept a natural alternative that addresses the situation. If it bypasses the target rule, practise the target pattern once after feedback.",
+            "part": "B",
+            "grammarTargets": [
+              "quantity",
+              "some",
+              "elision"
+            ]
           },
           {
-            "prompt": "Write one sentence describing something that belongs to your sister. (être, mettre)",
-            "answer": "Le cahier de ma sœur est sur le lit.",
+            "prompt": "Write one sentence with two facts about yourself: you come from Canada and live in France.",
+            "answer": "Je viens du Canada et j’habite en France.",
             "accept": [],
             "assessment": "teacher",
-            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
-            "part": "B"
+            "explanation": "Origin from a masculine country uses du Canada. Location in a feminine country uses en France. Accept a natural alternative that addresses the situation. If it bypasses the target rule, practise the target pattern once after feedback.",
+            "part": "B",
+            "grammarTargets": [
+              "de-use",
+              "a-use",
+              "countries",
+              "articles"
+            ]
           },
           {
-            "prompt": "Write three linked sentences about leaving work, going shopping and your first purchase. (aller, parler, partir)",
-            "answer": "Le lundi, je pars du travail à six heures. Je vais à l’épicerie. D’abord, j’achète du lait.",
+            "prompt": "Write three linked sentences about your evening: leave work at five o’clock, go to the supermarket, then buy some bread and apples.",
+            "answer": "Je pars du travail à cinq heures. Je vais au supermarché. J’achète du pain et des pommes.",
             "accept": [],
             "assessment": "teacher",
-            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
-            "part": "C"
+            "explanation": "Use partir de + le travail = du travail, à with time, aller à + le supermarché = au supermarché, and the articles du pain / des pommes for unspecified quantities. Check all three linked ideas. Accept a natural alternative that addresses the situation. If it bypasses the target rule, practise the target pattern once after feedback.",
+            "part": "C",
+            "grammarTargets": [
+              "a-use",
+              "de-use",
+              "articles",
+              "some",
+              "patterns"
+            ]
           },
           {
-            "prompt": "Write three linked sentences describing a relative’s routine: home city, destination with a friend, and topic of conversation.",
-            "answer": "Ma sœur habite à Québec. Elle va au parc avec son ami. Elle parle du travail.",
+            "prompt": "Write three linked sentences introducing yourself: come from the United States, live in Montréal, and answer the teacher’s question.",
+            "answer": "Je viens des États-Unis. J’habite à Montréal. Je réponds à la question du professeur.",
             "accept": [],
             "assessment": "teacher",
-            "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
-            "part": "C"
+            "explanation": "Origin from a plural country uses des États-Unis. A city uses à Montréal. Répondre à takes à la question, and ownership uses de + le professeur = du professeur. Check all three linked ideas. Accept a natural alternative that addresses the task; retest the target pattern if bypassed.",
+            "part": "C",
+            "grammarTargets": [
+              "de-use",
+              "a-use",
+              "countries",
+              "articles",
+              "no-article",
+              "patterns"
+            ]
           },
           {
-            "prompt": "Write one sentence about an activity your sister does at home. (faire, travailler)",
-            "answer": "Ma sœur fait le ménage à la maison.",
+            "prompt": "Write one sentence describing the housework you are doing at home.",
+            "answer": "Je fais le ménage à la maison.",
             "accept": [],
             "assessment": "teacher",
-            "explanation": "Accept any natural correct alternative meeting the situation; check grammar and vocabulary.",
-            "part": "B"
+            "explanation": "Faire le ménage recalls Day 27. At home = à la maison; à + la does not contract. Accept a natural alternative that addresses the situation. If it bypasses the target rule, practise the target pattern once after feedback.",
+            "part": "B",
+            "grammarTargets": [
+              "a-use",
+              "articles"
+            ]
           },
           {
-            "prompt": "Write one sentence describing how your brother feels after work. (être, travailler)",
-            "answer": "Mon frère est fatigué le soir.",
+            "prompt": "Write one sentence describing your sister as tired and leaving school.",
+            "answer": "Ma sœur est fatiguée et elle part de l’école.",
             "accept": [],
             "assessment": "teacher",
-            "explanation": "Accept any natural correct alternative meeting the situation; check grammar and vocabulary.",
-            "part": "B"
+            "explanation": "Fatiguée agrees with sœur. Partir de introduces the starting point; de + l’école stays de l’école. Accept a natural alternative that addresses the situation. If it bypasses the target rule, practise the target pattern once after feedback.",
+            "part": "B",
+            "grammarTargets": [
+              "de-use",
+              "articles",
+              "patterns"
+            ]
           },
           {
-            "prompt": "Write one sentence linking being busy and not going to the library. (être, aller)",
-            "answer": "Je suis occupé, donc je ne vais pas à la bibliothèque.",
-            "accept": [],
+            "prompt": "Write one sentence connecting being tired with not buying any bread today.",
+            "answer": "Je suis fatigué, donc je n’achète pas de pain aujourd’hui.",
+            "accept": [
+              "Je suis fatigué, donc je n’achète pas de pain aujourd’hui.",
+              "Je suis fatiguée, donc je n’achète pas de pain aujourd’hui."
+            ],
             "assessment": "teacher",
-            "explanation": "Accept any natural correct alternative meeting the situation; check grammar and vocabulary.",
-            "part": "B"
+            "explanation": "Donc expresses a result. In an ordinary negative sentence, du pain becomes de pain. Use fatigué or fatiguée according to the speaker. Accept a natural alternative that addresses the situation. If it bypasses the target rule, practise the target pattern once after feedback.",
+            "part": "B",
+            "grammarTargets": [
+              "some",
+              "negation"
+            ]
           },
           {
-            "prompt": "Write one sentence about a place where your friends exercise. (faire, aller)",
-            "answer": "Mes amis font du sport au parc.",
+            "prompt": "Write one sentence describing doing sport at the park with your friends.",
+            "answer": "Je fais du sport au parc avec mes amis.",
             "accept": [],
             "assessment": "teacher",
-            "explanation": "Accept any natural correct alternative meeting the situation; check grammar and vocabulary.",
-            "part": "B"
+            "explanation": "Faire du sport is a fixed expression from Day 27. At the park = à + le parc = au parc. Accept a natural alternative that addresses the situation. If it bypasses the target rule, practise the target pattern once after feedback.",
+            "part": "B",
+            "grammarTargets": [
+              "some",
+              "a-use",
+              "articles"
+            ]
           },
           {
-            "prompt": "Write one sentence about an assignment the students complete at school. (faire, finir)",
-            "answer": "Les étudiants font leurs devoirs à l’école.",
+            "prompt": "Write one sentence describing the meal you make for Alex.",
+            "answer": "Je fais un repas pour Alex.",
             "accept": [],
             "assessment": "teacher",
-            "explanation": "Accept any natural correct alternative meeting the situation; check grammar and vocabulary.",
-            "part": "B"
+            "explanation": "Use pour for a person who benefits from the meal. Do not translate every English “for” as à. Accept a natural alternative that addresses the situation. If it bypasses the target rule, practise the target pattern once after feedback.",
+            "part": "B",
+            "grammarTargets": [
+              "patterns"
+            ]
           },
           {
-            "prompt": "Write one sentence about where your teacher takes a break. (prendre, être)",
-            "answer": "Le professeur prend une pause au bureau.",
-            "accept": [],
+            "prompt": "Write one sentence describing your friend taking a break at the hospital.",
+            "answer": "Mon ami prend une pause à l’hôpital.",
+            "accept": [
+              "Mon ami prend une pause à l’hôpital.",
+              "Mon amie prend une pause à l’hôpital."
+            ],
             "assessment": "teacher",
-            "explanation": "Accept any natural correct alternative meeting the situation; check grammar and vocabulary.",
-            "part": "B"
+            "explanation": "Prendre une pause recalls Day 27. L’hôpital has a silent h, so use à l’hôpital. Accept a natural alternative that addresses the situation. If it bypasses the target rule, practise the target pattern once after feedback.",
+            "part": "B",
+            "grammarTargets": [
+              "a-use",
+              "articles"
+            ]
           }
         ],
         "changes": [
           {
-            "prompt": "Where do you go after work?",
-            "answer": "Où est-ce que tu vas après le travail ?",
+            "prompt": "Where do you go to buy bread?",
+            "answer": "Où est-ce que tu vas pour acheter du pain ?",
             "accept": [
-              "Où est-ce que tu vas après le travail ?",
-              "Tu vas où après le travail ?"
+              "Où est-ce que tu vas pour acheter du pain ?",
+              "Tu vas où pour acheter du pain ?",
+              "Où vas-tu pour acheter du pain ?",
+              "Où est-ce que tu vas acheter du pain ?",
+              "Où vas-tu acheter du pain ?",
+              "Tu vas où acheter du pain ?"
             ],
-            "explanation": "Où asks about a place.",
             "assessment": "closed",
+            "explanation": "Où asks about a place. Pour + infinitive expresses purpose. Du pain is an unspecified amount.",
+            "grammarTargets": [
+              "some",
+              "patterns"
+            ],
             "skill": "where"
           },
           {
-            "prompt": "When do you leave the house?",
-            "answer": "Quand est-ce que tu pars de la maison ?",
+            "prompt": "When do you leave France?",
+            "answer": "Quand est-ce que tu pars de France ?",
             "accept": [
-              "Quand est-ce que tu pars de la maison ?",
-              "Tu pars de la maison quand ?"
+              "Quand est-ce que tu pars de France ?",
+              "Tu pars de France quand ?",
+              "Quand pars-tu de France ?",
+              "Quand est-ce que tu quittes la France ?",
+              "Tu quittes la France quand ?",
+              "Quand quittes-tu la France ?"
             ],
-            "explanation": "Quand asks about time.",
             "assessment": "closed",
+            "explanation": "Quand asks about time. Partir de expresses origin; use de France, not du France.",
+            "grammarTargets": [
+              "de-use",
+              "countries",
+              "patterns"
+            ],
             "skill": "when"
           },
           {
-            "prompt": "Who works at the school?",
-            "answer": "Qui travaille à l’école ?",
+            "prompt": "Who are you calling in Montréal?",
+            "answer": "Qui est-ce que tu appelles à Montréal ?",
             "accept": [
-              "Qui travaille à l’école ?"
+              "Qui est-ce que tu appelles à Montréal ?",
+              "Tu appelles qui à Montréal ?",
+              "Qui appelles-tu à Montréal ?"
             ],
-            "explanation": "Qui is the subject; use qui followed by the verb.",
             "assessment": "closed",
-            "skill": "who subject"
+            "explanation": "Appeler takes its direct object without à: qui. Use à before the city Montréal.",
+            "grammarTargets": [
+              "a-use",
+              "no-article",
+              "patterns"
+            ],
+            "skill": "who object"
           },
           {
-            "prompt": "How many books do you have in your bag?",
-            "answer": "Combien de livres est-ce que tu as dans ton sac ?",
+            "prompt": "How many bottles of water do you buy?",
+            "answer": "Combien de bouteilles d’eau est-ce que tu achètes ?",
             "accept": [
-              "Combien de livres est-ce que tu as dans ton sac ?",
-              "Tu as combien de livres dans ton sac ?"
+              "Combien de bouteilles d’eau est-ce que tu achètes ?",
+              "Tu achètes combien de bouteilles d’eau ?",
+              "Combien de bouteilles d’eau achètes-tu ?"
             ],
-            "explanation": "Combien de is followed by a noun without an article.",
             "assessment": "closed",
+            "explanation": "Combien de + a noun asks how many. Une bouteille de + eau becomes une bouteille d’eau.",
+            "grammarTargets": [
+              "quantity",
+              "elision"
+            ],
             "skill": "how many"
           },
           {
-            "prompt": "Where do you leave from in the morning?",
-            "answer": "D’où est-ce que tu pars le matin ?",
+            "prompt": "Do you need the car today?",
+            "answer": "Est-ce que tu as besoin de la voiture aujourd’hui ?",
             "accept": [
-              "D’où est-ce que tu pars le matin ?",
-              "Tu pars d’où le matin ?"
+              "Est-ce que tu as besoin de la voiture aujourd’hui ?",
+              "Tu as besoin de la voiture aujourd’hui ?",
+              "As-tu besoin de la voiture aujourd’hui ?"
             ],
-            "explanation": "D’où asks about the starting point or origin.",
+            "explanation": "A yes/no question can use est-ce que. Avoir besoin de is a fixed verb pattern; de + la voiture stays de la voiture.",
             "assessment": "closed",
-            "skill": "origin"
+            "skill": "yes/no",
+            "grammarTargets": [
+              "de-use",
+              "articles",
+              "patterns"
+            ]
           },
           {
-            "prompt": "I do not go to the park today.",
-            "answer": "Je ne vais pas au parc aujourd’hui.",
+            "prompt": "I do not have a car.",
+            "answer": "Je n’ai pas de voiture.",
             "accept": [
-              "Je ne vais pas au parc aujourd’hui."
+              "Je n’ai pas de voiture."
             ],
-            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
             "assessment": "closed",
+            "explanation": "After ordinary negation, une voiture becomes de voiture. Use n’ before ai.",
+            "grammarTargets": [
+              "negation"
+            ],
             "skill": "pas"
           },
           {
-            "prompt": "She never talks about work at home.",
-            "answer": "Elle ne parle jamais du travail à la maison.",
+            "prompt": "She never buys any apples.",
+            "answer": "Elle n’achète jamais de pommes.",
             "accept": [
-              "Elle ne parle jamais du travail à la maison."
+              "Elle n’achète jamais de pommes."
             ],
-            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
             "assessment": "closed",
+            "explanation": "Des pommes becomes de pommes after ordinary negation. Ne…jamais surrounds achète.",
+            "grammarTargets": [
+              "some",
+              "negation"
+            ],
             "skill": "jamais"
           },
           {
-            "prompt": "We do not take the metro in the morning.",
-            "answer": "Nous ne prenons pas le métro le matin.",
+            "prompt": "This is not coffee.",
+            "answer": "Ce n’est pas du café.",
             "accept": [
-              "Nous ne prenons pas le métro le matin."
+              "Ce n’est pas du café."
             ],
-            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
             "assessment": "closed",
+            "explanation": "Être is an exception: the partitive article du remains in Ce n’est pas du café.",
+            "grammarTargets": [
+              "some",
+              "negation"
+            ],
             "skill": "pas"
           },
           {
-            "prompt": "He never studies at the library.",
-            "answer": "Il n’étudie jamais à la bibliothèque.",
+            "prompt": "He never has any water at home.",
+            "answer": "Il n’a jamais d’eau à la maison.",
             "accept": [
-              "Il n’étudie jamais à la bibliothèque."
+              "Il n’a jamais d’eau à la maison."
             ],
-            "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
             "assessment": "closed",
+            "explanation": "De l’eau becomes de after ordinary negation, then d’eau before eau. À la maison expresses location.",
+            "grammarTargets": [
+              "some",
+              "negation",
+              "elision",
+              "a-use",
+              "articles"
+            ],
             "skill": "jamais"
           },
           {
-            "prompt": "You (formal or plural) do not have the teacher’s book.",
-            "answer": "Vous n’avez pas le livre du professeur.",
+            "prompt": "You (formal or plural) do not read the teacher’s book.",
+            "answer": "Vous ne lisez pas le livre du professeur.",
             "accept": [
-              "Vous n’avez pas le livre du professeur."
+              "Vous ne lisez pas le livre du professeur."
             ],
-            "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
             "assessment": "closed",
+            "explanation": "The definite article le stays after negation. Ownership: de + le professeur = du professeur.",
+            "grammarTargets": [
+              "negation",
+              "articles",
+              "de-use"
+            ],
             "skill": "pas"
           }
         ],
@@ -1033,8 +1223,8 @@
             "allocation": "previous-teaching-day",
             "daysSinceSource": 2,
             "fingerprints": {
-              "prompt": "3c494983e679ca1acec0",
-              "model": "b9db2b80a5f3672ddfc6"
+              "prompt": "a9924cd17470f2eacc03",
+              "model": "cdefe0b61eb48d958b8d"
             },
             "status": "planned, not assessed"
           },
@@ -1048,8 +1238,8 @@
             "allocation": "previous-teaching-day",
             "daysSinceSource": 2,
             "fingerprints": {
-              "prompt": "90579db14fbcddce819c",
-              "model": "c42b86bd13c94ddf1ac2"
+              "prompt": "113c11b05bab4b205a3f",
+              "model": "9ab6be66102be4ee4080"
             },
             "status": "planned, not assessed"
           },
@@ -1063,8 +1253,8 @@
             "allocation": "previous-teaching-day",
             "daysSinceSource": 2,
             "fingerprints": {
-              "prompt": "cc5eab07f4a53df756f9",
-              "model": "fe4f0871609dfd8493a0"
+              "prompt": "5791690dd9718da41add",
+              "model": "ea2cccdac6894558ca3e"
             },
             "status": "planned, not assessed"
           },
@@ -1078,8 +1268,8 @@
             "allocation": "previous-teaching-day",
             "daysSinceSource": 2,
             "fingerprints": {
-              "prompt": "377d06d9a706b828a127",
-              "model": "38ba20946fbdc4e58b50"
+              "prompt": "b9119bfbd87d6c702071",
+              "model": "ccfa0cf89ce159f16519"
             },
             "status": "planned, not assessed"
           },
@@ -1093,8 +1283,8 @@
             "allocation": "previous-teaching-day",
             "daysSinceSource": 2,
             "fingerprints": {
-              "prompt": "9c3d83dca88409aa1af7",
-              "model": "11abe1ca75807f662a4d"
+              "prompt": "f51fb6ff7a0d4485b91c",
+              "model": "f6d00b6ff2ca70e7374d"
             },
             "status": "planned, not assessed"
           },
@@ -1108,8 +1298,8 @@
             "allocation": "previous-teaching-day",
             "daysSinceSource": 2,
             "fingerprints": {
-              "prompt": "5cc140c5c03d678ca73c",
-              "model": "70ddba770e7656921fd5"
+              "prompt": "ed24ab4edc15ac509559",
+              "model": "25100ab1d7a210860762"
             },
             "status": "planned, not assessed"
           },
@@ -1123,8 +1313,8 @@
             "allocation": "previous-teaching-day",
             "daysSinceSource": 2,
             "fingerprints": {
-              "prompt": "5e7769228e78af14ede1",
-              "model": "ef1f8ba2aec5b69c5b6a"
+              "prompt": "ee79e8d2e1e22414171c",
+              "model": "75e7f460d8725b915c4b"
             },
             "status": "planned, not assessed"
           },
@@ -1138,8 +1328,8 @@
             "allocation": "previous-teaching-day",
             "daysSinceSource": 2,
             "fingerprints": {
-              "prompt": "7a49ffc6b13f4f70643e",
-              "model": "cc27390b8c5fc4fd5775"
+              "prompt": "74694393d3f16218f1b4",
+              "model": "37188e721edc0d6aaca2"
             },
             "status": "planned, not assessed"
           },
@@ -1153,8 +1343,8 @@
             "allocation": "previous-teaching-day",
             "daysSinceSource": 2,
             "fingerprints": {
-              "prompt": "9acb98c8d0aa35e3ba14",
-              "model": "507ab755bc9afbaa521c"
+              "prompt": "73cf14b8f6bc95cf2f36",
+              "model": "8b8d8624d9d22bedbfc2"
             },
             "status": "planned, not assessed"
           },
@@ -1168,8 +1358,8 @@
             "allocation": "previous-teaching-day",
             "daysSinceSource": 2,
             "fingerprints": {
-              "prompt": "451cdd50537589bc6f1d",
-              "model": "d67403bf4452b15f1fbe"
+              "prompt": "5c4ae06075af25c4c753",
+              "model": "37766bd17a6a258308da"
             },
             "status": "planned, not assessed"
           },
@@ -1186,8 +1376,8 @@
             "exactDueMatch": false,
             "allocation": "older",
             "fingerprints": {
-              "prompt": "a0291b8554acc433e622",
-              "model": "1eceb119d18b593c1a7f"
+              "prompt": "1c88043aafafb7342277",
+              "model": "cd1b2c405639195293b0"
             },
             "status": "planned, not assessed"
           },
@@ -1204,8 +1394,8 @@
             "exactDueMatch": true,
             "allocation": "older",
             "fingerprints": {
-              "prompt": "1f0e2c4cf3b7421124dd",
-              "model": "2914758aa70979564ae3"
+              "prompt": "ad6372b5f23c3538aebe",
+              "model": "834123c7aeed9a6194b5"
             },
             "status": "planned, not assessed"
           },
@@ -1222,8 +1412,8 @@
             "exactDueMatch": true,
             "allocation": "older",
             "fingerprints": {
-              "prompt": "7ef28c3309e35ff645c5",
-              "model": "f17832e4d39f58089c6e"
+              "prompt": "ef9208c115406716cbe8",
+              "model": "2e6e6fe79b63d3b89e87"
             },
             "status": "planned, not assessed"
           },
@@ -1240,8 +1430,8 @@
             "exactDueMatch": true,
             "allocation": "older",
             "fingerprints": {
-              "prompt": "0bed4d1c5d64e766980c",
-              "model": "ebffc17445bf570fd8fb"
+              "prompt": "b426198af2ba7f819aad",
+              "model": "05a7e01ccf4d358783ee"
             },
             "status": "planned, not assessed"
           },
@@ -1258,8 +1448,8 @@
             "exactDueMatch": true,
             "allocation": "older",
             "fingerprints": {
-              "prompt": "15080712adb524b4ff15",
-              "model": "d008e7e8847d4dec5a2d"
+              "prompt": "9ed041f6acea1609e53d",
+              "model": "2017e86dd75dc20cb190"
             },
             "status": "planned, not assessed"
           }
@@ -1271,8 +1461,8 @@
         "themeCategory": "Work & studies",
         "speakingContext": "Imagine your morning journey from home to school.",
         "expandedPractice": {
-          "scoreRevision": "methodology_v4_32",
-          "newAnswerRevision": "methodology_v4_32",
+          "scoreRevision": "methodology_v5_d29_grammar32",
+          "newAnswerRevision": "methodology_v5_d29_grammar32",
           "baseCounts": {
             "A": 10,
             "B": 10,
@@ -1312,7 +1502,172 @@
               4,
               5
             ]
-          }
+          },
+          "writtenAnswerRevision": "methodology_v5_d29_grammar32",
+          "previousScore": {
+            "revision": "methodology_v4_32",
+            "max": 32
+          },
+          "grammarDiagnostic": [
+            {
+              "id": "a-use",
+              "label": "À — destination, location, recipient and time",
+              "questions": [
+                "A1",
+                "A2",
+                "A3",
+                "A4",
+                "A5",
+                "A6",
+                "A7",
+                "A9",
+                "A10",
+                "B1",
+                "B2",
+                "B4",
+                "B7",
+                "B9",
+                "B10",
+                "C1",
+                "C2",
+                "D3",
+                "D9"
+              ]
+            },
+            {
+              "id": "de-use",
+              "label": "DE — origin, starting point, ownership and topic",
+              "questions": [
+                "A1",
+                "A3",
+                "A6",
+                "A10",
+                "B1",
+                "B3",
+                "B4",
+                "B9",
+                "C1",
+                "C2",
+                "D2",
+                "D5",
+                "D10"
+              ]
+            },
+            {
+              "id": "articles",
+              "label": "Article combinations — au, aux, du, des, à la, de la, à l’, de l’",
+              "questions": [
+                "A1",
+                "A2",
+                "A3",
+                "A4",
+                "A5",
+                "A7",
+                "A9",
+                "A10",
+                "B1",
+                "B2",
+                "B3",
+                "B4",
+                "B7",
+                "B9",
+                "B10",
+                "C1",
+                "C2",
+                "D5",
+                "D9",
+                "D10"
+              ]
+            },
+            {
+              "id": "no-article",
+              "label": "Names, cities, possessives and demonstratives",
+              "questions": [
+                "A10",
+                "B4",
+                "C2",
+                "D3"
+              ]
+            },
+            {
+              "id": "elision",
+              "label": "D’ before a vowel or silent h",
+              "questions": [
+                "A6",
+                "A9",
+                "A10",
+                "B6",
+                "D4",
+                "D9"
+              ]
+            },
+            {
+              "id": "countries",
+              "label": "City and country prepositions",
+              "questions": [
+                "A5",
+                "A6",
+                "B9",
+                "C2",
+                "D2"
+              ]
+            },
+            {
+              "id": "some",
+              "label": "Unspecified quantities — du, de la, de l’, des",
+              "questions": [
+                "A8",
+                "B5",
+                "B6",
+                "B7",
+                "C1",
+                "D1",
+                "D7",
+                "D8",
+                "D9"
+              ]
+            },
+            {
+              "id": "quantity",
+              "label": "Expressions of quantity — de / d’",
+              "questions": [
+                "A9",
+                "B6",
+                "D4"
+              ]
+            },
+            {
+              "id": "negation",
+              "label": "Negation — de / d’ and exceptions",
+              "questions": [
+                "A7",
+                "B5",
+                "D6",
+                "D7",
+                "D8",
+                "D9",
+                "D10"
+              ]
+            },
+            {
+              "id": "patterns",
+              "label": "Verb + preposition and direct verb patterns",
+              "questions": [
+                "A1",
+                "A3",
+                "B1",
+                "B3",
+                "B4",
+                "B8",
+                "C1",
+                "C2",
+                "D1",
+                "D2",
+                "D3",
+                "D5"
+              ]
+            }
+          ]
         },
         "archivedPractice47": {
           "scoreRevision": "methodology_v3_47",
@@ -2108,6 +2463,579 @@
               },
               "status": "planned, not assessed",
               "displayId": "A17"
+            }
+          ]
+        },
+        "archivedPractice32": {
+          "scoreRevision": "methodology_v4_32",
+          "answerRevision": "methodology_v2",
+          "newAnswerRevision": "methodology_v4_32",
+          "drills": [
+            {
+              "prompt": "The students are at the library.",
+              "answer": "Les étudiants sont à la bibliothèque.",
+              "accept": [
+                "Les étudiants sont à la bibliothèque."
+              ],
+              "assessment": "closed",
+              "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+            },
+            {
+              "prompt": "I am looking for my friend's phone.",
+              "answer": "Je cherche le téléphone de mon ami.",
+              "accept": [
+                "Je cherche le téléphone de mon ami."
+              ],
+              "assessment": "closed",
+              "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+            },
+            {
+              "prompt": "We go to the restaurant at noon.",
+              "answer": "Nous allons au restaurant à midi.",
+              "accept": [
+                "Nous allons au restaurant à midi."
+              ],
+              "assessment": "closed",
+              "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+            },
+            {
+              "prompt": "She talks to the students in the evening.",
+              "answer": "Elle parle aux étudiants le soir.",
+              "accept": [
+                "Elle parle aux étudiants le soir."
+              ],
+              "assessment": "closed",
+              "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+            },
+            {
+              "prompt": "You (informal) leave the supermarket at five o'clock.",
+              "answer": "Tu pars du supermarché à cinq heures.",
+              "accept": [
+                "Tu pars du supermarché à cinq heures."
+              ],
+              "assessment": "closed",
+              "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+            },
+            {
+              "prompt": "First, I read the message from the teacher.",
+              "answer": "D’abord, je lis le message du professeur.",
+              "accept": [
+                "D’abord, je lis le message du professeur."
+              ],
+              "assessment": "closed",
+              "explanation": "Accept natural equivalent French with the same meaning and correct grammar."
+            },
+            {
+              "prompt": "I do my homework at the library.",
+              "answer": "Je fais mes devoirs à la bibliothèque.",
+              "accept": [
+                "Je fais mes devoirs à la bibliothèque."
+              ],
+              "assessment": "closed",
+              "explanation": "Accept accurate natural French equivalents with the same meaning."
+            },
+            {
+              "prompt": "The students take a short break at school.",
+              "answer": "Les étudiants prennent une petite pause à l’école.",
+              "accept": [
+                "Les étudiants prennent une petite pause à l’école."
+              ],
+              "assessment": "closed",
+              "explanation": "Accept accurate natural French equivalents with the same meaning."
+            },
+            {
+              "prompt": "My father is busy, so he does not go to the park.",
+              "answer": "Mon père est occupé, donc il ne va pas au parc.",
+              "accept": [
+                "Mon père est occupé, donc il ne va pas au parc."
+              ],
+              "assessment": "closed",
+              "explanation": "Accept accurate natural French equivalents with the same meaning."
+            },
+            {
+              "prompt": "You (informal) do the shopping at the supermarket.",
+              "answer": "Tu fais les courses au supermarché.",
+              "accept": [
+                "Tu fais les courses au supermarché."
+              ],
+              "assessment": "closed",
+              "explanation": "Accept accurate natural French equivalents with the same meaning."
+            }
+          ],
+          "sentences": [
+            {
+              "prompt": "Write one sentence describing where your brother goes to study. (aller, étudier)",
+              "answer": "Mon frère va à la bibliothèque.",
+              "accept": [],
+              "assessment": "teacher",
+              "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+              "part": "B"
+            },
+            {
+              "prompt": "Imagine a colleague has a question. Write one sentence explaining who she talks to. (parler, demander)",
+              "answer": "Elle parle au professeur.",
+              "accept": [],
+              "assessment": "teacher",
+              "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+              "part": "B"
+            },
+            {
+              "prompt": "Write one sentence explaining where you leave from at noon. (partir, travailler)",
+              "answer": "Je pars du restaurant à midi.",
+              "accept": [],
+              "assessment": "teacher",
+              "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+              "part": "B"
+            },
+            {
+              "prompt": "Write one sentence describing something that belongs to your sister. (être, mettre)",
+              "answer": "Le cahier de ma sœur est sur le lit.",
+              "accept": [],
+              "assessment": "teacher",
+              "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+              "part": "B"
+            },
+            {
+              "prompt": "Write three linked sentences about leaving work, going shopping and your first purchase. (aller, parler, partir)",
+              "answer": "Le lundi, je pars du travail à six heures. Je vais à l’épicerie. D’abord, j’achète du lait.",
+              "accept": [],
+              "assessment": "teacher",
+              "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+              "part": "C"
+            },
+            {
+              "prompt": "Write three linked sentences describing a relative’s routine: home city, destination with a friend, and topic of conversation.",
+              "answer": "Ma sœur habite à Québec. Elle va au parc avec son ami. Elle parle du travail.",
+              "accept": [],
+              "assessment": "teacher",
+              "explanation": "Accept any natural, accurate answer that fulfills the task; check verb form, meaning, articles, agreement and word order.",
+              "part": "C"
+            },
+            {
+              "prompt": "Write one sentence about an activity your sister does at home. (faire, travailler)",
+              "answer": "Ma sœur fait le ménage à la maison.",
+              "accept": [],
+              "assessment": "teacher",
+              "explanation": "Accept any natural correct alternative meeting the situation; check grammar and vocabulary.",
+              "part": "B"
+            },
+            {
+              "prompt": "Write one sentence describing how your brother feels after work. (être, travailler)",
+              "answer": "Mon frère est fatigué le soir.",
+              "accept": [],
+              "assessment": "teacher",
+              "explanation": "Accept any natural correct alternative meeting the situation; check grammar and vocabulary.",
+              "part": "B"
+            },
+            {
+              "prompt": "Write one sentence linking being busy and not going to the library. (être, aller)",
+              "answer": "Je suis occupé, donc je ne vais pas à la bibliothèque.",
+              "accept": [],
+              "assessment": "teacher",
+              "explanation": "Accept any natural correct alternative meeting the situation; check grammar and vocabulary.",
+              "part": "B"
+            },
+            {
+              "prompt": "Write one sentence about a place where your friends exercise. (faire, aller)",
+              "answer": "Mes amis font du sport au parc.",
+              "accept": [],
+              "assessment": "teacher",
+              "explanation": "Accept any natural correct alternative meeting the situation; check grammar and vocabulary.",
+              "part": "B"
+            },
+            {
+              "prompt": "Write one sentence about an assignment the students complete at school. (faire, finir)",
+              "answer": "Les étudiants font leurs devoirs à l’école.",
+              "accept": [],
+              "assessment": "teacher",
+              "explanation": "Accept any natural correct alternative meeting the situation; check grammar and vocabulary.",
+              "part": "B"
+            },
+            {
+              "prompt": "Write one sentence about where your teacher takes a break. (prendre, être)",
+              "answer": "Le professeur prend une pause au bureau.",
+              "accept": [],
+              "assessment": "teacher",
+              "explanation": "Accept any natural correct alternative meeting the situation; check grammar and vocabulary.",
+              "part": "B"
+            }
+          ],
+          "changes": [
+            {
+              "prompt": "Where do you go after work?",
+              "answer": "Où est-ce que tu vas après le travail ?",
+              "accept": [
+                "Où est-ce que tu vas après le travail ?",
+                "Tu vas où après le travail ?"
+              ],
+              "explanation": "Où asks about a place.",
+              "assessment": "closed",
+              "skill": "where"
+            },
+            {
+              "prompt": "When do you leave the house?",
+              "answer": "Quand est-ce que tu pars de la maison ?",
+              "accept": [
+                "Quand est-ce que tu pars de la maison ?",
+                "Tu pars de la maison quand ?"
+              ],
+              "explanation": "Quand asks about time.",
+              "assessment": "closed",
+              "skill": "when"
+            },
+            {
+              "prompt": "Who works at the school?",
+              "answer": "Qui travaille à l’école ?",
+              "accept": [
+                "Qui travaille à l’école ?"
+              ],
+              "explanation": "Qui is the subject; use qui followed by the verb.",
+              "assessment": "closed",
+              "skill": "who subject"
+            },
+            {
+              "prompt": "How many books do you have in your bag?",
+              "answer": "Combien de livres est-ce que tu as dans ton sac ?",
+              "accept": [
+                "Combien de livres est-ce que tu as dans ton sac ?",
+                "Tu as combien de livres dans ton sac ?"
+              ],
+              "explanation": "Combien de is followed by a noun without an article.",
+              "assessment": "closed",
+              "skill": "how many"
+            },
+            {
+              "prompt": "Where do you leave from in the morning?",
+              "answer": "D’où est-ce que tu pars le matin ?",
+              "accept": [
+                "D’où est-ce que tu pars le matin ?",
+                "Tu pars d’où le matin ?"
+              ],
+              "explanation": "D’où asks about the starting point or origin.",
+              "assessment": "closed",
+              "skill": "origin"
+            },
+            {
+              "prompt": "I do not go to the park today.",
+              "answer": "Je ne vais pas au parc aujourd’hui.",
+              "accept": [
+                "Je ne vais pas au parc aujourd’hui."
+              ],
+              "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+              "assessment": "closed",
+              "skill": "pas"
+            },
+            {
+              "prompt": "She never talks about work at home.",
+              "answer": "Elle ne parle jamais du travail à la maison.",
+              "accept": [
+                "Elle ne parle jamais du travail à la maison."
+              ],
+              "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+              "assessment": "closed",
+              "skill": "jamais"
+            },
+            {
+              "prompt": "We do not take the metro in the morning.",
+              "answer": "Nous ne prenons pas le métro le matin.",
+              "accept": [
+                "Nous ne prenons pas le métro le matin."
+              ],
+              "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+              "assessment": "closed",
+              "skill": "pas"
+            },
+            {
+              "prompt": "He never studies at the library.",
+              "answer": "Il n’étudie jamais à la bibliothèque.",
+              "accept": [
+                "Il n’étudie jamais à la bibliothèque."
+              ],
+              "explanation": "Use ne (n’ before a vowel or silent h) and jamais around the conjugated verb. With a reflexive verb, ne precedes the reflexive pronoun.",
+              "assessment": "closed",
+              "skill": "jamais"
+            },
+            {
+              "prompt": "You (formal or plural) do not have the teacher’s book.",
+              "answer": "Vous n’avez pas le livre du professeur.",
+              "accept": [
+                "Vous n’avez pas le livre du professeur."
+              ],
+              "explanation": "Use ne (n’ before a vowel or silent h) and pas around the conjugated verb; after negation, indefinite articles normally become de/d’.",
+              "assessment": "closed",
+              "skill": "pas"
+            }
+          ],
+          "displayOrder": {
+            "A": [
+              0,
+              6,
+              1,
+              7,
+              2,
+              3,
+              8,
+              4,
+              9,
+              5
+            ],
+            "B": [
+              0,
+              6,
+              7,
+              1,
+              8,
+              2,
+              9,
+              10,
+              3,
+              11
+            ],
+            "C": [
+              4,
+              5
+            ]
+          },
+          "recallPlan": [
+            {
+              "id": "d29-review-01",
+              "storageKind": "drills",
+              "storageIndex": 6,
+              "displayId": "A2",
+              "target": "faire",
+              "sourceDay": 27,
+              "allocation": "previous-teaching-day",
+              "daysSinceSource": 2,
+              "fingerprints": {
+                "prompt": "3c494983e679ca1acec0",
+                "model": "b9db2b80a5f3672ddfc6"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-02",
+              "storageKind": "drills",
+              "storageIndex": 7,
+              "displayId": "A4",
+              "target": "la pause",
+              "sourceDay": 27,
+              "allocation": "previous-teaching-day",
+              "daysSinceSource": 2,
+              "fingerprints": {
+                "prompt": "90579db14fbcddce819c",
+                "model": "c42b86bd13c94ddf1ac2"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-03",
+              "storageKind": "drills",
+              "storageIndex": 8,
+              "displayId": "A7",
+              "target": "occupé",
+              "sourceDay": 27,
+              "allocation": "previous-teaching-day",
+              "daysSinceSource": 2,
+              "fingerprints": {
+                "prompt": "cc5eab07f4a53df756f9",
+                "model": "fe4f0871609dfd8493a0"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-04",
+              "storageKind": "drills",
+              "storageIndex": 9,
+              "displayId": "A9",
+              "target": "les courses",
+              "sourceDay": 27,
+              "allocation": "previous-teaching-day",
+              "daysSinceSource": 2,
+              "fingerprints": {
+                "prompt": "377d06d9a706b828a127",
+                "model": "38ba20946fbdc4e58b50"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-05",
+              "storageKind": "sentences",
+              "storageIndex": 6,
+              "displayId": "B2",
+              "target": "faire",
+              "sourceDay": 27,
+              "allocation": "previous-teaching-day",
+              "daysSinceSource": 2,
+              "fingerprints": {
+                "prompt": "9c3d83dca88409aa1af7",
+                "model": "11abe1ca75807f662a4d"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-06",
+              "storageKind": "sentences",
+              "storageIndex": 7,
+              "displayId": "B3",
+              "target": "fatigué",
+              "sourceDay": 27,
+              "allocation": "previous-teaching-day",
+              "daysSinceSource": 2,
+              "fingerprints": {
+                "prompt": "5cc140c5c03d678ca73c",
+                "model": "70ddba770e7656921fd5"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-07",
+              "storageKind": "sentences",
+              "storageIndex": 8,
+              "displayId": "B5",
+              "target": "donc",
+              "sourceDay": 27,
+              "allocation": "previous-teaching-day",
+              "daysSinceSource": 2,
+              "fingerprints": {
+                "prompt": "5e7769228e78af14ede1",
+                "model": "ef1f8ba2aec5b69c5b6a"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-08",
+              "storageKind": "sentences",
+              "storageIndex": 9,
+              "displayId": "B7",
+              "target": "le sport",
+              "sourceDay": 27,
+              "allocation": "previous-teaching-day",
+              "daysSinceSource": 2,
+              "fingerprints": {
+                "prompt": "7a49ffc6b13f4f70643e",
+                "model": "cc27390b8c5fc4fd5775"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-09",
+              "storageKind": "sentences",
+              "storageIndex": 10,
+              "displayId": "B8",
+              "target": "faire",
+              "sourceDay": 27,
+              "allocation": "previous-teaching-day",
+              "daysSinceSource": 2,
+              "fingerprints": {
+                "prompt": "9acb98c8d0aa35e3ba14",
+                "model": "507ab755bc9afbaa521c"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-10",
+              "storageKind": "sentences",
+              "storageIndex": 11,
+              "displayId": "B10",
+              "target": "la pause",
+              "sourceDay": 27,
+              "allocation": "previous-teaching-day",
+              "daysSinceSource": 2,
+              "fingerprints": {
+                "prompt": "451cdd50537589bc6f1d",
+                "model": "d67403bf4452b15f1fbe"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-11",
+              "storageKind": "drills",
+              "storageIndex": 5,
+              "displayId": "A10",
+              "target": "lire",
+              "sourceDay": 25,
+              "previousScheduledOrPlannedDay": 25,
+              "daysSincePreviousScheduledOrPlanned": 4,
+              "nearestReviewInterval": 3,
+              "exactDueMatch": false,
+              "allocation": "older",
+              "fingerprints": {
+                "prompt": "a0291b8554acc433e622",
+                "model": "1eceb119d18b593c1a7f"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-12",
+              "storageKind": "sentences",
+              "storageIndex": 4,
+              "displayId": "C1",
+              "target": "le travail",
+              "sourceDay": 15,
+              "previousScheduledOrPlannedDay": 15,
+              "daysSincePreviousScheduledOrPlanned": 14,
+              "nearestReviewInterval": 14,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "fingerprints": {
+                "prompt": "1f0e2c4cf3b7421124dd",
+                "model": "2914758aa70979564ae3"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-13",
+              "storageKind": "changes",
+              "storageIndex": 9,
+              "displayId": "D10",
+              "target": "le livre",
+              "sourceDay": 15,
+              "previousScheduledOrPlannedDay": 15,
+              "daysSincePreviousScheduledOrPlanned": 14,
+              "nearestReviewInterval": 14,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "fingerprints": {
+                "prompt": "7ef28c3309e35ff645c5",
+                "model": "f17832e4d39f58089c6e"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-14",
+              "storageKind": "changes",
+              "storageIndex": 0,
+              "displayId": "D1",
+              "target": "où",
+              "sourceDay": 22,
+              "previousScheduledOrPlannedDay": 22,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "fingerprints": {
+                "prompt": "0bed4d1c5d64e766980c",
+                "model": "ebffc17445bf570fd8fb"
+              },
+              "status": "planned, not assessed"
+            },
+            {
+              "id": "d29-review-15",
+              "storageKind": "changes",
+              "storageIndex": 1,
+              "displayId": "D2",
+              "target": "quand",
+              "sourceDay": 22,
+              "previousScheduledOrPlannedDay": 22,
+              "daysSincePreviousScheduledOrPlanned": 7,
+              "nearestReviewInterval": 7,
+              "exactDueMatch": true,
+              "allocation": "older",
+              "fingerprints": {
+                "prompt": "15080712adb524b4ff15",
+                "model": "d008e7e8847d4dec5a2d"
+              },
+              "status": "planned, not assessed"
             }
           ]
         }

@@ -24,8 +24,8 @@
       "allocation": "previous-teaching-day",
       "daysSinceSource": 2,
       "fingerprints": {
-        "prompt": "3c494983e679ca1acec0",
-        "model": "b9db2b80a5f3672ddfc6"
+        "prompt": "a9924cd17470f2eacc03",
+        "model": "cdefe0b61eb48d958b8d"
       },
       "status": "planned, not assessed"
     },
@@ -40,8 +40,8 @@
       "allocation": "previous-teaching-day",
       "daysSinceSource": 2,
       "fingerprints": {
-        "prompt": "90579db14fbcddce819c",
-        "model": "c42b86bd13c94ddf1ac2"
+        "prompt": "113c11b05bab4b205a3f",
+        "model": "9ab6be66102be4ee4080"
       },
       "status": "planned, not assessed"
     },
@@ -56,8 +56,8 @@
       "allocation": "previous-teaching-day",
       "daysSinceSource": 2,
       "fingerprints": {
-        "prompt": "cc5eab07f4a53df756f9",
-        "model": "fe4f0871609dfd8493a0"
+        "prompt": "5791690dd9718da41add",
+        "model": "ea2cccdac6894558ca3e"
       },
       "status": "planned, not assessed"
     },
@@ -72,8 +72,8 @@
       "allocation": "previous-teaching-day",
       "daysSinceSource": 2,
       "fingerprints": {
-        "prompt": "377d06d9a706b828a127",
-        "model": "38ba20946fbdc4e58b50"
+        "prompt": "b9119bfbd87d6c702071",
+        "model": "ccfa0cf89ce159f16519"
       },
       "status": "planned, not assessed"
     },
@@ -88,8 +88,8 @@
       "allocation": "previous-teaching-day",
       "daysSinceSource": 2,
       "fingerprints": {
-        "prompt": "9c3d83dca88409aa1af7",
-        "model": "11abe1ca75807f662a4d"
+        "prompt": "f51fb6ff7a0d4485b91c",
+        "model": "f6d00b6ff2ca70e7374d"
       },
       "status": "planned, not assessed"
     },
@@ -104,8 +104,8 @@
       "allocation": "previous-teaching-day",
       "daysSinceSource": 2,
       "fingerprints": {
-        "prompt": "5cc140c5c03d678ca73c",
-        "model": "70ddba770e7656921fd5"
+        "prompt": "ed24ab4edc15ac509559",
+        "model": "25100ab1d7a210860762"
       },
       "status": "planned, not assessed"
     },
@@ -120,8 +120,8 @@
       "allocation": "previous-teaching-day",
       "daysSinceSource": 2,
       "fingerprints": {
-        "prompt": "5e7769228e78af14ede1",
-        "model": "ef1f8ba2aec5b69c5b6a"
+        "prompt": "ee79e8d2e1e22414171c",
+        "model": "75e7f460d8725b915c4b"
       },
       "status": "planned, not assessed"
     },
@@ -136,8 +136,8 @@
       "allocation": "previous-teaching-day",
       "daysSinceSource": 2,
       "fingerprints": {
-        "prompt": "7a49ffc6b13f4f70643e",
-        "model": "cc27390b8c5fc4fd5775"
+        "prompt": "74694393d3f16218f1b4",
+        "model": "37188e721edc0d6aaca2"
       },
       "status": "planned, not assessed"
     },
@@ -152,8 +152,8 @@
       "allocation": "previous-teaching-day",
       "daysSinceSource": 2,
       "fingerprints": {
-        "prompt": "9acb98c8d0aa35e3ba14",
-        "model": "507ab755bc9afbaa521c"
+        "prompt": "73cf14b8f6bc95cf2f36",
+        "model": "8b8d8624d9d22bedbfc2"
       },
       "status": "planned, not assessed"
     },
@@ -168,8 +168,8 @@
       "allocation": "previous-teaching-day",
       "daysSinceSource": 2,
       "fingerprints": {
-        "prompt": "451cdd50537589bc6f1d",
-        "model": "d67403bf4452b15f1fbe"
+        "prompt": "5c4ae06075af25c4c753",
+        "model": "37766bd17a6a258308da"
       },
       "status": "planned, not assessed"
     },
@@ -187,8 +187,8 @@
       "exactDueMatch": false,
       "allocation": "older",
       "fingerprints": {
-        "prompt": "a0291b8554acc433e622",
-        "model": "1eceb119d18b593c1a7f"
+        "prompt": "1c88043aafafb7342277",
+        "model": "cd1b2c405639195293b0"
       },
       "status": "planned, not assessed"
     },
@@ -206,8 +206,8 @@
       "exactDueMatch": true,
       "allocation": "older",
       "fingerprints": {
-        "prompt": "1f0e2c4cf3b7421124dd",
-        "model": "2914758aa70979564ae3"
+        "prompt": "ad6372b5f23c3538aebe",
+        "model": "834123c7aeed9a6194b5"
       },
       "status": "planned, not assessed"
     },
@@ -225,8 +225,8 @@
       "exactDueMatch": true,
       "allocation": "older",
       "fingerprints": {
-        "prompt": "7ef28c3309e35ff645c5",
-        "model": "f17832e4d39f58089c6e"
+        "prompt": "ef9208c115406716cbe8",
+        "model": "2e6e6fe79b63d3b89e87"
       },
       "status": "planned, not assessed"
     },
@@ -244,8 +244,8 @@
       "exactDueMatch": true,
       "allocation": "older",
       "fingerprints": {
-        "prompt": "0bed4d1c5d64e766980c",
-        "model": "ebffc17445bf570fd8fb"
+        "prompt": "b426198af2ba7f819aad",
+        "model": "05a7e01ccf4d358783ee"
       },
       "status": "planned, not assessed"
     },
@@ -263,8 +263,8 @@
       "exactDueMatch": true,
       "allocation": "older",
       "fingerprints": {
-        "prompt": "15080712adb524b4ff15",
-        "model": "d008e7e8847d4dec5a2d"
+        "prompt": "9ed041f6acea1609e53d",
+        "model": "2017e86dd75dc20cb190"
       },
       "status": "planned, not assessed"
     },

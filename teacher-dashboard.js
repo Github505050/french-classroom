@@ -53,6 +53,8 @@
             }
           });
         });
+        var archived32=d.exerciseV2?.archivedPractice32;
+        if(archived32){['drills','sentences','changes'].forEach(function(kind){(archived32[kind]||[]).forEach(function(q,j){var rev=archived32.newAnswerRevision&&j>=6&&kind!=='changes'?archived32.newAnswerRevision:archived32.answerRevision,v=values[old+kind+'_'+rev+'_'+j],order=archived32.displayOrder,label=kind==='drills'?'A'+(order.A.indexOf(j)+1):kind==='changes'?'D'+(j+1):order.B.includes(j)?'B'+(order.B.indexOf(j)+1):'C'+(order.C.indexOf(j)+1);if(typeof v==='string'&&v.trim())fields.push({label:'Archived 32-question '+label,prompt:q.prompt,answer:v});});});}
         var archived47=d.exerciseV2?.archivedPractice47;
         if(archived47){['drills','sentences'].forEach(function(kind){(archived47[kind]||[]).forEach(function(q,i){var j=i+6,v=values[old+kind+'_'+archived47.answerRevision+'_'+j],key=kind==='drills'?'A':'B';if(typeof v==='string'&&v.trim())fields.push({label:'Archived 47-question '+key+(archived47.displayOrder[key].indexOf(j)+1),prompt:q.prompt,answer:v});});});}
         (d.archivedChanges||[]).forEach(function(q,j){var a=values[old+'changes_'+j];if(typeof a==='string'&&a.trim())fields.push({label:'Archived D'+(j+1),prompt:Array.isArray(q)?q[0]:q.prompt,answer:a});});

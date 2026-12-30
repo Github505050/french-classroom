@@ -316,7 +316,9 @@ test('methodology overlay retains legacy data and notebook-first stage and score
    for(const raw of data.days){
      const d=context.activateExerciseV2(raw);
      if(!raw.exerciseV2){assert.equal(d,raw);continue}
-     assert.equal(d.scoreRevision,'methodology_v4_32');assert.equal(d.drillsRevision,'methodology_v2');assert.equal(d.sentencesRevision,'methodology_v2');assert.equal(d.changesRevision,'methodology_v2');assert.equal(d.previousPracticeScore.max,47);assert.equal(d.day,raw.day);assert.equal(d.listening,raw.listening);
+     const grammar=d.day===29, expectedRev=grammar?'methodology_v5_d29_grammar32':'methodology_v4_32', expectedAnswers=grammar?expectedRev:'methodology_v2';
+     assert.equal(d.scoreRevision,expectedRev);assert.equal(d.drillsRevision,expectedAnswers);assert.equal(d.sentencesRevision,expectedAnswers);assert.equal(d.changesRevision,expectedAnswers);assert.equal(d.previousPracticeScore.max,grammar?32:47);assert.equal(d.day,raw.day);assert.equal(d.listening,raw.listening);
+     if(grammar){assert.equal(d.previousPracticeScore.revision,'methodology_v4_32');assert.equal(d._legacyPreviousPracticeScore.revision,'methodology_v3_47');assert.equal(d.oralRevision,'methodology_v2');assert.match(context.methodologyContents(d,'practice'),/After practice — review your 10 grammar rules/);assert.match(context.methodologyCorrection(d,[],[]),/RULE TO CHECK:/);}
      assert.equal(d.drills.length+d.sentences.length+d.changes.length,32);assert.deepEqual(Array.from(d.recall),[]);
      assert.deepEqual(Array.from(context.methodologyStages(d),s=>s.id),[...(d.day<36?['listen']:[]),'learn','practice','speak','story',...(d.day>=36?['writing']:[]),'finish']);
      const story=context.methodologyContents(d,'story');assert.ok(story.includes(d.exerciseV2.paragraph.english));assert.ok(!story.includes(d.exerciseV2.paragraph.french));assert.match(story,/data-v2-paragraph-model disabled/);
@@ -360,7 +362,8 @@ test('expanded practice integrates fifteen embedded tracked review items with st
  for(const d of daily){const x=d.exerciseV2;for(const q of [...x.drills.slice(0,6),...x.sentences.slice(0,6),...x.changes]){priorPrompts.add(norm(q.prompt));priorAnswers.add(norm(q.answer));}}
  for(const d of daily){
   const x=d.exerciseV2,e=x.expandedPractice;
-  assert.equal(e.scoreRevision,'methodology_v4_32');assert.deepEqual(e.baseCounts,{A:10,B:10,C:2,questions:5,negatives:5});assert.equal(e.recallCount,15);assert.equal(e.previousTeachingDayCount,10);assert.equal(e.previousTeachingDay,[29,36,43].includes(d.day)?d.day-2:d.day-1);assert.equal(e.newAnswerRevision,"methodology_v4_32");assert.equal(x.archivedPractice47.scoreRevision,"methodology_v3_47");
+  const expectedRev=d.day===29?'methodology_v5_d29_grammar32':'methodology_v4_32';
+  assert.equal(e.scoreRevision,expectedRev);assert.deepEqual(e.baseCounts,{A:10,B:10,C:2,questions:5,negatives:5});assert.equal(e.recallCount,15);assert.equal(e.previousTeachingDayCount,10);assert.equal(e.previousTeachingDay,[29,36,43].includes(d.day)?d.day-2:d.day-1);assert.equal(e.newAnswerRevision,expectedRev);assert.equal(x.archivedPractice47.scoreRevision,"methodology_v3_47");
   assert.equal(e.displayOrder.A.length,10);assert.deepEqual([...e.displayOrder.A].sort((a,b)=>a-b),Array.from({length:10},(_,i)=>i));
   assert.equal(e.displayOrder.B.length,10);assert.equal(e.displayOrder.C.length,2);assert.deepEqual(e.displayOrder.C,[4,5]);assert.deepEqual([...e.displayOrder.B,...e.displayOrder.C].sort((a,b)=>a-b),Array.from({length:12},(_,i)=>i));
   assert.ok(e.displayOrder.B.every(i=>x.sentences[i].part==='B'));
@@ -379,4 +382,15 @@ test('expanded practice integrates fifteen embedded tracked review items with st
   for(const q of [...x.drills.slice(6),...x.sentences.slice(6)]){let p=norm(q.prompt),a=norm(q.answer);assert.ok(!priorPrompts.has(p)&&!newPrompts.has(p),'Duplicated new question '+q.prompt);assert.ok(!priorAnswers.has(a)&&!newAnswers.has(a),'Duplicated new model '+q.answer);newPrompts.add(p);newAnswers.add(a);}
  }
  assert.equal(newPrompts.size,180);
+});
+
+
+test('Day 29 grammar practice reviews all ten rules without overwriting old answer keys',()=>{
+ const d=JSON.parse(read('weeks/week5.json')).days.find(d=>d.day===29),x=d.exerciseV2,e=x.expandedPractice,old=x.archivedPractice32;
+ assert.equal(old.scoreRevision,'methodology_v4_32');assert.equal(old.answerRevision,'methodology_v2');assert.equal(old.newAnswerRevision,'methodology_v4_32');assert.equal(old.drills.length+old.sentences.length+old.changes.length,32);assert.equal(old.recallPlan.length,15);
+ const displayed=[...e.displayOrder.A.map((n,i)=>['A'+(i+1),x.drills[n]]),...e.displayOrder.B.map((n,i)=>['B'+(i+1),x.sentences[n]]),...e.displayOrder.C.map((n,i)=>['C'+(i+1),x.sentences[n]]),...x.changes.map((q,i)=>['D'+(i+1),q])];
+ assert.equal(e.grammarDiagnostic.length,10);assert.equal(new Set(e.grammarDiagnostic.map(r=>r.id)).size,10);
+ for(const rule of e.grammarDiagnostic){assert.ok(rule.questions.length>=3);assert.deepEqual(rule.questions,displayed.filter(([,q])=>q.grammarTargets.includes(rule.id)).map(([id])=>id));}
+ for(const [,q] of displayed){assert.ok(q.explanation.length>15);assert.ok(q.grammarTargets.length);assert.ok(q.grammarTargets.every(t=>e.grammarDiagnostic.some(r=>r.id===t)));}
+ assert.match(teacher,/Archived 32-question/);assert.match(html,/Grammar rule:<\/strong>/);
 });
